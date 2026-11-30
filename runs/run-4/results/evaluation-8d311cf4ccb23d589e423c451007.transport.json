@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058818-NZ0jnkpIzwsJG7xrYSFL",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1595,
+    "completion_tokens": 268,
+    "total_tokens": 1863,
+    "cost": "0.03333",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1592,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.03333",
+      "upstream_inference_prompt_cost": "0.01993",
+      "upstream_inference_completions_cost": "0.0134"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-525de2f0a5aff3961c38\",\"disposition\":\"supported\",\"summary\":\"The supplied record supports the sponsor's bounded conclusion: 224 of 280 treated participants responded at twelve months (80 percent) under the prespecified primary analysis and outcome-handling rule. The population, endpoint, and timepoint match the claimed result. The separate safety denominator of 300 attempted procedures serves its prespecified purpose, and subject disposition accounts for the difference; the effectiveness result was not drawn from an outcome-selected subset. This supports the stated analysis result, not a broader determination of submission adequacy or an FDA decision.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

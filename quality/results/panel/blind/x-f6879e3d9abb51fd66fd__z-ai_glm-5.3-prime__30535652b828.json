@@ -1,0 +1,88 @@
+{
+ "stage": "blind",
+ "item": "x-f6879e3d9abb51fd66fd",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "30535652b8286e5be5e9b197b9974f2e39444aad83999f08c7de9ebd2104a26b",
+ "started_utc": "2026-11-26T04:33:11+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-f6879e3d9abb51fd66fd:z-ai/glm-5.3-prime:30535652b828:1:20261126T043311745791"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.78,
+  "decisive_reason": "The relevant evidence is supplied and fails the sponsor's own conclusion. The completed comparison testing was performed only with a convenient aqueous fluid (p-914da82b94068c8e, p-f2bb52f0d07dc7f7), while the controller is labeled for aqueous and higher-viscosity fluids (p-8eb8c0468984ba4a). The engineering note asserts the result covers the range but supplies no mechanism, intermediate observation, or bridge addressing higher resistance, and the packet itself concedes no higher-viscosity comparison exists in the record. The aqueous-only test is therefore a concrete mismatch against the claim that the submitted occlusion evidence supports the labeled fluid range in comparison with the predicate.",
+  "decisive_paragraph_ids": [
+   "p-914da82b94068c8e",
+   "p-a927a0d1374d58a3",
+   "p-4888f0e2483af678",
+   "p-8eb8c0468984ba4a"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet explicitly states the record contains no separate higher-viscosity comparison, and the evidence needed to decide coverage of higher-viscosity fluids (mechanism data, bridging data, or intermediate observations) is explicitly absent; support can be neither shown nor refuted.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The packet is synthetic and terse, and duplicates a paragraph across two documents, leaving the evidentiary record ambiguous.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "Paragraph p-f2bb52f0d07dc7f7 (Sponsor conclusion document) is verbatim identical to p-914da82b94068c8e (Submitted record document), blurring the boundary between the submitted evidence and the sponsor's conclusion document."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-d7e9428f02d6c99c",
+    "description": "The paraphrase says the substantial-equivalence criteria 'include the predicate's intended use,' whereas 807.100(b)(1) requires that the device have the same intended use as the predicate; the phrasing is loose but does not change the regulatory substance."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The phrase 'criteria that include the predicate's intended use' is an imprecise rendering of 807.100(b)(1) ('The device has the same intended use as the predicate device'), though no requirement is invented or overstated.",
+    "The guidance is accurately characterized as nonbinding and as 'recommending' the four deficiency elements, consistent with the source's 'should' language; the statement-of-basis element is described faithfully (effect/impact on the marketing authorization decision). 807.100(b)(3) is correctly summarized.",
+    "The paraphrase transparently flags the scenario premise as non-source text, which is appropriate."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:33:25+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5722,
+  "completion_tokens": 1978,
+  "total_tokens": 7700,
+  "cost": 0.01317552,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5120,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01317552,
+   "upstream_inference_prompt_cost": 0.00273168,
+   "upstream_inference_completions_cost": 0.01044384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1229,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01317552,
+ "content": "{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.78,\n  \"decisive_reason\": \"The relevant evidence is supplied and fails the sponsor's own conclusion. The completed comparison testing was performed only with a convenient aqueous fluid (p-914da82b94068c8e, p-f2bb52f0d07dc7f7), while the controller is labeled for aqueous and higher-viscosity fluids (p-8eb8c0468984ba4a). The engineering note asserts the result covers the range but supplies no mechanism, intermediate observation, or bridge addressing higher resistance, and the packet itself concedes no higher-viscosity comparison exists in the record. The aqueous-only test is therefore a concrete mismatch against the claim that the submitted occlusion evidence supports the labeled fluid range in comparison with the predicate.\",\n  \"decisive_paragraph_ids\": [\"p-914da82b94068c8e\", \"p-a927a0d1374d58a3\", \"p-4888f0e2483af678\", \"p-8eb8c0468984ba4a\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"The packet explicitly states the record contains no separate higher-viscosity comparison, and the evidence needed to decide coverage of higher-viscosity fluids (mechanism data, bridging data, or intermediate observations) is explicitly absent; support can be neither shown nor refuted.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"unable_to_assess\",\n      \"argument\": \"The packet is synthetic and terse, and duplicates a paragraph across two documents, leaving the evidentiary record ambiguous.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"internal_inconsistency\",\n      \"paragraph_id\": \"p-f2bb52f0d07dc7f7\",\n      \"description\": \"Paragraph p-f2bb52f0d07dc7f7 (Sponsor conclusion document) is verbatim identical to p-914da82b94068c8e (Submitted record document), blurring the boundary between the submitted evidence and the sponsor's conclusion document.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-d7e9428f02d6c99c\",\n      \"description\": \"The paraphrase says the substantial-equivalence criteria 'include the predicate's intended use,' whereas 807.100(b)(1) requires that the device have the same intended use as the predicate; the phrasing is loose but does not change the regulatory substance.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"The phrase 'criteria that include the predicate's intended use' is an imprecise rendering of 807.100(b)(1) ('The device has the same intended use as the predicate device'), though no requirement is invented or overstated.\",\n      \"The guidance is accurately characterized as nonbinding and as 'recommending' the four deficiency elements, consistent with the source's 'should' language; the statement-of-basis element is described faithfully (effect/impact on the marketing authorization decision). 807.100(b)(3) is correctly summarized.\",\n      \"The paraphrase transparently flags the scenario premise as non-source text, which is appropriate.\"\n    ]\n  }\n}",
+ "valid": true
+}

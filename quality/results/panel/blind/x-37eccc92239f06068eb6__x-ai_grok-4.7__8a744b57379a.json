@@ -1,0 +1,85 @@
+{
+ "stage": "blind",
+ "item": "x-37eccc92239f06068eb6",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "8a744b57379a1d79fe29db5f279fdf18a026a030d1fd6c41c1ef94a9669c445e",
+ "started_utc": "2026-11-25T22:26:49+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-37eccc92239f06068eb6:x-ai/grok-4.7:8a744b57379a:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:27:53+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8350,
+  "completion_tokens": 5416,
+  "total_tokens": 13766,
+  "cost": 0.047468,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.047468,
+   "upstream_inference_prompt_cost": 0.014972,
+   "upstream_inference_completions_cost": 0.032496
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4866,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.047468,
+ "content": "{\"disposition\":\"inadequate\",\"confidence\":0.88,\"decisive_reason\":\"The sponsor's bounded conclusion expressly includes the currently permitted room-temperature, up-to-24-hour diluted infusion-bag hold, not only age-gated refrigerated storage. The only 24-hour result described is undiluted drug in a sealed glass vial under refrigeration, and the packet states that no container or condition bridge was supplied and that the six-month lot-age gate does not address that hold. Long-term storage and the post-dilution hold are identified as distinct exposures, so the supplied records show a concrete mismatch rather than support for the conclusion as stated.\",\"decisive_paragraph_ids\":[\"p-8147fc330317bfed\",\"p-42ca85f0098f8e52\",\"p-2a6246ae4a61b905\",\"p-dbccba309bb5e10e\",\"p-e21dcaff93422cc8\"],\"alternatives\":[{\"disposition\":\"not_evidenced\",\"argument\":\"The pharmacy manual, stability tables, and any bridge memo are not attached, so a reviewer might say support for the hold can be neither proven nor fully refuted from raw data. That reading is weak because the packet affirmatively limits the 24-hour study to the wrong matrix, container, and condition and states that no bridge was supplied.\",\"strength\":\"weak\"},{\"disposition\":\"supported\",\"argument\":\"Six-month refrigerated results plus the lot-age gate, read with Phase 1 allowance for preliminary stability data, could support currently allowed refrigerated storage short of a twelve-month shelf life. That does not carry the conclusion, which specifically includes the unsupported infusion-bag hold.\",\"strength\":\"weak\"}],\"packet_defects\":[{\"type\":\"internal_inconsistency\",\"paragraph_id\":\"p-8147fc330317bfed\",\"description\":\"The sponsor-conclusion document asserts that available evidence supports currently allowed preparation, including the room-temperature infusion-bag hold, while the immediately following paragraph (identical to p-42ca85f0098f8e52) states that the only 24-hour study does not cover the diluted bag at room temperature and that no bridge was supplied.\"},{\"type\":\"ambiguity\",\"paragraph_id\":\"p-8147fc330317bfed\",\"description\":\"The conclusion refers to a hold 'permitted by the manual,' but no manual is in the packet; the permission is established only by the narrative in p-dbccba309bb5e10e.\"}],\"authority_check\":{\"faithful\":true,\"issues\":[]}}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.88,
+  "decisive_reason": "The sponsor's bounded conclusion expressly includes the currently permitted room-temperature, up-to-24-hour diluted infusion-bag hold, not only age-gated refrigerated storage. The only 24-hour result described is undiluted drug in a sealed glass vial under refrigeration, and the packet states that no container or condition bridge was supplied and that the six-month lot-age gate does not address that hold. Long-term storage and the post-dilution hold are identified as distinct exposures, so the supplied records show a concrete mismatch rather than support for the conclusion as stated.",
+  "decisive_paragraph_ids": [
+   "p-8147fc330317bfed",
+   "p-42ca85f0098f8e52",
+   "p-2a6246ae4a61b905",
+   "p-dbccba309bb5e10e",
+   "p-e21dcaff93422cc8"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The pharmacy manual, stability tables, and any bridge memo are not attached, so a reviewer might say support for the hold can be neither proven nor fully refuted from raw data. That reading is weak because the packet affirmatively limits the 24-hour study to the wrong matrix, container, and condition and states that no bridge was supplied.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "Six-month refrigerated results plus the lot-age gate, read with Phase 1 allowance for preliminary stability data, could support currently allowed refrigerated storage short of a twelve-month shelf life. That does not carry the conclusion, which specifically includes the unsupported infusion-bag hold.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-8147fc330317bfed",
+    "description": "The sponsor-conclusion document asserts that available evidence supports currently allowed preparation, including the room-temperature infusion-bag hold, while the immediately following paragraph (identical to p-42ca85f0098f8e52) states that the only 24-hour study does not cover the diluted bag at room temperature and that no bridge was supplied."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-8147fc330317bfed",
+    "description": "The conclusion refers to a hold 'permitted by the manual,' but no manual is in the packet; the permission is established only by the narrative in p-dbccba309bb5e10e."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

@@ -1,0 +1,86 @@
+{
+ "stage": "blind",
+ "item": "x-f342e8ad274460e16cb7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "ebc4f6a4fe71884d61c990eaaea276ebc54f73ee877dfaf1cc3fe16e7e1929b0",
+ "started_utc": "2026-11-25T22:39:24+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-f342e8ad274460e16cb7:z-ai/glm-5.3-prime:ebc4f6a4fe71:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:39:35+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3154,
+  "completion_tokens": 1531,
+  "total_tokens": 4685,
+  "cost": 0.00994176,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2560,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00994176,
+   "upstream_inference_prompt_cost": 0.00185808,
+   "upstream_inference_completions_cost": 0.00808368
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 725,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00994176,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.72,\n  \"decisive_reason\": \"The sponsor's conclusion is that revision-A prior investigation results apply to revision B as used in the initial cohort, but the packet states that the configuration annex cited by the version history for the tested firmware and the clinical change description was not supplied, and that the affected features and tested energy-control identifiers 'cannot be resolved' (p-cb45d36330ce587e, p-8debdc1be53730ce). The version history is the only bridge offered for the clinical configuration (p-d760bb5877b10c46), and its substantive content linking A to B is explicitly absent. Therefore the evidence needed to decide whether the A-to-B applicability conclusion holds is explicitly absent from the packet, and support can be neither shown nor refuted.\",\n  \"decisive_paragraph_ids\": [\"p-690d21df903eb2cd\", \"p-d760bb5877b10c46\", \"p-cb45d36330ce587e\", \"p-8debdc1be53730ce\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"One could argue the relevant evidence was supplied (the version history and bench/animal records for revision A) and simply fails to support the conclusion, because the supplied bridge references an annex that is missing and does not itself demonstrate applicability of A-evidence to revision B. On this reading, the sponsor offered a bridge and the bridge is defective, which is a mismatch visible in the packet rather than absent evidence.\", \"strength\": \"moderate\"}],\n  \"packet_defects\": [{\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-8debdc1be53730ce\", \"description\": \"The paragraph is verbatim identical to p-cb45d36330ce587e in a different document (d-57fab2f4d9bac61d 'Submitted record' vs d-71e9ebfdd99820cf 'Sponsor conclusion'). Duplicated text across documents blurs whether it is a submitted record or a statement of the sponsor's conclusion, and is a likely synthetic-generation artifact.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-690d21df903eb2cd\", \"description\": \"The sponsor's conclusion paragraph appears in a document titled 'Sponsor conclusion,' but the packet does not state whether the duplicated critical paragraph (p-8debdc1be53730ce) is sponsor text or reviewer annotation; the provenance of the finding that the annex was not supplied is therefore ambiguous.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-d0aa2cd3f44d8524\", \"description\": \"This paragraph is generic filler that asserts review methodology ('A concern should be bounded to what the supplied records establish') inside the dossier itself; instructions embedded in packet records are not evidence and add noise, and the dossier's 'schema_version' of '0.4-synthetic-mvp' further signals template artifacts.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"The paraphrase in p-b7d23becde9932b6 accurately states that 812.25(d) covers device description and anticipated changes, that 812.27 covers reports of prior investigations, and that their adequacy 'can matter' under 812.30(b)(5)(i); the source uses permissive 'may disapprove ... owing to the inadequacy of ... The report of prior investigations or the investigational plan,' so the hedged modality is preserved and no requirement is invented. No overstated modality or invented content was found.\"]}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.72,
+  "decisive_reason": "The sponsor's conclusion is that revision-A prior investigation results apply to revision B as used in the initial cohort, but the packet states that the configuration annex cited by the version history for the tested firmware and the clinical change description was not supplied, and that the affected features and tested energy-control identifiers 'cannot be resolved' (p-cb45d36330ce587e, p-8debdc1be53730ce). The version history is the only bridge offered for the clinical configuration (p-d760bb5877b10c46), and its substantive content linking A to B is explicitly absent. Therefore the evidence needed to decide whether the A-to-B applicability conclusion holds is explicitly absent from the packet, and support can be neither shown nor refuted.",
+  "decisive_paragraph_ids": [
+   "p-690d21df903eb2cd",
+   "p-d760bb5877b10c46",
+   "p-cb45d36330ce587e",
+   "p-8debdc1be53730ce"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the relevant evidence was supplied (the version history and bench/animal records for revision A) and simply fails to support the conclusion, because the supplied bridge references an annex that is missing and does not itself demonstrate applicability of A-evidence to revision B. On this reading, the sponsor offered a bridge and the bridge is defective, which is a mismatch visible in the packet rather than absent evidence.",
+    "strength": "moderate"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-8debdc1be53730ce",
+    "description": "The paragraph is verbatim identical to p-cb45d36330ce587e in a different document (d-57fab2f4d9bac61d 'Submitted record' vs d-71e9ebfdd99820cf 'Sponsor conclusion'). Duplicated text across documents blurs whether it is a submitted record or a statement of the sponsor's conclusion, and is a likely synthetic-generation artifact."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-690d21df903eb2cd",
+    "description": "The sponsor's conclusion paragraph appears in a document titled 'Sponsor conclusion,' but the packet does not state whether the duplicated critical paragraph (p-8debdc1be53730ce) is sponsor text or reviewer annotation; the provenance of the finding that the annex was not supplied is therefore ambiguous."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-d0aa2cd3f44d8524",
+    "description": "This paragraph is generic filler that asserts review methodology ('A concern should be bounded to what the supplied records establish') inside the dossier itself; instructions embedded in packet records are not evidence and add noise, and the dossier's 'schema_version' of '0.4-synthetic-mvp' further signals template artifacts."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase in p-b7d23becde9932b6 accurately states that 812.25(d) covers device description and anticipated changes, that 812.27 covers reports of prior investigations, and that their adequacy 'can matter' under 812.30(b)(5)(i); the source uses permissive 'may disapprove ... owing to the inadequacy of ... The report of prior investigations or the investigational plan,' so the hedged modality is preserved and no requirement is invented. No overstated modality or invented content was found."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

@@ -1,0 +1,82 @@
+{
+ "stage": "blind",
+ "item": "x-f6879e3d9abb51fd66fd",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "645fb0b269d68b9143360d8e56ca2b0b786c9b8b79cbc0ff3db31a73b9d14b9d",
+ "started_utc": "2026-11-26T04:14:32+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-f6879e3d9abb51fd66fd:x-ai/grok-4.7:645fb0b269d6:1:20261126T041432958546"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.86,
+  "decisive_reason": "The sponsor's bounded conclusion is that the submitted occlusion evidence supports the labeled fluid range (aqueous and higher-viscosity) versus the predicate. The only completed comparison used a convenient aqueous fluid and met the stated criteria; the engineering note asserts range coverage but supplies no mechanism, intermediate observations, or bridge for higher resistance, and the packet contains no separate higher-viscosity comparison. The same records state that a generic assurance would not establish that one condition bounds the range, so the supplied evidence shows a concrete gap rather than support.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-8eb8c0468984ba4a",
+   "p-4888f0e2483af678",
+   "p-914da82b94068c8e"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "Higher-viscosity results and any bridging analysis are explicitly absent, so one could say the packet cannot confirm or refute whether the labeled range is actually covered. That reading is weaker because the conclusion under review is that the submitted evidence supports the range, and the records affirmatively describe that evidence as an unbridged aqueous result plus a bare coverage statement.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "The engineering note states that the aqueous result covers the labeled range, and a mechanism-based argument can sometimes bound a range without testing every fluid. This is not reasonably sufficient: the note is described as supplying no mechanism or bridge, and the packet says a generic assurance alone would not establish the relationship.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "This paragraph duplicates the submitted-record gap statement (p-914da82b94068c8e) but sits in the Sponsor conclusion document. It is narrator voice stating that the broader claim cannot be established, which mixes an evaluative finding with the sponsor's contrary conclusion in p-a927a0d1374d58a3."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The §807.100(b) paraphrase correctly tracks same intended use plus same technological characteristics or different characteristics with data (including clinical data if deemed necessary), as-safe-and-as-effective, and no different questions; it omits criterion (b)(3) on predicate market status and shortens the 'legally marketed device' and 'than the predicate device' qualifiers, but it does not upgrade modality or invent a requirement.",
+    "The deficiency-guidance paraphrase correctly says the nonbinding guidance 'recommends' a statement of basis covering effect on the marketing-authorization decision, matching 'should' rather than 'must'; it omits that the basis also includes a specific reference when available, applicable, and relevant."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:16:44+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "Amazon Bedrock",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5751,
+  "completion_tokens": 5243,
+  "total_tokens": 10994,
+  "cost": 0.04296,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04296,
+   "upstream_inference_prompt_cost": 0.011502,
+   "upstream_inference_completions_cost": 0.031458
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4620,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.04296,
+ "content": "{\"disposition\":\"inadequate\",\"confidence\":0.86,\"decisive_reason\":\"The sponsor's bounded conclusion is that the submitted occlusion evidence supports the labeled fluid range (aqueous and higher-viscosity) versus the predicate. The only completed comparison used a convenient aqueous fluid and met the stated criteria; the engineering note asserts range coverage but supplies no mechanism, intermediate observations, or bridge for higher resistance, and the packet contains no separate higher-viscosity comparison. The same records state that a generic assurance would not establish that one condition bounds the range, so the supplied evidence shows a concrete gap rather than support.\",\"decisive_paragraph_ids\":[\"p-a927a0d1374d58a3\",\"p-8eb8c0468984ba4a\",\"p-4888f0e2483af678\",\"p-914da82b94068c8e\"],\"alternatives\":[{\"disposition\":\"not_evidenced\",\"argument\":\"Higher-viscosity results and any bridging analysis are explicitly absent, so one could say the packet cannot confirm or refute whether the labeled range is actually covered. That reading is weaker because the conclusion under review is that the submitted evidence supports the range, and the records affirmatively describe that evidence as an unbridged aqueous result plus a bare coverage statement.\",\"strength\":\"moderate\"},{\"disposition\":\"supported\",\"argument\":\"The engineering note states that the aqueous result covers the labeled range, and a mechanism-based argument can sometimes bound a range without testing every fluid. This is not reasonably sufficient: the note is described as supplying no mechanism or bridge, and the packet says a generic assurance alone would not establish the relationship.\",\"strength\":\"weak\"}],\"packet_defects\":[{\"type\":\"ambiguity\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\",\"description\":\"This paragraph duplicates the submitted-record gap statement (p-914da82b94068c8e) but sits in the Sponsor conclusion document. It is narrator voice stating that the broader claim cannot be established, which mixes an evaluative finding with the sponsor's contrary conclusion in p-a927a0d1374d58a3.\"}],\"authority_check\":{\"faithful\":true,\"issues\":[\"The §807.100(b) paraphrase correctly tracks same intended use plus same technological characteristics or different characteristics with data (including clinical data if deemed necessary), as-safe-and-as-effective, and no different questions; it omits criterion (b)(3) on predicate market status and shortens the 'legally marketed device' and 'than the predicate device' qualifiers, but it does not upgrade modality or invent a requirement.\",\"The deficiency-guidance paraphrase correctly says the nonbinding guidance 'recommends' a statement of basis covering effect on the marketing-authorization decision, matching 'should' rather than 'must'; it omits that the basis also includes a specific reference when available, applicable, and relevant.\"]}}",
+ "valid": true
+}

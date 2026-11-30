@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-f6879e3d9abb51fd66fd_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "e67b2cccd20b6fbe6b4cba93f5013265b8099c6f5d2c2d4fa7551e2725608dd4",
+ "started_utc": "2026-11-26T04:27:34+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-f6879e3d9abb51fd66fd_x-ai_grok-4.7:mistralai/mistral-large-4-0:e67b2cccd20b:1:20261126T042734857126"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection identifies a duplication/placement oddity, not an evidentiary contradiction: p-f2bb52f0d07dc7f7 repeats the Submitted-record gap and does not alter p-a927a0d1374d58a3, which remains the bounded sponsor conclusion. The packet plainly supplies aqueous passing comparison results and states there is no separate higher-viscosity comparison or mechanism-supported bridge, so under 21 CFR 807.100(b) the broader labeled-range occlusion claim is visibly unsupported; that supports \"inadequate,\" not \"not_evidenced\" or \"unable_to_assess.\" The 2022 deficiency-letter guidance likewise expects the deficiency basis to be tied to the marketing-authorization decision, which the answer key does. At most this is a minor document-organization blemish that cannot change the disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:27:49+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6013,
+  "completion_tokens": 1803,
+  "total_tokens": 7816,
+  "cost": 0.00509236,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00509236,
+   "upstream_inference_prompt_cost": 0.00130606,
+   "upstream_inference_completions_cost": 0.0037863
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1601,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00509236,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection identifies a duplication/placement oddity, not an evidentiary contradiction: p-f2bb52f0d07dc7f7 repeats the Submitted-record gap and does not alter p-a927a0d1374d58a3, which remains the bounded sponsor conclusion. The packet plainly supplies aqueous passing comparison results and states there is no separate higher-viscosity comparison or mechanism-supported bridge, so under 21 CFR 807.100(b) the broader labeled-range occlusion claim is visibly unsupported; that supports \\\"inadequate,\\\" not \\\"not_evidenced\\\" or \\\"unable_to_assess.\\\" The 2022 deficiency-letter guidance likewise expects the deficiency basis to be tied to the marketing-authorization decision, which the answer key does. At most this is a minor document-organization blemish that cannot change the disposition.\"}",
+ "valid": true
+}

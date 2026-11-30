@@ -1,0 +1,62 @@
+{
+ "stage": "audit",
+ "item": "K-88001c3a",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "76f1d91cddb8102debae03fb993ebb6d4f7c1fd3790eb65651b2ffadc42c8d77",
+ "started_utc": "2026-11-26T03:30:53+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:K-88001c3a:mistralai/mistral-large-4-0:76f1d91cddb8:1:20261126T033053150364"
+  }
+ ],
+ "parsed": {
+  "verdict": "minor_issues",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "minor",
+    "category": "scope",
+    "description": "The entry's 'limits' field states that the candidate conclusion is that the supplied bridge is 'not established,' which contradicts the entry's own 'supported' disposition and the packet's bounded sponsor conclusion (p-7b9c87f654daba63) as supported by the described three-pivotal/three-commercial lot comparison and side-by-side functional assays (p-10b98266f79e4845, p-d484cf59f51f374d) in light of the afucosylation mechanistic concern (p-c554a610d9ac8688). This does not change the disposition field, but it misstates the limit.",
+    "paragraph_ids": [
+     "p-7b9c87f654daba63",
+     "p-10b98266f79e4845",
+     "p-c554a610d9ac8688"
+    ],
+    "proposed_fix": "Rewrite limits as: support is bounded to the studied commercial-to-pivotal drug-substance mechanistic attributes and the named Fc-function/binding/potency assays; it does not establish absence of adverse clinical impact, cover other presentations, or require identical quality attributes."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:31:38+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11831,
+  "completion_tokens": 6203,
+  "total_tokens": 18034,
+  "cost": 0.015987664,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015987664,
+   "upstream_inference_prompt_cost": 0.001658734,
+   "upstream_inference_completions_cost": 0.01432893
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5921,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.015987664,
+ "content": "{\"verdict\": \"minor_issues\", \"disposition_correct\": true, \"errors\": [{\"severity\": \"minor\", \"category\": \"scope\", \"description\": \"The entry's 'limits' field states that the candidate conclusion is that the supplied bridge is 'not established,' which contradicts the entry's own 'supported' disposition and the packet's bounded sponsor conclusion (p-7b9c87f654daba63) as supported by the described three-pivotal/three-commercial lot comparison and side-by-side functional assays (p-10b98266f79e4845, p-d484cf59f51f374d) in light of the afucosylation mechanistic concern (p-c554a610d9ac8688). This does not change the disposition field, but it misstates the limit.\", \"paragraph_ids\": [\"p-7b9c87f654daba63\", \"p-10b98266f79e4845\", \"p-c554a610d9ac8688\"], \"proposed_fix\": \"Rewrite limits as: support is bounded to the studied commercial-to-pivotal drug-substance mechanistic attributes and the named Fc-function/binding/potency assays; it does not establish absence of adverse clinical impact, cover other presentations, or require identical quality attributes.\"}]}",
+ "valid": true
+}

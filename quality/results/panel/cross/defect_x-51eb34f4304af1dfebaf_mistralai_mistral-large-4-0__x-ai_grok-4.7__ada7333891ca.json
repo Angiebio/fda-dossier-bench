@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-51eb34f4304af1dfebaf_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "ada7333891ca5462acb38d89994186f8a94d02739c19b8fbf7d4a542f6cfd27b",
+ "started_utc": "2026-11-26T03:51:44+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-51eb34f4304af1dfebaf_mistralai_mistral-large-4-0:x-ai/grok-4.7:ada7333891ca:1:20261126T035144407999"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection misreads the packet's scope rules as a defect. Paragraph p-5892f0858ea35904 defines these four records as the complete material for the bounded question and directs that unavailable results not be imported, so missing protocols, logs, and datasets are outside the decision universe rather than an ambiguity. The submitted record affirmatively states a prespecified patient-level split with no shared patients, later collection, sequestration, and a single post-freeze evaluation, and the sponsor's conclusion stays within the stated hospitals and scanner types. Those supplied statements support the bounded independence claim; primary-source principles do not require raw artifacts in this packet before that limited conclusion can be treated as supported."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:52:50+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11538,
+  "completion_tokens": 4866,
+  "total_tokens": 16404,
+  "cost": 0.050544,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.050544,
+   "upstream_inference_prompt_cost": 0.021348,
+   "upstream_inference_completions_cost": 0.029196
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4704,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.050544,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection misreads the packet's scope rules as a defect. Paragraph p-5892f0858ea35904 defines these four records as the complete material for the bounded question and directs that unavailable results not be imported, so missing protocols, logs, and datasets are outside the decision universe rather than an ambiguity. The submitted record affirmatively states a prespecified patient-level split with no shared patients, later collection, sequestration, and a single post-freeze evaluation, and the sponsor's conclusion stays within the stated hospitals and scanner types. Those supplied statements support the bounded independence claim; primary-source principles do not require raw artifacts in this packet before that limited conclusion can be treated as supported.\"}",
+ "valid": true
+}

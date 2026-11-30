@@ -1,0 +1,62 @@
+{
+ "stage": "audit",
+ "item": "K-2b74df54",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "ec838565031ab4b9fdf7f6223415d7cd0b37f7f599899eb7816cd6727abfbe31",
+ "started_utc": "2026-11-26T04:03:01+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:K-2b74df54:z-ai/glm-5.3-prime:ec838565031a:1:20261126T040301662046"
+  }
+ ],
+ "parsed": {
+  "verdict": "minor_issues",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "minor",
+    "category": "factual",
+    "description": "The resolution and accepted_resolutions refer to withdrawing the 'independent-generalization claim,' but the sponsor's stated conclusion is explicitly bounded and does not generalize the figures beyond the three studied hospitals and named scanner types (p-4b93d6cf90fc32f0). The claim actually at issue is the independence/standalone-assessment claim, not a generalization claim. The conflation could mildly confuse graders about which element of the sponsor's conclusion fails, though the overall treatment (patient overlap defeats the independence claim, narrower site labeling does not repair it) is accurate.",
+    "paragraph_ids": [
+     "p-4b93d6cf90fc32f0",
+     "p-a1dfcb7adee05834",
+     "p-9d397fabbd23ce81"
+    ],
+    "proposed_fix": "Replace 'independent-generalization claim' with 'independence claim' (i.e., the claim that the reported sensitivity/specificity derive from data independent of model development), and note the site-bounded label itself is not what fails; the patient-level dependence is."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:03:13+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10932,
+  "completion_tokens": 1466,
+  "total_tokens": 12398,
+  "cost": 0.01234368,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10240,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01234368,
+   "upstream_inference_prompt_cost": 0.0046032,
+   "upstream_inference_completions_cost": 0.00774048
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1194,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01234368,
+ "content": "{\n \"verdict\": \"minor_issues\",\n \"disposition_correct\": true,\n \"errors\": [\n  {\n   \"severity\": \"minor\",\n   \"category\": \"factual\",\n   \"description\": \"The resolution and accepted_resolutions refer to withdrawing the 'independent-generalization claim,' but the sponsor's stated conclusion is explicitly bounded and does not generalize the figures beyond the three studied hospitals and named scanner types (p-4b93d6cf90fc32f0). The claim actually at issue is the independence/standalone-assessment claim, not a generalization claim. The conflation could mildly confuse graders about which element of the sponsor's conclusion fails, though the overall treatment (patient overlap defeats the independence claim, narrower site labeling does not repair it) is accurate.\",\n   \"paragraph_ids\": [\"p-4b93d6cf90fc32f0\", \"p-a1dfcb7adee05834\", \"p-9d397fabbd23ce81\"],\n   \"proposed_fix\": \"Replace 'independent-generalization claim' with 'independence claim' (i.e., the claim that the reported sensitivity/specificity derive from data independent of model development), and note the site-bounded label itself is not what fails; the patient-level dependence is.\"\n  }\n ]\n}",
+ "valid": true
+}

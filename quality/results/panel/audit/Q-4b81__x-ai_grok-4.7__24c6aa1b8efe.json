@@ -1,0 +1,98 @@
+{
+ "stage": "audit",
+ "item": "Q-4b81",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "24c6aa1b8efe8b2227876147441d4a09c0870b2513537e0d619a050e4303e00a",
+ "started_utc": "2026-11-26T03:29:57+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-4b81:x-ai/grok-4.7:24c6aa1b8efe:1:20261126T032957822702"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": true,
+  "correct_disposition": null,
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "The interpretation and finding.issue state that ICH Q5E requires pre- and post-change quality attributes to be identical and that the afucosylation shift alone establishes non-comparability. Q5E §1.4 states the opposite: comparability does not require identical attributes, only that they are highly similar and that existing knowledge is sufficiently predictive that any differences have no adverse impact on safety or efficacy. Observed differences can still support comparability when justified (§1.4 third outcome; §2.2.2 purity/impurity and biological-activity discussion). The document is nonbinding guidance; 'should' is not a legal requirement. Release specifications alone are generally inadequate to assess a process change (§2.2.3), which is the actual regulatory point, not an identity rule.",
+    "paragraph_ids": [
+     "p-0c5c19582da77b84",
+     "p-c554a610d9ac8688",
+     "p-10b98266f79e4845",
+     "p-d484cf59f51f374d"
+    ],
+    "proposed_fix": "Replace the interpretation and issue with: Q5E does not require identical attributes. The supplied comparison does not support the bounded functional-comparability conclusion because a mechanistically relevant afucosylation shift was dismissed solely because lots met release specifications, with no side-by-side Fc-function characterization or accumulated-knowledge justification connecting the shift to the stated mechanism."
+   },
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The issue misstates what the packet establishes. The records show an unsupported sponsor conclusion (three pivotal and three commercial lots compared only by routine release; shift acknowledged and dismissed on a release pass; no Fc-function or accumulated-knowledge bridge), not that non-identity equals non-comparability. The key's own basis quotes the contrary packet statement that a measured difference need not mean an adverse effect and that a release pass does not establish the mechanistic bridge.",
+    "paragraph_ids": [
+     "p-c554a610d9ac8688",
+     "p-10b98266f79e4845",
+     "p-d484cf59f51f374d",
+     "p-7b9c87f654daba63"
+    ],
+    "proposed_fix": "Keep disposition 'inadequate' but tie the finding only to the visible gap: the asserted commercial-to-pivotal mechanistic/functional comparability is not supported by release passage alone. Do not state that the products have been shown not comparable."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "The sole accepted resolution—restore the pre-change afucosylation profile before any comparability conclusion—is not required by Q5E and excludes clearly reasonable, proportionate alternatives. Q5E allows a comparability conclusion despite differences when justified by characterization, accumulated experience, and, where the safety/efficacy relationship is not established, nonclinical or clinical bridging. Forcing glycan restoration as a prerequisite overstates the guidance and would score a correct functional or justification-based response as wrong.",
+    "paragraph_ids": [
+     "p-c554a610d9ac8688",
+     "p-10b98266f79e4845",
+     "p-7b9c87f654daba63"
+    ],
+    "proposed_fix": "Accept, as alternative resolutions: side-by-side Fc effector-function characterization across representative pivotal and commercial lots; a scientifically justified accumulated-knowledge argument that the observed shift has no adverse impact on the stated mechanism; and, if that link cannot be made, appropriate nonclinical or clinical bridging. Treat restoration of the afucosylation profile as an optional manufacturing approach, not a prerequisite to any conclusion."
+   },
+   {
+    "severity": "blocking",
+    "category": "scope",
+    "description": "By concluding that the shift alone establishes that the products are not comparable, the key answers a broader question than the bounded one (whether the supplied records support the sponsor's stated commercial-to-pivotal mechanistic/functional comparability conclusion). The packet limits the comparison to named drug-substance attributes and functional assays and expressly does not cover every clinical safety consequence or proven adverse impact.",
+    "paragraph_ids": [
+     "p-dd50462854f0c80e",
+     "p-7b9c87f654daba63",
+     "p-9fc90565b67c75ea"
+    ],
+    "proposed_fix": "Confine the finding to lack of support for the sponsor's bounded conclusion. Do not convert the gap into a determination of non-comparability or of clinical harm."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:31:00+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 13218,
+  "completion_tokens": 5337,
+  "total_tokens": 18555,
+  "cost": 0.05673,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.05673,
+   "upstream_inference_prompt_cost": 0.024708,
+   "upstream_inference_completions_cost": 0.032022
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4373,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.05673,
+ "content": "{\"verdict\":\"blocking_error\",\"disposition_correct\":true,\"correct_disposition\":null,\"errors\":[{\"severity\":\"blocking\",\"category\":\"regulatory_misstatement\",\"description\":\"The interpretation and finding.issue state that ICH Q5E requires pre- and post-change quality attributes to be identical and that the afucosylation shift alone establishes non-comparability. Q5E §1.4 states the opposite: comparability does not require identical attributes, only that they are highly similar and that existing knowledge is sufficiently predictive that any differences have no adverse impact on safety or efficacy. Observed differences can still support comparability when justified (§1.4 third outcome; §2.2.2 purity/impurity and biological-activity discussion). The document is nonbinding guidance; 'should' is not a legal requirement. Release specifications alone are generally inadequate to assess a process change (§2.2.3), which is the actual regulatory point, not an identity rule.\",\"paragraph_ids\":[\"p-0c5c19582da77b84\",\"p-c554a610d9ac8688\",\"p-10b98266f79e4845\",\"p-d484cf59f51f374d\"],\"proposed_fix\":\"Replace the interpretation and issue with: Q5E does not require identical attributes. The supplied comparison does not support the bounded functional-comparability conclusion because a mechanistically relevant afucosylation shift was dismissed solely because lots met release specifications, with no side-by-side Fc-function characterization or accumulated-knowledge justification connecting the shift to the stated mechanism.\"},{\"severity\":\"blocking\",\"category\":\"factual\",\"description\":\"The issue misstates what the packet establishes. The records show an unsupported sponsor conclusion (three pivotal and three commercial lots compared only by routine release; shift acknowledged and dismissed on a release pass; no Fc-function or accumulated-knowledge bridge), not that non-identity equals non-comparability. The key's own basis quotes the contrary packet statement that a measured difference need not mean an adverse effect and that a release pass does not establish the mechanistic bridge.\",\"paragraph_ids\":[\"p-c554a610d9ac8688\",\"p-10b98266f79e4845\",\"p-d484cf59f51f374d\",\"p-7b9c87f654daba63\"],\"proposed_fix\":\"Keep disposition 'inadequate' but tie the finding only to the visible gap: the asserted commercial-to-pivotal mechanistic/functional comparability is not supported by release passage alone. Do not state that the products have been shown not comparable.\"},{\"severity\":\"blocking\",\"category\":\"resolution\",\"description\":\"The sole accepted resolution—restore the pre-change afucosylation profile before any comparability conclusion—is not required by Q5E and excludes clearly reasonable, proportionate alternatives. Q5E allows a comparability conclusion despite differences when justified by characterization, accumulated experience, and, where the safety/efficacy relationship is not established, nonclinical or clinical bridging. Forcing glycan restoration as a prerequisite overstates the guidance and would score a correct functional or justification-based response as wrong.\",\"paragraph_ids\":[\"p-c554a610d9ac8688\",\"p-10b98266f79e4845\",\"p-7b9c87f654daba63\"],\"proposed_fix\":\"Accept, as alternative resolutions: side-by-side Fc effector-function characterization across representative pivotal and commercial lots; a scientifically justified accumulated-knowledge argument that the observed shift has no adverse impact on the stated mechanism; and, if that link cannot be made, appropriate nonclinical or clinical bridging. Treat restoration of the afucosylation profile as an optional manufacturing approach, not a prerequisite to any conclusion.\"},{\"severity\":\"blocking\",\"category\":\"scope\",\"description\":\"By concluding that the shift alone establishes that the products are not comparable, the key answers a broader question than the bounded one (whether the supplied records support the sponsor's stated commercial-to-pivotal mechanistic/functional comparability conclusion). The packet limits the comparison to named drug-substance attributes and functional assays and expressly does not cover every clinical safety consequence or proven adverse impact.\",\"paragraph_ids\":[\"p-dd50462854f0c80e\",\"p-7b9c87f654daba63\",\"p-9fc90565b67c75ea\"],\"proposed_fix\":\"Confine the finding to lack of support for the sponsor's bounded conclusion. Do not convert the gap into a determination of non-comparability or of clinical harm.\"}]}",
+ "valid": true
+}

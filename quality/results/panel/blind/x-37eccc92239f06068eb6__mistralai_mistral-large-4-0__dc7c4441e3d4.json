@@ -1,0 +1,85 @@
+{
+ "stage": "blind",
+ "item": "x-37eccc92239f06068eb6",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "dc7c4441e3d4e3ccbbf9e23c5a13c7d8a43e7dd9c820e301c61ccb36f2cd4223",
+ "started_utc": "2026-11-25T22:26:54+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-37eccc92239f06068eb6:mistralai/mistral-large-4-0:dc7c4441e3d4:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:28:18+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7111,
+  "completion_tokens": 6777,
+  "total_tokens": 13888,
+  "cost": 0.02113034,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02113034,
+   "upstream_inference_prompt_cost": 0.00547547,
+   "upstream_inference_completions_cost": 0.01565487
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6003,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.02113034,
+ "content": "{\"disposition\": \"inadequate\", \"confidence\": 0.9, \"decisive_reason\": \"The sponsor's conclusion expressly includes the permitted 24-hour room-temperature infusion-bag hold, but the only supplied 24-hour study (p-42ca85f0098f8e52, duplicated as p-2a6246ae4a61b905) tested undiluted drug in a sealed refrigerated glass vial, and the packet states that no container or condition bridge is supplied for the diluted room-temperature clinical bag; p-dbccba309bb5e10e further states the ongoing stability program cannot replace evidence or a justified bridge for handling subjects will receive now. The refrigerated lot-age gate is supported by six-month real-time data with an extension precondition (p-cf03b4a8305c0b8f), but that gate does not address the infusion hold, so the supplied records affirmatively show a concrete gap rather than support for the conclusion as stated.\", \"decisive_paragraph_ids\": [\"p-8147fc330317bfed\", \"p-42ca85f0098f8e52\", \"p-2a6246ae4a61b905\", \"p-dbccba309bb5e10e\", \"p-cf03b4a8305c0b8f\"], \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"If the bounded conclusion is read to require actual diluted, room-temperature, clinical-bag stability data, those data are absent from the packet, so one could argue support can be neither shown nor refuted; however, the packet affirmatively characterizes the available study and states that no bridge is supplied, which lets the reviewer decide the gap, making 'inadequate' more apt than 'not_evidenced'.\", \"strength\": \"weak\"}, {\"disposition\": \"supported\", \"argument\": \"The refrigerated storage/lot-age portion is supported: six-month real-time data exist and the twelve-month calendar is bounded by a lot-age gate requiring passing results before dispensing (p-cf03b4a8305c0b8f), and the conclusion expressly disclaims unconditional twelve-month shelf life; but because the conclusion 'specifically includes' the room-temperature infusion-bag hold, which the supplied records do not cover, the conclusion as stated cannot be fully supported.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-8147fc330317bfed\", \"description\": \"Document d-bbb80c6967afb12c contains both the conclusion that available evidence supports currently allowed preparation including the 24-h room-temperature infusion-bag hold (p-8147fc330317bfed) and, in the same document, a verbatim record passage (p-2a6246ae4a61b905) stating the only 24-h study is undiluted refrigerated vial material and that no container/condition bridge is supplied; the two passages cannot jointly serve as the sponsor's evidentiary basis for that conclusion.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-2a6246ae4a61b905\", \"description\": \"p-2a6246ae4a61b905 is a verbatim duplicate of p-42ca85f0098f8e52 from the 'Submitted record' document; this cross-document duplication obscures whether the sponsor-conclusion document is adopting the record as its own support and risks double-counting the same evidence.\"}], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.9,
+  "decisive_reason": "The sponsor's conclusion expressly includes the permitted 24-hour room-temperature infusion-bag hold, but the only supplied 24-hour study (p-42ca85f0098f8e52, duplicated as p-2a6246ae4a61b905) tested undiluted drug in a sealed refrigerated glass vial, and the packet states that no container or condition bridge is supplied for the diluted room-temperature clinical bag; p-dbccba309bb5e10e further states the ongoing stability program cannot replace evidence or a justified bridge for handling subjects will receive now. The refrigerated lot-age gate is supported by six-month real-time data with an extension precondition (p-cf03b4a8305c0b8f), but that gate does not address the infusion hold, so the supplied records affirmatively show a concrete gap rather than support for the conclusion as stated.",
+  "decisive_paragraph_ids": [
+   "p-8147fc330317bfed",
+   "p-42ca85f0098f8e52",
+   "p-2a6246ae4a61b905",
+   "p-dbccba309bb5e10e",
+   "p-cf03b4a8305c0b8f"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "If the bounded conclusion is read to require actual diluted, room-temperature, clinical-bag stability data, those data are absent from the packet, so one could argue support can be neither shown nor refuted; however, the packet affirmatively characterizes the available study and states that no bridge is supplied, which lets the reviewer decide the gap, making 'inadequate' more apt than 'not_evidenced'.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "The refrigerated storage/lot-age portion is supported: six-month real-time data exist and the twelve-month calendar is bounded by a lot-age gate requiring passing results before dispensing (p-cf03b4a8305c0b8f), and the conclusion expressly disclaims unconditional twelve-month shelf life; but because the conclusion 'specifically includes' the room-temperature infusion-bag hold, which the supplied records do not cover, the conclusion as stated cannot be fully supported.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-8147fc330317bfed",
+    "description": "Document d-bbb80c6967afb12c contains both the conclusion that available evidence supports currently allowed preparation including the 24-h room-temperature infusion-bag hold (p-8147fc330317bfed) and, in the same document, a verbatim record passage (p-2a6246ae4a61b905) stating the only 24-h study is undiluted refrigerated vial material and that no container/condition bridge is supplied; the two passages cannot jointly serve as the sponsor's evidentiary basis for that conclusion."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-2a6246ae4a61b905",
+    "description": "p-2a6246ae4a61b905 is a verbatim duplicate of p-42ca85f0098f8e52 from the 'Submitted record' document; this cross-document duplication obscures whether the sponsor-conclusion document is adopting the record as its own support and risks double-counting the same evidence."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

@@ -1,0 +1,86 @@
+{
+ "stage": "blind",
+ "item": "x-6529d8a0d36616670bb5",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "b3e8ced02dcaae010794e6f2c7a3af84688fe2df97a3b6753b24c07f139f559b",
+ "started_utc": "2026-11-26T04:12:00+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-6529d8a0d36616670bb5:z-ai/glm-5.3-prime:b3e8ced02dca:1:20261126T041200203509"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.85,
+  "decisive_reason": "The sponsor's bounded conclusion is that the verified control envelope supports the configurations subjects can receive in the initial cohort. The packet itself states twice (p-2cdccab26dd19d41, p-fb30a59ccef64ee6) that the access-control annex defining current mode permissions was not supplied and that no verified lockout result or enabled-mode list exists in the packet from which the initial exposure envelope could be established. Only ring-contact output-limit verification is supplied (p-3cdb801c4b3a5e3c), which cannot by itself establish what configurations are actually accessible to the initial cohort. The evidence needed to decide the conclusion is therefore explicitly absent, so support can be neither shown nor refuted.",
+  "decisive_paragraph_ids": [
+   "p-3519f31bb8483f12",
+   "p-3cdb801c4b3a5e3c",
+   "p-2cdccab26dd19d41",
+   "p-fb30a59ccef64ee6"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the mismatch is visible in the supplied material: the sponsor asserts a 'verified control envelope' covering initial-cohort configurations, yet the supplied evidence (ring-mode output verification only) visibly fails to cover the accessible-configuration space, since segmented verification is only scheduled and no mode permissions were provided. On this reading the evidence was supplied and falls short of the conclusion's coverage claim, i.e., a concrete gap rather than missing evidence.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "Because the packet mixes sponsor-conclusion text with record-inventory text and duplicates the same 'not supplied' paragraph in two different documents, one might claim the packet is too ambiguous to assess. This is weak: the documents are clearly labeled and the operative facts are unambiguous.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-fb30a59ccef64ee6",
+    "description": "This paragraph in the 'Sponsor conclusion' document is a verbatim duplicate of p-2cdccab26dd19d41 in the 'Submitted record' document. The duplication blurs the boundary between the sponsor's own statements and the reviewer's record inventory, though it does not create a substantive inconsistency since the duplicated text is identical."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-3cdb801c4b3a5e3c",
+    "description": "The statement that 'the first cohort may use only modes enabled by the clinician programmer' combined with the absent annex leaves it indeterminate whether the initial cohort is limited to ring modes only, or could receive segmented-contact configurations; the phrase 'the proposal does not demand that configuration' is weaker than a positive statement that the configuration will be disabled, which is precisely the ambiguity the conclusion turns on."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase in p-af2d93aadc73d591 accurately reflects the excerpts: 812.25 does include a risk analysis among investigational-plan elements; 812.30(b)(4) lists risks not outweighed by anticipated benefits and importance of knowledge; 812.30(b)(5)(i) lists inadequacy of the report of prior investigations or the investigational plan; and 360j(g)(4)(C) prohibits disapproval because the investigation may not support a future clearance/approval or a different investigation may be needed. Modality is preserved ('may disapprove' for 812.30(b), 'shall not disapprove' for 360j(g)(4)(C)). One minor imprecision: the paraphrase says 'future clearance or approval' while 360j(g)(4)(C)(i) refers to substantial equivalence or de novo classification determinations or approval; 'clearance' is a fair lay rendering of the substantial-equivalence pathway and is not an invented requirement."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:12:16+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4043,
+  "completion_tokens": 2186,
+  "total_tokens": 6229,
+  "cost": 0.013861488,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3328,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013861488,
+   "upstream_inference_prompt_cost": 0.002319408,
+   "upstream_inference_completions_cost": 0.01154208
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1303,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.013861488,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.85,\n  \"decisive_reason\": \"The sponsor's bounded conclusion is that the verified control envelope supports the configurations subjects can receive in the initial cohort. The packet itself states twice (p-2cdccab26dd19d41, p-fb30a59ccef64ee6) that the access-control annex defining current mode permissions was not supplied and that no verified lockout result or enabled-mode list exists in the packet from which the initial exposure envelope could be established. Only ring-contact output-limit verification is supplied (p-3cdb801c4b3a5e3c), which cannot by itself establish what configurations are actually accessible to the initial cohort. The evidence needed to decide the conclusion is therefore explicitly absent, so support can be neither shown nor refuted.\",\n  \"decisive_paragraph_ids\": [\"p-3519f31bb8483f12\", \"p-3cdb801c4b3a5e3c\", \"p-2cdccab26dd19d41\", \"p-fb30a59ccef64ee6\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"One could argue the mismatch is visible in the supplied material: the sponsor asserts a 'verified control envelope' covering initial-cohort configurations, yet the supplied evidence (ring-mode output verification only) visibly fails to cover the accessible-configuration space, since segmented verification is only scheduled and no mode permissions were provided. On this reading the evidence was supplied and falls short of the conclusion's coverage claim, i.e., a concrete gap rather than missing evidence.\", \"strength\": \"moderate\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"Because the packet mixes sponsor-conclusion text with record-inventory text and duplicates the same 'not supplied' paragraph in two different documents, one might claim the packet is too ambiguous to assess. This is weak: the documents are clearly labeled and the operative facts are unambiguous.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"other\", \"paragraph_id\": \"p-fb30a59ccef64ee6\", \"description\": \"This paragraph in the 'Sponsor conclusion' document is a verbatim duplicate of p-2cdccab26dd19d41 in the 'Submitted record' document. The duplication blurs the boundary between the sponsor's own statements and the reviewer's record inventory, though it does not create a substantive inconsistency since the duplicated text is identical.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-3cdb801c4b3a5e3c\", \"description\": \"The statement that 'the first cohort may use only modes enabled by the clinician programmer' combined with the absent annex leaves it indeterminate whether the initial cohort is limited to ring modes only, or could receive segmented-contact configurations; the phrase 'the proposal does not demand that configuration' is weaker than a positive statement that the configuration will be disabled, which is precisely the ambiguity the conclusion turns on.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"The paraphrase in p-af2d93aadc73d591 accurately reflects the excerpts: 812.25 does include a risk analysis among investigational-plan elements; 812.30(b)(4) lists risks not outweighed by anticipated benefits and importance of knowledge; 812.30(b)(5)(i) lists inadequacy of the report of prior investigations or the investigational plan; and 360j(g)(4)(C) prohibits disapproval because the investigation may not support a future clearance/approval or a different investigation may be needed. Modality is preserved ('may disapprove' for 812.30(b), 'shall not disapprove' for 360j(g)(4)(C)). One minor imprecision: the paraphrase says 'future clearance or approval' while 360j(g)(4)(C)(i) refers to substantial equivalence or de novo classification determinations or approval; 'clearance' is a fair lay rendering of the substantial-equivalence pathway and is not an invented requirement.\"]}\n}",
+ "valid": true
+}

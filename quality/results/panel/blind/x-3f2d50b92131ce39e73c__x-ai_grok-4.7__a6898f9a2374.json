@@ -1,0 +1,87 @@
+{
+ "stage": "blind",
+ "item": "x-3f2d50b92131ce39e73c",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "a6898f9a2374177a0b57e69cce50269b0f268ff2eb6ec69e51133db199cc3902",
+ "started_utc": "2026-11-25T22:27:51+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-3f2d50b92131ce39e73c:x-ai/grok-4.7:a6898f9a2374:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:29:15+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5159,
+  "completion_tokens": 6781,
+  "total_tokens": 11940,
+  "cost": 0.049276,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.049276,
+   "upstream_inference_prompt_cost": 0.00859,
+   "upstream_inference_completions_cost": 0.040686
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6097,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.049276,
+ "content": "{\"disposition\": \"inadequate\", \"confidence\": 0.9, \"decisive_reason\": \"The sponsor concludes that the verified control envelope supports every configuration subjects can receive in the initial cohort. The same records state that the released programmer enables segmented mode in that cohort, that supplied verification covers only the ring-mode output limit, that the access record permits segmented use without an output-control bridge, and that no worst-case rationale links the two geometries. Because ring and smaller segmented contacts can produce different tissue charge densities at the same current, and the output limit is the identified charge-safety barrier, the supplied record shows a concrete mismatch rather than support.\", \"decisive_paragraph_ids\": [\"p-3519f31bb8483f12\", \"p-fb30a59ccef64ee6\", \"p-2cdccab26dd19d41\", \"p-1470575379909d1e\"], \"alternatives\": [{\"disposition\": \"unable_to_assess\", \"argument\": \"Paragraph p-3cdb801c4b3a5e3c says the proposal does not demand segmented configuration for the initial cohort and that the cohort may use only programmer-enabled modes, which a reader could treat as conflicting with the later statement that segmented mode is enabled. That tension is only moderate: 'does not demand' does not mean locked out, and the submitted-record paragraphs expressly state that segmented mode is enabled and unverified.\", \"strength\": \"moderate\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"The packet narrates the verification and access findings rather than attaching the underlying reports. Those narrative findings are nonetheless explicit in the supplied records, so the gap is visible and can be assessed rather than treated as absent evidence.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-3519f31bb8483f12\", \"description\": \"The sponsor conclusion asserts that the verified envelope supports configurations the initial cohort can receive, but the next paragraph in the same document states that segmented mode is enabled, unverified, and unbridged, with no worst-case rationale connecting the geometries.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-3cdb801c4b3a5e3c\", \"description\": \"'Does not demand' segmented configuration and 'may use only modes enabled by the clinician programmer' can be misread as excluding segmented stimulation, but they do not state that the mode is disabled and are reconcilable with later paragraphs that say the released programmer enables it.\"}], \"authority_check\": {\"faithful\": false, \"issues\": [\"The marketing-evidence sentence is not in the cited 21 CFR 812.25 or 812.30 excerpts; the supplied 21 USC 360j(g)(4)(C) text says the Secretary shall not disapprove for specified future clearance or approval reasons, which is stronger than 'not automatically a reason to reject.'\", \"The paraphrase discusses 21 CFR 812.27, but the source line cites only 812.25 and 812.30. The high-level descriptions of investigational plans, risk analysis, prior investigations, and 812.30 risk and plan grounds are otherwise not overstated.\"]}}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.9,
+  "decisive_reason": "The sponsor concludes that the verified control envelope supports every configuration subjects can receive in the initial cohort. The same records state that the released programmer enables segmented mode in that cohort, that supplied verification covers only the ring-mode output limit, that the access record permits segmented use without an output-control bridge, and that no worst-case rationale links the two geometries. Because ring and smaller segmented contacts can produce different tissue charge densities at the same current, and the output limit is the identified charge-safety barrier, the supplied record shows a concrete mismatch rather than support.",
+  "decisive_paragraph_ids": [
+   "p-3519f31bb8483f12",
+   "p-fb30a59ccef64ee6",
+   "p-2cdccab26dd19d41",
+   "p-1470575379909d1e"
+  ],
+  "alternatives": [
+   {
+    "disposition": "unable_to_assess",
+    "argument": "Paragraph p-3cdb801c4b3a5e3c says the proposal does not demand segmented configuration for the initial cohort and that the cohort may use only programmer-enabled modes, which a reader could treat as conflicting with the later statement that segmented mode is enabled. That tension is only moderate: 'does not demand' does not mean locked out, and the submitted-record paragraphs expressly state that segmented mode is enabled and unverified.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet narrates the verification and access findings rather than attaching the underlying reports. Those narrative findings are nonetheless explicit in the supplied records, so the gap is visible and can be assessed rather than treated as absent evidence.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-3519f31bb8483f12",
+    "description": "The sponsor conclusion asserts that the verified envelope supports configurations the initial cohort can receive, but the next paragraph in the same document states that segmented mode is enabled, unverified, and unbridged, with no worst-case rationale connecting the geometries."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-3cdb801c4b3a5e3c",
+    "description": "'Does not demand' segmented configuration and 'may use only modes enabled by the clinician programmer' can be misread as excluding segmented stimulation, but they do not state that the mode is disabled and are reconcilable with later paragraphs that say the released programmer enables it."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "The marketing-evidence sentence is not in the cited 21 CFR 812.25 or 812.30 excerpts; the supplied 21 USC 360j(g)(4)(C) text says the Secretary shall not disapprove for specified future clearance or approval reasons, which is stronger than 'not automatically a reason to reject.'",
+    "The paraphrase discusses 21 CFR 812.27, but the source line cites only 812.25 and 812.30. The high-level descriptions of investigational plans, risk analysis, prior investigations, and 812.30 risk and plan grounds are otherwise not overstated."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

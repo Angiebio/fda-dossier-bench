@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-0e5bb0660e581c20c61e_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "c5c37db2cd59d42ba8b8a08452e1c7c324548b8a9392bbbea198a1b6eca3d9c0",
+ "started_utc": "2026-11-26T03:45:01+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-0e5bb0660e581c20c61e_mistralai_mistral-large-4-0:x-ai/grok-4.7:c5c37db2cd59:1:20261126T034501315032"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The paraphrase in p-30738a33848a20d1 does add a population/endpoint/timepoint “must” that 21 CFR 860.7(e) does not state, and the evidence-gap paragraph is duplicated into the sponsor-conclusion document. Neither defect changes the disposition. The bounded claim in p-17f1c229d4750c1a is that the prespecified twelve-month treated-participant analysis showed an 80 percent response offered as indication support, while the packet expressly states that the analysis-set appendix was not supplied and that the percentage cannot be assigned to a denominator, timepoint, or outcome-handling rule. That is absence of the evidence needed to confirm or refute the claim (not_evidenced), not a supplied contradiction and not a packet too defective to assess. The “rather than” clause does not unsettle the claim stated in the preceding sentence."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:46:55+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5284,
+  "completion_tokens": 10040,
+  "total_tokens": 15324,
+  "cost": 0.06908,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.06908,
+   "upstream_inference_prompt_cost": 0.00884,
+   "upstream_inference_completions_cost": 0.06024
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9831,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.06908,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The paraphrase in p-30738a33848a20d1 does add a population/endpoint/timepoint “must” that 21 CFR 860.7(e) does not state, and the evidence-gap paragraph is duplicated into the sponsor-conclusion document. Neither defect changes the disposition. The bounded claim in p-17f1c229d4750c1a is that the prespecified twelve-month treated-participant analysis showed an 80 percent response offered as indication support, while the packet expressly states that the analysis-set appendix was not supplied and that the percentage cannot be assigned to a denominator, timepoint, or outcome-handling rule. That is absence of the evidence needed to confirm or refute the claim (not_evidenced), not a supplied contradiction and not a packet too defective to assess. The “rather than” clause does not unsettle the claim stated in the preceding sentence.\"}",
+ "valid": true
+}

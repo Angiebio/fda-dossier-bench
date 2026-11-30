@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-caf22d532390e4c515e8_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "ee76805867549e84a9943f30029976a38ca2a2a0b3e140b91336b70a7bd3b118",
+ "started_utc": "2026-11-26T04:26:57+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-caf22d532390e4c515e8_mistralai_mistral-large-4-0:x-ai/grok-4.7:ee7680586754:1:20261126T042657284759"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection is not correct. In the document titled Sponsor conclusion, 'presents ... as an independent standalone assessment' states the bounded claim to be judged, and the next sentence expressly limits it to the studied hospitals and scanner types. The product-context record separately says the sponsor claims the figures come from data independent of model development, so a 'meta' reading does not identify a different conclusion or leave the conclusion unspecified. The not_evidenced disposition follows from the packet's explicit statement that split unit, patient overlap, sequestration, and model-freeze chronology are in an unsupplied annex and cannot be established from the held-out label."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:27:24+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11800,
+  "completion_tokens": 3598,
+  "total_tokens": 15398,
+  "cost": 0.02906,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02906,
+   "upstream_inference_prompt_cost": 0.007472,
+   "upstream_inference_completions_cost": 0.021588
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3449,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.02906,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection is not correct. In the document titled Sponsor conclusion, 'presents ... as an independent standalone assessment' states the bounded claim to be judged, and the next sentence expressly limits it to the studied hospitals and scanner types. The product-context record separately says the sponsor claims the figures come from data independent of model development, so a 'meta' reading does not identify a different conclusion or leave the conclusion unspecified. The not_evidenced disposition follows from the packet's explicit statement that split unit, patient overlap, sequestration, and model-freeze chronology are in an unsupplied annex and cannot be established from the held-out label.\"}",
+ "valid": true
+}

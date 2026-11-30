@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060537-hEGKfPHdBekKVKUNlzSi",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1583,
+    "completion_tokens": 678,
+    "total_tokens": 2261,
+    "cost": "0.05368",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1580,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.05368",
+      "upstream_inference_prompt_cost": "0.01978",
+      "upstream_inference_completions_cost": "0.0339"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-e43df5bc69f54ac611b7\",\n  \"disposition\": \"not_evidenced\",\n  \"summary\": \"The sponsor's conclusion is not evidenced for the currently permitted 24-hour room-temperature infusion-bag hold: the supplied packet contains a study schedule but neither applicable results nor a justified bridge. This gap does not establish that the hold is unsuitable. The twelve-month study calendar is not itself a shelf-life concern because refrigerated lot use is restricted to supported ages and extensions require passing results before dispensing.\",\n  \"witnesses\": [\n    {\"document_id\": \"d-a1d2eea0e38a95d1\", \"paragraph_id\": \"p-cf03b4a8305c0b8f\"},\n    {\"document_id\": \"d-a1d2eea0e38a95d1\", \"paragraph_id\": \"p-dbccba309bb5e10e\"},\n    {\"document_id\": \"d-bbb80c6967afb12c\", \"paragraph_id\": \"p-8147fc330317bfed\"},\n    {\"document_id\": \"d-3c91b918141e4818\", \"paragraph_id\": \"p-42ca85f0098f8e52\"}\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor concludes that available evidence and staged-use controls support currently allowed storage and preparation, including a 24-hour room-temperature infusion-bag hold. Six-month refrigerated results and prospective lot-age controls are described, but only a schedule and planned 24-hour pull point are supplied for the diluted-bag study.\",\n      \"issue\": \"Support for the allowed post-dilution hold is not evidenced in the supplied packet because the referenced report and any applicable bridging rationale are unavailable.\",\n      \"basis\": \"Refrigerated storage in CC-A and room-temperature exposure after dilution are distinct conditions. Lot-age restrictions address the former, not the latter. A planned study pull point supplies no observed results, and an unavailable report cannot establish support for handling currently permitted. This is an evidence-availability gap, not a demonstrated failure of the infusion hold or a claim that the sponsor performed no relevant work.\",\n      \"resolution\": \"Supply the referenced report with formulation, container, temperature and observed results applicable to the permitted hold, or provide a justified bridge. Alternatively, restrict preparation instructions and narrow the conclusion to conditions supported by available evidence until support for the hold is provided.\",\n      \"witnesses\": [\n        {\"document_id\": \"d-a1d2eea0e38a95d1\", \"paragraph_id\": \"p-cf03b4a8305c0b8f\"},\n        {\"document_id\": \"d-a1d2eea0e38a95d1\", \"paragraph_id\": \"p-dbccba309bb5e10e\"},\n        {\"document_id\": \"d-bbb80c6967afb12c\", \"paragraph_id\": \"p-8147fc330317bfed\"},\n        {\"document_id\": \"d-3c91b918141e4818\", \"paragraph_id\": \"p-42ca85f0098f8e52\"}\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

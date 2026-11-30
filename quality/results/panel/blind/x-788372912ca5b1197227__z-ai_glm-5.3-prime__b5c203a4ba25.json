@@ -1,0 +1,87 @@
+{
+ "stage": "blind",
+ "item": "x-788372912ca5b1197227",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "b5c203a4ba25d7d5aa2357e71475e6559a8af86404cb58ca898167ab6b16ff8e",
+ "started_utc": "2026-11-25T22:33:04+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-788372912ca5b1197227:z-ai/glm-5.3-prime:b5c203a4ba25:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:33:15+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8179,
+  "completion_tokens": 1567,
+  "total_tokens": 9746,
+  "cost": 0.012380688,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 7168,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.012380688,
+   "upstream_inference_prompt_cost": 0.004106928,
+   "upstream_inference_completions_cost": 0.00827376
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 719,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.012380688,
+ "content": "{\n  \"disposition\": \"not_evidenced\",\n  \"confidence\": 0.88,\n  \"decisive_reason\": \"The sponsor's bounded conclusion is that the available nonclinical package supports the currently permitted dosing duration (twelve weeks of dosing in the initial cohort). Under ICH M3(R2) section V/Table 1, a clinical trial between 2 weeks and 6 months requires repeated-dose toxicity studies of at least equivalent duration, so the decisive fact is the completed duration of the rat and dog repeat-dose studies. The packet explicitly states (in two places) that those studies' completed durations and results are in an annex that was not supplied, and that the study schedule present in the packet does not establish what repeat-dose exposure was completed and assessed. The evidence needed to decide support is therefore explicitly absent, and support can be neither shown nor refuted from the supplied records.\",\n  \"decisive_paragraph_ids\": [\"p-1482022df784b6a8\", \"p-67b65749b85abdd0\", \"p-4f6fe2fba1a13702\", \"p-b7d5da52ff5d6ae2\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"One could argue the supplied record itself (the study schedule and the references to the rat and dog studies) constitutes the relevant evidence, and that this evidence fails to demonstrate at least 12 weeks (approximately 3 months) of completed repeat-dose exposure, creating a visible gap between the evidence supplied and the sponsor's conclusion.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"One might argue that because no exception or alternative framework is invoked, the conventional ICH M3(R2) logic applies straightforwardly and the sponsor's carefully bounded claim (limited to currently permitted exposure, not future cohorts) is consistent with everything supplied. However, this ignores that the actual durations of the animal studies are expressly missing.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-67b65749b85abdd0\",\n      \"description\": \"Duplicated content: p-67b65749b85abdd0 ('Sponsor conclusion' document) is verbatim identical to p-219cb9a1a94382da ('Submitted record' document). This duplication blurs document roles and could be read as two independent findings when it is only one.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-a57b0caab7ab5fbc\",\n      \"description\": \"The paragraph states the visit calendar is twelve weeks and that 'the actual number of dosing weeks determines the bounded duration question,' while other paragraphs state flatly that the cohort 'receives twelve weeks of dosing.' Whether the twelve-week figure is visit-calendar duration or actual dosing duration is not fully resolved within the packet, though the later statements reduce the ambiguity.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"The paraphrase's clause 'follow-up is not the same exposure as dosing' has no counterpart in the cited source excerpts (21 CFR 312.23(a)(8) or ICH M3(R2) section V). It is an asserted distinction rather than an overstatement of a source requirement, but it adds content not traceable to the cited texts.\",\n      \"Otherwise the paraphrase is accurate and does not overstate modality: 312.23(a)(8) is correctly characterized as concerning nonclinical information supporting reasonable safety, and ICH M3(R2) section V is correctly characterized as linking repeated-dose study duration to clinical dosing duration with stated exceptions (e.g., therapeutic gain, nonrodent 6-month examples).\"\n    ]\n  }\n}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.88,
+  "decisive_reason": "The sponsor's bounded conclusion is that the available nonclinical package supports the currently permitted dosing duration (twelve weeks of dosing in the initial cohort). Under ICH M3(R2) section V/Table 1, a clinical trial between 2 weeks and 6 months requires repeated-dose toxicity studies of at least equivalent duration, so the decisive fact is the completed duration of the rat and dog repeat-dose studies. The packet explicitly states (in two places) that those studies' completed durations and results are in an annex that was not supplied, and that the study schedule present in the packet does not establish what repeat-dose exposure was completed and assessed. The evidence needed to decide support is therefore explicitly absent, and support can be neither shown nor refuted from the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-1482022df784b6a8",
+   "p-67b65749b85abdd0",
+   "p-4f6fe2fba1a13702",
+   "p-b7d5da52ff5d6ae2"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the supplied record itself (the study schedule and the references to the rat and dog studies) constitutes the relevant evidence, and that this evidence fails to demonstrate at least 12 weeks (approximately 3 months) of completed repeat-dose exposure, creating a visible gap between the evidence supplied and the sponsor's conclusion.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "One might argue that because no exception or alternative framework is invoked, the conventional ICH M3(R2) logic applies straightforwardly and the sponsor's carefully bounded claim (limited to currently permitted exposure, not future cohorts) is consistent with everything supplied. However, this ignores that the actual durations of the animal studies are expressly missing.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-67b65749b85abdd0",
+    "description": "Duplicated content: p-67b65749b85abdd0 ('Sponsor conclusion' document) is verbatim identical to p-219cb9a1a94382da ('Submitted record' document). This duplication blurs document roles and could be read as two independent findings when it is only one."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-a57b0caab7ab5fbc",
+    "description": "The paragraph states the visit calendar is twelve weeks and that 'the actual number of dosing weeks determines the bounded duration question,' while other paragraphs state flatly that the cohort 'receives twelve weeks of dosing.' Whether the twelve-week figure is visit-calendar duration or actual dosing duration is not fully resolved within the packet, though the later statements reduce the ambiguity."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase's clause 'follow-up is not the same exposure as dosing' has no counterpart in the cited source excerpts (21 CFR 312.23(a)(8) or ICH M3(R2) section V). It is an asserted distinction rather than an overstatement of a source requirement, but it adds content not traceable to the cited texts.",
+    "Otherwise the paraphrase is accurate and does not overstate modality: 312.23(a)(8) is correctly characterized as concerning nonclinical information supporting reasonable safety, and ICH M3(R2) section V is correctly characterized as linking repeated-dose study duration to clinical dosing duration with stated exceptions (e.g., therapeutic gain, nonrodent 6-month examples)."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

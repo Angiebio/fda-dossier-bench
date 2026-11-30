@@ -1,0 +1,78 @@
+{
+ "stage": "blind",
+ "item": "x-6a3a4541ebd17e691f26",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "c6881648f4a79ebef0b5b33d07fba61af4ebbaa8a409127dced49fb2e6b17965",
+ "started_utc": "2026-11-26T04:12:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-6a3a4541ebd17e691f26:x-ai/grok-4.7:c6881648f4a7:1:20261126T041216347983"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.84,
+  "decisive_reason": "The sponsor's bounded conclusion is that submitted occlusion evidence supports the labeled fluid range relative to the predicate, not that FDA has found substantial equivalence. The packet states that execution results and the referenced engineering rationale were not supplied, and that it contains neither observed comparative performance nor a worst-case argument that can establish coverage of that range. Inventory language further states that references do not import unavailable results and that the packet is not a complete account of records the sponsor may hold. The evidence needed to show or refute the conclusion is therefore explicitly absent.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-914da82b94068c8e",
+   "p-74fb1d847fdbe77f"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The packet describes the submitted comparison protocol and states that this record contains neither observed comparative performance nor a worst-case argument capable of establishing labeled-range coverage. A reviewer could treat that description as supplied evidence with a concrete gap, and therefore as failing to support the conclusion rather than as mere absence.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The same gap paragraph is duplicated inside the sponsor-conclusion document in reviewer voice, which slightly blurs whether the sponsor is asserting support or conceding missing results. That ambiguity is not severe enough to make the packet unassessable.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "This paragraph is identical to p-914da82b94068c8e but is filed under the Sponsor conclusion document. It uses packet-inventory voice ('were not supplied,' 'The packet describes') rather than sponsor voice, so it is unclear whether the sponsor concedes the missing results or the text is a duplicated inventory note."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:13:31+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6956,
+  "completion_tokens": 7237,
+  "total_tokens": 14193,
+  "cost": 0.054838,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1664,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.054838,
+   "upstream_inference_prompt_cost": 0.011416,
+   "upstream_inference_completions_cost": 0.043422
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6793,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.054838,
+ "content": "{\"disposition\": \"not_evidenced\", \"confidence\": 0.84, \"decisive_reason\": \"The sponsor's bounded conclusion is that submitted occlusion evidence supports the labeled fluid range relative to the predicate, not that FDA has found substantial equivalence. The packet states that execution results and the referenced engineering rationale were not supplied, and that it contains neither observed comparative performance nor a worst-case argument that can establish coverage of that range. Inventory language further states that references do not import unavailable results and that the packet is not a complete account of records the sponsor may hold. The evidence needed to show or refute the conclusion is therefore explicitly absent.\", \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-74fb1d847fdbe77f\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"The packet describes the submitted comparison protocol and states that this record contains neither observed comparative performance nor a worst-case argument capable of establishing labeled-range coverage. A reviewer could treat that description as supplied evidence with a concrete gap, and therefore as failing to support the conclusion rather than as mere absence.\", \"strength\": \"moderate\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"The same gap paragraph is duplicated inside the sponsor-conclusion document in reviewer voice, which slightly blurs whether the sponsor is asserting support or conceding missing results. That ambiguity is not severe enough to make the packet unassessable.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-f2bb52f0d07dc7f7\", \"description\": \"This paragraph is identical to p-914da82b94068c8e but is filed under the Sponsor conclusion document. It uses packet-inventory voice ('were not supplied,' 'The packet describes') rather than sponsor voice, so it is unclear whether the sponsor concedes the missing results or the text is a duplicated inventory note.\"}], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "valid": true
+}

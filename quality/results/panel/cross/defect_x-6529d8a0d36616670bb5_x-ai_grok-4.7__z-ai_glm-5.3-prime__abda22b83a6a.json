@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-6529d8a0d36616670bb5_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "abda22b83a6a613c42278731802b828e5e4c576fa207668bdbce52df76deca77",
+ "started_utc": "2026-11-26T04:25:38+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-6529d8a0d36616670bb5_x-ai_grok-4.7:z-ai/glm-5.3-prime:abda22b83a6a:1:20261126T042538338386"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The duplicated paragraph (p-fb30a59ccef64ee6) is verbatim identical to the submitted-record paragraph (p-2cdccab26dd19d41), so it is redundant rather than contradictory: it states the same evidentiary gap already asserted elsewhere in the packet, not a claim opposing the sponsor's conclusion. Even if the duplicate were struck as misfiled, the 'Submitted record' document independently establishes that no enabled-mode list or verified lockout result was supplied, and the product/context paragraphs never state which modes the programmer enables. That gap is what drives the answer key's not_evidenced disposition, and it is unaffected by whether the duplicate is read as a concession or an inventory note."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:25:44+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4290,
+  "completion_tokens": 646,
+  "total_tokens": 4936,
+  "cost": 0.006489312,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3072,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.006489312,
+   "upstream_inference_prompt_cost": 0.003078432,
+   "upstream_inference_completions_cost": 0.00341088
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 476,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.006489312,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The duplicated paragraph (p-fb30a59ccef64ee6) is verbatim identical to the submitted-record paragraph (p-2cdccab26dd19d41), so it is redundant rather than contradictory: it states the same evidentiary gap already asserted elsewhere in the packet, not a claim opposing the sponsor's conclusion. Even if the duplicate were struck as misfiled, the 'Submitted record' document independently establishes that no enabled-mode list or verified lockout result was supplied, and the product/context paragraphs never state which modes the programmer enables. That gap is what drives the answer key's not_evidenced disposition, and it is unaffected by whether the duplicate is read as a concession or an inventory note.\"}",
+ "valid": true
+}

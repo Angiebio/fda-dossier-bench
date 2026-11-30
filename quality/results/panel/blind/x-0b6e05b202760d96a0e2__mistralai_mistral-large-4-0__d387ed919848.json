@@ -1,0 +1,89 @@
+{
+ "stage": "blind",
+ "item": "x-0b6e05b202760d96a0e2",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "d387ed91984807088e179ae85dd835b941fff8bbe1bb0027534a20b0469ae071",
+ "started_utc": "2026-11-26T04:32:29+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0b6e05b202760d96a0e2:mistralai/mistral-large-4-0:d387ed919848:1:20261126T043229991033"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.75,
+  "decisive_reason": "The sponsor's conclusion is expressly bounded to occlusion detection across the labeled fluid range in comparison with the predicate, and the supplied record contains the elements the packet's own standard (p-4888f0e2483af678) says can carry that claim: comparison testing at the high-viscosity endpoint where both device and predicate met the stated occlusion-detection criteria, plus a mechanism-based engineering rationale (increasing flow resistance -> progressively later detection) with reported checks across the labeled range establishing that endpoint as the bounding worst case for occlusion. Because the rationale is mechanism-based rather than a generic assurance, and it makes no free-flow inference (the free-flow caveat in p-8eb8c0468984ba4a lies outside the bounded claim), the supplied records support the conclusion as stated.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-914da82b94068c8e",
+   "p-4888f0e2483af678",
+   "p-8eb8c0468984ba4a",
+   "p-74fb1d847fdbe77f"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "Only the high-viscosity endpoint was actually tested; coverage of the rest of the labeled range rests on a rationale that merely 'reports checks,' and the packet supplies no intermediate-fluid test data, numerical acceptance criteria, or the underlying check results, so a skeptical reviewer could find the bounding relationship asserted rather than demonstrated.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue that intermediate-viscosity occlusion data needed to independently confirm range coverage is absent from the packet; however, the packet does supply an endpoint predicate comparison plus a bounding mechanism, so the needed evidence is not explicitly absent.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "Verbatim duplication of the submitted-record evidence paragraph (p-914da82b94068c8e) inside the sponsor-conclusion document; this risks the conclusion document appearing to provide independent corroboration of its own premise."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-914da82b94068c8e",
+    "description": "'reports checks supporting that direction across the labeled range' is ambiguous: it is unclear whether the checks are data supplied within the rationale or an assertion about checks held elsewhere, and 'that direction' is anaphoric (the flow-resistance-to-detection-timing relationship)."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "Minor compression: the paraphrase renders 21 CFR 807.100(b)(1) as 'the predicate's intended use,' whereas the regulation requires that the device have the same intended use as the predicate device; the substance is preserved but the actor is shifted.",
+    "No overstated modality: the guidance's 'should'/'may' are rendered as 'recommends,' the CFR's 'will' as 'determines,' and 'clinical data if deemed necessary' is preserved.",
+    "The final sentence is properly labeled 'Scenario premise, not source text,' so the use-condition/failure-mechanism point is not attributed to either cited source."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:33:35+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5743,
+  "completion_tokens": 6507,
+  "total_tokens": 12250,
+  "cost": 0.01945328,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01945328,
+   "upstream_inference_prompt_cost": 0.00442211,
+   "upstream_inference_completions_cost": 0.01503117
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5712,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01945328,
+ "content": "```json\n{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.75,\n  \"decisive_reason\": \"The sponsor's conclusion is expressly bounded to occlusion detection across the labeled fluid range in comparison with the predicate, and the supplied record contains the elements the packet's own standard (p-4888f0e2483af678) says can carry that claim: comparison testing at the high-viscosity endpoint where both device and predicate met the stated occlusion-detection criteria, plus a mechanism-based engineering rationale (increasing flow resistance -> progressively later detection) with reported checks across the labeled range establishing that endpoint as the bounding worst case for occlusion. Because the rationale is mechanism-based rather than a generic assurance, and it makes no free-flow inference (the free-flow caveat in p-8eb8c0468984ba4a lies outside the bounded claim), the supplied records support the conclusion as stated.\",\n  \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-4888f0e2483af678\", \"p-8eb8c0468984ba4a\", \"p-74fb1d847fdbe77f\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"Only the high-viscosity endpoint was actually tested; coverage of the rest of the labeled range rests on a rationale that merely 'reports checks,' and the packet supplies no intermediate-fluid test data, numerical acceptance criteria, or the underlying check results, so a skeptical reviewer could find the bounding relationship asserted rather than demonstrated.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"One could argue that intermediate-viscosity occlusion data needed to independently confirm range coverage is absent from the packet; however, the packet does supply an endpoint predicate comparison plus a bounding mechanism, so the needed evidence is not explicitly absent.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-f2bb52f0d07dc7f7\",\n      \"description\": \"Verbatim duplication of the submitted-record evidence paragraph (p-914da82b94068c8e) inside the sponsor-conclusion document; this risks the conclusion document appearing to provide independent corroboration of its own premise.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-914da82b94068c8e\",\n      \"description\": \"'reports checks supporting that direction across the labeled range' is ambiguous: it is unclear whether the checks are data supplied within the rationale or an assertion about checks held elsewhere, and 'that direction' is anaphoric (the flow-resistance-to-detection-timing relationship).\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"Minor compression: the paraphrase renders 21 CFR 807.100(b)(1) as 'the predicate's intended use,' whereas the regulation requires that the device have the same intended use as the predicate device; the substance is preserved but the actor is shifted.\",\n      \"No overstated modality: the guidance's 'should'/'may' are rendered as 'recommends,' the CFR's 'will' as 'determines,' and 'clinical data if deemed necessary' is preserved.\",\n      \"The final sentence is properly labeled 'Scenario premise, not source text,' so the use-condition/failure-mechanism point is not attributed to either cited source.\"\n    ]\n  }\n}\n```",
+ "valid": true
+}

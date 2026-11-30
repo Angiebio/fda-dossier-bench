@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-dcab02d6bdb07ab332ac_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "1f4221a35f0e4556b06c841268ba72c35a70fdd45336aca27e0301f6dac901fc",
+ "started_utc": "2026-11-26T04:27:23+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-dcab02d6bdb07ab332ac_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:1f4221a35f0e:1:20261126T042723988618"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The packet does not create an ambiguity that changes the bounded ruling; it repeatedly and explicitly states that the operative multiplicity appendix/procedure was not supplied, which is exactly the kind of explicitly absent evidence that fits not_evidenced rather than unable_to_assess. The statements that the SAP was fixed before unblinding and that no amendment or recycling graph is asserted are consistent bounded facts, not contradictions, and the FDA excerpt requires a prospectively chosen procedure without supplying one or implying a universal alpha rule. With H1 p=0.060 and H2 p=0.010 under a two-sided familywise 0.05, different prespecified procedures can yield different confirmatory conclusions for H2, so the identical p-values cannot confirm or refute the sponsor's stated claim without the missing procedure."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:27:47+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11549,
+  "completion_tokens": 2344,
+  "total_tokens": 13893,
+  "cost": 0.0130067,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0130067,
+   "upstream_inference_prompt_cost": 0.0080843,
+   "upstream_inference_completions_cost": 0.0049224
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2157,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0130067,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The packet does not create an ambiguity that changes the bounded ruling; it repeatedly and explicitly states that the operative multiplicity appendix/procedure was not supplied, which is exactly the kind of explicitly absent evidence that fits not_evidenced rather than unable_to_assess. The statements that the SAP was fixed before unblinding and that no amendment or recycling graph is asserted are consistent bounded facts, not contradictions, and the FDA excerpt requires a prospectively chosen procedure without supplying one or implying a universal alpha rule. With H1 p=0.060 and H2 p=0.010 under a two-sided familywise 0.05, different prespecified procedures can yield different confirmatory conclusions for H2, so the identical p-values cannot confirm or refute the sponsor's stated claim without the missing procedure.\"}",
+ "valid": true
+}

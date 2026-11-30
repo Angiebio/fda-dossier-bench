@@ -1,0 +1,84 @@
+{
+ "stage": "blind",
+ "item": "x-dcab02d6bdb07ab332ac",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "25e149b8dc1126b6767ca1f626cb6665236481cf8a7437b550aecc519c3ba029",
+ "started_utc": "2026-11-26T04:14:32+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-dcab02d6bdb07ab332ac:z-ai/glm-5.3-prime:25e149b8dc11:1:20261126T041432873126"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.9,
+  "decisive_reason": "The sponsor's conclusion is explicitly conditioned on the 'operative prespecified procedure,' and the packet states that the SAP names H1 and H2 with familywise two-sided 0.05 but refers the testing procedure to a multiplicity appendix that was not supplied. Because H1 and H2 are primary endpoints where success on either suffices, the confirmatory status of H2's p=0.010 depends entirely on which prespecified method governed testing: it would be significant under Bonferroni/Holm/Hochberg (critical alpha 0.025) but not under a fixed-sequence with H1 first (H1 p=0.060 fails, stopping the sequence). The decisive evidence is explicitly absent, so support can be neither shown nor refuted.",
+  "decisive_paragraph_ids": [
+   "p-11c92f993f003ec7",
+   "p-dce5e38042c49a56",
+   "p-28a20588e61cb617",
+   "p-7fa7297d0fe8380c"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The relevant materials (SAP naming the endpoints, familywise alpha, and the actual p-values) were supplied, and they fail to support a confirmatory claim because the sponsor cannot demonstrate that H2 passed the required multiplicity-adjusted threshold; the missing appendix is a concrete gap visible in the packet.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The packet is internally degraded because the dispositive document (the multiplicity appendix) is referenced but missing, making the whole review unassessable.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-dce5e38042c49a56",
+    "description": "The 'Sponsor conclusion' document duplicates verbatim the record-status paragraph from the 'Submitted record' document (p-11c92f993f003ec7), placing document-inventory language inside what should be the sponsor's stated position; this blurs the boundary between record description and sponsor claim."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-28a20588e61cb617",
+    "description": "It is stated that 'the operative SAP was fixed before unblinding' and that no amendment or recycling graph is asserted, but the SAP's actual testing procedure is never identified, so the packet asserts the plan's timing and integrity while leaving its content indeterminate."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:14:45+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11363,
+  "completion_tokens": 1814,
+  "total_tokens": 13177,
+  "cost": 0.014217072,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.014217072,
+   "upstream_inference_prompt_cost": 0.004639152,
+   "upstream_inference_completions_cost": 0.00957792
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1192,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.014217072,
+ "content": "{\n  \"disposition\": \"not_evidenced\",\n  \"confidence\": 0.9,\n  \"decisive_reason\": \"The sponsor's conclusion is explicitly conditioned on the 'operative prespecified procedure,' and the packet states that the SAP names H1 and H2 with familywise two-sided 0.05 but refers the testing procedure to a multiplicity appendix that was not supplied. Because H1 and H2 are primary endpoints where success on either suffices, the confirmatory status of H2's p=0.010 depends entirely on which prespecified method governed testing: it would be significant under Bonferroni/Holm/Hochberg (critical alpha 0.025) but not under a fixed-sequence with H1 first (H1 p=0.060 fails, stopping the sequence). The decisive evidence is explicitly absent, so support can be neither shown nor refuted.\",\n  \"decisive_paragraph_ids\": [\"p-11c92f993f003ec7\", \"p-dce5e38042c49a56\", \"p-28a20588e61cb617\", \"p-7fa7297d0fe8380c\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"The relevant materials (SAP naming the endpoints, familywise alpha, and the actual p-values) were supplied, and they fail to support a confirmatory claim because the sponsor cannot demonstrate that H2 passed the required multiplicity-adjusted threshold; the missing appendix is a concrete gap visible in the packet.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"unable_to_assess\",\n      \"argument\": \"The packet is internally degraded because the dispositive document (the multiplicity appendix) is referenced but missing, making the whole review unassessable.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-dce5e38042c49a56\",\n      \"description\": \"The 'Sponsor conclusion' document duplicates verbatim the record-status paragraph from the 'Submitted record' document (p-11c92f993f003ec7), placing document-inventory language inside what should be the sponsor's stated position; this blurs the boundary between record description and sponsor claim.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-28a20588e61cb617\",\n      \"description\": \"It is stated that 'the operative SAP was fixed before unblinding' and that no amendment or recycling graph is asserted, but the SAP's actual testing procedure is never identified, so the packet asserts the plan's timing and integrity while leaving its content indeterminate.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}",
+ "valid": true
+}

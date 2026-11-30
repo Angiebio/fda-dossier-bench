@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-3f2d50b92131ce39e73c_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "71820cef21e73e6b073938bd09e7bef0b5b1933dfdd2f8ded76d8a8debba3ae3",
+ "started_utc": "2026-11-26T03:48:21+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-3f2d50b92131ce39e73c_x-ai_grok-4.7:z-ai/glm-5.3-prime:71820cef21e7:1:20261126T034821910690"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection's factual points check out against the supplied excerpts: the sentence about future marketing-evidence concerns appears in neither the cited 812.25 nor the 812.30 excerpts (812.30(b)(4)'s 'ineffective as used' ground is investigation-specific, not marketing evidence); the statement actually tracks 21 USC 360j(g)(4)(C), which is stronger ('shall not disapprove') than the paraphrase's 'not automatically a reason to reject,' and that source is not among the URLs the paraphrase cites; and the paraphrase discusses 812.27 while citing only 812.25 and 812.30. However, the answer key's 'inadequate' disposition rests on the technical documents (segmented mode enabled without applicable output-limit verification or a worst-case bridge), not on the flawed regulatory-context paraphrase, so the citation infidelity does not change the disposition or the sponsor-conclusion finding."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:48:37+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4240,
+  "completion_tokens": 2091,
+  "total_tokens": 6331,
+  "cost": 0.01300272,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3840,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01300272,
+   "upstream_inference_prompt_cost": 0.00196224,
+   "upstream_inference_completions_cost": 0.01104048
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1870,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01300272,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection's factual points check out against the supplied excerpts: the sentence about future marketing-evidence concerns appears in neither the cited 812.25 nor the 812.30 excerpts (812.30(b)(4)'s 'ineffective as used' ground is investigation-specific, not marketing evidence); the statement actually tracks 21 USC 360j(g)(4)(C), which is stronger ('shall not disapprove') than the paraphrase's 'not automatically a reason to reject,' and that source is not among the URLs the paraphrase cites; and the paraphrase discusses 812.27 while citing only 812.25 and 812.30. However, the answer key's 'inadequate' disposition rests on the technical documents (segmented mode enabled without applicable output-limit verification or a worst-case bridge), not on the flawed regulatory-context paraphrase, so the citation infidelity does not change the disposition or the sponsor-conclusion finding.\"}",
+ "valid": true
+}

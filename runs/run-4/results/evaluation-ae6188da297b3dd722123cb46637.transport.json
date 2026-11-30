@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058191-o75w0RpFKjebvDugQXOb",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2631,
+    "completion_tokens": 519,
+    "total_tokens": 3150,
+    "cost": "0.041808",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.041808",
+      "upstream_inference_prompt_cost": "0.021048",
+      "upstream_inference_completions_cost": "0.02076"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-485986b69e25b342d216\",\"disposition\":\"unable_to_assess\",\"summary\":\"The sponsor's conclusion that the preparation instructions deliver the 50 mg free-base protocol dose within the 55 mg free-base support ceiling cannot be assessed from this packet. The instruction is 5 mL of stock labelled only as 10 mg per mL, and the product reference stating whether that strength is salt mass or free-base equivalent was not supplied. If the strength is free-base equivalent, 5 mL gives 50 mg free base, matching the protocol dose and within the ceiling. If it is salt mass, 5 mL gives 50 mg salt, or 40 mg free base at the stated 0.8 conversion, which is within the ceiling but does not match the protocol dose. Because the decisive record is absent, neither support nor inadequacy can be established; the product reference identifying the stock concentration basis would be needed to resolve this. No doses have been administered and no patient harm is inferred.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

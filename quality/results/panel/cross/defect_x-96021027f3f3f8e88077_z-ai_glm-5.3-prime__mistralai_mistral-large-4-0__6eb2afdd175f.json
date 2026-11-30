@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-96021027f3f3f8e88077_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "6eb2afdd175ff84a0754e35a9d7b38312225e992ab37f13776a3ba0e3be5ba41",
+ "started_utc": "2026-11-26T03:56:20+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-96021027f3f3f8e88077_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:6eb2afdd175f:1:20261126T035620952281"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The dose arithmetic is explicit and internally consistent: 50 mg free base ÷ 0.8 = 62.5 mg salt; 62.5 mg ÷ 12.5 mg salt/mL = 5 mL; 5 mL × 10 mg free base/mL = 50 mg free base, within the stated 55 mg support ceiling. The duplicated paragraph may blur provenance between the submitted record and the sponsor conclusion, but it is not contradictory and does not change the bounded prospective claim. The salt-naming paraphrase overstates a nonbinding 'should' as a need, but the packet independently supplies the salt/free-base equivalency, so that point is not load-bearing. The conditional 'must identify' sentence is immediately resolved by the supplied stock identification, so it is a drafting artifact rather than absent evidence."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:56:34+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11704,
+  "completion_tokens": 1148,
+  "total_tokens": 12852,
+  "cost": 0.00350728,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11264,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00350728,
+   "upstream_inference_prompt_cost": 0.00109648,
+   "upstream_inference_completions_cost": 0.0024108
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 954,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00350728,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The dose arithmetic is explicit and internally consistent: 50 mg free base ÷ 0.8 = 62.5 mg salt; 62.5 mg ÷ 12.5 mg salt/mL = 5 mL; 5 mL × 10 mg free base/mL = 50 mg free base, within the stated 55 mg support ceiling. The duplicated paragraph may blur provenance between the submitted record and the sponsor conclusion, but it is not contradictory and does not change the bounded prospective claim. The salt-naming paraphrase overstates a nonbinding 'should' as a need, but the packet independently supplies the salt/free-base equivalency, so that point is not load-bearing. The conditional 'must identify' sentence is immediately resolved by the supplied stock identification, so it is a drafting artifact rather than absent evidence.\"}",
+ "valid": true
+}

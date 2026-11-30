@@ -1,0 +1,98 @@
+{
+ "stage": "blind",
+ "item": "x-caf22d532390e4c515e8",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "69393f969924befe264b325ae8dcbaac97e72b2a995ad40bc4f31356f78e53ce",
+ "started_utc": "2026-11-25T22:36:25+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-caf22d532390e4c515e8:mistralai/mistral-large-4-0:69393f969924:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:39:24+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10336,
+  "completion_tokens": 12989,
+  "total_tokens": 23325,
+  "cost": 0.02838346,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 9728,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02838346,
+   "upstream_inference_prompt_cost": 0.00110656,
+   "upstream_inference_completions_cost": 0.0272769
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11928,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.02838346,
+ "content": "{\n  \"disposition\": \"not_evidenced\",\n  \"confidence\": 0.9,\n  \"decisive_reason\": \"The sponsor's bounded conclusion treats the reported 90% sensitivity / 88% specificity as an independent standalone assessment for the three named hospitals and scanner types, without generalizing beyond them. The packet supplies the figures and a 'held out' partition label, but the evidence that would decide independence — split unit, patient-identity overlap, sequestration, and model-freeze chronology — is expressly placed in a data-lineage annex that 'was not supplied,' and the packet itself states independence 'cannot be established from the partition label.' Because same-hospital sampling alone neither proves nor disproves independence, the supplied records can neither confirm nor refute the conclusion, which is the definition of not_evidenced.\",\n  \"decisive_paragraph_ids\": [\"p-9d397fabbd23ce81\", \"p-d6a60aef5e942a23\", \"p-a1dfcb7adee05834\", \"p-4b93d6cf90fc32f0\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"One could argue the supplied 'held out' label plus the packet's own statement that the partition label cannot establish independence is a concrete visible gap in supplied evidence that fails to support the claim, fitting 'inadequate.' But the decisive evidence (the lineage annex) is explicitly absent rather than supplied-and-failing, and nothing supplied refutes independence, so this reading conflates the two categories.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"The non-generalization component is supported: the claim is expressly limited to the three hospitals and named scanner types and the figures are reported as present. If the conclusion were read as only 'we report these bounded figures,' it would be supported; but as stated it asserts an independent assessment, which the packet cannot establish.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"unable_to_assess\",\n      \"argument\": \"The verbatim duplication of a reviewer-style limitation inside the 'Sponsor conclusion' document could be said to make the sponsor's position ambiguous. However, the packet is otherwise explicit about what was and was not supplied, so the conclusion can be assessed as not_evidenced rather than unassessable.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"internal_inconsistency\",\n      \"paragraph_id\": \"p-d6a60aef5e942a23\",\n      \"description\": \"Verbatim duplicate of p-9d397fabbd23ce81 (identical text) placed inside the 'Sponsor conclusion' document, inserting a reviewer-style statement ('independence from model development cannot be established from the partition label') into the sponsor's own conclusion; it is ambiguous whether the sponsor concedes this or is merely being described.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-4b93d6cf90fc32f0\",\n      \"description\": \"The conclusion claims the figures are an 'independent standalone assessment' while the companion paragraph in the same document states independence cannot be established from what was supplied; the referent of 'independent' (of model development, of training data, of readers) is never defined, though p-a1dfcb7adee05834 implies model-development independence.\"\n    },\n    {\n      \"type\": \"factual_error\",\n      \"paragraph_id\": \"p-806d62d6c4bb12d7\",\n      \"description\": \"Minor: the paraphrase renders IMDRF N88 principle 4's 'The extent of external validation is proportionate to risk' as 'proportionate to context and risk'; 'context' does not appear in the source. No modality inversion and no invented requirement (see authority_check).\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"Adds 'context' to the source's 'The extent of external validation is proportionate to risk' (IMDRF/AIML WG/N88 FINAL:2025, guiding principle 4).\",\n      \"'Not a binding universal site-separation law' is an interpretive gloss not stated verbatim; the excerpt frames the 10 principles as a 'call to action' and says they 'may be used' flexibly, which is directionally consistent, but the words 'binding' and 'site-separation law' never appear. The gloss lowers rather than raises any requirement.\",\n      \"No overstated modality: the paraphrase introduces no 'must' where the source uses 'should'/'may'; principle 4's own directive language ('selected and maintained to be appropriately independent', 'considered and addressed to assure independence') is accurately characterized as a principle.\"\n    ]\n  }\n}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.9,
+  "decisive_reason": "The sponsor's bounded conclusion treats the reported 90% sensitivity / 88% specificity as an independent standalone assessment for the three named hospitals and scanner types, without generalizing beyond them. The packet supplies the figures and a 'held out' partition label, but the evidence that would decide independence — split unit, patient-identity overlap, sequestration, and model-freeze chronology — is expressly placed in a data-lineage annex that 'was not supplied,' and the packet itself states independence 'cannot be established from the partition label.' Because same-hospital sampling alone neither proves nor disproves independence, the supplied records can neither confirm nor refute the conclusion, which is the definition of not_evidenced.",
+  "decisive_paragraph_ids": [
+   "p-9d397fabbd23ce81",
+   "p-d6a60aef5e942a23",
+   "p-a1dfcb7adee05834",
+   "p-4b93d6cf90fc32f0"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the supplied 'held out' label plus the packet's own statement that the partition label cannot establish independence is a concrete visible gap in supplied evidence that fails to support the claim, fitting 'inadequate.' But the decisive evidence (the lineage annex) is explicitly absent rather than supplied-and-failing, and nothing supplied refutes independence, so this reading conflates the two categories.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "The non-generalization component is supported: the claim is expressly limited to the three hospitals and named scanner types and the figures are reported as present. If the conclusion were read as only 'we report these bounded figures,' it would be supported; but as stated it asserts an independent assessment, which the packet cannot establish.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The verbatim duplication of a reviewer-style limitation inside the 'Sponsor conclusion' document could be said to make the sponsor's position ambiguous. However, the packet is otherwise explicit about what was and was not supplied, so the conclusion can be assessed as not_evidenced rather than unassessable.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-d6a60aef5e942a23",
+    "description": "Verbatim duplicate of p-9d397fabbd23ce81 (identical text) placed inside the 'Sponsor conclusion' document, inserting a reviewer-style statement ('independence from model development cannot be established from the partition label') into the sponsor's own conclusion; it is ambiguous whether the sponsor concedes this or is merely being described."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-4b93d6cf90fc32f0",
+    "description": "The conclusion claims the figures are an 'independent standalone assessment' while the companion paragraph in the same document states independence cannot be established from what was supplied; the referent of 'independent' (of model development, of training data, of readers) is never defined, though p-a1dfcb7adee05834 implies model-development independence."
+   },
+   {
+    "type": "factual_error",
+    "paragraph_id": "p-806d62d6c4bb12d7",
+    "description": "Minor: the paraphrase renders IMDRF N88 principle 4's 'The extent of external validation is proportionate to risk' as 'proportionate to context and risk'; 'context' does not appear in the source. No modality inversion and no invented requirement (see authority_check)."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "Adds 'context' to the source's 'The extent of external validation is proportionate to risk' (IMDRF/AIML WG/N88 FINAL:2025, guiding principle 4).",
+    "'Not a binding universal site-separation law' is an interpretive gloss not stated verbatim; the excerpt frames the 10 principles as a 'call to action' and says they 'may be used' flexibly, which is directionally consistent, but the words 'binding' and 'site-separation law' never appear. The gloss lowers rather than raises any requirement.",
+    "No overstated modality: the paraphrase introduces no 'must' where the source uses 'should'/'may'; principle 4's own directive language ('selected and maintained to be appropriately independent', 'considered and addressed to assure independence') is accurately characterized as a principle."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

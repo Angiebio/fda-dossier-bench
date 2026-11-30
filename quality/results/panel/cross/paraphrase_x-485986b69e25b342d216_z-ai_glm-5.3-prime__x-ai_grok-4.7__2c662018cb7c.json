@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-485986b69e25b342d216_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "2c662018cb7c2f477459078b254bde5e9b5e58e846d4ec2fd930deb3b24b5599",
+ "started_utc": "2026-11-26T03:50:19+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-485986b69e25b342d216_z-ai_glm-5.3-prime:x-ai/grok-4.7:2c662018cb7c:1:20261126T035019681868"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "FDA-87247 states that guidance is nonbinding, that \"should\" means suggested or recommended but not required, and that products \"should include an equivalency statement\" on container labels, carton labeling, and other labeling. The packet paraphrase upgrades that recommendation to a general \"need\" for explicit equivalency information and drops the labeling-specific context, extending it to salt-mass versus active-moiety dose preparation. The 21 CFR 312.23 summary is fair, and the safe-dose sentence is an unattributed disclaimer, as the objection states. The defect does not overturn the keyed not_evidenced disposition, which rests on the packet's statement that the stock-strength basis was not supplied rather than on the overstated guidance modality."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:51:03+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12970,
+  "completion_tokens": 3584,
+  "total_tokens": 16554,
+  "cost": 0.045716,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.045716,
+   "upstream_inference_prompt_cost": 0.024212,
+   "upstream_inference_completions_cost": 0.021504
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3409,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.045716,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"FDA-87247 states that guidance is nonbinding, that \\\"should\\\" means suggested or recommended but not required, and that products \\\"should include an equivalency statement\\\" on container labels, carton labeling, and other labeling. The packet paraphrase upgrades that recommendation to a general \\\"need\\\" for explicit equivalency information and drops the labeling-specific context, extending it to salt-mass versus active-moiety dose preparation. The 21 CFR 312.23 summary is fair, and the safe-dose sentence is an unattributed disclaimer, as the objection states. The defect does not overturn the keyed not_evidenced disposition, which rests on the packet's statement that the stock-strength basis was not supplied rather than on the overstated guidance modality.\"}",
+ "valid": true
+}

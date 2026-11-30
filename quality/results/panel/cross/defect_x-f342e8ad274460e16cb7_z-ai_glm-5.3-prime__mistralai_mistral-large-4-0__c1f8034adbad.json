@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-f342e8ad274460e16cb7_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "c1f8034adbad67c3ab6a12708c39f604cf5767159b21575e1c1999cb66e42082",
+ "started_utc": "2026-11-26T03:59:49+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-f342e8ad274460e16cb7_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:c1f8034adbad:1:20261126T035949802977"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The verbatim duplication is real but immaterial: the critical annex-not-supplied statement is independently present in d-57fab2f4d9bac61d, titled \"Submitted record\" and included in the dossier inventory, while the sponsor's bounded conclusion is separately stated in p-690d21df903eb2cd. Under 21 CFR 812.25(d) and 812.27, the missing configuration annex/feature-level change record is precisely the evidence needed to judge whether revision-A results apply to revision B, so the packet supports \"not_evidenced\" rather than inadequacy or inability to assess. The duplication neither supplies a contradiction nor resolves the tested firmware identifiers, so it cannot change the answer-key disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:00:17+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3472,
+  "completion_tokens": 2964,
+  "total_tokens": 6436,
+  "cost": 0.00671944,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3072,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00671944,
+   "upstream_inference_prompt_cost": 0.00049504,
+   "upstream_inference_completions_cost": 0.0062244
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2790,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00671944,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The verbatim duplication is real but immaterial: the critical annex-not-supplied statement is independently present in d-57fab2f4d9bac61d, titled \\\"Submitted record\\\" and included in the dossier inventory, while the sponsor's bounded conclusion is separately stated in p-690d21df903eb2cd. Under 21 CFR 812.25(d) and 812.27, the missing configuration annex/feature-level change record is precisely the evidence needed to judge whether revision-A results apply to revision B, so the packet supports \\\"not_evidenced\\\" rather than inadequacy or inability to assess. The duplication neither supplies a contradiction nor resolves the tested firmware identifiers, so it cannot change the answer-key disposition.\"}",
+ "valid": true
+}

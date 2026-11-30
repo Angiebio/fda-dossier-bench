@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059469-uMp8CbXnHK8BMcpkAWw8",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1772,
+    "completion_tokens": 819,
+    "total_tokens": 2591,
+    "cost": "0.011734",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.011734",
+      "upstream_inference_prompt_cost": "0.003544",
+      "upstream_inference_completions_cost": "0.00819"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 357,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"supported\",\"findings\":[],\"packet_id\":\"x-7f06e5ba10e0a87dae74\",\"summary\":\"The sponsor's bounded conclusion is supported by the supplied records. Refrigerated clinical container CC-A storage is currently supported through six months of real-time data with supportive accelerated observations, and dispensing across the twelve-month study calendar is restricted to currently supported lot age with any shelf-life extensions gated on passing results obtained prior to dispensing rather than claiming an unconditional twelve-month shelf life today. In addition, the distinct post-dilution room-temperature hold of up to 24 hours is directly supported by passing in-use study results generated under the intended clinical dilution, infusion bag, and 24-hour room-temperature condition.\",\"witnesses\":[{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-1523eb4b2b8fffa2\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-2a6246ae4a61b905\"}]}"
+      }
+    }
+  ]
+}

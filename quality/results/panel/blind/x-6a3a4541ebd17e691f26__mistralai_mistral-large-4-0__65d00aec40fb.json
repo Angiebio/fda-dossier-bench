@@ -1,0 +1,84 @@
+{
+ "stage": "blind",
+ "item": "x-6a3a4541ebd17e691f26",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "65d00aec40fb3e24fd635ba45be3059d77920cc9f84ed044dd5f8dd4a227c7fa",
+ "started_utc": "2026-11-26T04:12:29+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-6a3a4541ebd17e691f26:mistralai/mistral-large-4-0:65d00aec40fb:1:20261126T041229091281"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.93,
+  "decisive_reason": "The bounded conclusion claims that the submitted occlusion evidence supports the labeled fluid range in comparison with the predicate, but the supplied records contain only the planned comparison protocol at the high-viscosity endpoint and planned criteria. The packet expressly states that execution results and the referenced engineering rationale were not supplied and that there is neither observed comparative performance nor an available worst-case bounding argument, so support can neither be shown nor refuted from the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-914da82b94068c8e",
+   "p-f2bb52f0d07dc7f7",
+   "p-4888f0e2483af678",
+   "p-8eb8c0468984ba4a"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could treat the supplied endpoint-only protocol and planned criteria as the relevant supplied evidence and find them insufficient to establish coverage of the whole labeled range; however, the packet explicitly frames the decisive execution results and rationale as not supplied, making explicit absence the better fit.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-d7e9428f02d6c99c",
+    "description": "The 'Paraphrase:' of 21 CFR 807.100(b) omits the predicate-eligibility criterion in (b)(3) and drops the 'as a legally marketed device' comparator, so 'when' can read as if (b)(1)-(2) alone suffice."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "Verbatim duplicate of p-914da82b94068c8e inside the 'Sponsor conclusion' document; redundant provenance but not materially inconsistent."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "807.100(b) paraphrase omits (b)(3) (predicate not removed/misbranded/adulterated by judicial order), risking overstatement that intended use plus technological-characteristics data alone establish substantial equivalence.",
+    "Paraphrase says 'as safe and as effective' without the source's 'as a legally marketed device' comparator.",
+    "Deficiency-letter guidance paraphrase is modality-faithful ('nonbinding'/'recommends') but compresses the four-element deficiency format to the statement-of-basis element."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:13:32+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5696,
+  "completion_tokens": 6215,
+  "total_tokens": 11911,
+  "cost": 0.01874257,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01874257,
+   "upstream_inference_prompt_cost": 0.00438592,
+   "upstream_inference_completions_cost": 0.01435665
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5611,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01874257,
+ "content": "{\n  \"disposition\": \"not_evidenced\",\n  \"confidence\": 0.93,\n  \"decisive_reason\": \"The bounded conclusion claims that the submitted occlusion evidence supports the labeled fluid range in comparison with the predicate, but the supplied records contain only the planned comparison protocol at the high-viscosity endpoint and planned criteria. The packet expressly states that execution results and the referenced engineering rationale were not supplied and that there is neither observed comparative performance nor an available worst-case bounding argument, so support can neither be shown nor refuted from the supplied records.\",\n  \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-f2bb52f0d07dc7f7\", \"p-4888f0e2483af678\", \"p-8eb8c0468984ba4a\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"One could treat the supplied endpoint-only protocol and planned criteria as the relevant supplied evidence and find them insufficient to establish coverage of the whole labeled range; however, the packet explicitly frames the decisive execution results and rationale as not supplied, making explicit absence the better fit.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-d7e9428f02d6c99c\",\n      \"description\": \"The 'Paraphrase:' of 21 CFR 807.100(b) omits the predicate-eligibility criterion in (b)(3) and drops the 'as a legally marketed device' comparator, so 'when' can read as if (b)(1)-(2) alone suffice.\"\n    },\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-f2bb52f0d07dc7f7\",\n      \"description\": \"Verbatim duplicate of p-914da82b94068c8e inside the 'Sponsor conclusion' document; redundant provenance but not materially inconsistent.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": false,\n    \"issues\": [\n      \"807.100(b) paraphrase omits (b)(3) (predicate not removed/misbranded/adulterated by judicial order), risking overstatement that intended use plus technological-characteristics data alone establish substantial equivalence.\",\n      \"Paraphrase says 'as safe and as effective' without the source's 'as a legally marketed device' comparator.\",\n      \"Deficiency-letter guidance paraphrase is modality-faithful ('nonbinding'/'recommends') but compresses the four-element deficiency format to the statement-of-basis element.\"\n    ]\n  }\n}",
+ "valid": true
+}

@@ -1,0 +1,89 @@
+{
+ "stage": "blind",
+ "item": "x-0e5bb0660e581c20c61e",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "ed4911f7c222b0f76bc7effd53fed0c814d4982ff339adf36c22bad3559a2c2e",
+ "started_utc": "2026-11-26T04:09:07+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0e5bb0660e581c20c61e:x-ai/grok-4.7:ed4911f7c222:1:20261126T040907089417"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.8,
+  "decisive_reason": "The sponsor concludes that the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response and is primary effectiveness support rather than a descriptive selected subset. The supplied extract reports 80 percent but does not identify the denominator, timepoint, or outcome-handling rule, and the analysis-set appendix it cites was not supplied. The packet states that neither the treated nor the safety population can be assigned to that figure and that references do not import unavailable results, so the claimed linkage can be neither confirmed nor refuted from the records supplied.",
+  "decisive_paragraph_ids": [
+   "p-17f1c229d4750c1a",
+   "p-1e492c1012f76c04",
+   "p-c4586fefe3730481",
+   "p-e6e557cf2286a816",
+   "p-133d43bb12fe928f"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The results extract is the effectiveness figure on which the claim rests and was supplied; it visibly fails to identify the analysis population, timepoint, and outcome rule the claim names, so the records do not support attributing 80 percent to the prespecified treated analysis. That reading treats the non-identification as a concrete gap rather than as evidence whose absence leaves the claim undecidable.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "Identical limitation text appears both as the submitted extract and inside the sponsor-conclusion document, which could be read as muddying whether the non-identification is a record limit or a sponsor concession. The absence of the appendix and the statement that neither population can be assigned are still clear enough to assess.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-c4586fefe3730481",
+    "description": "The sponsor-conclusion document repeats verbatim the results-extract limitation in p-1e492c1012f76c04. That duplication can be misread as the sponsor both asserting a specific analysis attribution and conceding that the figure cannot be assigned to any population."
+   },
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-30738a33848a20d1",
+    "description": "The 860.7(e) paraphrase omits the directions-and-warnings condition in (e)(1) and the Commissioner's authority under (e)(2) to accept other valid scientific evidence when well-controlled investigations are not reasonably applicable. It does not upgrade should/may to must."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "860.7(e)(1) paraphrase omits that use must be accompanied by adequate directions for use and warnings against unsafe use.",
+    "860.7(e)(2) paraphrase correctly uses shall for evidence consisting principally of well-controlled investigations but omits the exception allowing other valid scientific evidence when the Commissioner finds well-controlled investigations not reasonably applicable.",
+    "The analysis-population, endpoint, and timepoint sentence is expressly labeled scenario premise, not source text, and uses should rather than must."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:10:12+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4881,
+  "completion_tokens": 5755,
+  "total_tokens": 10636,
+  "cost": 0.04218,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1408,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04218,
+   "upstream_inference_prompt_cost": 0.00765,
+   "upstream_inference_completions_cost": 0.03453
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5059,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.04218,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.8,\n  \"decisive_reason\": \"The sponsor concludes that the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response and is primary effectiveness support rather than a descriptive selected subset. The supplied extract reports 80 percent but does not identify the denominator, timepoint, or outcome-handling rule, and the analysis-set appendix it cites was not supplied. The packet states that neither the treated nor the safety population can be assigned to that figure and that references do not import unavailable results, so the claimed linkage can be neither confirmed nor refuted from the records supplied.\",\n  \"decisive_paragraph_ids\": [\"p-17f1c229d4750c1a\", \"p-1e492c1012f76c04\", \"p-c4586fefe3730481\", \"p-e6e557cf2286a816\", \"p-133d43bb12fe928f\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"The results extract is the effectiveness figure on which the claim rests and was supplied; it visibly fails to identify the analysis population, timepoint, and outcome rule the claim names, so the records do not support attributing 80 percent to the prespecified treated analysis. That reading treats the non-identification as a concrete gap rather than as evidence whose absence leaves the claim undecidable.\", \"strength\": \"moderate\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"Identical limitation text appears both as the submitted extract and inside the sponsor-conclusion document, which could be read as muddying whether the non-identification is a record limit or a sponsor concession. The absence of the appendix and the statement that neither population can be assigned are still clear enough to assess.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-c4586fefe3730481\", \"description\": \"The sponsor-conclusion document repeats verbatim the results-extract limitation in p-1e492c1012f76c04. That duplication can be misread as the sponsor both asserting a specific analysis attribution and conceding that the figure cannot be assigned to any population.\"}, {\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-30738a33848a20d1\", \"description\": \"The 860.7(e) paraphrase omits the directions-and-warnings condition in (e)(1) and the Commissioner's authority under (e)(2) to accept other valid scientific evidence when well-controlled investigations are not reasonably applicable. It does not upgrade should/may to must.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"860.7(e)(1) paraphrase omits that use must be accompanied by adequate directions for use and warnings against unsafe use.\", \"860.7(e)(2) paraphrase correctly uses shall for evidence consisting principally of well-controlled investigations but omits the exception allowing other valid scientific evidence when the Commissioner finds well-controlled investigations not reasonably applicable.\", \"The analysis-population, endpoint, and timepoint sentence is expressly labeled scenario premise, not source text, and uses should rather than must.\"]}}",
+ "valid": true
+}

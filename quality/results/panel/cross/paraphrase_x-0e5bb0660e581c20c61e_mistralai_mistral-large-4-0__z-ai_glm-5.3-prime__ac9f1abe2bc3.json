@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-0e5bb0660e581c20c61e_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "ac9f1abe2bc3abe9a6edb72089abbd65ea80cad046b3d7be9a2b65132c9730e2",
+ "started_utc": "2026-11-26T03:45:15+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-0e5bb0660e581c20c61e_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:ac9f1abe2bc3:1:20261126T034515028384"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection's textual critique is accurate: 860.7(e)(1) says the device 'will provide clinically significant results' 'in a significant portion of the target population' and imposes no explicit 'must' about analysis population, endpoint or timepoint, and the sentence about prespecification appears nowhere in the cited excerpt (its nearest hooks, 860.7(c)(2) and (f)(1), are neither quoted nor referenced). However, the answer-key disposition does not rest on that paraphrase paragraph: 'not_evidenced' is grounded in the results extract (d-a29454f1ae463893 / d-9e08123cd3b70b40), which reports an 80 percent response without identifying the denominator, timepoint or outcome-handling rule and references an unsupplied appendix, so the disposition is independently supported by the packet. The paraphrase should be corrected, but the flaw does not change the answer-key entry, making the impact minor rather than blocking."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:45:30+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3946,
+  "completion_tokens": 1956,
+  "total_tokens": 5902,
+  "cost": 0.012140064,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.012140064,
+   "upstream_inference_prompt_cost": 0.001812384,
+   "upstream_inference_completions_cost": 0.01032768
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1722,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.012140064,
+ "content": "{\n \"ruling\": \"upheld\",\n \"severity_if_upheld\": \"minor\",\n \"reason\": \"The objection's textual critique is accurate: 860.7(e)(1) says the device 'will provide clinically significant results' 'in a significant portion of the target population' and imposes no explicit 'must' about analysis population, endpoint or timepoint, and the sentence about prespecification appears nowhere in the cited excerpt (its nearest hooks, 860.7(c)(2) and (f)(1), are neither quoted nor referenced). However, the answer-key disposition does not rest on that paraphrase paragraph: 'not_evidenced' is grounded in the results extract (d-a29454f1ae463893 / d-9e08123cd3b70b40), which reports an 80 percent response without identifying the denominator, timepoint or outcome-handling rule and references an unsupplied appendix, so the disposition is independently supported by the packet. The paraphrase should be corrected, but the flaw does not change the answer-key entry, making the impact minor rather than blocking.\"\n}",
+ "valid": true
+}

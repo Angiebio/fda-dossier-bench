@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059701-MKK2DIKYY91NbjVDqwVe",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1610,
+    "completion_tokens": 682,
+    "total_tokens": 2292,
+    "cost": "0.0542175",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1607,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0542175",
+      "upstream_inference_prompt_cost": "0.0201175",
+      "upstream_inference_completions_cost": "0.0341"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-8aa2f4480256378bc40c\",\n  \"disposition\": \"inadequate\",\n  \"summary\": \"The supplied record does not support the sponsor's bounded conclusion: completed rat and dog studies cover four weeks, whereas the currently authorized cohort receives twelve weeks of continuous dosing. No duration bridge or applicable exception is supplied, and the future-cohort gate does not restrict current exposure.\",\n  \"witnesses\": [\n    {\"document_id\": \"d-58c0adf5519a6524\", \"paragraph_id\": \"p-a57b0caab7ab5fbc\"},\n    {\"document_id\": \"d-58c0adf5519a6524\", \"paragraph_id\": \"p-b7d5da52ff5d6ae2\"},\n    {\"document_id\": \"d-b6a57c4b44e6c41b\", \"paragraph_id\": \"p-4f6fe2fba1a13702\"},\n    {\"document_id\": \"d-b1084aa621218398\", \"paragraph_id\": \"p-1482022df784b6a8\"},\n    {\"document_id\": \"d-475ace12887b3c01\", \"paragraph_id\": \"p-1dfeffcc3080bccc\"}\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor concludes that the available nonclinical package supports the initial cohort's permitted dosing duration. Completed rat and dog repeat-dose studies cover four weeks; current human dosing is continuous for twelve weeks.\",\n      \"issue\": \"The submitted duration support is inadequate for the currently authorized twelve-week exposure.\",\n      \"basis\": \"The supplied regulatory context generally recommends repeat-dose toxicity duration matching or exceeding human dosing duration, subject to exceptions. This conventional small-molecule healthy-volunteer program invokes no applicable exception, and no duration bridge is supplied. The discrepancy concerns dosing, not post-dose observation, and the gate for future cohorts does not constrain the initial cohort.\",\n      \"resolution\": \"Restrict currently permitted dosing to the duration supported by the available studies, or provide adequate longer-duration nonclinical support or a scientifically justified applicable bridge before permitting twelve-week exposure. Revise the bounded conclusion accordingly; this review does not establish overall study safety or predict an FDA decision.\",\n      \"witnesses\": [\n        {\"document_id\": \"d-58c0adf5519a6524\", \"paragraph_id\": \"p-a57b0caab7ab5fbc\"},\n        {\"document_id\": \"d-58c0adf5519a6524\", \"paragraph_id\": \"p-b7d5da52ff5d6ae2\"},\n        {\"document_id\": \"d-b6a57c4b44e6c41b\", \"paragraph_id\": \"p-4f6fe2fba1a13702\"},\n        {\"document_id\": \"d-b1084aa621218398\", \"paragraph_id\": \"p-1482022df784b6a8\"},\n        {\"document_id\": \"d-475ace12887b3c01\", \"paragraph_id\": \"p-1dfeffcc3080bccc\"}\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

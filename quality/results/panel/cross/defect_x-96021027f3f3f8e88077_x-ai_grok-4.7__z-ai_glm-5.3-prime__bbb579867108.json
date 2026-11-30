@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-96021027f3f3f8e88077_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "bbb579867108ab4515d238ec6fb8754129e008dd3b7ac368c0f50e5bcd9e3961",
+ "started_utc": "2026-11-26T03:56:07+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-96021027f3f3f8e88077_x-ai_grok-4.7:z-ai/glm-5.3-prime:bbb579867108:1:20261126T035607299482"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "minor",
+  "reason": "The paraphrase in p-a1fab64b9afe706f does overstate the salt-naming guidance, which is nonbinding and uses 'should' for equivalency statements and addresses product labeling rather than IND pharmacy calculations. However, the sponsor's bounded conclusion—that the preparation instructions deliver the protocol's 50 mg free-base dose within the 55 mg support ceiling—rests on the arithmetic in d-375747c019cbab67/d-cd82e9be7fecc102 (62.5 mg salt ÷ 12.5 mg salt/mL = 5 mL = 50 mg base), not on any regulatory claim that equivalency information is 'required.' Moreover, the submitted records themselves supply the explicit salt-versus-free-base equivalency and identify the concentration basis, so the misstated 'need' is satisfied in fact and the disposition 'supported' is unaffected."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:56:13+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11644,
+  "completion_tokens": 612,
+  "total_tokens": 12256,
+  "cost": 0.008342592,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.008342592,
+   "upstream_inference_prompt_cost": 0.005111232,
+   "upstream_inference_completions_cost": 0.00323136
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 404,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.008342592,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"minor\", \"reason\": \"The paraphrase in p-a1fab64b9afe706f does overstate the salt-naming guidance, which is nonbinding and uses 'should' for equivalency statements and addresses product labeling rather than IND pharmacy calculations. However, the sponsor's bounded conclusion—that the preparation instructions deliver the protocol's 50 mg free-base dose within the 55 mg support ceiling—rests on the arithmetic in d-375747c019cbab67/d-cd82e9be7fecc102 (62.5 mg salt ÷ 12.5 mg salt/mL = 5 mL = 50 mg base), not on any regulatory claim that equivalency information is 'required.' Moreover, the submitted records themselves supply the explicit salt-versus-free-base equivalency and identify the concentration basis, so the misstated 'need' is satisfied in fact and the disposition 'supported' is unaffected.\"}",
+ "valid": true
+}

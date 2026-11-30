@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058578-oCBfLWFekHkL10q3WjxD",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1590,
+    "completion_tokens": 2188,
+    "total_tokens": 3778,
+    "cost": "0.00497332",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 640,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00497332",
+      "upstream_inference_prompt_cost": "0.00064108",
+      "upstream_inference_completions_cost": "0.00433224"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1633,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-51c321d7bef3a3f9ed74\",\n  \"disposition\": \"not_evidenced\",\n  \"summary\": \"The sponsor's conclusion that revision-A results apply to revision B is not evidenced in the supplied record.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-587b62480c272abd\",\n      \"paragraph_id\": \"p-2186affb16658753\"\n    },\n    {\n      \"document_id\": \"d-587b62480c272abd\",\n      \"paragraph_id\": \"p-d760bb5877b10c46\"\n    },\n    {\n      \"document_id\": \"d-71e9ebfdd99820cf\",\n      \"paragraph_id\": \"p-690d21df903eb2cd\"\n    },\n    {\n      \"document_id\": \"d-57fab2f4d9bac61d\",\n      \"paragraph_id\": \"p-cb45d36330ce587e\"\n    }\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor's bounded conclusion asserts that prior revision-A investigation results apply to revision B as it will be used in the initial cohort.\",\n      \"issue\": \"The supplied records do not demonstrate that revision-A evidence applies to the revision-B clinical configuration after the generator's power-limit firmware change.\",\n      \"basis\": \"The version history changes the generator's power-limit firmware, and the record provides no affected-test mapping or repeat energy-control results; the bridge states only that the change has no safety impact, and the earlier tested limit is not shown to bound the clinical limit.\",\n      \"resolution\": \"Provide affected-test mapping and repeat energy-control results, or otherwise show the clinical energy limit is within previously tested limits before relying on revision-A evidence for revision B.\",\n      \"witnesses\": [\n        {\n          \"document_id\": \"d-587b62480c272abd\",\n          \"paragraph_id\": \"p-2186affb16658753\"\n        },\n        {\n          \"document_id\": \"d-587b62480c272abd\",\n          \"paragraph_id\": \"p-d760bb5877b10c46\"\n        },\n        {\n          \"document_id\": \"d-71e9ebfdd99820cf\",\n          \"paragraph_id\": \"p-690d21df903eb2cd\"\n        },\n        {\n          \"document_id\": \"d-57fab2f4d9bac61d\",\n          \"paragraph_id\": \"p-cb45d36330ce587e\"\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059007-Jv39GdYxwDNTL6pnRq8s",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1719,
+    "completion_tokens": 3206,
+    "total_tokens": 4925,
+    "cost": "0.006747444",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.006747444",
+      "upstream_inference_prompt_cost": "0.000399564",
+      "upstream_inference_completions_cost": "0.00634788"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2638,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-6529d8a0d36616670bb5\",\n  \"disposition\": \"not_evidenced\",\n  \"summary\": \"The packet verifies the ring-mode output limit but does not supply the access-control annex, enabled-mode list, or lockout result needed to establish which configurations subjects can receive in the initial cohort.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-f085813621fbb203\",\n      \"paragraph_id\": \"p-1470575379909d1e\"\n    },\n    {\n      \"document_id\": \"d-f085813621fbb203\",\n      \"paragraph_id\": \"p-3cdb801c4b3a5e3c\"\n    },\n    {\n      \"document_id\": \"d-c51b4785d86f0bbc\",\n      \"paragraph_id\": \"p-3519f31bb8483f12\"\n    },\n    {\n      \"document_id\": \"d-2f1dcde9c1eb6982\",\n      \"paragraph_id\": \"p-2cdccab26dd19d41\"\n    }\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"Sponsor's bounded conclusion that the verified control envelope supports the configurations subjects can receive in the initial cohort.\",\n      \"issue\": \"The packet does not establish the initial exposure envelope because current mode permissions reference an unsupplied access-control annex and no verified lockout result or enabled-mode list is provided.\",\n      \"basis\": \"Ring-mode output verification is available, but the packet gives no verified lockout result or enabled-mode list from which the initial exposure envelope can be established; segmented-contact verification remains scheduled.\",\n      \"resolution\": \"Provide the access-control annex or verified lockout/enabled-mode list, or narrow the conclusion to the ring-contact output limit verification only.\",\n      \"witnesses\": [\n        {\n          \"document_id\": \"d-f085813621fbb203\",\n          \"paragraph_id\": \"p-1470575379909d1e\"\n        },\n        {\n          \"document_id\": \"d-f085813621fbb203\",\n          \"paragraph_id\": \"p-3cdb801c4b3a5e3c\"\n        },\n        {\n          \"document_id\": \"d-c51b4785d86f0bbc\",\n          \"paragraph_id\": \"p-3519f31bb8483f12\"\n        },\n        {\n          \"document_id\": \"d-2f1dcde9c1eb6982\",\n          \"paragraph_id\": \"p-2cdccab26dd19d41\"\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

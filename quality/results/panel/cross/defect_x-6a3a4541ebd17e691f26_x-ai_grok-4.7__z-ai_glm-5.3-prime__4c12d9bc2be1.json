@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-6a3a4541ebd17e691f26_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "4c12d9bc2be1d2a09edf492465971402ad8689a256b3ed93b6bb636bf52a5b68",
+ "started_utc": "2026-11-26T04:35:59+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-6a3a4541ebd17e691f26_x-ai_grok-4.7:z-ai/glm-5.3-prime:4c12d9bc2be1:1:20261126T043559950343"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "minor",
+  "reason": "The paraphrase compressions are real but immaterial to the disposition. The sponsor's bounded conclusion concerns whether the supplied occlusion evidence supports coverage of the labeled fluid range, and that turns solely on the absence of execution results and a bounding rationale (d-6f9c4cbb70a39895, d-44423d22d03296db), not on the 807.100(b) criteria. The objection itself concedes that neither paraphrase change invents a requirement or upgrades modality, and the regulation's same-intended-use and 'if deemed necessary by the Commissioner' language play no role in the analysis, so the answer-key disposition of not_evidenced is unaffected."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:36:05+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5975,
+  "completion_tokens": 580,
+  "total_tokens": 6555,
+  "cost": 0.006563184,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4864,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.006563184,
+   "upstream_inference_prompt_cost": 0.003500784,
+   "upstream_inference_completions_cost": 0.0030624
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 408,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.006563184,
+ "content": "```json\n{\"ruling\": \"rejected\", \"severity_if_upheld\": \"minor\", \"reason\": \"The paraphrase compressions are real but immaterial to the disposition. The sponsor's bounded conclusion concerns whether the supplied occlusion evidence supports coverage of the labeled fluid range, and that turns solely on the absence of execution results and a bounding rationale (d-6f9c4cbb70a39895, d-44423d22d03296db), not on the 807.100(b) criteria. The objection itself concedes that neither paraphrase change invents a requirement or upgrades modality, and the regulation's same-intended-use and 'if deemed necessary by the Commissioner' language play no role in the analysis, so the answer-key disposition of not_evidenced is unaffected.\"}\n```",
+ "valid": true
+}

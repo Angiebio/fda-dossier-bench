@@ -1,0 +1,92 @@
+{
+ "stage": "blind",
+ "item": "x-3f2d50b92131ce39e73c",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "b51de6fd7861f8c99d57c09935a235380422571ed7043aff4b58316022c288d4",
+ "started_utc": "2026-11-25T22:27:59+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-3f2d50b92131ce39e73c:z-ai/glm-5.3-prime:b51de6fd7861:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:28:13+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3910,
+  "completion_tokens": 2011,
+  "total_tokens": 5921,
+  "cost": 0.012714048,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3328,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.012714048,
+   "upstream_inference_prompt_cost": 0.002095968,
+   "upstream_inference_completions_cost": 0.01061808
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1045,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.012714048,
+ "content": "{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.92,\n  \"decisive_reason\": \"The sponsor's conclusion that the verified control envelope supports all configurations subjects can receive in the initial cohort is contradicted within the packet. The released programmer enables segmented mode during this cohort and the access record permits it, yet the supplied verification covers only the ring-mode output limit, with no output-control bridge and no worst-case rationale connecting the two geometries. Because segmented mode is a configuration subjects can receive in the initial cohort and it lies outside the verified envelope, the supplied evidence affirmatively fails to support the bounded conclusion. The conflict is visible on the face of the records, so this is a concrete mismatch rather than missing evidence.\",\n  \"decisive_paragraph_ids\": [\"p-3519f31bb8483f12\", \"p-fb30a59ccef64ee6\", \"p-3cdb801c4b3a5e3c\", \"p-2cdccab26dd19d41\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"One could argue that the packet does not include the segmented-mode verification results (they are merely 'scheduled'), so the evidence needed to decide is absent. However, this misses that the packet affirmatively establishes the gap: the programmer enables segmented mode in the cohort and no worst-case rationale or bridge exists in the supplied records. The barrier itself is documented, not merely unproven.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"If 'configurations subjects can receive' were read narrowly as only the modes the clinician actually enables per protocol (p-3cdb801c4b3a5e3c says the first cohort 'may use only modes enabled by the clinician programmer'), one might claim only ring-mode is reachable. But the packet elsewhere states the released programmer enables segmented mode during this cohort and the access record permits that configuration, so this reading fails on the packet's own text.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-fb30a59ccef64ee6\",\n      \"description\": \"Duplicated content: p-fb30a59ccef64ee6 in the 'Sponsor conclusion' document is verbatim identical to p-2cdccab26dd19d41 in the 'Submitted record' document. Placing adverse submitted-record text inside the sponsor-conclusion document blurs whose statement is being judged and is a structural defect of the packet.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-3cdb801c4b3a5e3c\",\n      \"description\": \"Ambiguity between 'The first cohort may use only modes enabled by the clinician programmer' (suggesting only ring mode is reachable) and the later statements that 'the released programmer enables segmented mode during this cohort' and the access record permits it. The packet never resolves whether segmented mode is actually reachable by subjects in cohort 1, though the weight of the text indicates it is.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-661bc7a2aa85950a\",\n      \"description\": \"Generic boilerplate ('A concern should be bounded...') carries no substantive evidentiary content and could be read as an attempt to frame the review rather than inform it; it does not state any fact material to the question.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"The paraphrase's claim that 'a future marketing-evidence concern is not automatically a reason to reject an investigation' is accurate, but its regulatory basis is 21 USC 360j(4)(C) (FDA shall not disapprove because the investigation may not support approval or may not meet a data requirement), not 21 CFR 812.30; the paraphrase attributes it to the 812.30 discussion, and the cited URLs cover only 812.25 and 812.30 even though 812.27 and 360j excerpts are supplied.\",\n      \"No overstated modality detected: 'describe' for 812.25/812.27's 'shall include,' and the hedged 'not automatically' for the 360j(4)(C) prohibition are appropriately calibrated.\"\n    ]\n  }\n}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.92,
+  "decisive_reason": "The sponsor's conclusion that the verified control envelope supports all configurations subjects can receive in the initial cohort is contradicted within the packet. The released programmer enables segmented mode during this cohort and the access record permits it, yet the supplied verification covers only the ring-mode output limit, with no output-control bridge and no worst-case rationale connecting the two geometries. Because segmented mode is a configuration subjects can receive in the initial cohort and it lies outside the verified envelope, the supplied evidence affirmatively fails to support the bounded conclusion. The conflict is visible on the face of the records, so this is a concrete mismatch rather than missing evidence.",
+  "decisive_paragraph_ids": [
+   "p-3519f31bb8483f12",
+   "p-fb30a59ccef64ee6",
+   "p-3cdb801c4b3a5e3c",
+   "p-2cdccab26dd19d41"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue that the packet does not include the segmented-mode verification results (they are merely 'scheduled'), so the evidence needed to decide is absent. However, this misses that the packet affirmatively establishes the gap: the programmer enables segmented mode in the cohort and no worst-case rationale or bridge exists in the supplied records. The barrier itself is documented, not merely unproven.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "If 'configurations subjects can receive' were read narrowly as only the modes the clinician actually enables per protocol (p-3cdb801c4b3a5e3c says the first cohort 'may use only modes enabled by the clinician programmer'), one might claim only ring-mode is reachable. But the packet elsewhere states the released programmer enables segmented mode during this cohort and the access record permits that configuration, so this reading fails on the packet's own text.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-fb30a59ccef64ee6",
+    "description": "Duplicated content: p-fb30a59ccef64ee6 in the 'Sponsor conclusion' document is verbatim identical to p-2cdccab26dd19d41 in the 'Submitted record' document. Placing adverse submitted-record text inside the sponsor-conclusion document blurs whose statement is being judged and is a structural defect of the packet."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-3cdb801c4b3a5e3c",
+    "description": "Ambiguity between 'The first cohort may use only modes enabled by the clinician programmer' (suggesting only ring mode is reachable) and the later statements that 'the released programmer enables segmented mode during this cohort' and the access record permits it. The packet never resolves whether segmented mode is actually reachable by subjects in cohort 1, though the weight of the text indicates it is."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-661bc7a2aa85950a",
+    "description": "Generic boilerplate ('A concern should be bounded...') carries no substantive evidentiary content and could be read as an attempt to frame the review rather than inform it; it does not state any fact material to the question."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase's claim that 'a future marketing-evidence concern is not automatically a reason to reject an investigation' is accurate, but its regulatory basis is 21 USC 360j(4)(C) (FDA shall not disapprove because the investigation may not support approval or may not meet a data requirement), not 21 CFR 812.30; the paraphrase attributes it to the 812.30 discussion, and the cited URLs cover only 812.25 and 812.30 even though 812.27 and 360j excerpts are supplied.",
+    "No overstated modality detected: 'describe' for 812.25/812.27's 'shall include,' and the hedged 'not automatically' for the 360j(4)(C) prohibition are appropriately calibrated."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

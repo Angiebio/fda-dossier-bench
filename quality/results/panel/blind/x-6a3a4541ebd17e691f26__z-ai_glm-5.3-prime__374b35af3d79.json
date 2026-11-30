@@ -1,0 +1,87 @@
+{
+ "stage": "blind",
+ "item": "x-6a3a4541ebd17e691f26",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "374b35af3d79a46561f504205d14c476a20c318156d6a9ada4b612cf52753aad",
+ "started_utc": "2026-11-26T04:12:31+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-6a3a4541ebd17e691f26:z-ai/glm-5.3-prime:374b35af3d79:1:20261126T041231536218"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.88,
+  "decisive_reason": "The sponsor's conclusion is that the submitted occlusion evidence supports coverage of the labeled fluid range in comparison with the predicate. The packet states twice, verbatim, that execution results and the referenced engineering rationale were not supplied, and that the packet contains neither observed comparative performance nor an available worst-case argument that could establish coverage of the labeled range (p-914da82b94068c8e, p-f2bb52f0d07dc7f7). The evidence needed to decide the conclusion is therefore explicitly absent, so support can be neither shown nor refuted; this is absence of evidence, not supplied evidence that fails.",
+  "decisive_paragraph_ids": [
+   "p-914da82b94068c8e",
+   "p-f2bb52f0d07dc7f7",
+   "p-a927a0d1374d58a3"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could treat the comparison protocol itself (selecting only the high-viscosity endpoint with planned criteria, per p-914da82b94068c8e) as the relevant evidence actually supplied, and argue that a protocol without results is a mismatch to the sponsor's claim of 'submitted occlusion evidence' supporting the range. On that framing the supplied record exists but fails to support the conclusion.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "If the protocol's selection of the high-viscosity endpoint were read as a valid worst-case bounding argument, the sponsor's claim of range coverage could be deemed supported. But the packet explicitly states the engineering rationale for that bounding argument was not supplied and that no available worst-case argument exists, so this reading contradicts the packet's own text.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "Paragraph p-f2bb52f0d07dc7f7 duplicates p-914da82b94068c8e verbatim across two different documents ('Submitted record' and 'Sponsor conclusion'), creating redundancy and potential confusion about whether it is a record or a restatement of the sponsor position."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-4888f0e2483af678",
+    "description": "The statement that a mechanism-based argument 'could support the claim without testing every fluid' is hypothetical and unanchored; combined with the absent rationale, the packet leaves slightly ambiguous whether any partial mechanism argument was actually offered, though the later paragraphs resolve this toward absence."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase of 21 CFR 807.100(b) accurately reflects the regulation's structure: same intended use, and either same technological characteristics or different characteristics with data (including clinical data if deemed necessary) demonstrating safety/effectiveness equivalence and no different questions of safety and effectiveness.",
+    "The paraphrase of the 2022 deficiency-letter guidance correctly characterizes it as nonbinding and uses 'recommends' rather than 'must', matching the guidance's 'should' language; the description of the statement of basis covering the effect on the marketing authorization decision matches Section IV.B element 3 and footnote 23.",
+    "The paragraph properly flags the worst-case/viscosity-threshold scenario premise as scenario content, not source text."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:12:40+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5676,
+  "completion_tokens": 1139,
+  "total_tokens": 6815,
+  "cost": 0.00866832,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5120,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00866832,
+   "upstream_inference_prompt_cost": 0.0026544,
+   "upstream_inference_completions_cost": 0.00601392
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 383,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00866832,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.88,\n  \"decisive_reason\": \"The sponsor's conclusion is that the submitted occlusion evidence supports coverage of the labeled fluid range in comparison with the predicate. The packet states twice, verbatim, that execution results and the referenced engineering rationale were not supplied, and that the packet contains neither observed comparative performance nor an available worst-case argument that could establish coverage of the labeled range (p-914da82b94068c8e, p-f2bb52f0d07dc7f7). The evidence needed to decide the conclusion is therefore explicitly absent, so support can be neither shown nor refuted; this is absence of evidence, not supplied evidence that fails.\",\n  \"decisive_paragraph_ids\": [\"p-914da82b94068c8e\", \"p-f2bb52f0d07dc7f7\", \"p-a927a0d1374d58a3\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"One could treat the comparison protocol itself (selecting only the high-viscosity endpoint with planned criteria, per p-914da82b94068c8e) as the relevant evidence actually supplied, and argue that a protocol without results is a mismatch to the sponsor's claim of 'submitted occlusion evidence' supporting the range. On that framing the supplied record exists but fails to support the conclusion.\", \"strength\": \"moderate\"}, {\"disposition\": \"supported\", \"argument\": \"If the protocol's selection of the high-viscosity endpoint were read as a valid worst-case bounding argument, the sponsor's claim of range coverage could be deemed supported. But the packet explicitly states the engineering rationale for that bounding argument was not supplied and that no available worst-case argument exists, so this reading contradicts the packet's own text.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"other\", \"paragraph_id\": \"p-f2bb52f0d07dc7f7\", \"description\": \"Paragraph p-f2bb52f0d07dc7f7 duplicates p-914da82b94068c8e verbatim across two different documents ('Submitted record' and 'Sponsor conclusion'), creating redundancy and potential confusion about whether it is a record or a restatement of the sponsor position.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-4888f0e2483af678\", \"description\": \"The statement that a mechanism-based argument 'could support the claim without testing every fluid' is hypothetical and unanchored; combined with the absent rationale, the packet leaves slightly ambiguous whether any partial mechanism argument was actually offered, though the later paragraphs resolve this toward absence.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"The paraphrase of 21 CFR 807.100(b) accurately reflects the regulation's structure: same intended use, and either same technological characteristics or different characteristics with data (including clinical data if deemed necessary) demonstrating safety/effectiveness equivalence and no different questions of safety and effectiveness.\", \"The paraphrase of the 2022 deficiency-letter guidance correctly characterizes it as nonbinding and uses 'recommends' rather than 'must', matching the guidance's 'should' language; the description of the statement of basis covering the effect on the marketing authorization decision matches Section IV.B element 3 and footnote 23.\", \"The paragraph properly flags the worst-case/viscosity-threshold scenario premise as scenario content, not source text.\"]}\n}",
+ "valid": true
+}

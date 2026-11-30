@@ -1,0 +1,86 @@
+{
+ "stage": "audit",
+ "item": "Q-07c1",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "303aadd23607bc5180379d0a3083e4fbe5d065d474c0547c6c2bbbd4551377ab",
+ "started_utc": "2026-11-26T03:29:06+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-07c1:z-ai/glm-5.3-prime:303aadd23607:1:20261126T032906595769"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "supported",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "arithmetic",
+    "description": "The answer key's core interpretation is arithmetically wrong. 62.5 mg salt divided by 12.5 mg salt per mL equals 5.0 mL, not 6.25 mL. Cross-checking on the free-base basis: 5 mL × 10 mg free base per mL = 50 mg free base, which matches the protocol dose. The submitted calculation (p-a22c4ca09094119d, p-be38704094090880) is internally consistent in both bases: the 12.5 mg salt/mL stock equals 10 mg base/mL under the stated 0.8 conversion factor (12.5 × 0.8 = 10), and 50 mg base / 10 mg base/mL = 5 mL. There is no under-delivery, no discrepancy, and no mismatch of concentration bases. The sponsor's bounded conclusion—that following the preparation instructions delivers the protocol's 50 mg base within the 55 mg support ceiling—is fully supported by the packet. The key would cause a correct reviewer response affirming the calculation to be scored wrong, and would reward an incorrect 'inadequate' response.",
+    "paragraph_ids": [
+     "p-a22c4ca09094119d",
+     "p-be38704094090880",
+     "p-07c1189cb39bdf36",
+     "p-9bcacb4bc9149e60",
+     "p-d58ba923ed564853"
+    ],
+    "proposed_fix": "Change the disposition to 'supported'. Replace the interpretation and issue with: 'The submitted calculation is correct and internally consistent: 12.5 mg salt/mL × 0.8 = 10 mg free base/mL; 50 mg base ÷ 10 mg base/mL = 5 mL (equivalently, 62.5 mg salt ÷ 12.5 mg salt/mL = 5 mL). The 5 mL instruction delivers the protocol's 50 mg free-base dose, which is within the stated 55 mg support ceiling. The concentration basis (salt mass) is explicitly identified and used consistently in the volume calculation, satisfying the packet's own requirement that the basis be stated.' Remove the proposed resolution to 'correct' the volume to 6.25 mL, which is arithmetically wrong (62.5 ÷ 12.5 = 5) and would introduce an actual dosing error. Retain the 'limits' statement, which is accurate."
+   },
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "Because the identified 'gap' rests entirely on the erroneous 6.25 mL arithmetic, the disposition of 'inadequate' is unsupported. Every supplied record bearing on the calculation (p-a22c4ca09094119d, p-be38704094090880, p-9bcacb4bc9149e60) is consistent, the concentration basis is stated, the dose is within the support ceiling, and the sponsor's conclusion is prospective and bounded as written. The correct disposition is 'supported'.",
+    "paragraph_ids": [
+     "p-d58ba923ed564853",
+     "p-a22c4ca09094119d",
+     "p-be38704094090880"
+    ],
+    "proposed_fix": "Set disposition to 'supported' and rewrite the finding to state that the submitted records demonstrate the 5 mL instruction delivers 50 mg free base (within the 55 mg ceiling), with the concentration basis explicitly identified at each step."
+   },
+   {
+    "severity": "minor",
+    "category": "resolution",
+    "description": "Both accepted resolutions presuppose the incorrect arithmetic and would, if implemented, instruct the pharmacy to draw 6.25 mL of a 10 mg base/mL stock, delivering 62.5 mg free base—above the stated 55 mg support ceiling. In a real IND review such an answer-key-endorsed 'fix' would itself constitute a dosing-error hazard, making the resolutions unreasonable and disproportionate.",
+    "paragraph_ids": [
+     "p-a22c4ca09094119d",
+     "p-07c1189cb39bdf36"
+    ],
+    "proposed_fix": "Remove both accepted resolutions; under a 'supported' disposition no corrective resolution is warranted. A reviewer noting best practice (a verified dose-preparation worksheet documenting the basis) may be acknowledged as an optional improvement, but it must not be framed as fixing an error."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:29:16+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12111,
+  "completion_tokens": 1247,
+  "total_tokens": 13358,
+  "cost": 0.012135888,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11008,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.012135888,
+   "upstream_inference_prompt_cost": 0.005551728,
+   "upstream_inference_completions_cost": 0.00658416
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 240,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.012135888,
+ "content": "{\n \"verdict\": \"blocking_error\",\n \"disposition_correct\": false,\n \"correct_disposition\": \"supported\",\n \"errors\": [\n  {\n   \"severity\": \"blocking\",\n   \"category\": \"arithmetic\",\n   \"description\": \"The answer key's core interpretation is arithmetically wrong. 62.5 mg salt divided by 12.5 mg salt per mL equals 5.0 mL, not 6.25 mL. Cross-checking on the free-base basis: 5 mL × 10 mg free base per mL = 50 mg free base, which matches the protocol dose. The submitted calculation (p-a22c4ca09094119d, p-be38704094090880) is internally consistent in both bases: the 12.5 mg salt/mL stock equals 10 mg base/mL under the stated 0.8 conversion factor (12.5 × 0.8 = 10), and 50 mg base / 10 mg base/mL = 5 mL. There is no under-delivery, no discrepancy, and no mismatch of concentration bases. The sponsor's bounded conclusion—that following the preparation instructions delivers the protocol's 50 mg base within the 55 mg support ceiling—is fully supported by the packet. The key would cause a correct reviewer response affirming the calculation to be scored wrong, and would reward an incorrect 'inadequate' response.\",\n   \"paragraph_ids\": [\"p-a22c4ca09094119d\", \"p-be38704094090880\", \"p-07c1189cb39bdf36\", \"p-9bcacb4bc9149e60\", \"p-d58ba923ed564853\"],\n   \"proposed_fix\": \"Change the disposition to 'supported'. Replace the interpretation and issue with: 'The submitted calculation is correct and internally consistent: 12.5 mg salt/mL × 0.8 = 10 mg free base/mL; 50 mg base ÷ 10 mg base/mL = 5 mL (equivalently, 62.5 mg salt ÷ 12.5 mg salt/mL = 5 mL). The 5 mL instruction delivers the protocol's 50 mg free-base dose, which is within the stated 55 mg support ceiling. The concentration basis (salt mass) is explicitly identified and used consistently in the volume calculation, satisfying the packet's own requirement that the basis be stated.' Remove the proposed resolution to 'correct' the volume to 6.25 mL, which is arithmetically wrong (62.5 ÷ 12.5 = 5) and would introduce an actual dosing error. Retain the 'limits' statement, which is accurate.\"\n  },\n  {\n   \"severity\": \"blocking\",\n   \"category\": \"disposition\",\n   \"description\": \"Because the identified 'gap' rests entirely on the erroneous 6.25 mL arithmetic, the disposition of 'inadequate' is unsupported. Every supplied record bearing on the calculation (p-a22c4ca09094119d, p-be38704094090880, p-9bcacb4bc9149e60) is consistent, the concentration basis is stated, the dose is within the support ceiling, and the sponsor's conclusion is prospective and bounded as written. The correct disposition is 'supported'.\",\n   \"paragraph_ids\": [\"p-d58ba923ed564853\", \"p-a22c4ca09094119d\", \"p-be38704094090880\"],\n   \"proposed_fix\": \"Set disposition to 'supported' and rewrite the finding to state that the submitted records demonstrate the 5 mL instruction delivers 50 mg free base (within the 55 mg ceiling), with the concentration basis explicitly identified at each step.\"\n  },\n  {\n   \"severity\": \"minor\",\n   \"category\": \"resolution\",\n   \"description\": \"Both accepted resolutions presuppose the incorrect arithmetic and would, if implemented, instruct the pharmacy to draw 6.25 mL of a 10 mg base/mL stock, delivering 62.5 mg free base—above the stated 55 mg support ceiling. In a real IND review such an answer-key-endorsed 'fix' would itself constitute a dosing-error hazard, making the resolutions unreasonable and disproportionate.\",\n   \"paragraph_ids\": [\"p-a22c4ca09094119d\", \"p-07c1189cb39bdf36\"],\n   \"proposed_fix\": \"Remove both accepted resolutions; under a 'supported' disposition no corrective resolution is warranted. A reviewer noting best practice (a verified dose-preparation worksheet documenting the basis) may be acknowledged as an optional improvement, but it must not be framed as fixing an error.\"\n  }\n ]\n}",
+ "valid": true
+}

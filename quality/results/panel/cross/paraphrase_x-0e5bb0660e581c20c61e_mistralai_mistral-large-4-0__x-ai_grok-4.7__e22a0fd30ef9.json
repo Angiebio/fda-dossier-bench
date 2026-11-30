@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-0e5bb0660e581c20c61e_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "e22a0fd30ef943c542b049c90db9e79820b3a1aab02a70dbfd23942c68b96071",
+ "started_utc": "2026-11-26T03:45:11+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-0e5bb0660e581c20c61e_mistralai_mistral-large-4-0:x-ai/grok-4.7:e22a0fd30ef9:1:20261126T034511457469"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is correct on all three fidelity points. Section 860.7(e)(1) ties reasonable assurance of effectiveness to clinically significant results in a significant portion of the target population and does not state that the analysis population, endpoint, and timepoint must support the claim; the paraphrase both drops 'significant portion' and adds that requirement. The further claim that prespecification is relevant but does not by itself establish validity is not in 860.7(e) or elsewhere in the supplied excerpt. The defect is minor for the answer-key entry because the keyed not_evidenced disposition rests on the results extract's explicit absence of the analysis-set appendix and unidentified denominator, timepoint, and outcome-handling rule, not on the overstated paraphrase."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:46:32+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5217,
+  "completion_tokens": 6559,
+  "total_tokens": 11776,
+  "cost": 0.04806,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04806,
+   "upstream_inference_prompt_cost": 0.008706,
+   "upstream_inference_completions_cost": 0.039354
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6381,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.04806,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is correct on all three fidelity points. Section 860.7(e)(1) ties reasonable assurance of effectiveness to clinically significant results in a significant portion of the target population and does not state that the analysis population, endpoint, and timepoint must support the claim; the paraphrase both drops 'significant portion' and adds that requirement. The further claim that prespecification is relevant but does not by itself establish validity is not in 860.7(e) or elsewhere in the supplied excerpt. The defect is minor for the answer-key entry because the keyed not_evidenced disposition rests on the results extract's explicit absence of the analysis-set appendix and unidentified denominator, timepoint, and outcome-handling rule, not on the overstated paraphrase.\"}",
+ "valid": true
+}

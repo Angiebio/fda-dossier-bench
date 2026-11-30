@@ -1,0 +1,92 @@
+{
+ "stage": "blind",
+ "item": "x-e43df5bc69f54ac611b7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "6c0e6e2d6bbc298b117405e6948645f48ab0c8d3db5e9b219f6f175a65462b52",
+ "started_utc": "2026-11-25T22:38:33+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-e43df5bc69f54ac611b7:z-ai/glm-5.3-prime:6c0e6e2d6bbc:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:38:50+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7097,
+  "completion_tokens": 2354,
+  "total_tokens": 9451,
+  "cost": 0.01575048,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 6400,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01575048,
+   "upstream_inference_prompt_cost": 0.00332136,
+   "upstream_inference_completions_cost": 0.01242912
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1563,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01575048,
+ "content": "{\n  \"disposition\": \"not_evidenced\",\n  \"confidence\": 0.72,\n  \"decisive_reason\": \"The sponsor's bounded conclusion expressly extends to the 24-hour room-temperature infusion-bag hold (p-8147fc330317bfed), yet the packet explicitly states that no applicable post-dilution result, no bridging rationale, and no underlying report for the diluted-bag study were supplied (p-42ca85f0098f8e52, p-2a6246ae4a61b905). The refrigerated lot-age controls rest on supplied six-month real-time data (p-cf03b4a8305c0b8f), but the evidence needed to assess the post-dilution hold is explicitly absent, so support for the conclusion as stated can be neither shown nor refuted from the packet.\",\n  \"decisive_paragraph_ids\": [\"p-8147fc330317bfed\", \"p-42ca85f0098f8e52\", \"p-2a6246ae4a61b905\", \"p-cf03b4a8305c0b8f\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"The packet itself makes the gap concrete: it states the sponsor claims available evidence supports the infusion hold while simultaneously stating no applicable post-dilution result or bridge exists, a visible contradiction/overreach in the supplied records rather than mere absence.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"If one reads the conclusion as limited to staged-use controls and lot-age management rather than asserting affirmative post-dilution stability data, the six-month refrigerated real-time results and extension-before-dispense controls could be seen as supporting what is 'currently allowed.'\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"internal_inconsistency\",\n      \"paragraph_id\": \"p-2a6246ae4a61b905\",\n      \"description\": \"The document titled 'Sponsor conclusion' contains a verbatim duplicate of the 'Submitted record' paragraph (p-42ca85f0098f8e52), blurring the boundary between record description and sponsor position.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-1523eb4b2b8fffa2\",\n      \"description\": \"Generic boilerplate with no packet-specific content; it neither identifies the relevant authority nor constrains the assessment, adding noise.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-8147fc330317bfed\",\n      \"description\": \"The phrase 'support storage and preparation that are currently allowed' is ambiguous: it is unclear whether the sponsor claims affirmative evidence for the infusion hold or merely that the hold is procedurally permitted under the manual, which materially changes the disposition.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"The clause 'it does not make every short real-time series adequate for every handling condition' is an inference from the guidance's silence on post-dilution holds rather than an explicit statement in the excerpts, but it is framed as an absence of a claim and does not overstate modality or invent a requirement.\",\n      \"The paraphrase correctly renders the CFR's 'required' for stability and the guidance's 'may be submitted'/'should not be submitted' as permissive preliminary information, with no 'must/should' inflation.\"\n    ]\n  }\n}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.72,
+  "decisive_reason": "The sponsor's bounded conclusion expressly extends to the 24-hour room-temperature infusion-bag hold (p-8147fc330317bfed), yet the packet explicitly states that no applicable post-dilution result, no bridging rationale, and no underlying report for the diluted-bag study were supplied (p-42ca85f0098f8e52, p-2a6246ae4a61b905). The refrigerated lot-age controls rest on supplied six-month real-time data (p-cf03b4a8305c0b8f), but the evidence needed to assess the post-dilution hold is explicitly absent, so support for the conclusion as stated can be neither shown nor refuted from the packet.",
+  "decisive_paragraph_ids": [
+   "p-8147fc330317bfed",
+   "p-42ca85f0098f8e52",
+   "p-2a6246ae4a61b905",
+   "p-cf03b4a8305c0b8f"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The packet itself makes the gap concrete: it states the sponsor claims available evidence supports the infusion hold while simultaneously stating no applicable post-dilution result or bridge exists, a visible contradiction/overreach in the supplied records rather than mere absence.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "If one reads the conclusion as limited to staged-use controls and lot-age management rather than asserting affirmative post-dilution stability data, the six-month refrigerated real-time results and extension-before-dispense controls could be seen as supporting what is 'currently allowed.'",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-2a6246ae4a61b905",
+    "description": "The document titled 'Sponsor conclusion' contains a verbatim duplicate of the 'Submitted record' paragraph (p-42ca85f0098f8e52), blurring the boundary between record description and sponsor position."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-1523eb4b2b8fffa2",
+    "description": "Generic boilerplate with no packet-specific content; it neither identifies the relevant authority nor constrains the assessment, adding noise."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-8147fc330317bfed",
+    "description": "The phrase 'support storage and preparation that are currently allowed' is ambiguous: it is unclear whether the sponsor claims affirmative evidence for the infusion hold or merely that the hold is procedurally permitted under the manual, which materially changes the disposition."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The clause 'it does not make every short real-time series adequate for every handling condition' is an inference from the guidance's silence on post-dilution holds rather than an explicit statement in the excerpts, but it is framed as an absence of a claim and does not overstate modality or invent a requirement.",
+    "The paraphrase correctly renders the CFR's 'required' for stability and the guidance's 'may be submitted'/'should not be submitted' as permissive preliminary information, with no 'must/should' inflation."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

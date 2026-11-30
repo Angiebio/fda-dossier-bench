@@ -1,0 +1,80 @@
+{
+ "stage": "blind",
+ "item": "x-2b74df5406dc4887c538",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "0b98fcb6f9eb22cda93d859deaa13b1ac5a2edc84ad4e8bbffae8bc84070c0fa",
+ "started_utc": "2026-11-26T04:10:00+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-2b74df5406dc4887c538:mistralai/mistral-large-4-0:0b98fcb6f9eb:1:20261126T041000952453"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.93,
+  "decisive_reason": "IMDRF N88 principle 4 requires training and test datasets to be appropriately independent, with patient-, site-, and acquisition-related dependence considered and addressed; the FDA draft similarly treats sequestered, independent test data as important to assessing true performance. The packet supplies an image-level split but states that thirty test patients also contributed images to model development, that the final test examinations therefore share patient information, and that no patient-disjoint confirmatory test is supplied. That supplied patient-level overlap contradicts the sponsor's bounded claim that the 90%/88% figures are an independent standalone assessment for the three hospitals and named scanner types; limiting the claim geographically does not remove the dependence.",
+  "decisive_paragraph_ids": [
+   "p-806d62d6c4bb12d7",
+   "p-b047e7bfbd603ee7",
+   "p-a1dfcb7adee05834",
+   "p-9d397fabbd23ce81",
+   "p-4b93d6cf90fc32f0"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "Sequestration controls and whether test results influenced tuning are not supplied, so one could argue independence is undecidable; however the packet does supply patient-level overlap and the absence of a patient-disjoint confirmatory test, which is enough to fail the independence claim under principle 4.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "If read only as a narrowly bounded, non-generalized performance statement for the three hospitals and named scanners, the figures and the disclaimer are supplied; but the conclusion expressly calls them an independent standalone assessment, and that independence assertion is contradicted by the supplied overlap.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-d6a60aef5e942a23",
+    "description": "The document titled \"Sponsor conclusion\" repeats the evidentiary overlap/gap statement from the submitted-record document (p-9d397fabbd23ce81), mixing record evidence with the sponsor's bounded claim in p-4b93d6cf90fc32f0. The conclusion remains parseable, but the labeling is ambiguous."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:11:04+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10325,
+  "completion_tokens": 7354,
+  "total_tokens": 17679,
+  "cost": 0.02493799,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02493799,
+   "upstream_inference_prompt_cost": 0.00795025,
+   "upstream_inference_completions_cost": 0.01698774
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6823,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.02493799,
+ "content": "{\"disposition\": \"inadequate\",\n  \"confidence\": 0.93,\n  \"decisive_reason\": \"IMDRF N88 principle 4 requires training and test datasets to be appropriately independent, with patient-, site-, and acquisition-related dependence considered and addressed; the FDA draft similarly treats sequestered, independent test data as important to assessing true performance. The packet supplies an image-level split but states that thirty test patients also contributed images to model development, that the final test examinations therefore share patient information, and that no patient-disjoint confirmatory test is supplied. That supplied patient-level overlap contradicts the sponsor's bounded claim that the 90%/88% figures are an independent standalone assessment for the three hospitals and named scanner types; limiting the claim geographically does not remove the dependence.\",\n  \"decisive_paragraph_ids\": [\"p-806d62d6c4bb12d7\", \"p-b047e7bfbd603ee7\", \"p-a1dfcb7adee05834\", \"p-9d397fabbd23ce81\", \"p-4b93d6cf90fc32f0\"],\n  \"alternatives\": [\n    {\"disposition\": \"not_evidenced\", \"argument\": \"Sequestration controls and whether test results influenced tuning are not supplied, so one could argue independence is undecidable; however the packet does supply patient-level overlap and the absence of a patient-disjoint confirmatory test, which is enough to fail the independence claim under principle 4.\", \"strength\": \"weak\"},\n    {\"disposition\": \"supported\", \"argument\": \"If read only as a narrowly bounded, non-generalized performance statement for the three hospitals and named scanners, the figures and the disclaimer are supplied; but the conclusion expressly calls them an independent standalone assessment, and that independence assertion is contradicted by the supplied overlap.\", \"strength\": \"weak\"}\n  ],\n  \"packet_defects\": [\n    {\"type\": \"ambiguity\", \"paragraph_id\": \"p-d6a60aef5e942a23\", \"description\": \"The document titled \\\"Sponsor conclusion\\\" repeats the evidentiary overlap/gap statement from the submitted-record document (p-9d397fabbd23ce81), mixing record evidence with the sponsor's bounded claim in p-4b93d6cf90fc32f0. The conclusion remains parseable, but the labeling is ambiguous.\"}\n  ],\n  \"authority_check\": {\"faithful\": true, \"issues\": []}\n}",
+ "valid": true
+}

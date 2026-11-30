@@ -1,0 +1,84 @@
+{
+ "stage": "blind",
+ "item": "x-0a05b686c106c5c824b9",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "0d15799d47d15b7c10f663476914f7c9bcc3246f77fce0643cd24459d9a793bf",
+ "started_utc": "2026-11-26T04:08:21+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0a05b686c106c5c824b9:z-ai/glm-5.3-prime:0d15799d47d1:1:20261126T040821631222"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.85,
+  "decisive_reason": "The sponsor's bounded conclusion is that the nonclinical package supports the two weeks of dosing permitted in the current cohort, and the packet supplies exactly what is needed to check that against ICH M3(R2) section V/Table 1: completed four-week repeat-dose studies in both a rodent (rat) and a nonrodent (dog). Table 1 requires only a minimum of two weeks in each species to support clinical trials up to two weeks, and four weeks exceeds that minimum. The packet also confirms the twelve-week calendar is observation, not dosing, that dosing cannot be extended in this cohort, and that no exception or alternative framework is being relied upon, so no gap or contradiction is visible in what was supplied.",
+  "decisive_paragraph_ids": [
+   "p-1482022df784b6a8",
+   "p-4f6fe2fba1a13702",
+   "p-b7d5da52ff5d6ae2",
+   "p-1dfeffcc3080bccc"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet contains only narrative characterizations of the rat and dog studies; no tabulated toxicology data, study reports, exposure-margin numbers, or GLP status statements are actually included, so one could argue the underlying evidence needed to verify the duration claim is absent.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "inadequate",
+    "argument": "One could read ICH M3(R2) Table 1's 'Maximum Duration of Clinical Trial' as keyed to the overall twelve-week trial calendar rather than dosing weeks, in which case four-week studies would not cover a twelve-week trial and the conclusion would fail.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-1482022df784b6a8",
+    "description": "Paragraph p-1482022df784b6a8 and paragraph p-67b65749b85abdd0 are verbatim duplicates appearing in two different documents ('Submitted record' and 'Sponsor conclusion'), which is redundant and could be seen as padding the packet."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-1482022df784b6a8",
+    "description": "The studies are said to cover four weeks 'at the supplied exposure margins,' but no numerical exposure margins, study data, or GLP compliance statements are actually supplied anywhere in the packet; the margins are asserted, not shown. This does not affect the duration-based conclusion but leaves the safety adequacy of those margins unverifiable."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:08:31+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8225,
+  "completion_tokens": 1238,
+  "total_tokens": 9463,
+  "cost": 0.02035464,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02035464,
+   "upstream_inference_prompt_cost": 0.013818,
+   "upstream_inference_completions_cost": 0.00653664
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 597,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.02035464,
+ "content": "```json\n{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.85,\n  \"decisive_reason\": \"The sponsor's bounded conclusion is that the nonclinical package supports the two weeks of dosing permitted in the current cohort, and the packet supplies exactly what is needed to check that against ICH M3(R2) section V/Table 1: completed four-week repeat-dose studies in both a rodent (rat) and a nonrodent (dog). Table 1 requires only a minimum of two weeks in each species to support clinical trials up to two weeks, and four weeks exceeds that minimum. The packet also confirms the twelve-week calendar is observation, not dosing, that dosing cannot be extended in this cohort, and that no exception or alternative framework is being relied upon, so no gap or contradiction is visible in what was supplied.\",\n  \"decisive_paragraph_ids\": [\"p-1482022df784b6a8\", \"p-4f6fe2fba1a13702\", \"p-b7d5da52ff5d6ae2\", \"p-1dfeffcc3080bccc\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"The packet contains only narrative characterizations of the rat and dog studies; no tabulated toxicology data, study reports, exposure-margin numbers, or GLP status statements are actually included, so one could argue the underlying evidence needed to verify the duration claim is absent.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"One could read ICH M3(R2) Table 1's 'Maximum Duration of Clinical Trial' as keyed to the overall twelve-week trial calendar rather than dosing weeks, in which case four-week studies would not cover a twelve-week trial and the conclusion would fail.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-1482022df784b6a8\",\n      \"description\": \"Paragraph p-1482022df784b6a8 and paragraph p-67b65749b85abdd0 are verbatim duplicates appearing in two different documents ('Submitted record' and 'Sponsor conclusion'), which is redundant and could be seen as padding the packet.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-1482022df784b6a8\",\n      \"description\": \"The studies are said to cover four weeks 'at the supplied exposure margins,' but no numerical exposure margins, study data, or GLP compliance statements are actually supplied anywhere in the packet; the margins are asserted, not shown. This does not affect the duration-based conclusion but leaves the safety adequacy of those margins unverifiable.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}\n```",
+ "valid": true
+}

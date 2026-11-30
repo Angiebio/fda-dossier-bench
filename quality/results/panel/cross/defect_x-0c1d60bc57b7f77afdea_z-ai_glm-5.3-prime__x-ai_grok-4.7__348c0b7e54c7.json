@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-0c1d60bc57b7f77afdea_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "348c0b7e54c7dca232821dc163ade9c19ccd32befab18ececfb386e13e8522a0",
+ "started_utc": "2026-11-26T03:44:36+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-0c1d60bc57b7f77afdea_z-ai_glm-5.3-prime:x-ai/grok-4.7:348c0b7e54c7:1:20261126T034436693835"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "blocking",
+  "reason": "The output-limit verification is located only in the 'clinical controller build' (p-3cdb801c4b3a5e3c), while segmented-mode blocking and bypass resistance are attributed to the 'released programmer' (p-2cdccab26dd19d41, p-fb30a59ccef64ee6). No supplied passage equates those artifacts or states that the verified limit is the one subjects will receive, so the bounded claim that the verified control envelope covers initial-cohort configurations is not cleanly supported. That identity gap can change the disposition from supported to inadequate or unable_to_assess. The citation point is also correct—the marketing-evidence limitation is in 21 USC 360j(4)(C), not in the cited 812.25/812.30 text—but that attribution gap is secondary."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:46:19+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5219,
+  "completion_tokens": 8210,
+  "total_tokens": 13429,
+  "cost": 0.05797,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.05797,
+   "upstream_inference_prompt_cost": 0.00871,
+   "upstream_inference_completions_cost": 0.04926
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8010,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.05797,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"blocking\", \"reason\": \"The output-limit verification is located only in the 'clinical controller build' (p-3cdb801c4b3a5e3c), while segmented-mode blocking and bypass resistance are attributed to the 'released programmer' (p-2cdccab26dd19d41, p-fb30a59ccef64ee6). No supplied passage equates those artifacts or states that the verified limit is the one subjects will receive, so the bounded claim that the verified control envelope covers initial-cohort configurations is not cleanly supported. That identity gap can change the disposition from supported to inadequate or unable_to_assess. The citation point is also correct—the marketing-evidence limitation is in 21 USC 360j(4)(C), not in the cited 812.25/812.30 text—but that attribution gap is secondary.\"}",
+ "valid": true
+}

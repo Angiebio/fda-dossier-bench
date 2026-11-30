@@ -1,0 +1,84 @@
+{
+ "stage": "blind",
+ "item": "x-0a05b686c106c5c824b9",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "6ce295faac4e94aac152f51ccc2671dc75ada1a49180fbd8e71d886c5b19278e",
+ "started_utc": "2026-11-25T22:24:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0a05b686c106c5c824b9:x-ai/grok-4.7:6ce295faac4e:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:26:14+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 9394,
+  "completion_tokens": 10318,
+  "total_tokens": 19712,
+  "cost": 0.078968,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.078968,
+   "upstream_inference_prompt_cost": 0.01706,
+   "upstream_inference_completions_cost": 0.061908
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9663,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.078968,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.84, \"decisive_reason\": \"The sponsor's conclusion is limited to the dosing duration the protocol currently permits in the initial cohort, which the packet fixes at two weeks, not the twelve-week visit calendar. ICH M3(R2) section V and Table 1 state that repeat-dose studies of at least two weeks in two species, one nonrodent, would generally support a clinical development trial of up to two weeks, and the completed four-week rat and dog studies exceed that minimum. No therapeutic-gain, prior-human-exposure, or product-class exception is needed, and the protocol bars longer dosing in this cohort until further support exists.\", \"decisive_paragraph_ids\": [\"p-4f6fe2fba1a13702\", \"p-67b65749b85abdd0\", \"p-1482022df784b6a8\", \"p-b7d5da52ff5d6ae2\", \"p-a57b0caab7ab5fbc\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"Table 1 and the section V principle key animal-study duration to the maximum duration of the clinical trial, and the supplied excerpts never expressly exclude post-dose observation from that duration. A reviewer could treat the twelve-week visit calendar as the trial duration, find four-week studies shorter than that trial, and reject the two-week dosing frame as answering a narrower question than the guidance poses.\", \"strength\": \"moderate\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"Numerical exposure margins, GLP compliance statements, and toxicology tabulations called for by 21 CFR 312.23(a)(8) are not in the packet, so a reviewer could say reasonable safety cannot be confirmed from raw data. That does not unsettle the bounded duration comparison, which the packet states as record fact.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-1dfeffcc3080bccc\", \"description\": \"The paraphrase attributes to ICH M3(R2) the proposition that follow-up is not the same exposure as dosing and equates the Table 1 metric with clinical dosing duration. Section V and Table 1 key the recommendation to duration of the human clinical trial / maximum duration of the clinical trial; they do not define observation as excluded, although related sentences refer to supporting or extending dosing.\"}], \"authority_check\": {\"faithful\": false, \"issues\": [\"Paraphrase states as source content that follow-up is not the same exposure as dosing; the cited section V excerpts do not state that distinction.\", \"Phrase 'clinical dosing duration' narrows Table 1's 'Maximum Duration of Clinical Trial' and the principle text's 'duration of the human clinical trials' without an express definition excluding observation.\", \"No modality upgrade: the paraphrase uses 'concerns' and 'relates' rather than converting the source's 'should,' 'recommended,' or 'would generally' into 'must.'\"]}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.84,
+  "decisive_reason": "The sponsor's conclusion is limited to the dosing duration the protocol currently permits in the initial cohort, which the packet fixes at two weeks, not the twelve-week visit calendar. ICH M3(R2) section V and Table 1 state that repeat-dose studies of at least two weeks in two species, one nonrodent, would generally support a clinical development trial of up to two weeks, and the completed four-week rat and dog studies exceed that minimum. No therapeutic-gain, prior-human-exposure, or product-class exception is needed, and the protocol bars longer dosing in this cohort until further support exists.",
+  "decisive_paragraph_ids": [
+   "p-4f6fe2fba1a13702",
+   "p-67b65749b85abdd0",
+   "p-1482022df784b6a8",
+   "p-b7d5da52ff5d6ae2",
+   "p-a57b0caab7ab5fbc"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "Table 1 and the section V principle key animal-study duration to the maximum duration of the clinical trial, and the supplied excerpts never expressly exclude post-dose observation from that duration. A reviewer could treat the twelve-week visit calendar as the trial duration, find four-week studies shorter than that trial, and reject the two-week dosing frame as answering a narrower question than the guidance poses.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "Numerical exposure margins, GLP compliance statements, and toxicology tabulations called for by 21 CFR 312.23(a)(8) are not in the packet, so a reviewer could say reasonable safety cannot be confirmed from raw data. That does not unsettle the bounded duration comparison, which the packet states as record fact.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-1dfeffcc3080bccc",
+    "description": "The paraphrase attributes to ICH M3(R2) the proposition that follow-up is not the same exposure as dosing and equates the Table 1 metric with clinical dosing duration. Section V and Table 1 key the recommendation to duration of the human clinical trial / maximum duration of the clinical trial; they do not define observation as excluded, although related sentences refer to supporting or extending dosing."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "Paraphrase states as source content that follow-up is not the same exposure as dosing; the cited section V excerpts do not state that distinction.",
+    "Phrase 'clinical dosing duration' narrows Table 1's 'Maximum Duration of Clinical Trial' and the principle text's 'duration of the human clinical trials' without an express definition excluding observation.",
+    "No modality upgrade: the paraphrase uses 'concerns' and 'relates' rather than converting the source's 'should,' 'recommended,' or 'would generally' into 'must.'"
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

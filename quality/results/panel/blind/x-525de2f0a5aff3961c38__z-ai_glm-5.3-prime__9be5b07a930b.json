@@ -1,0 +1,84 @@
+{
+ "stage": "blind",
+ "item": "x-525de2f0a5aff3961c38",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "9be5b07a930b9daa847575a8f392e56c985c37325d00e66f3a9f42d05102209c",
+ "started_utc": "2026-11-26T04:11:49+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-525de2f0a5aff3961c38:z-ai/glm-5.3-prime:9be5b07a930b:1:20261126T041149215777"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.9,
+  "decisive_reason": "The sponsor's bounded conclusion is that the 80% responder figure comes from the prespecified twelve-month analysis in the 280-participant treated analysis set, not from an outcome-selected subgroup, and is offered as primary effectiveness support. The packet consistently substantiates each element of that claim: the protocol defines the effectiveness population as 280 treated participants at twelve months (p-0870ec6449f63182, p-133d43bb12fe928f), the treated analysis set is the prespecified primary population (p-133d43bb12fe928f), and the result of 224/280 = 80% is reported under the prespecified analysis and outcome-handling rule with the differing safety denominator (300 attempted procedures) explained by subject disposition (p-1e492c1012f76c04, p-c4586fefe3730481). The regulatory context (21 CFR 860.7(e)) does not contradict this, since the conclusion is about what the prespecified analysis showed, not whether reasonable assurance of effectiveness is ultimately established.",
+  "decisive_paragraph_ids": [
+   "p-133d43bb12fe928f",
+   "p-1e492c1012f76c04",
+   "p-c4586fefe3730481",
+   "p-17f1c229d4750c1a"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet contains only narrative characterizations of the study, not the underlying tables, protocol text, or disposition data, so one could argue the claimed provenance of the 80% figure (prespecified, not subset-derived) cannot be independently verified from what was supplied.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue that a PMA-level effectiveness conclusion requires well-controlled investigation evidence per 860.7(e)(2) and the packet supplies no such evidentiary detail (no control, blinding, statistical methods), so the conclusion is unsupported.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-c4586fefe3730481",
+    "description": "The paragraph text of p-c4586fefe3730481 in the 'Sponsor conclusion' document is verbatim identical to p-1e492c1012f76c04 in the 'Submitted record' document, duplicating record content inside the conclusion document. This redundancy does not create contradiction but is a structural irregularity that could be mistaken for double-counted evidence."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-30738a33848a20d1",
+    "description": "The 'Paraphrase' paragraph mixes a faithful CFR summary with an injected 'scenario premise' ('an effectiveness figure should come from the analysis population, endpoint and timepoint that the claim names') that is not regulatory text. It is labeled as such, but the fusion of authority paraphrase and scenario instruction in a single labeled-'Paraphrase' paragraph is a mild packaging ambiguity."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:11:59+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3631,
+  "completion_tokens": 1212,
+  "total_tokens": 4843,
+  "cost": 0.008714736,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2816,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.008714736,
+   "upstream_inference_prompt_cost": 0.002315376,
+   "upstream_inference_completions_cost": 0.00639936
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 462,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.008714736,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.9,\n  \"decisive_reason\": \"The sponsor's bounded conclusion is that the 80% responder figure comes from the prespecified twelve-month analysis in the 280-participant treated analysis set, not from an outcome-selected subgroup, and is offered as primary effectiveness support. The packet consistently substantiates each element of that claim: the protocol defines the effectiveness population as 280 treated participants at twelve months (p-0870ec6449f63182, p-133d43bb12fe928f), the treated analysis set is the prespecified primary population (p-133d43bb12fe928f), and the result of 224/280 = 80% is reported under the prespecified analysis and outcome-handling rule with the differing safety denominator (300 attempted procedures) explained by subject disposition (p-1e492c1012f76c04, p-c4586fefe3730481). The regulatory context (21 CFR 860.7(e)) does not contradict this, since the conclusion is about what the prespecified analysis showed, not whether reasonable assurance of effectiveness is ultimately established.\",\n  \"decisive_paragraph_ids\": [\"p-133d43bb12fe928f\", \"p-1e492c1012f76c04\", \"p-c4586fefe3730481\", \"p-17f1c229d4750c1a\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"The packet contains only narrative characterizations of the study, not the underlying tables, protocol text, or disposition data, so one could argue the claimed provenance of the 80% figure (prespecified, not subset-derived) cannot be independently verified from what was supplied.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"One could argue that a PMA-level effectiveness conclusion requires well-controlled investigation evidence per 860.7(e)(2) and the packet supplies no such evidentiary detail (no control, blinding, statistical methods), so the conclusion is unsupported.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-c4586fefe3730481\",\n      \"description\": \"The paragraph text of p-c4586fefe3730481 in the 'Sponsor conclusion' document is verbatim identical to p-1e492c1012f76c04 in the 'Submitted record' document, duplicating record content inside the conclusion document. This redundancy does not create contradiction but is a structural irregularity that could be mistaken for double-counted evidence.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-30738a33848a20d1\",\n      \"description\": \"The 'Paraphrase' paragraph mixes a faithful CFR summary with an injected 'scenario premise' ('an effectiveness figure should come from the analysis population, endpoint and timepoint that the claim names') that is not regulatory text. It is labeled as such, but the fusion of authority paraphrase and scenario instruction in a single labeled-'Paraphrase' paragraph is a mild packaging ambiguity.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}",
+ "valid": true
+}

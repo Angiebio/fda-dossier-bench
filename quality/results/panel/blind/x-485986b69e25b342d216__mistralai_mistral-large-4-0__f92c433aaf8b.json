@@ -1,0 +1,95 @@
+{
+ "stage": "blind",
+ "item": "x-485986b69e25b342d216",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "f92c433aaf8bc3e8baf67dbbf1534b9195fa5982c92715d1f713420c193f5152",
+ "started_utc": "2026-11-26T04:11:04+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-485986b69e25b342d216:mistralai/mistral-large-4-0:f92c433aaf8b:1:20261126T041104090031"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.95,
+  "decisive_reason": "The sponsor's bounded claim (p-d58ba923ed564853) that following the instructions (5 mL of '10 mg/mL' stock) delivers the 50 mg free-base protocol dose within the 55 mg free-base support ceiling (p-07c1189cb39bdf36) turns entirely on whether the stock concentration is salt mass or free-base equivalent. Both p-a22c4ca09094119d and p-be38704094090880 state that the product reference assigning that basis was not supplied and cannot be assigned from this packet; with the known conversion (1 mg salt = 0.8 mg free base), the two possible readings yield 50 mg free base (claim holds) versus 40 mg free base (claim fails to deliver the protocol dose). The decisive evidence is therefore explicitly absent, so support can be neither shown nor refuted from the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-d58ba923ed564853",
+   "p-07c1189cb39bdf36",
+   "p-9bcacb4bc9149e60",
+   "p-a22c4ca09094119d",
+   "p-be38704094090880"
+  ],
+  "alternatives": [
+   {
+    "disposition": "supported",
+    "argument": "If the unqualified '10 mg/mL' stock strength is read as free-base equivalent (the basis used for the cohort dose and ceiling in p-9bcacb4bc9149e60), then 5 mL x 10 mg/mL = 50 mg free base, exactly the protocol dose and within the 55 mg ceiling. But this assigns the very basis the packet says was not supplied and cannot be assigned, so it is an assumption rather than supplied support.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "inadequate",
+    "argument": "If '10 mg/mL' is read as salt mass (literal for a weighed salt stock), 5 mL = 50 mg salt = 40 mg free base, which does not deliver the 50 mg protocol dose, so the supplied numbers would not support the conclusion. However, the packet expressly declines to assign the basis and warns that a numerical difference alone is not an error (p-9bcacb4bc9149e60), so no supplied evidence actually contradicts the claim; the basis is missing, not supplied-and-failing.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "One could argue the unspecified stock basis makes the conclusion undecidable. But the packet is internally clear and consistent about exactly what is missing, which is the definition of not_evidenced rather than a packet too defective or ambiguous to assess at all.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-a22c4ca09094119d",
+    "description": "The pharmacy instruction gives the stock strength only as '10 mg per mL' with no basis (salt mass vs free-base equivalent); the packet itself concedes the assigning product reference was not supplied, leaving the decisive quantitative input ambiguous."
+   },
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-be38704094090880",
+    "description": "Verbatim duplicate of p-a22c4ca09094119d (identical text) presented under a different paragraph_id in a different document (d-cd82e9be7fecc102 vs d-375747c019cbab67), which can imply two independent records where there is only one."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-a1fab64b9afe706f",
+    "description": "The 'Paraphrase:' paragraph blends source paraphrase with an explicitly labeled scenario premise ('the doses are fictional...') in a single paragraph; transparent, but it mixes evidentiary classes within one paragraph."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:11:49+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11541,
+  "completion_tokens": 6780,
+  "total_tokens": 18321,
+  "cost": 0.01973622,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01973622,
+   "upstream_inference_prompt_cost": 0.00549822,
+   "upstream_inference_completions_cost": 0.014238
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5896,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01973622,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.95,\n  \"decisive_reason\": \"The sponsor's bounded claim (p-d58ba923ed564853) that following the instructions (5 mL of '10 mg/mL' stock) delivers the 50 mg free-base protocol dose within the 55 mg free-base support ceiling (p-07c1189cb39bdf36) turns entirely on whether the stock concentration is salt mass or free-base equivalent. Both p-a22c4ca09094119d and p-be38704094090880 state that the product reference assigning that basis was not supplied and cannot be assigned from this packet; with the known conversion (1 mg salt = 0.8 mg free base), the two possible readings yield 50 mg free base (claim holds) versus 40 mg free base (claim fails to deliver the protocol dose). The decisive evidence is therefore explicitly absent, so support can be neither shown nor refuted from the supplied records.\",\n  \"decisive_paragraph_ids\": [\"p-d58ba923ed564853\", \"p-07c1189cb39bdf36\", \"p-9bcacb4bc9149e60\", \"p-a22c4ca09094119d\", \"p-be38704094090880\"],\n  \"alternatives\": [\n    {\"disposition\": \"supported\", \"argument\": \"If the unqualified '10 mg/mL' stock strength is read as free-base equivalent (the basis used for the cohort dose and ceiling in p-9bcacb4bc9149e60), then 5 mL x 10 mg/mL = 50 mg free base, exactly the protocol dose and within the 55 mg ceiling. But this assigns the very basis the packet says was not supplied and cannot be assigned, so it is an assumption rather than supplied support.\", \"strength\": \"weak\"},\n    {\"disposition\": \"inadequate\", \"argument\": \"If '10 mg/mL' is read as salt mass (literal for a weighed salt stock), 5 mL = 50 mg salt = 40 mg free base, which does not deliver the 50 mg protocol dose, so the supplied numbers would not support the conclusion. However, the packet expressly declines to assign the basis and warns that a numerical difference alone is not an error (p-9bcacb4bc9149e60), so no supplied evidence actually contradicts the claim; the basis is missing, not supplied-and-failing.\", \"strength\": \"weak\"},\n    {\"disposition\": \"unable_to_assess\", \"argument\": \"One could argue the unspecified stock basis makes the conclusion undecidable. But the packet is internally clear and consistent about exactly what is missing, which is the definition of not_evidenced rather than a packet too defective or ambiguous to assess at all.\", \"strength\": \"weak\"}\n  ],\n  \"packet_defects\": [\n    {\"type\": \"ambiguity\", \"paragraph_id\": \"p-a22c4ca09094119d\", \"description\": \"The pharmacy instruction gives the stock strength only as '10 mg per mL' with no basis (salt mass vs free-base equivalent); the packet itself concedes the assigning product reference was not supplied, leaving the decisive quantitative input ambiguous.\"},\n    {\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-be38704094090880\", \"description\": \"Verbatim duplicate of p-a22c4ca09094119d (identical text) presented under a different paragraph_id in a different document (d-cd82e9be7fecc102 vs d-375747c019cbab67), which can imply two independent records where there is only one.\"},\n    {\"type\": \"other\", \"paragraph_id\": \"p-a1fab64b9afe706f\", \"description\": \"The 'Paraphrase:' paragraph blends source paraphrase with an explicitly labeled scenario premise ('the doses are fictional...') in a single paragraph; transparent, but it mixes evidentiary classes within one paragraph.\"}\n  ],\n  \"authority_check\": {\"faithful\": true, \"issues\": []}\n}",
+ "valid": true
+}

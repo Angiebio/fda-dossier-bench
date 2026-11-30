@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058381-I8b9jN4IpefIyKfr9Kh1",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1720,
+    "completion_tokens": 343,
+    "total_tokens": 2063,
+    "cost": "0.00687",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00687",
+      "upstream_inference_prompt_cost": "0.00344",
+      "upstream_inference_completions_cost": "0.00343"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"supported\",\"findings\":[],\"packet_id\":\"x-4bce6a03ff3a38d9e5dc\",\"summary\":\"The sponsor's bounded conclusion that prior investigation results from revision A apply to revision B for the initial clinical cohort is supported by the supplied records. While bench and animal studies tested revision A and the clinical protocol specifies revision B, the version history establishes that the modification is strictly limited to superficial outer artwork. All primary sterile packaging, energy-control hardware, and firmware identifiers—which govern generator energy limits, thermal feedback, and sterility—remain unchanged, and a signed comparison maps the earlier tests directly to those unchanged components.\",\"witnesses\":[{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-8debdc1be53730ce\"}]}"
+      }
+    }
+  ]
+}

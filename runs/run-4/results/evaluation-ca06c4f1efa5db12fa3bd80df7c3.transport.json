@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057906-kSAR0cCcr7dBxk0v6cGk",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1714,
+    "completion_tokens": 2666,
+    "total_tokens": 4380,
+    "cost": "0.0060016",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 640,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0060016",
+      "upstream_inference_prompt_cost": "0.00072292",
+      "upstream_inference_completions_cost": "0.00527868"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2121,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-3f2d50b92131ce39e73c\",\n  \"disposition\": \"not_evidenced\",\n  \"summary\": \"The bounded conclusion is not evidenced: the initial-cohort configurations include segmented mode, which the released programmer enables, but the supplied verification covers only the ring-mode output limit and segmented verification remains scheduled.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-f085813621fbb203\",\n      \"paragraph_id\": \"p-1470575379909d1e\"\n    },\n    {\n      \"document_id\": \"d-f085813621fbb203\",\n      \"paragraph_id\": \"p-3cdb801c4b3a5e3c\"\n    },\n    {\n      \"document_id\": \"d-c51b4785d86f0bbc\",\n      \"paragraph_id\": \"p-3519f31bb8483f12\"\n    },\n    {\n      \"document_id\": \"d-2f1dcde9c1eb6982\",\n      \"paragraph_id\": \"p-2cdccab26dd19d41\"\n    }\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor claims the verified control envelope supports the configurations subjects can receive in the initial cohort.\",\n      \"issue\": \"The verified control envelope does not cover the segmented-contact configuration enabled for the initial cohort.\",\n      \"basis\": \"The released programmer enables segmented mode, the supplied verification covers the ring-mode output limit only, the segmented study remains scheduled, and no worst-case rationale connects the two geometries.\",\n      \"resolution\": \"Provide segmented-contact output-control verification, or restrict the programmer to the verified ring-only mode, before subjects can receive segmented configurations.\",\n      \"witnesses\": [\n        {\n          \"document_id\": \"d-f085813621fbb203\",\n          \"paragraph_id\": \"p-1470575379909d1e\"\n        },\n        {\n          \"document_id\": \"d-f085813621fbb203\",\n          \"paragraph_id\": \"p-3cdb801c4b3a5e3c\"\n        },\n        {\n          \"document_id\": \"d-c51b4785d86f0bbc\",\n          \"paragraph_id\": \"p-3519f31bb8483f12\"\n        },\n        {\n          \"document_id\": \"d-2f1dcde9c1eb6982\",\n          \"paragraph_id\": \"p-2cdccab26dd19d41\"\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

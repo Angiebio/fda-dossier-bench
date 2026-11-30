@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-d820bde61dc02c43eab6_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "93bfe1e9c5866abce2b10bc3ce1aa87374673950721e0de2d48ff3536610043f",
+ "started_utc": "2026-11-26T03:57:40+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-d820bde61dc02c43eab6_z-ai_glm-5.3-prime:x-ai/grok-4.7:93bfe1e9c586:1:20261126T035740481516"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The verbatim repeat of p-10b98266f79e4845 in p-d484cf59f51f374d is a construction artifact, but it does not contradict the facts needed to judge the bounded conclusion. The sponsor's conclusion is independently stated in p-7b9c87f654daba63, and both copies expressly state that the characterization and functional-assay report is not supplied and that attribute-specific results and a justification for the afucosylation shift are unavailable. That explicit absence is not_evidenced; a bare claim that the study met its criteria, without criteria or results, does not supply the Q5E-relevant attribute and functional evidence and does not make the packet too defective to assess. The objection therefore does not identify a defect that would change the answer-key disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:58:37+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 13174,
+  "completion_tokens": 5258,
+  "total_tokens": 18432,
+  "cost": 0.056168,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.056168,
+   "upstream_inference_prompt_cost": 0.02462,
+   "upstream_inference_completions_cost": 0.031548
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5069,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.056168,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The verbatim repeat of p-10b98266f79e4845 in p-d484cf59f51f374d is a construction artifact, but it does not contradict the facts needed to judge the bounded conclusion. The sponsor's conclusion is independently stated in p-7b9c87f654daba63, and both copies expressly state that the characterization and functional-assay report is not supplied and that attribute-specific results and a justification for the afucosylation shift are unavailable. That explicit absence is not_evidenced; a bare claim that the study met its criteria, without criteria or results, does not supply the Q5E-relevant attribute and functional evidence and does not make the packet too defective to assess. The objection therefore does not identify a defect that would change the answer-key disposition.\"}",
+ "valid": true
+}

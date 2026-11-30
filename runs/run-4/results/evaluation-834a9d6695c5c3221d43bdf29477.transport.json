@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060483-WF6ywkdJsZTSKTY3M1o4",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1732,
+    "completion_tokens": 1606,
+    "total_tokens": 3338,
+    "cost": "0.00864063",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00864063",
+      "upstream_inference_prompt_cost": "0.00177498",
+      "upstream_inference_completions_cost": "0.00686565"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 610,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-dcab02d6bdb07ab332ac\",\"disposition\":\"unable_to_assess\",\"summary\":\"The bounded conclusion is that H2 (p=0.010) demonstrated a confirmatory statistically significant effect under the operative prespecified procedure, with H1 (p=0.060) not claimed positive, in a primary-endpoint family where success on either endpoint can support the endpoint-specific claim at familywise two-sided 0.05 (d-ef13728a69e8f9a0 p-28a20588e61cb617; d-99573370b3e32b05 p-7fa7297d0fe8380c). Assessment is blocked by unavailable evidence rather than by a demonstrated defect: the supplied SAP names H1 and H2 and fixes familywise two-sided 0.05 but refers the testing procedure to a multiplicity appendix that was not supplied, and the Submitted record states that the procedure needed to assess the claim is unavailable (d-61bdeaa44022a904 p-11c92f993f003ec7, repeated at d-99573370b3e32b05 p-dce5e38042c49a56). The SAP was fixed before unblinding with no amendment, recycling graph or separate secondary family asserted, and the context explicitly notes that a nominal p-value is not by itself permission for a confirmatory claim (d-ef13728a69e8f9a0 p-fe890cbefea1fa10). The regulatory context describes several candidate methods (Bonferroni, Holm, Hochberg, fixed-sequence) and states there is no universal alpha-sum rule for every design (d-96e64760a354ba36 p-c86d61988e35c443), so the same reported p-values are compatible with materially different outcomes: under a split-alpha or stepwise approach H2 at 0.010 could meet a 0.025 threshold, whereas under a fixed sequence testing H1 first the failed H1 would stop formal testing of H2. Because the record does not identify which procedure governs, the supplied packet can neither witness the claim as supported nor establish it as inadequate or not evidenced. This is a statement about the sufficiency of the supplied records only; the packet inventory disclaims completeness of the sponsor's holdings (d-61bdeaa44022a904 p-2525695431b089b4), and failure to establish significance here is not evidence of absence of effect. Resolution would require supplying the referenced multiplicity appendix and the corresponding prespecified testing order/alpha allocation; no finding is issued and no regulatory outcome or patient-harm inference is drawn.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-dce5e38042c49a56\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-2525695431b089b4\"},{\"document_id\":\"d-96e64760a354ba36\",\"paragraph_id\":\"p-c86d61988e35c443\"},{\"document_id\":\"d-96e64760a354ba36\",\"paragraph_id\":\"p-8380511a646e2c66\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

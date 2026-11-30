@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-caf22d532390e4c515e8_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "e8e4c02ab46714a281448686c5aac0a78adfcceaf4d4d8598046c763e3250962",
+ "started_utc": "2026-11-26T03:57:07+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-caf22d532390e4c515e8_x-ai_grok-4.7:z-ai/glm-5.3-prime:e8e4c02ab467:1:20261126T035707062836"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection's factual core is a trivial wording difference: IMDRF N88 principle 4 says external validation is 'proportionate to risk,' while the paraphrase says 'proportionate to context and risk.' The added word does not distort the principle's import, since principle 4 itself frames dependence in terms of patients, sites, and data acquisition conditions, and the paraphrase explicitly labels it a non-binding principle — a point the objection itself concedes. The objection's second point (the FDA GMLP page does not quote principle 4 verbatim) is also compatible with the paraphrase, which attributes the principle to IMDRF and says only that FDA links to it, which the FDA page excerpt confirms. Most importantly, the answer-key disposition of not_evidenced does not rest on this paraphrase at all: it rests on the packet's own statements that split unit, patient-identity overlap, sequestration, and model-freeze chronology are referenced to a data-lineage annex that was not supplied, so independence can be neither shown nor refuted."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:57:18+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10784,
+  "completion_tokens": 1344,
+  "total_tokens": 12128,
+  "cost": 0.011106816,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10496,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.011106816,
+   "upstream_inference_prompt_cost": 0.004010496,
+   "upstream_inference_completions_cost": 0.00709632
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1105,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.011106816,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection's factual core is a trivial wording difference: IMDRF N88 principle 4 says external validation is 'proportionate to risk,' while the paraphrase says 'proportionate to context and risk.' The added word does not distort the principle's import, since principle 4 itself frames dependence in terms of patients, sites, and data acquisition conditions, and the paraphrase explicitly labels it a non-binding principle — a point the objection itself concedes. The objection's second point (the FDA GMLP page does not quote principle 4 verbatim) is also compatible with the paraphrase, which attributes the principle to IMDRF and says only that FDA links to it, which the FDA page excerpt confirms. Most importantly, the answer-key disposition of not_evidenced does not rest on this paraphrase at all: it rests on the packet's own statements that split unit, patient-identity overlap, sequestration, and model-freeze chronology are referenced to a data-lineage annex that was not supplied, so independence can be neither shown nor refuted.\"}",
+ "valid": true
+}

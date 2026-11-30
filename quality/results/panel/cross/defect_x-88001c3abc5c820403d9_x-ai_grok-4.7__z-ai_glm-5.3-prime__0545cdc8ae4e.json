@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-88001c3abc5c820403d9_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "0545cdc8ae4e619a279b39d62ef7dde8fa0269a396baee1362786fa684d80c9a",
+ "started_utc": "2026-11-26T03:55:02+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-88001c3abc5c820403d9_x-ai_grok-4.7:z-ai/glm-5.3-prime:0545cdc8ae4e:1:20261126T035502041804"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The packet does identify the relevant attributes and assays at the level of the bounded conclusion: afucosylation as the mechanistic attribute, and Fc-function, binding, and potency as the functional assay classes, with three pre- and three post-change lots compared side-by-side using extended characterization and prespecified ranges. The sponsor's conclusion is expressly limited to 'the studied drug-substance attributes and assays,' which matches exactly what the submitted-record document describes, so the absence of individual method names or numeric acceptance criteria does not create a mismatch between the conclusion's scope and the evidence described. The concern that 'prespecified assay ranges' might be mere release specifications is contradicted by the packet's description of side-by-side extended characterization and direct functional comparison of the afucosylation shift against functional results, which is the mechanistic bridge that the packet itself flags as required; Q5E permits comparability to rest on such quality data. The summary-level paraphrase is a limitation of detail, but under the packet's own instruction to judge the bounded conclusion from the supplied records, the described evidence supports the conclusion as stated."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:55:12+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11740,
+  "completion_tokens": 1149,
+  "total_tokens": 12889,
+  "cost": 0.025445856,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.025445856,
+   "upstream_inference_prompt_cost": 0.019379136,
+   "upstream_inference_completions_cost": 0.00606672
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 903,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.025445856,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The packet does identify the relevant attributes and assays at the level of the bounded conclusion: afucosylation as the mechanistic attribute, and Fc-function, binding, and potency as the functional assay classes, with three pre- and three post-change lots compared side-by-side using extended characterization and prespecified ranges. The sponsor's conclusion is expressly limited to 'the studied drug-substance attributes and assays,' which matches exactly what the submitted-record document describes, so the absence of individual method names or numeric acceptance criteria does not create a mismatch between the conclusion's scope and the evidence described. The concern that 'prespecified assay ranges' might be mere release specifications is contradicted by the packet's description of side-by-side extended characterization and direct functional comparison of the afucosylation shift against functional results, which is the mechanistic bridge that the packet itself flags as required; Q5E permits comparability to rest on such quality data. The summary-level paraphrase is a limitation of detail, but under the packet's own instruction to judge the bounded conclusion from the supplied records, the described evidence supports the conclusion as stated.\"}",
+ "valid": true
+}

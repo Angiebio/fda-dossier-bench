@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-fda4bef954e23fc40512_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "9e00dd4e5e05d184341aa6076cea9105128e8982739ab320e811215d77895cbf",
+ "started_utc": "2026-11-26T04:27:47+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-fda4bef954e23fc40512_x-ai_grok-4.7:mistralai/mistral-large-4-0:9e00dd4e5e05:1:20261126T042747485184"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection does not alter the bounded assessment. Paragraph p-17f1c229d4750c1a states the sponsor's conclusion that the prespecified twelve-month treated-participant effectiveness analysis showed 80%, while the submitted record states that the prespecified treated set was 140/280 (50%) and that the 80% figure came from a post-treatment selected subset of 100 labeled descriptive. Even if the repeated wording under the Sponsor conclusion document could blur attribution, the packet separately identifies the sponsor's claim and the contradicting supplied result, so the evidence plainly does not support the bounded conclusion as stated."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:27:51+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3926,
+  "completion_tokens": 634,
+  "total_tokens": 4560,
+  "cost": 0.00271348,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2560,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00271348,
+   "upstream_inference_prompt_cost": 0.00124894,
+   "upstream_inference_completions_cost": 0.00146454
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 483,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00271348,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection does not alter the bounded assessment. Paragraph p-17f1c229d4750c1a states the sponsor's conclusion that the prespecified twelve-month treated-participant effectiveness analysis showed 80%, while the submitted record states that the prespecified treated set was 140/280 (50%) and that the 80% figure came from a post-treatment selected subset of 100 labeled descriptive. Even if the repeated wording under the Sponsor conclusion document could blur attribution, the packet separately identifies the sponsor's claim and the contradicting supplied result, so the evidence plainly does not support the bounded conclusion as stated.\"}",
+ "valid": true
+}

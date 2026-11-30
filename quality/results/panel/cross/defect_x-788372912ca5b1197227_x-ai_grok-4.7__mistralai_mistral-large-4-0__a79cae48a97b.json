@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-788372912ca5b1197227_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "a79cae48a97b1364e131ac8fad9c84901030e5c4c635e11a2dc09782f2c09b59",
+ "started_utc": "2026-11-26T04:26:11+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-788372912ca5b1197227_x-ai_grok-4.7:mistralai/mistral-large-4-0:a79cae48a97b:1:20261126T042611605274"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection is not correct. Although p-a57b0caab7ab5fbc alone mentions only the twelve-week visit calendar, two later supplied paragraphs expressly state that the current human cohort receives twelve weeks of dosing, so the packet fixes the bounded dosing duration at twelve weeks. That removes the claimed ambiguity; the answer-key disposition rests on the absent annex containing completed rat/dog repeat-dose durations and results, not on an unstated dosing-week number. No supplied record contradicts the twelve-week dosing statement."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:26:19+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8531,
+  "completion_tokens": 791,
+  "total_tokens": 9322,
+  "cost": 0.00505232,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00505232,
+   "upstream_inference_prompt_cost": 0.00339122,
+   "upstream_inference_completions_cost": 0.0016611
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 657,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00505232,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection is not correct. Although p-a57b0caab7ab5fbc alone mentions only the twelve-week visit calendar, two later supplied paragraphs expressly state that the current human cohort receives twelve weeks of dosing, so the packet fixes the bounded dosing duration at twelve weeks. That removes the claimed ambiguity; the answer-key disposition rests on the absent annex containing completed rat/dog repeat-dose durations and results, not on an unstated dosing-week number. No supplied record contradicts the twelve-week dosing statement.\"}",
+ "valid": true
+}

@@ -1,0 +1,13 @@
+{
+  "run": "run-2",
+  "plan_sha256": "a00978c146ace93b2c44f04f69be7df37bbd6db447d77799049fce50dd1f3475",
+  "ledger_sha256": "5070b464b5107d4b4b04ee9a460b2a6b32361e473d0780af455ef904dc730eb4",
+  "cap_usd": "45.000000000",
+  "holdback_usd": "6.000000000",
+  "holdback_available_usd": "6.000000000",
+  "exposure_usd": "6.000324000",
+  "settled_usd": "0.000324000",
+  "unsettled_known_charges_usd": "0.000000000",
+  "halted": true,
+  "unresolved_batches": []
+}

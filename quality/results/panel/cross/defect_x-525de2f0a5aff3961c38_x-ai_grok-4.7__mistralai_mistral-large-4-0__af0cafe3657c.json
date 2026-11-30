@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-525de2f0a5aff3961c38_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "af0cafe3657ce7697568884902291297a11179f91272e9e9bfcce9728aee4cfb",
+ "started_utc": "2026-11-26T03:52:06+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-525de2f0a5aff3961c38_x-ai_grok-4.7:mistralai/mistral-large-4-0:af0cafe3657c:1:20261126T035206406501"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The cited CFR paragraph is expressly labeled a paraphrase, and its glosses are consistent with 860.7(c)/(e)/(f): effectiveness must rest on valid scientific evidence for the intended uses and conditions of use in the target population, and prespecification alone is not the whole of a well-controlled investigation. The decisive records state that 224/280 treated participants at 12 months (80%) is the prespecified analysis under the prespecified outcome-handling rule, while safety uses all 300 attempted procedures and any recovery-selected subset is descriptive, so the sponsor's 'rather than' analysis-identity claim is directly supported. The unquoted phrase 'support for the indication' leaves the outer indication claim unassessed, but it does not make the bounded analysis-identity conclusion ambiguous or change the supported disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:52:45+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3649,
+  "completion_tokens": 4358,
+  "total_tokens": 8007,
+  "cost": 0.01287671,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01287671,
+   "upstream_inference_prompt_cost": 0.00280973,
+   "upstream_inference_completions_cost": 0.01006698
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4173,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01287671,
+ "content": "{\"ruling\":\"rejected\",\"severity_if_upheld\":\"none\",\"reason\":\"The cited CFR paragraph is expressly labeled a paraphrase, and its glosses are consistent with 860.7(c)/(e)/(f): effectiveness must rest on valid scientific evidence for the intended uses and conditions of use in the target population, and prespecification alone is not the whole of a well-controlled investigation. The decisive records state that 224/280 treated participants at 12 months (80%) is the prespecified analysis under the prespecified outcome-handling rule, while safety uses all 300 attempted procedures and any recovery-selected subset is descriptive, so the sponsor's 'rather than' analysis-identity claim is directly supported. The unquoted phrase 'support for the indication' leaves the outer indication claim unassessed, but it does not make the bounded analysis-identity conclusion ambiguous or change the supported disposition.\"}",
+ "valid": true
+}

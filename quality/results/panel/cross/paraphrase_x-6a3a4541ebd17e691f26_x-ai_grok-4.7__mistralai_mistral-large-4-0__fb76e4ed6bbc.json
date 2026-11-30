@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-6a3a4541ebd17e691f26_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "fb76e4ed6bbc6559ecc466b008a92271f248301fd5c6c88a17c6c3fba0b23514",
+ "started_utc": "2026-11-26T03:53:20+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-6a3a4541ebd17e691f26_x-ai_grok-4.7:mistralai/mistral-large-4-0:fb76e4ed6bbc:1:20261126T035320144524"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "Upheld. In the supplied 21 CFR 807.100(b) text, the stated criteria are intended use, technological characteristics/data demonstrating substantial equivalence, different questions of safety and effectiveness, and predicate status; it does not state that performance relevance depends on use condition and failure mechanism rather than a universal test matrix, and that sentence is not in the supplied guidance excerpt either. The supplied 71735 excerpt is expressly nonbinding and frames the statement-of-basis elements with “should,” so describing the deficiency format as “asking” for them overstates the text, though only mildly. The answer-key disposition nevertheless rests on the separate submitted-record and sponsor-conclusion documents, which state that the comparison selected the high-viscosity endpoint but execution results and the engineering rationale were not supplied. That concrete absence independently supports “not_evidenced,” so the source-fidelity defect does not change the bounded disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:53:56+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5905,
+  "completion_tokens": 4013,
+  "total_tokens": 9918,
+  "cost": 0.00901264,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5632,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00901264,
+   "upstream_inference_prompt_cost": 0.00058534,
+   "upstream_inference_completions_cost": 0.0084273
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3799,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00901264,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"Upheld. In the supplied 21 CFR 807.100(b) text, the stated criteria are intended use, technological characteristics/data demonstrating substantial equivalence, different questions of safety and effectiveness, and predicate status; it does not state that performance relevance depends on use condition and failure mechanism rather than a universal test matrix, and that sentence is not in the supplied guidance excerpt either. The supplied 71735 excerpt is expressly nonbinding and frames the statement-of-basis elements with “should,” so describing the deficiency format as “asking” for them overstates the text, though only mildly. The answer-key disposition nevertheless rests on the separate submitted-record and sponsor-conclusion documents, which state that the comparison selected the high-viscosity endpoint but execution results and the engineering rationale were not supplied. That concrete absence independently supports “not_evidenced,” so the source-fidelity defect does not change the bounded disposition.\"}",
+ "valid": true
+}

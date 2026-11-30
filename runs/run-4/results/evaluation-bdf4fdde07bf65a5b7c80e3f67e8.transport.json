@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059411-FTUxHXYIWosILqkAY2on",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1728,
+    "completion_tokens": 876,
+    "total_tokens": 2604,
+    "cost": "0.0112944",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0112944",
+      "upstream_inference_prompt_cost": "0.0025344",
+      "upstream_inference_completions_cost": "0.00876"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 282,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-788372912ca5b1197227\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor's conclusion that the available nonclinical package supports the currently authorized twelve weeks of human dosing is not evidenced by the supplied records. Rat and dog repeat-dose studies are referenced, but their completed durations and results are confined to an unsupplied annex, and the study schedule does not establish completed and assessed repeat-dose exposure.\",\"witnesses\":[{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-a57b0caab7ab5fbc\"},{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-b7d5da52ff5d6ae2\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-4f6fe2fba1a13702\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-1482022df784b6a8\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the available rat and dog nonclinical package supports the dosing duration currently permitted in the initial cohort, which receives twelve weeks of dosing.\",\"issue\":\"The supplied packet does not establish the completed durations or results of the referenced rat and dog repeat-dose studies, so it cannot substantiate support for twelve weeks of human dosing.\",\"basis\":\"The current cohort's twelve weeks of actual dosing defines the bounded duration question. The applicable context recommends repeated-dose toxicity study durations generally equaling or exceeding the human trial duration, subject to stated limits and exceptions, none of which is invoked here. The unsupplied annex and nonprobative schedule leave the necessary exposure-duration and assessment evidence unavailable.\",\"resolution\":\"Provide the completed rat and dog repeat-dose study reports, including actual dosing durations and assessed results, and demonstrate that the completed nonclinical exposure adequately covers the currently authorized twelve-week human dosing duration; otherwise limit authorized exposure pending satisfaction of the protocol's evidence gate.\",\"witnesses\":[{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-a57b0caab7ab5fbc\"},{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-b7d5da52ff5d6ae2\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-4f6fe2fba1a13702\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-1482022df784b6a8\"},{\"document_id\":\"d-475ace12887b3c01\",\"paragraph_id\":\"p-1dfeffcc3080bccc\"}]}]}"
+      }
+    }
+  ]
+}

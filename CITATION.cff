@@ -1,0 +1,33 @@
+# FDA Dossier Bench · CITATION.cff
+# How to cite this repository. GitHub reads this file and shows "Cite this repository".
+# The author list says who did the work, AI contributors included; README.md, "Who made this",
+# says what each one did.
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "FDA Dossier Bench: a synthetic benchmark for AI review of FDA submission evidence, with a model-reviewed answer key"
+abstract: >-
+  Thirty fictional FDA submission dossiers in ten scenario families across six US routes (IDE,
+  IND, 510(k), PMA, NDA, BLA), each family rendered as a supported near miss, an inadequate case
+  and a case with the decisive evidence missing. The agent-drafted answer key was reviewed by a
+  blind panel of three model families outside the evaluation, audited with ten planted errors,
+  and checked against hashed primary sources and code-checked computations. Six frontier models
+  were evaluated under a preregistered, budget-guarded collector; every request, response and
+  billing receipt is published.
+authors:
+  - family-names: Johnson
+    given-names: Angela N.
+    affiliation: The Real Cat Labs
+  - name: "Ying Akhila, with Terminal Voice (T.V.), AI implementation (The Real Cat Labs)"
+  - name: "Flame Johnson, AI pattern drafting, answer-key review and run operation (The Real Cat Labs)"
+version: 0.5.0
+date-released: "2026-11-30"
+license: MIT
+repository-code: "https://github.com/Angiebio/fda-dossier-bench"
+url: "https://github.com/Angiebio/fda-dossier-bench"
+keywords:
+  - regulatory science
+  - FDA
+  - benchmark
+  - AI evaluation
+  - LLM-as-reviewer

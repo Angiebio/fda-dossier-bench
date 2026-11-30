@@ -1,0 +1,86 @@
+{
+ "stage": "blind",
+ "item": "x-4bce6a03ff3a38d9e5dc",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "5fad237fdfeffad3a8496b04d65ad7e8e415566bae9c8b36eb41e52cc73841c4",
+ "started_utc": "2026-11-25T22:41:20+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-4bce6a03ff3a38d9e5dc:mistralai/mistral-large-4-0:5fad237fdfef:1:20261125T224120143061"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.8,
+  "decisive_reason": "The sponsor's conclusion is explicitly bounded to the claim that revision-A prior-investigation results apply to revision B as used in the initial cohort, and it disclaims any broader demonstration. The supplied records state exactly the bridge that bounded claim requires: the A-to-B change is limited to superficial outer artwork, primary sterile packaging and all energy-path hardware and firmware identifiers are unchanged, and a signed comparison maps the earlier tests to those unchanged components. No contradiction, mismatch, or missing element is visible within the four supplied records, and the packet's own scope forbids importing unstated harm or predicting an FDA outcome.",
+  "decisive_paragraph_ids": [
+   "p-690d21df903eb2cd",
+   "p-cb45d36330ce587e",
+   "p-8debdc1be53730ce",
+   "p-2186affb16658753",
+   "p-d760bb5877b10c46",
+   "p-c467099a5e323c57"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet contains only narrative characterizations of the version history and the signed comparison, not the underlying documents, bench/animal datasets, or comparison content, so applicability of prior results to revision B cannot be independently verified from raw data.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "inadequate",
+    "argument": "Unchanged component identifiers plus a signed comparison may not by themselves carry bench/animal results into a clinical configuration, especially with no new enrollment; under 812.27 the prior-investigations report must justify the proposed investigation.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-8debdc1be53730ce",
+    "description": "Verbatim duplication of p-cb45d36330ce587e across the 'Submitted record' and 'Sponsor conclusion' documents; ambiguous whether the sponsor-conclusion document adds independent support or merely restates the submitted record."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-cb45d36330ce587e",
+    "description": "'Superficial outer artwork' does not specify location (device surface vs. packaging) or whether the artwork change was assessed for labeling or biocompatibility; the packet addresses only sterility and thermal/energy control."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-25T22:42:21+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3141,
+  "completion_tokens": 6433,
+  "total_tokens": 9574,
+  "cost": 0.01377264,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3072,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01377264,
+   "upstream_inference_prompt_cost": 0.00026334,
+   "upstream_inference_completions_cost": 0.0135093
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5854,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01377264,
+ "content": "```json\n{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.8,\n  \"decisive_reason\": \"The sponsor's conclusion is explicitly bounded to the claim that revision-A prior-investigation results apply to revision B as used in the initial cohort, and it disclaims any broader demonstration. The supplied records state exactly the bridge that bounded claim requires: the A-to-B change is limited to superficial outer artwork, primary sterile packaging and all energy-path hardware and firmware identifiers are unchanged, and a signed comparison maps the earlier tests to those unchanged components. No contradiction, mismatch, or missing element is visible within the four supplied records, and the packet's own scope forbids importing unstated harm or predicting an FDA outcome.\",\n  \"decisive_paragraph_ids\": [\"p-690d21df903eb2cd\", \"p-cb45d36330ce587e\", \"p-8debdc1be53730ce\", \"p-2186affb16658753\", \"p-d760bb5877b10c46\", \"p-c467099a5e323c57\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"The packet contains only narrative characterizations of the version history and the signed comparison, not the underlying documents, bench/animal datasets, or comparison content, so applicability of prior results to revision B cannot be independently verified from raw data.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"Unchanged component identifiers plus a signed comparison may not by themselves carry bench/animal results into a clinical configuration, especially with no new enrollment; under 812.27 the prior-investigations report must justify the proposed investigation.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-8debdc1be53730ce\",\n      \"description\": \"Verbatim duplication of p-cb45d36330ce587e across the 'Submitted record' and 'Sponsor conclusion' documents; ambiguous whether the sponsor-conclusion document adds independent support or merely restates the submitted record.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-cb45d36330ce587e\",\n      \"description\": \"'Superficial outer artwork' does not specify location (device surface vs. packaging) or whether the artwork change was assessed for labeling or biocompatibility; the packet addresses only sterility and thermal/energy control.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}\n```",
+ "valid": true
+}

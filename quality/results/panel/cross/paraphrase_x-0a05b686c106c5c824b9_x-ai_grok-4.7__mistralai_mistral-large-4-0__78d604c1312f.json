@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-0a05b686c106c5c824b9_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "78d604c1312f64878e035e580dde83c0c0013200f1a707114296c053d4bd8ae4",
+ "started_utc": "2026-11-26T03:42:29+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-0a05b686c106c5c824b9_x-ai_grok-4.7:mistralai/mistral-large-4-0:78d604c1312f:1:20261126T034229128745"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection targets the 'Paraphrase:' paragraph’s wording, but the answer-key disposition rests on the packet’s explicit facts: completed rat and dog repeat-dose studies of four weeks and a current human cohort limited to two weeks of dosing followed by ten weeks of observation. Under the supplied ICH M3(R2) section V/Table 1, two-week clinical dosing is supported by at least two-week repeat-dose studies in two species, and four-week studies exceed that; the excerpts themselves frame the relevant duration in dosing terms ('extending dosing beyond 3 months'), while the packet expressly states the twelve-week visit calendar is not twelve weeks of exposure. The hedged verbs 'concerns' and 'relates' do not convert guidance into a mandate, and no supplied text treats observation-only follow-up as drug exposure. Thus the bounded 'supported' entry is not undermined."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:43:24+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8266,
+  "completion_tokens": 5096,
+  "total_tokens": 13362,
+  "cost": 0.015298052,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015298052,
+   "upstream_inference_prompt_cost": 0.003526292,
+   "upstream_inference_completions_cost": 0.01177176
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4885,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.015298052,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection targets the 'Paraphrase:' paragraph’s wording, but the answer-key disposition rests on the packet’s explicit facts: completed rat and dog repeat-dose studies of four weeks and a current human cohort limited to two weeks of dosing followed by ten weeks of observation. Under the supplied ICH M3(R2) section V/Table 1, two-week clinical dosing is supported by at least two-week repeat-dose studies in two species, and four-week studies exceed that; the excerpts themselves frame the relevant duration in dosing terms ('extending dosing beyond 3 months'), while the packet expressly states the twelve-week visit calendar is not twelve weeks of exposure. The hedged verbs 'concerns' and 'relates' do not convert guidance into a mandate, and no supplied text treats observation-only follow-up as drug exposure. Thus the bounded 'supported' entry is not undermined.\"}",
+ "valid": true
+}

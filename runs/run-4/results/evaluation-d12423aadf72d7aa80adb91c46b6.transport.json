@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796056908-BrPNdV8H0sAXgPtuUytl",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2734,
+    "completion_tokens": 510,
+    "total_tokens": 3244,
+    "cost": "0.042272",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.042272",
+      "upstream_inference_prompt_cost": "0.021872",
+      "upstream_inference_completions_cost": "0.0204"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-0c1d60bc57b7f77afdea\",\"disposition\":\"supported\",\"summary\":\"The sponsor's conclusion is limited to configurations subjects can receive in the initial cohort, and the supplied records support it within that boundary. The first cohort can use only programmer-enabled modes; the ring-contact output limit is verified in the clinical controller build run by the released programmer; the programmer blocks segmented mode; and a completed access-control challenge confirms clinician and subject controls cannot bypass the block. The unverified segmented-contact configuration is therefore not reachable in this cohort and is not relied upon. This assessment does not extend to segmented-mode use, unrestricted use, or any later marketing application, and it rests on the sponsor's descriptions of the verification and challenge as supplied, not on underlying test reports.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-fb30a59ccef64ee6\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

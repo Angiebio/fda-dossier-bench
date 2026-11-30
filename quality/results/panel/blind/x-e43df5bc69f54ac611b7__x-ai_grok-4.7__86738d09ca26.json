@@ -1,0 +1,84 @@
+{
+ "stage": "blind",
+ "item": "x-e43df5bc69f54ac611b7",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "86738d09ca26d0c4cfba7654a38005521d0bf7ac8594aad57d367cbe2b55af3e",
+ "started_utc": "2026-11-25T22:38:06+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-e43df5bc69f54ac611b7:x-ai/grok-4.7:86738d09ca26:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:40:50+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8352,
+  "completion_tokens": 11112,
+  "total_tokens": 19464,
+  "cost": 0.081648,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.081648,
+   "upstream_inference_prompt_cost": 0.014976,
+   "upstream_inference_completions_cost": 0.066672
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10481,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.081648,
+ "content": "{\"disposition\": \"inadequate\",\n  \"confidence\": 0.74,\n  \"decisive_reason\": \"The sponsor's bounded conclusion states that available evidence and staged-use controls support currently allowed storage and preparation, and it specifically includes the room-temperature 24-hour infusion-bag hold, while disclaiming only an unconditional twelve-month shelf life. The supplied records treat refrigerated CC-A lot-age storage and the post-dilution hold as distinct exposures, state that the ongoing stability program cannot replace hold-specific evidence or a justified bridge, and state that the report of formulation, container, temperature, and observed results was not supplied and that no post-dilution result or bridging rationale is available. That is a concrete gap visible in the packet: the conclusion of support for the hold is not carried by the records that were supplied. The missing report does not leave the support claim undecidable, because the packet itself shows the evidence on hand does not bridge the hold.\",\n  \"decisive_paragraph_ids\": [\"p-8147fc330317bfed\", \"p-dbccba309bb5e10e\", \"p-42ca85f0098f8e52\", \"p-cf03b4a8305c0b8f\"],\n  \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"The diluted-bag results report is explicitly absent, and the packet says no post-dilution result is available to assess the hold and that the inventory is not the sponsor's complete holdings. A reviewer could therefore say the evidence needed to decide whether the hold is justified is absent, so support can be neither shown nor scientifically refuted.\", \"strength\": \"moderate\"}, {\"disposition\": \"supported\", \"argument\": \"Six-month refrigerated real-time results plus use-only-within-supported-age controls, and Phase 1 allowance for preliminary stability information, could be read as supporting the storage half of a conclusion that does not claim a twelve-month shelf life. That reading fails because the stated conclusion also includes the infusion-bag hold, which the same records do not support.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-2a6246ae4a61b905\", \"description\": \"This paragraph duplicates p-42ca85f0098f8e52 verbatim but is placed in the Sponsor conclusion document, so it is unclear whether the absence of the diluted-bag report is the sponsor's own statement or the packet narrator's inventory note.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-8147fc330317bfed\", \"description\": \"The conclusion relies on an infusion-bag hold 'permitted by the manual,' but no manual is identified or included in the inventory; only the packet's summary of a up-to-24-hour room-temperature hold is available.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.74,
+  "decisive_reason": "The sponsor's bounded conclusion states that available evidence and staged-use controls support currently allowed storage and preparation, and it specifically includes the room-temperature 24-hour infusion-bag hold, while disclaiming only an unconditional twelve-month shelf life. The supplied records treat refrigerated CC-A lot-age storage and the post-dilution hold as distinct exposures, state that the ongoing stability program cannot replace hold-specific evidence or a justified bridge, and state that the report of formulation, container, temperature, and observed results was not supplied and that no post-dilution result or bridging rationale is available. That is a concrete gap visible in the packet: the conclusion of support for the hold is not carried by the records that were supplied. The missing report does not leave the support claim undecidable, because the packet itself shows the evidence on hand does not bridge the hold.",
+  "decisive_paragraph_ids": [
+   "p-8147fc330317bfed",
+   "p-dbccba309bb5e10e",
+   "p-42ca85f0098f8e52",
+   "p-cf03b4a8305c0b8f"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The diluted-bag results report is explicitly absent, and the packet says no post-dilution result is available to assess the hold and that the inventory is not the sponsor's complete holdings. A reviewer could therefore say the evidence needed to decide whether the hold is justified is absent, so support can be neither shown nor scientifically refuted.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "Six-month refrigerated real-time results plus use-only-within-supported-age controls, and Phase 1 allowance for preliminary stability information, could be read as supporting the storage half of a conclusion that does not claim a twelve-month shelf life. That reading fails because the stated conclusion also includes the infusion-bag hold, which the same records do not support.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-2a6246ae4a61b905",
+    "description": "This paragraph duplicates p-42ca85f0098f8e52 verbatim but is placed in the Sponsor conclusion document, so it is unclear whether the absence of the diluted-bag report is the sponsor's own statement or the packet narrator's inventory note."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-8147fc330317bfed",
+    "description": "The conclusion relies on an infusion-bag hold 'permitted by the manual,' but no manual is identified or included in the inventory; only the packet's summary of a up-to-24-hour room-temperature hold is available."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

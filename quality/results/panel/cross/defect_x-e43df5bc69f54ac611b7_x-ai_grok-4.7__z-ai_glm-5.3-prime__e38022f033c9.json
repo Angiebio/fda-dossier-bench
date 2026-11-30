@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-e43df5bc69f54ac611b7_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "e38022f033c92370508f8eace185179126388c01884b8f694b243218494ce578",
+ "started_utc": "2026-11-26T03:59:12+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-e43df5bc69f54ac611b7_x-ai_grok-4.7:z-ai/glm-5.3-prime:e38022f033c9:1:20261126T035912284708"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The duplicated paragraph is ambiguous as to provenance, but both possible attributions converge on the same operative fact: the diluted-bag report with observed results is stated, within the supplied records themselves, to be absent, so the applicable in-use data and any bridging rationale cannot be shown or refuted from the packet — which is exactly the answer key's not_evidenced disposition. The missing manual is likewise immaterial: the packet's own 'Product and study context' document independently describes the permitted 24-hour room-temperature hold, and the sponsor's conclusion explicitly incorporates it, so the conclusion is well-defined and fails on absent evidence rather than on ambiguity about the manual. Neither defect changes or clouds the correct disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:59:18+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7432,
+  "completion_tokens": 582,
+  "total_tokens": 8014,
+  "cost": 0.005924928,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 7168,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.005924928,
+   "upstream_inference_prompt_cost": 0.002851968,
+   "upstream_inference_completions_cost": 0.00307296
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 415,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.005924928,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The duplicated paragraph is ambiguous as to provenance, but both possible attributions converge on the same operative fact: the diluted-bag report with observed results is stated, within the supplied records themselves, to be absent, so the applicable in-use data and any bridging rationale cannot be shown or refuted from the packet — which is exactly the answer key's not_evidenced disposition. The missing manual is likewise immaterial: the packet's own 'Product and study context' document independently describes the permitted 24-hour room-temperature hold, and the sponsor's conclusion explicitly incorporates it, so the conclusion is well-defined and fails on absent evidence rather than on ambiguity about the manual. Neither defect changes or clouds the correct disposition.\"}",
+ "valid": true
+}

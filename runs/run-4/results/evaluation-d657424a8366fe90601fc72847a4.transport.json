@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059887-28AmpmabGGnNT8OuQ7dh",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2663,
+    "completion_tokens": 504,
+    "total_tokens": 3167,
+    "cost": "0.041464",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.041464",
+      "upstream_inference_prompt_cost": "0.021304",
+      "upstream_inference_completions_cost": "0.02016"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-96021027f3f3f8e88077\",\"disposition\":\"supported\",\"summary\":\"The sponsor's bounded conclusion is supported by the supplied records. The stock is labelled on both bases (12.5 mg salt per mL, equivalent to 10 mg free base per mL), which matches the product's stated conversion of 1 mg salt to 0.8 mg free base. The pharmacy converts the intended 50 mg free base to 62.5 mg salt and divides by the salt concentration, so the units are consistent and the instructed volume is 5 mL. Five mL delivers 62.5 mg salt, i.e. 50 mg free base, which equals the proposed protocol dose and is below the 55 mg free-base support ceiling. The conclusion is prospective only; no doses have been administered and no inference about patient outcomes is made.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

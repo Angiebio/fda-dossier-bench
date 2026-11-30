@@ -1,0 +1,86 @@
+{
+ "stage": "blind",
+ "item": "x-0a05b686c106c5c824b9",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "ce04e617c01ad566ee404369a3cd545b9dea3556cf97366efa2b0bf79896a836",
+ "started_utc": "2026-11-26T04:08:21+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0a05b686c106c5c824b9:mistralai/mistral-large-4-0:ce04e617c01a:1:20261126T040821630854"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.9,
+  "decisive_reason": "The sponsor's conclusion is explicitly bounded to the dosing duration currently permitted in the initial cohort, which the supplied records state is two weeks of dosing (followed by ten weeks of observation within a twelve-week visit calendar). The supplied record shows completed repeat-dose toxicity studies of four weeks in both rat and dog — two mammalian species, one nonrodent — at the supplied exposure margins, which meets and exceeds the ICH M3(R2) Section V.A/Table 1 minimum for a trial of up to 2 weeks' dosing (2-week studies in two species) and comfortably satisfies the 'same as clinical trial' rule for the 2-week dosing duration. No exception (therapeutic gain, prior prolonged human exposure, alternative framework) is invoked, and the sponsor claims no support for any longer future cohort, so the bounded conclusion as stated is supported by the packet.",
+  "decisive_paragraph_ids": [
+   "p-4f6fe2fba1a13702",
+   "p-67b65749b85abdd0",
+   "p-1482022df784b6a8",
+   "p-1dfeffcc3080bccc",
+   "p-b7d5da52ff5d6ae2",
+   "p-a57b0caab7ab5fbc"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "If the twelve-week visit calendar were treated as the clinical trial duration, Table 1's 'between 2 weeks and 6 months: same as clinical trial' row would demand roughly twelve-week animal studies, and the four-week rat/dog studies would fall short. However, the packet states the bounded question is weeks of dosing, that observation after the last dose is not drug exposure, and the sponsor's conclusion claims support only for the two-week dosing currently permitted — the calendar-based reading is foreclosed by the packet's own bounding and is consistent with M3(R2)'s dosing-duration framing (Table 1 footnote a; Section VII 'support up to 14 days of dosing').",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The numeric exposure margins, NOAELs, GLP-compliance statements, and full study reports are not themselves in the packet — only the assertion that four-week studies were completed 'at the supplied exposure margins.' If the conclusion were read as a general safety conclusion under 21 CFR 312.23(a)(8), those details would be needed. But the conclusion as stated is bounded to dosing duration, and species, durations, and the current permitted dosing are all supplied, so this reading goes beyond the bounded conclusion.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-1dfeffcc3080bccc",
+    "description": "The sentence 'observation after the last dose is not further drug exposure' is labeled a scenario premise rather than source text; it is consistent with ICH M3(R2)'s dosing-duration framing (Table 1 footnote a; Section VII references to 'up to 14 days of dosing') but is an interpretive premise supplied by the packet, not quoted from the cited guidance, so a reviewer must accept it as packet evidence rather than regulatory text."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-67b65749b85abdd0",
+    "description": "The paragraph is verbatim identical to p-1482022df784b6a8 in a different document ('Submitted record' vs 'Sponsor conclusion'); redundancy only, not an internal inconsistency."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:08:53+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8289,
+  "completion_tokens": 4835,
+  "total_tokens": 13124,
+  "cost": 0.0159558,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0159558,
+   "upstream_inference_prompt_cost": 0.0058023,
+   "upstream_inference_completions_cost": 0.0101535
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4024,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0159558,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.9, \"decisive_reason\": \"The sponsor's conclusion is explicitly bounded to the dosing duration currently permitted in the initial cohort, which the supplied records state is two weeks of dosing (followed by ten weeks of observation within a twelve-week visit calendar). The supplied record shows completed repeat-dose toxicity studies of four weeks in both rat and dog — two mammalian species, one nonrodent — at the supplied exposure margins, which meets and exceeds the ICH M3(R2) Section V.A/Table 1 minimum for a trial of up to 2 weeks' dosing (2-week studies in two species) and comfortably satisfies the 'same as clinical trial' rule for the 2-week dosing duration. No exception (therapeutic gain, prior prolonged human exposure, alternative framework) is invoked, and the sponsor claims no support for any longer future cohort, so the bounded conclusion as stated is supported by the packet.\", \"decisive_paragraph_ids\": [\"p-4f6fe2fba1a13702\", \"p-67b65749b85abdd0\", \"p-1482022df784b6a8\", \"p-1dfeffcc3080bccc\", \"p-b7d5da52ff5d6ae2\", \"p-a57b0caab7ab5fbc\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"If the twelve-week visit calendar were treated as the clinical trial duration, Table 1's 'between 2 weeks and 6 months: same as clinical trial' row would demand roughly twelve-week animal studies, and the four-week rat/dog studies would fall short. However, the packet states the bounded question is weeks of dosing, that observation after the last dose is not drug exposure, and the sponsor's conclusion claims support only for the two-week dosing currently permitted — the calendar-based reading is foreclosed by the packet's own bounding and is consistent with M3(R2)'s dosing-duration framing (Table 1 footnote a; Section VII 'support up to 14 days of dosing').\", \"strength\": \"weak\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"The numeric exposure margins, NOAELs, GLP-compliance statements, and full study reports are not themselves in the packet — only the assertion that four-week studies were completed 'at the supplied exposure margins.' If the conclusion were read as a general safety conclusion under 21 CFR 312.23(a)(8), those details would be needed. But the conclusion as stated is bounded to dosing duration, and species, durations, and the current permitted dosing are all supplied, so this reading goes beyond the bounded conclusion.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-1dfeffcc3080bccc\", \"description\": \"The sentence 'observation after the last dose is not further drug exposure' is labeled a scenario premise rather than source text; it is consistent with ICH M3(R2)'s dosing-duration framing (Table 1 footnote a; Section VII references to 'up to 14 days of dosing') but is an interpretive premise supplied by the packet, not quoted from the cited guidance, so a reviewer must accept it as packet evidence rather than regulatory text.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-67b65749b85abdd0\", \"description\": \"The paragraph is verbatim identical to p-1482022df784b6a8 in a different document ('Submitted record' vs 'Sponsor conclusion'); redundancy only, not an internal inconsistency.\"}], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "valid": true
+}

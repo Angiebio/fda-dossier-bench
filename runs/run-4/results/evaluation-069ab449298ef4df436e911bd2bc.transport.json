@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057028-TJGmK9yhHUXAxrIoakdu",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1766,
+    "completion_tokens": 357,
+    "total_tokens": 2123,
+    "cost": "0.0061804",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0061804",
+      "upstream_inference_prompt_cost": "0.0026104",
+      "upstream_inference_completions_cost": "0.00357"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 121,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-0c1d60bc57b7f77afdea\",\"disposition\":\"supported\",\"summary\":\"The supplied records support the sponsor's bounded conclusion for the initial cohort: the released programmer blocks segmented mode, an access-control challenge confirms that clinician and subject controls cannot bypass that block, and ring-mode output verification covers every enabled mode. This supports only the configurations subjects can receive during current enrollment, not unrestricted use or a later marketing application.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

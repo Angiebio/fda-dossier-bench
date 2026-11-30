@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059294-7JqfAS4IXFNHwGrlT0UF",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2667,
+    "completion_tokens": 1424,
+    "total_tokens": 4091,
+    "cost": "0.078296",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.078296",
+      "upstream_inference_prompt_cost": "0.021336",
+      "upstream_inference_completions_cost": "0.05696"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-788372912ca5b1197227\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor concludes that the nonclinical package supports the dosing duration currently permitted in the initial cohort, which the record states is twelve weeks of dosing. The rat and dog repeat-dose studies are only referenced; their completed durations and results sit in an annex that was not supplied, and the study schedule present does not establish what repeat-dose exposure was completed and assessed. The supplied records therefore do not evidence the conclusion. This is a gap in the supplied packet, not a determination that the underlying studies are deficient.\",\"witnesses\":[{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-a57b0caab7ab5fbc\"},{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-b7d5da52ff5d6ae2\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-4f6fe2fba1a13702\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-1482022df784b6a8\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-67b65749b85abdd0\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-219cb9a1a94382da\"},{\"document_id\":\"d-475ace12887b3c01\",\"paragraph_id\":\"p-1dfeffcc3080bccc\"},{\"document_id\":\"d-475ace12887b3c01\",\"paragraph_id\":\"p-24b3c20c0d66cc87\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the available nonclinical package supports the dosing duration currently permitted in the initial cohort. The cohort receives twelve weeks of dosing. Rat and dog repeat-dose studies are referenced as support, but their completed durations and results are in an annex that was not supplied; only a study schedule is present.\",\"issue\":\"The supplied records do not show the completed duration or the results of the rat and dog repeat-dose studies, so support for twelve weeks of human dosing is not evidenced. A schedule shows what was planned, not what repeat-dose exposure was actually completed and assessed.\",\"basis\":\"The regulatory context paraphrases ICH M3(R2) section V and Table 1 as recommending repeated-dose toxicity studies whose duration generally equals or exceeds the clinical trial duration, and here the relevant measure is weeks of dosing. The sponsor invokes no exception, prior prolonged human exposure or alternative framework. The packet inventory states that references do not import unavailable results, and that it does not describe all records the sponsor holds. The conclusion therefore cannot be confirmed or refuted from this packet; the gap is one of unavailable evidence, not a demonstrated shortfall in the studies.\",\"resolution\":\"Supply the annex or equivalent study reports showing the completed dosing durations and assessed results of the rat and dog repeat-dose studies, so that they can be compared with the twelve weeks of human dosing. If the completed durations are shorter than twelve weeks, reasonable alternatives include limiting the cohort's dosing to the duration supported or providing a justification under a stated exception.\",\"witnesses\":[{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-a57b0caab7ab5fbc\"},{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-b7d5da52ff5d6ae2\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-4f6fe2fba1a13702\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-1482022df784b6a8\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-67b65749b85abdd0\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-219cb9a1a94382da\"},{\"document_id\":\"d-475ace12887b3c01\",\"paragraph_id\":\"p-1dfeffcc3080bccc\"}]}]}"
+      }
+    }
+  ]
+}

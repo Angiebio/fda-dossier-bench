@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-88001c3abc5c820403d9_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "1272fd22487159c4af95276462057a61a9979ac5cd25793e4d05369805e2036f",
+ "started_utc": "2026-11-26T04:26:21+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-88001c3abc5c820403d9_x-ai_grok-4.7:mistralai/mistral-large-4-0:1272fd224871:1:20261126T042621475323"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The \"named\" items are anchored in the supplied records: the mechanism is Fc-mediated effector activity, the flagged attribute is the afucosylation shift, and the assays are side-by-side Fc-function, binding and potency across three pivotal and three commercial lots, with functional results inside prespecified ranges. The conclusion is independently bounded to \"the studied drug-substance attributes and assays\" and expressly disclaims new-presentation coverage and all safety outcomes, so the absence of a single closed enumerative list does not leave the bounded claim unassessable. No concrete gap, mismatch or contradiction is shown; the described evidence still matches the bounded conclusion, so \"supported\" stands."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:26:35+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11711,
+  "completion_tokens": 1922,
+  "total_tokens": 13633,
+  "cost": 0.01345729,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01345729,
+   "upstream_inference_prompt_cost": 0.00901747,
+   "upstream_inference_completions_cost": 0.00443982
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1755,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01345729,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The \\\"named\\\" items are anchored in the supplied records: the mechanism is Fc-mediated effector activity, the flagged attribute is the afucosylation shift, and the assays are side-by-side Fc-function, binding and potency across three pivotal and three commercial lots, with functional results inside prespecified ranges. The conclusion is independently bounded to \\\"the studied drug-substance attributes and assays\\\" and expressly disclaims new-presentation coverage and all safety outcomes, so the absence of a single closed enumerative list does not leave the bounded claim unassessable. No concrete gap, mismatch or contradiction is shown; the described evidence still matches the bounded conclusion, so \\\"supported\\\" stands.\"}",
+ "valid": true
+}

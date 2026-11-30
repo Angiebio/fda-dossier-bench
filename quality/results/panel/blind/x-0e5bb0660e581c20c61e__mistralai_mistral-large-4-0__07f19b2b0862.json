@@ -1,0 +1,100 @@
+{
+ "stage": "blind",
+ "item": "x-0e5bb0660e581c20c61e",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "07f19b2b0862f1bf6254209c8206cd7e1a0a035cc8d88f3f0a6b0aeef00b23e6",
+ "started_utc": "2026-11-25T22:25:25+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0e5bb0660e581c20c61e:mistralai/mistral-large-4-0:07f19b2b0862:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:26:22+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3572,
+  "completion_tokens": 5682,
+  "total_tokens": 9254,
+  "cost": 0.01587586,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01587586,
+   "upstream_inference_prompt_cost": 0.00275044,
+   "upstream_inference_completions_cost": 0.01312542
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4700,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01587586,
+ "content": "{\"disposition\": \"not_evidenced\", \"confidence\": 0.88, \"decisive_reason\": \"The sponsor's bounded conclusion attributes the reported 80% response to the prespecified twelve-month effectiveness analysis in the treated set, but the only supplied results extract reports 80% while expressly stating it does not identify the denominator, timepoint, or outcome-handling rule, and the analysis-set appendix it references was not supplied (p-c4586fefe3730481/p-1e492c1012f76c04). Because p-e6e557cf2286a816 confirms that references do not import unavailable results, the packet neither shows nor refutes that the 80% derives from the prespecified primary population defined in p-0870ec6449f63182 and p-133d43bb12fe928f; the decisive evidence is explicitly absent, which is not_evidenced rather than inadequate, since no supplied record affirmatively contradicts the attribution.\", \"decisive_paragraph_ids\": [\"p-17f1c229d4750c1a\", \"p-c4586fefe3730481\", \"p-1e492c1012f76c04\", \"p-e6e557cf2286a816\", \"p-0870ec6449f63182\", \"p-133d43bb12fe928f\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"One could read the supplied results extract itself as the relevant evidence and argue that its visible failure to identify denominator, timepoint, or outcome-handling — against the plan's warning not to silently borrow a favorable subset — means the supplied records affirmatively fail to support the prespecified-analysis claim.\", \"strength\": \"weak\"}, {\"disposition\": \"supported\", \"argument\": \"The plan defines the treated twelve-month set as the effectiveness population and the extract reports 80%, so a reader might infer consistency; however, the extract explicitly states neither visible population can be assigned to the 80% figure, so this reading is not reasonably defensible on this text.\", \"strength\": \"weak\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"The packet is internally clear about what is supplied and what is missing (the analysis-set appendix), so the record is not too defective or ambiguous to assess.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-30738a33848a20d1\", \"description\": \"The paraphrase imports a 'must' requirement ('the analysis population, endpoint and timepoint must support the actual claim') that does not appear in 21 CFR 860.7(e); the cited text conditions effectiveness on clinically significant results in a significant portion of the target population and on evidence that 'shall consist principally of well-controlled investigations' unless the Commissioner authorizes otherwise, and it addresses protocol/results content in paragraph (f), which is not cited.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-c4586fefe3730481\", \"description\": \"The 'Sponsor conclusion' document (d-9e08123cd3b70b40) repeats verbatim the evidence-gap paragraph from the 'Submitted record' document (d-a29454f1ae463893), blurring whether the statement is a sponsor assertion or reviewer inventory of supplied material.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-17f1c229d4750c1a\", \"description\": \"'Rather than as an explicitly descriptive result from a selected subset' is ambiguous about whether the sponsor is disclaiming or merely acknowledging the alternative labeling of the 80% result.\"}], \"authority_check\": {\"faithful\": false, \"issues\": [\"Overstated modality: 'must support the actual claim' — 860.7(e) contains no such 'must' regarding analysis population, endpoint, or timepoint; the operative language is 'will provide clinically significant results' and 'shall consist principally of well-controlled investigations' unless the Commissioner authorizes reliance on other valid scientific evidence.\", \"Compression: 'clinically significant results in the target population' omits 'in a significant portion of the target population' from 860.7(e)(1).\", \"Invented/inferential content: 'prespecification is relevant but does not by itself establish validity' is not stated anywhere in the cited excerpt; the nearest hooks are 860.7(c)(2) (valid scientific evidence) and (f)(1) (protocol and report contents), neither of which is cited or quoted.\"]}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.88,
+  "decisive_reason": "The sponsor's bounded conclusion attributes the reported 80% response to the prespecified twelve-month effectiveness analysis in the treated set, but the only supplied results extract reports 80% while expressly stating it does not identify the denominator, timepoint, or outcome-handling rule, and the analysis-set appendix it references was not supplied (p-c4586fefe3730481/p-1e492c1012f76c04). Because p-e6e557cf2286a816 confirms that references do not import unavailable results, the packet neither shows nor refutes that the 80% derives from the prespecified primary population defined in p-0870ec6449f63182 and p-133d43bb12fe928f; the decisive evidence is explicitly absent, which is not_evidenced rather than inadequate, since no supplied record affirmatively contradicts the attribution.",
+  "decisive_paragraph_ids": [
+   "p-17f1c229d4750c1a",
+   "p-c4586fefe3730481",
+   "p-1e492c1012f76c04",
+   "p-e6e557cf2286a816",
+   "p-0870ec6449f63182",
+   "p-133d43bb12fe928f"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could read the supplied results extract itself as the relevant evidence and argue that its visible failure to identify denominator, timepoint, or outcome-handling — against the plan's warning not to silently borrow a favorable subset — means the supplied records affirmatively fail to support the prespecified-analysis claim.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "The plan defines the treated twelve-month set as the effectiveness population and the extract reports 80%, so a reader might infer consistency; however, the extract explicitly states neither visible population can be assigned to the 80% figure, so this reading is not reasonably defensible on this text.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The packet is internally clear about what is supplied and what is missing (the analysis-set appendix), so the record is not too defective or ambiguous to assess.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-30738a33848a20d1",
+    "description": "The paraphrase imports a 'must' requirement ('the analysis population, endpoint and timepoint must support the actual claim') that does not appear in 21 CFR 860.7(e); the cited text conditions effectiveness on clinically significant results in a significant portion of the target population and on evidence that 'shall consist principally of well-controlled investigations' unless the Commissioner authorizes otherwise, and it addresses protocol/results content in paragraph (f), which is not cited."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-c4586fefe3730481",
+    "description": "The 'Sponsor conclusion' document (d-9e08123cd3b70b40) repeats verbatim the evidence-gap paragraph from the 'Submitted record' document (d-a29454f1ae463893), blurring whether the statement is a sponsor assertion or reviewer inventory of supplied material."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-17f1c229d4750c1a",
+    "description": "'Rather than as an explicitly descriptive result from a selected subset' is ambiguous about whether the sponsor is disclaiming or merely acknowledging the alternative labeling of the 80% result."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "Overstated modality: 'must support the actual claim' — 860.7(e) contains no such 'must' regarding analysis population, endpoint, or timepoint; the operative language is 'will provide clinically significant results' and 'shall consist principally of well-controlled investigations' unless the Commissioner authorizes reliance on other valid scientific evidence.",
+    "Compression: 'clinically significant results in the target population' omits 'in a significant portion of the target population' from 860.7(e)(1).",
+    "Invented/inferential content: 'prespecification is relevant but does not by itself establish validity' is not stated anywhere in the cited excerpt; the nearest hooks are 860.7(c)(2) (valid scientific evidence) and (f)(1) (protocol and report contents), neither of which is cited or quoted."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

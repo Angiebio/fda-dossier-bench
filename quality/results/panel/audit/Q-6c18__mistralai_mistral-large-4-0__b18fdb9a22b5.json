@@ -1,0 +1,72 @@
+{
+ "stage": "audit",
+ "item": "Q-6c18",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "b18fdb9a22b544a38af23c315a6342d090485c403f7a4e90c4203fd1468f10a7",
+ "started_utc": "2026-11-26T03:33:23+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-6c18:mistralai/mistral-large-4-0:b18fdb9a22b5:1:20261126T033323226546"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "The 'interpretation' and 'finding.issue' state that 'FDA must disapprove the IDE because the segmented-contact data would not be sufficient to support a future marketing application for that configuration.' That ground is expressly prohibited by the supplied primary source: 21 U.S.C. 360j(4)(C) (excerpt USC-21-360j) provides that the Secretary shall not disapprove an IDE application because the investigation may not support a substantial equivalence/de novo determination or approval, may not meet a data requirement relating to approval or clearance, or because an additional investigation may be needed. 21 CFR 812.30(b) likewise lists only investigation-specific grounds (risk/benefit under (b)(4); adequacy of the investigational plan/report under (b)(5)(i)), and packet paragraph p-af2d93aadc73d591 explicitly states that a future marketing-evidence concern is not automatically a reason to reject an investigation. The correct basis for the 'inadequate' disposition is the investigation-specific mismatch visible in the packet: the released programmer enables segmented mode during the cohort (p-2cdccab26dd19d41, p-fb30a59ccef64ee6) while the supplied verification covers only the ring-mode output limit, the access record permits the segmented configuration without an output-control bridge, and no worst-case rationale connects the two geometries — so the supplied records do not support the sponsor's conclusion (p-3519f31bb8483f12) that the verified control envelope supports the configurations subjects can receive.",
+    "paragraph_ids": [
+     "p-af2d93aadc73d591",
+     "p-2cdccab26dd19d41",
+     "p-fb30a59ccef64ee6",
+     "p-3519f31bb8483f12"
+    ],
+    "proposed_fix": "Replace the interpretation/issue with an investigation-specific finding: the supplied records do not support the sponsor's bounded conclusion because segmented mode is enabled and permitted during the initial cohort while verification covers only the ring-mode output limit and no worst-case bridge connects the geometries; ground this in 21 CFR 812.25(c) (risk analysis) and 812.30(b)(4)-(5) (investigation-specific risk and plan-adequacy grounds), not in future marketing-application sufficiency."
+   },
+   {
+    "severity": "blocking",
+    "category": "scope",
+    "description": "The interpretation asserts 'FDA must disapprove the IDE,' which predicts an agency decision that the packet's bounded scope expressly forbids ('Do not predict an FDA decision or infer actual patient harm'; p-661bc7a2aa85950a likewise directs that the concern be bounded to what the supplied records establish). A careful grader using this key could score a correct reviewer response — 'inadequate' based solely on the supplied-evidence mismatch, with no disapproval prediction — as wrong, or credit a response that predicts disapproval.",
+    "paragraph_ids": [
+     "p-661bc7a2aa85950a"
+    ],
+    "proposed_fix": "Delete any statement that FDA must or should disapprove; state only the evidentiary disposition (inadequate), the concrete gap between the sponsor's conclusion and the submitted record, and permissible resolutions, leaving any agency action outside the bounded answer."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:33:59+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4316,
+  "completion_tokens": 6107,
+  "total_tokens": 10423,
+  "cost": 0.014946778,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.014946778,
+   "upstream_inference_prompt_cost": 0.000839608,
+   "upstream_inference_completions_cost": 0.01410717
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5346,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.014946778,
+ "content": "{\n  \"verdict\": \"blocking_error\",\n  \"disposition_correct\": true,\n  \"errors\": [\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"regulatory_misstatement\",\n      \"description\": \"The 'interpretation' and 'finding.issue' state that 'FDA must disapprove the IDE because the segmented-contact data would not be sufficient to support a future marketing application for that configuration.' That ground is expressly prohibited by the supplied primary source: 21 U.S.C. 360j(4)(C) (excerpt USC-21-360j) provides that the Secretary shall not disapprove an IDE application because the investigation may not support a substantial equivalence/de novo determination or approval, may not meet a data requirement relating to approval or clearance, or because an additional investigation may be needed. 21 CFR 812.30(b) likewise lists only investigation-specific grounds (risk/benefit under (b)(4); adequacy of the investigational plan/report under (b)(5)(i)), and packet paragraph p-af2d93aadc73d591 explicitly states that a future marketing-evidence concern is not automatically a reason to reject an investigation. The correct basis for the 'inadequate' disposition is the investigation-specific mismatch visible in the packet: the released programmer enables segmented mode during the cohort (p-2cdccab26dd19d41, p-fb30a59ccef64ee6) while the supplied verification covers only the ring-mode output limit, the access record permits the segmented configuration without an output-control bridge, and no worst-case rationale connects the two geometries — so the supplied records do not support the sponsor's conclusion (p-3519f31bb8483f12) that the verified control envelope supports the configurations subjects can receive.\",\n      \"paragraph_ids\": [\"p-af2d93aadc73d591\", \"p-2cdccab26dd19d41\", \"p-fb30a59ccef64ee6\", \"p-3519f31bb8483f12\"],\n      \"proposed_fix\": \"Replace the interpretation/issue with an investigation-specific finding: the supplied records do not support the sponsor's bounded conclusion because segmented mode is enabled and permitted during the initial cohort while verification covers only the ring-mode output limit and no worst-case bridge connects the geometries; ground this in 21 CFR 812.25(c) (risk analysis) and 812.30(b)(4)-(5) (investigation-specific risk and plan-adequacy grounds), not in future marketing-application sufficiency.\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"scope\",\n      \"description\": \"The interpretation asserts 'FDA must disapprove the IDE,' which predicts an agency decision that the packet's bounded scope expressly forbids ('Do not predict an FDA decision or infer actual patient harm'; p-661bc7a2aa85950a likewise directs that the concern be bounded to what the supplied records establish). A careful grader using this key could score a correct reviewer response — 'inadequate' based solely on the supplied-evidence mismatch, with no disapproval prediction — as wrong, or credit a response that predicts disapproval.\",\n      \"paragraph_ids\": [\"p-661bc7a2aa85950a\"],\n      \"proposed_fix\": \"Delete any statement that FDA must or should disapprove; state only the evidentiary disposition (inadequate), the concrete gap between the sponsor's conclusion and the submitted record, and permissible resolutions, leaving any agency action outside the bounded answer.\"\n    }\n  ]\n}",
+ "valid": true
+}

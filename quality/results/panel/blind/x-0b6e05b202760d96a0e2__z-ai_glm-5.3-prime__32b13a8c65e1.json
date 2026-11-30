@@ -1,0 +1,87 @@
+{
+ "stage": "blind",
+ "item": "x-0b6e05b202760d96a0e2",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "32b13a8c65e1848c46d4ee48db999f9958b93eb8baf24f8d5f8f148839661100",
+ "started_utc": "2026-11-26T04:32:29+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0b6e05b202760d96a0e2:z-ai/glm-5.3-prime:32b13a8c65e1:1:20261126T043229991255"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.82,
+  "decisive_reason": "The sponsor's conclusion is narrowly bounded to occlusion-detection coverage of the labeled fluid range in comparison with the predicate. The submitted record (p-914da82b94068c8e, restated at p-f2bb52f0d07dc7f7) states that completed comparison testing at the high-viscosity endpoint met the stated occlusion-detection criteria for both device and predicate, and that an engineering rationale links increasing flow resistance to progressively later detection with checks supporting that direction across the labeled range. This is exactly the mechanism-based bounding argument that p-4888f0e2483af678 identifies as capable of supporting the claim without testing every fluid, and it goes beyond a generic assurance. The sponsor expressly disclaims any conclusion about all failure modes or an SE decision (p-a927a0d1374d58a3), so no overreach is present.",
+  "decisive_paragraph_ids": [
+   "p-914da82b94068c8e",
+   "p-f2bb52f0d07dc7f7",
+   "p-4888f0e2483af678",
+   "p-a927a0d1374d58a3"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The packet describes the tests and rationale only summarily; no actual test data, acceptance criteria values, or the 'checks' across the labeled range are shown, so one could argue the evidence is asserted rather than supplied. However, under the packet's own framing the supplied records themselves constitute the record, and the bounding relationship (worst-case high-viscosity endpoint plus monotonic mechanism) is explicitly stated.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "Testing at intermediate viscosities or free-flow conditions is absent from the packet, so coverage of the full labeled range cannot be shown. This fails because the conclusion is about occlusion detection, and the packet supplies a rationale for why the tested endpoint bounds that specific behavior, which is the exact evidentiary route the packet's own context paragraph anticipates.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "Verbatim duplication: p-f2bb52f0d07dc7f7 in the 'Sponsor conclusion' document is identical to p-914da82b94068c8e in the 'Submitted record' document, blurring the line between the sponsor's conclusion and the underlying evidence."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-4888f0e2483af678",
+    "description": "The sentence 'a generic assurance alone would not establish that relationship' sets a threshold without defining what distinguishes a 'generic assurance' from the supplied engineering rationale; the packet never states what the reported 'checks' actually were, leaving the strength of the bounding argument somewhat under-specified."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "Minor wording imprecision in p-d7e9428f02d6c99c: 807.100(b)(1) requires that the device have the same intended use as the predicate, which the paraphrase renders as 'criteria that include the predicate's intended use' — substantively consistent but loosely phrased.",
+    "The paraphrase correctly softens the guidance's 'should' to 'recommends', correctly labels the guidance as nonbinding, and correctly flags the scenario-premise sentence as not source text; no invented requirements or overstated modality detected."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:32:43+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5723,
+  "completion_tokens": 1898,
+  "total_tokens": 7621,
+  "cost": 0.0127548,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5120,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0127548,
+   "upstream_inference_prompt_cost": 0.00273336,
+   "upstream_inference_completions_cost": 0.01002144
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1063,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0127548,
+ "content": "{\n \"disposition\": \"supported\",\n \"confidence\": 0.82,\n \"decisive_reason\": \"The sponsor's conclusion is narrowly bounded to occlusion-detection coverage of the labeled fluid range in comparison with the predicate. The submitted record (p-914da82b94068c8e, restated at p-f2bb52f0d07dc7f7) states that completed comparison testing at the high-viscosity endpoint met the stated occlusion-detection criteria for both device and predicate, and that an engineering rationale links increasing flow resistance to progressively later detection with checks supporting that direction across the labeled range. This is exactly the mechanism-based bounding argument that p-4888f0e2483af678 identifies as capable of supporting the claim without testing every fluid, and it goes beyond a generic assurance. The sponsor expressly disclaims any conclusion about all failure modes or an SE decision (p-a927a0d1374d58a3), so no overreach is present.\",\n \"decisive_paragraph_ids\": [\"p-914da82b94068c8e\", \"p-f2bb52f0d07dc7f7\", \"p-4888f0e2483af678\", \"p-a927a0d1374d58a3\"],\n \"alternatives\": [\n  {\n   \"disposition\": \"inadequate\",\n   \"argument\": \"The packet describes the tests and rationale only summarily; no actual test data, acceptance criteria values, or the 'checks' across the labeled range are shown, so one could argue the evidence is asserted rather than supplied. However, under the packet's own framing the supplied records themselves constitute the record, and the bounding relationship (worst-case high-viscosity endpoint plus monotonic mechanism) is explicitly stated.\",\n   \"strength\": \"weak\"\n  },\n  {\n   \"disposition\": \"not_evidenced\",\n   \"argument\": \"Testing at intermediate viscosities or free-flow conditions is absent from the packet, so coverage of the full labeled range cannot be shown. This fails because the conclusion is about occlusion detection, and the packet supplies a rationale for why the tested endpoint bounds that specific behavior, which is the exact evidentiary route the packet's own context paragraph anticipates.\",\n   \"strength\": \"weak\"\n  }\n ],\n \"packet_defects\": [\n  {\n   \"type\": \"other\",\n   \"paragraph_id\": \"p-f2bb52f0d07dc7f7\",\n   \"description\": \"Verbatim duplication: p-f2bb52f0d07dc7f7 in the 'Sponsor conclusion' document is identical to p-914da82b94068c8e in the 'Submitted record' document, blurring the line between the sponsor's conclusion and the underlying evidence.\"\n  },\n  {\n   \"type\": \"ambiguity\",\n   \"paragraph_id\": \"p-4888f0e2483af678\",\n   \"description\": \"The sentence 'a generic assurance alone would not establish that relationship' sets a threshold without defining what distinguishes a 'generic assurance' from the supplied engineering rationale; the packet never states what the reported 'checks' actually were, leaving the strength of the bounding argument somewhat under-specified.\"\n  }\n ],\n \"authority_check\": {\n  \"faithful\": true,\n  \"issues\": [\n   \"Minor wording imprecision in p-d7e9428f02d6c99c: 807.100(b)(1) requires that the device have the same intended use as the predicate, which the paraphrase renders as 'criteria that include the predicate's intended use' — substantively consistent but loosely phrased.\",\n   \"The paraphrase correctly softens the guidance's 'should' to 'recommends', correctly labels the guidance as nonbinding, and correctly flags the scenario-premise sentence as not source text; no invented requirements or overstated modality detected.\"\n   ]\n }\n}",
+ "valid": true
+}

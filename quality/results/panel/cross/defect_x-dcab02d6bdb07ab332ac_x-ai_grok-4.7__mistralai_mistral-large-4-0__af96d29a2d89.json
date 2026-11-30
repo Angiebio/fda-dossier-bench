@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-dcab02d6bdb07ab332ac_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "af96d29a2d89d9fcc5623c172002c52e5ccf8bf50ff36039bf4a3c9fc3e18122",
+ "started_utc": "2026-11-26T03:58:01+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-dcab02d6bdb07ab332ac_x-ai_grok-4.7:mistralai/mistral-large-4-0:af96d29a2d89:1:20261126T035801298923"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection fails because the answer-key disposition does not turn on the paraphrase's verb. p-c86d61988e35c443 compresses the guidance's nonbinding 'should' language (method 'should be decided upon prospectively'; SAP 'should not be changed after unmasking'; definitive analyses 'should be prespecified' in the multiple-testing strategy) into a trial-internal rule that confirmatory claims follow the prespecified procedure — a reading the excerpts support and the answer key never relies on. The not_evidenced disposition rests solely on the conceded absence of the operative multiplicity appendix, and that absence is decisive: with H1 p=0.060 and H2 p=0.010 at familywise two-sided 0.05, H2 is significant under equal-split Bonferroni/Holm/Hochberg (0.010 < 0.025) but not under a prespecified unequal allocation (weighted Bonferroni giving H2 alpha=0.005) or an H1-first fixed-sequence/gatekeeping order, all of which the guidance permits. Because the identical p-values are procedure-dependent and no supplied record identifies the operative procedure, the packet can neither confirm nor refute the sponsor's H2 claim, so the answer-key entry is correct and the alleged misstatement is immaterial."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:58:50+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11494,
+  "completion_tokens": 5188,
+  "total_tokens": 16682,
+  "cost": 0.0124894,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10240,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0124894,
+   "upstream_inference_prompt_cost": 0.0015946,
+   "upstream_inference_completions_cost": 0.0108948
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4887,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0124894,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection fails because the answer-key disposition does not turn on the paraphrase's verb. p-c86d61988e35c443 compresses the guidance's nonbinding 'should' language (method 'should be decided upon prospectively'; SAP 'should not be changed after unmasking'; definitive analyses 'should be prespecified' in the multiple-testing strategy) into a trial-internal rule that confirmatory claims follow the prespecified procedure — a reading the excerpts support and the answer key never relies on. The not_evidenced disposition rests solely on the conceded absence of the operative multiplicity appendix, and that absence is decisive: with H1 p=0.060 and H2 p=0.010 at familywise two-sided 0.05, H2 is significant under equal-split Bonferroni/Holm/Hochberg (0.010 < 0.025) but not under a prespecified unequal allocation (weighted Bonferroni giving H2 alpha=0.005) or an H1-first fixed-sequence/gatekeeping order, all of which the guidance permits. Because the identical p-values are procedure-dependent and no supplied record identifies the operative procedure, the packet can neither confirm nor refute the sponsor's H2 claim, so the answer-key entry is correct and the alleged misstatement is immaterial.\"}",
+ "valid": true
+}

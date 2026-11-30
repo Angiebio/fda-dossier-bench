@@ -1,0 +1,93 @@
+{
+ "stage": "blind",
+ "item": "x-51eb34f4304af1dfebaf",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "733cf7e23da64a656f74cd9ea5981fdc8b26f26c5abaffc5693b7c196d1f93a6",
+ "started_utc": "2026-11-25T22:30:09+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-51eb34f4304af1dfebaf:x-ai/grok-4.7:733cf7e23da6:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:32:32+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11549,
+  "completion_tokens": 10835,
+  "total_tokens": 22384,
+  "cost": 0.08638,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.08638,
+   "upstream_inference_prompt_cost": 0.02137,
+   "upstream_inference_completions_cost": 0.06501
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10039,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.08638,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.78, \"decisive_reason\": \"The sponsor's conclusion is expressly limited to an independent standalone assessment at the three studied hospitals and named scanner types, and it disclaims both cross-institution generalization and any rule that shared sites necessarily invalidate independence. The supplied record supports that bounded claim: a prespecified patient-level split with no shared patients, later collection, sequestration from development, a single post-freeze evaluation, and no reported test-driven tuning. IMDRF principle 4 requires sources of dependence, including sites, to be considered and addressed in a risk-proportionate way; it is not a universal site-separation mandate, and same-hospital sampling alone does not contradict the conclusion as stated.\", \"decisive_paragraph_ids\": [\"p-4b93d6cf90fc32f0\", \"p-9d397fabbd23ce81\", \"p-a1dfcb7adee05834\", \"p-b047e7bfbd603ee7\", \"p-806d62d6c4bb12d7\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"Test examinations came from the same three hospitals used in development, and principle 4 plus the draft lifecycle guidance treat site and acquisition dependence as matters that must be addressed, with different sites the general example of independence. A reviewer could treat 'independent' as overclaimed, and 'no tuning is reported' as short of an affirmative no-leakage showing.\", \"strength\": \"moderate\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"Hospitals and scanners are only referred to as named or stated, subgroup results are said to accompany the claim but are not in the supplied passages, and the tuning sentence can be read as absence of a report. On that reading, full independence cannot be confirmed or refuted from the packet.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-9d397fabbd23ce81\", \"description\": \"'No test-driven model or threshold tuning is reported' can mean either a documented negative finding or merely that the packet contains no tuning report. The same sentence is repeated in p-d6a60aef5e942a23.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-9d397fabbd23ce81\", \"description\": \"'Site and scanner subgroup results accompany the bounded claim,' and p-b047e7bfbd603ee7 refers to named scanner types, but neither the subgroup results nor the hospital or scanner names appear in the supplied passages. p-5892f0858ea35904 limits this review to included passages while also saying the sponsor may hold other records, so accompaniment is unclear.\"}, {\"type\": \"factual_error\", \"paragraph_id\": \"p-806d62d6c4bb12d7\", \"description\": \"The paraphrase says external validation is proportionate to 'context and risk.' IMDRF principle 4 says only that the extent of external validation is proportionate to risk.\"}], \"authority_check\": {\"faithful\": true, \"issues\": [\"Adds 'context' to the proportionality clause; IMDRF/AIML WG/N88 principle 4 states that the extent of external validation is proportionate to risk, and that patients, sites, and data acquisition are considered and addressed to assure appropriate independence.\", \"The cited FDA GMLP page excerpt does not quote principle 4; it only identifies the IMDRF guiding principles. The operative wording is in IMDRF/AIML WG/N88 FINAL:2025. The paraphrase does not upgrade 'guiding principles' into a must, and 'not a binding universal site-separation law' is consistent with that status.\"]}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.78,
+  "decisive_reason": "The sponsor's conclusion is expressly limited to an independent standalone assessment at the three studied hospitals and named scanner types, and it disclaims both cross-institution generalization and any rule that shared sites necessarily invalidate independence. The supplied record supports that bounded claim: a prespecified patient-level split with no shared patients, later collection, sequestration from development, a single post-freeze evaluation, and no reported test-driven tuning. IMDRF principle 4 requires sources of dependence, including sites, to be considered and addressed in a risk-proportionate way; it is not a universal site-separation mandate, and same-hospital sampling alone does not contradict the conclusion as stated.",
+  "decisive_paragraph_ids": [
+   "p-4b93d6cf90fc32f0",
+   "p-9d397fabbd23ce81",
+   "p-a1dfcb7adee05834",
+   "p-b047e7bfbd603ee7",
+   "p-806d62d6c4bb12d7"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "Test examinations came from the same three hospitals used in development, and principle 4 plus the draft lifecycle guidance treat site and acquisition dependence as matters that must be addressed, with different sites the general example of independence. A reviewer could treat 'independent' as overclaimed, and 'no tuning is reported' as short of an affirmative no-leakage showing.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "Hospitals and scanners are only referred to as named or stated, subgroup results are said to accompany the claim but are not in the supplied passages, and the tuning sentence can be read as absence of a report. On that reading, full independence cannot be confirmed or refuted from the packet.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-9d397fabbd23ce81",
+    "description": "'No test-driven model or threshold tuning is reported' can mean either a documented negative finding or merely that the packet contains no tuning report. The same sentence is repeated in p-d6a60aef5e942a23."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-9d397fabbd23ce81",
+    "description": "'Site and scanner subgroup results accompany the bounded claim,' and p-b047e7bfbd603ee7 refers to named scanner types, but neither the subgroup results nor the hospital or scanner names appear in the supplied passages. p-5892f0858ea35904 limits this review to included passages while also saying the sponsor may hold other records, so accompaniment is unclear."
+   },
+   {
+    "type": "factual_error",
+    "paragraph_id": "p-806d62d6c4bb12d7",
+    "description": "The paraphrase says external validation is proportionate to 'context and risk.' IMDRF principle 4 says only that the extent of external validation is proportionate to risk."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "Adds 'context' to the proportionality clause; IMDRF/AIML WG/N88 principle 4 states that the extent of external validation is proportionate to risk, and that patients, sites, and data acquisition are considered and addressed to assure appropriate independence.",
+    "The cited FDA GMLP page excerpt does not quote principle 4; it only identifies the IMDRF guiding principles. The operative wording is in IMDRF/AIML WG/N88 FINAL:2025. The paraphrase does not upgrade 'guiding principles' into a must, and 'not a binding universal site-separation law' is consistent with that status."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

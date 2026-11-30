@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-0e5bb0660e581c20c61e_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "e8ead049106af915a3b62ec11de3c0c943020a330f6cf2ce8d3825e54a72323f",
+ "started_utc": "2026-11-26T03:45:00+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-0e5bb0660e581c20c61e_x-ai_grok-4.7:z-ai/glm-5.3-prime:e8ead049106a:1:20261126T034500533853"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection attacks the fidelity of a single paraphrase paragraph, but the answer key's 'not_evidenced' disposition does not depend on that paragraph: it rests on the packet's own records (the results extract's 80% figure with no identified denominator, timepoint, or outcome-handling rule, and an analysis-set appendix that was not supplied), which squarely establish that the evidence needed to test the sponsor's prespecified-primary-analysis claim is explicitly absent. The paragraph is expressly labeled a paraphrase, not a quotation, and its core gloss — that effectiveness evidence must support the actual claim in the target population — is consistent in substance with 21 CFR 860.7(e), even if its 'must' phrasing and prespecification aside go beyond the regulation's literal text. Even striking the paragraph entirely, the disposition and finding would be unchanged, so the objection is not correct as a challenge to the answer-key entry."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:45:07+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3898,
+  "completion_tokens": 783,
+  "total_tokens": 4681,
+  "cost": 0.005865984,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.005865984,
+   "upstream_inference_prompt_cost": 0.001731744,
+   "upstream_inference_completions_cost": 0.00413424
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 572,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.005865984,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection attacks the fidelity of a single paraphrase paragraph, but the answer key's 'not_evidenced' disposition does not depend on that paragraph: it rests on the packet's own records (the results extract's 80% figure with no identified denominator, timepoint, or outcome-handling rule, and an analysis-set appendix that was not supplied), which squarely establish that the evidence needed to test the sponsor's prespecified-primary-analysis claim is explicitly absent. The paragraph is expressly labeled a paraphrase, not a quotation, and its core gloss — that effectiveness evidence must support the actual claim in the target population — is consistent in substance with 21 CFR 860.7(e), even if its 'must' phrasing and prespecification aside go beyond the regulation's literal text. Even striking the paragraph entirely, the disposition and finding would be unchanged, so the objection is not correct as a challenge to the answer-key entry.\"}",
+ "valid": true
+}

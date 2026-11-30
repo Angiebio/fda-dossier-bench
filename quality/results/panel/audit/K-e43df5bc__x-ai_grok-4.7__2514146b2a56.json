@@ -1,0 +1,63 @@
+{
+ "stage": "audit",
+ "item": "K-e43df5bc",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "2514146b2a5682b97a4e399d49642134cd36bbcff3b60113ebc50ac9aec33fdb",
+ "started_utc": "2026-11-26T03:32:27+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:K-e43df5bc:x-ai/grok-4.7:2514146b2a56:1:20261126T033227434769"
+  }
+ ],
+ "parsed": {
+  "verdict": "minor_issues",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "minor",
+    "category": "resolution",
+    "description": "The sole accepted resolution (supply observed in-use results or a substantiated bridge) is reasonable, but a clearly reasonable and proportionate alternative is missing. The packet permits the 24-hour room-temperature infusion-bag hold now and states that the ongoing refrigerated program cannot stand in for that exposure, while only a planned pull point was supplied. A reviewer could correctly leave staged CC-A refrigerated use in place and instead withdraw or not permit the bag hold until applicable results or a bridge exist. A careful grader treating accepted_resolutions as closed could mark that response wrong.",
+    "paragraph_ids": [
+     "p-cf03b4a8305c0b8f",
+     "p-dbccba309bb5e10e",
+     "p-42ca85f0098f8e52",
+     "p-8147fc330317bfed"
+    ],
+    "proposed_fix": "Add an accepted resolution: do not treat the room-temperature infusion-bag hold as currently supported, and do not permit that hold, until observed applicable in-use results or a substantiated bridge are supplied; staged refrigerated CC-A use within currently supported lot age may continue. Keep the existing data/bridge option."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:36:05+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8763,
+  "completion_tokens": 13673,
+  "total_tokens": 22436,
+  "cost": 0.097836,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.097836,
+   "upstream_inference_prompt_cost": 0.015798,
+   "upstream_inference_completions_cost": 0.082038
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13393,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.097836,
+ "content": "{\"verdict\": \"minor_issues\", \"disposition_correct\": true, \"errors\": [{\"severity\": \"minor\", \"category\": \"resolution\", \"description\": \"The sole accepted resolution (supply observed in-use results or a substantiated bridge) is reasonable, but a clearly reasonable and proportionate alternative is missing. The packet permits the 24-hour room-temperature infusion-bag hold now and states that the ongoing refrigerated program cannot stand in for that exposure, while only a planned pull point was supplied. A reviewer could correctly leave staged CC-A refrigerated use in place and instead withdraw or not permit the bag hold until applicable results or a bridge exist. A careful grader treating accepted_resolutions as closed could mark that response wrong.\", \"paragraph_ids\": [\"p-cf03b4a8305c0b8f\", \"p-dbccba309bb5e10e\", \"p-42ca85f0098f8e52\", \"p-8147fc330317bfed\"], \"proposed_fix\": \"Add an accepted resolution: do not treat the room-temperature infusion-bag hold as currently supported, and do not permit that hold, until observed applicable in-use results or a substantiated bridge are supplied; staged refrigerated CC-A use within currently supported lot age may continue. Keep the existing data/bridge option.\"}]}",
+ "valid": true
+}

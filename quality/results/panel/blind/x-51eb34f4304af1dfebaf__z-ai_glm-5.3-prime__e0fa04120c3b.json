@@ -1,0 +1,91 @@
+{
+ "stage": "blind",
+ "item": "x-51eb34f4304af1dfebaf",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "e0fa04120c3b3733f066da2a64cf7aff5576105bc6d4d799673368296989c6e3",
+ "started_utc": "2026-11-25T22:41:20+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-51eb34f4304af1dfebaf:z-ai/glm-5.3-prime:e0fa04120c3b:1:20261125T224120143723"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.82,
+  "decisive_reason": "The submitted record (p-9d397fabbd23ce81) establishes each element the packet itself flags as decisive for independence (p-a1dfcb7adee05834): the split was prespecified by patient with no patient overlap, test data were sequestered from development, evaluated once after model freeze, with no test-driven tuning, and subgroup results accompany the claim. The sponsor's conclusion (p-4b93d6cf90fc32f0) is expressly bounded to the three studied hospitals and named scanner types and disclaims generalization, so the same-site testing does not contradict the bounded claim; the cited IMDRF/GMLP principle 4 is a non-binding guiding principle that asks sources of dependence (patients, sites, acquisition) to be considered and addressed, which the record does via bounding and subgroup analysis.",
+  "decisive_paragraph_ids": [
+   "p-9d397fabbd23ce81",
+   "p-a1dfcb7adee05834",
+   "p-4b93d6cf90fc32f0"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "Both IMDRF GMLP principle 4 and the FDA draft guidance identify shared sites as a potential source of dependence, and the FDA draft guidance states that, in general, test data should come from sites different from development sites; testing only at the three development hospitals could be viewed as a concrete mismatch with the independence the sponsor claims.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The record's assertions of sequestration and 'no test-driven tuning' are bare statements without underlying documentation (e.g., audit logs, protocol), so the independence claim cannot be verified from the packet.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-806d62d6c4bb12d7",
+    "description": "The paraphrase says external validation is 'proportionate to context and risk', whereas the IMDRF source says only 'proportionate to risk'; the added word 'context' slightly broadens the source language."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-d6a60aef5e942a23",
+    "description": "This paragraph in the 'Sponsor conclusion' document duplicates p-9d397fabbd23ce81 verbatim; the duplication blurs which document (submitted record vs. sponsor summary) is the evidentiary source and could let a reviewer treat the sponsor's own restatement as corroborating evidence."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-5892f0858ea35904",
+    "description": "The statement that 'references do not import unavailable results' plus the inventory-scope caveat leaves ambiguous whether site-level dependence analyses beyond the bounded subgroup results exist outside the packet; however, this does not defeat the bounded conclusion since it does not claim external validity."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "Minor: 'proportionate to context and risk' modestly overstates 'proportionate to risk' in IMDRF principle 4.",
+    "Otherwise accurate: GMLP principle 4 does list patients, sites and data acquisition as potential sources of dependence, and both the IMDRF document and the FDA web page present guiding principles as non-binding, so 'not a binding universal site-separation law' is a fair characterization; no invented requirement is present."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-25T22:41:33+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10487,
+  "completion_tokens": 1881,
+  "total_tokens": 12368,
+  "cost": 0.014475408,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 9728,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.014475408,
+   "upstream_inference_prompt_cost": 0.004543728,
+   "upstream_inference_completions_cost": 0.00993168
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1064,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.014475408,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.82,\n  \"decisive_reason\": \"The submitted record (p-9d397fabbd23ce81) establishes each element the packet itself flags as decisive for independence (p-a1dfcb7adee05834): the split was prespecified by patient with no patient overlap, test data were sequestered from development, evaluated once after model freeze, with no test-driven tuning, and subgroup results accompany the claim. The sponsor's conclusion (p-4b93d6cf90fc32f0) is expressly bounded to the three studied hospitals and named scanner types and disclaims generalization, so the same-site testing does not contradict the bounded claim; the cited IMDRF/GMLP principle 4 is a non-binding guiding principle that asks sources of dependence (patients, sites, acquisition) to be considered and addressed, which the record does via bounding and subgroup analysis.\",\n  \"decisive_paragraph_ids\": [\"p-9d397fabbd23ce81\", \"p-a1dfcb7adee05834\", \"p-4b93d6cf90fc32f0\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"Both IMDRF GMLP principle 4 and the FDA draft guidance identify shared sites as a potential source of dependence, and the FDA draft guidance states that, in general, test data should come from sites different from development sites; testing only at the three development hospitals could be viewed as a concrete mismatch with the independence the sponsor claims.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"The record's assertions of sequestration and 'no test-driven tuning' are bare statements without underlying documentation (e.g., audit logs, protocol), so the independence claim cannot be verified from the packet.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-806d62d6c4bb12d7\",\n      \"description\": \"The paraphrase says external validation is 'proportionate to context and risk', whereas the IMDRF source says only 'proportionate to risk'; the added word 'context' slightly broadens the source language.\"\n    },\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-d6a60aef5e942a23\",\n      \"description\": \"This paragraph in the 'Sponsor conclusion' document duplicates p-9d397fabbd23ce81 verbatim; the duplication blurs which document (submitted record vs. sponsor summary) is the evidentiary source and could let a reviewer treat the sponsor's own restatement as corroborating evidence.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-5892f0858ea35904\",\n      \"description\": \"The statement that 'references do not import unavailable results' plus the inventory-scope caveat leaves ambiguous whether site-level dependence analyses beyond the bounded subgroup results exist outside the packet; however, this does not defeat the bounded conclusion since it does not claim external validity.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"Minor: 'proportionate to context and risk' modestly overstates 'proportionate to risk' in IMDRF principle 4.\",\n      \"Otherwise accurate: GMLP principle 4 does list patients, sites and data acquisition as potential sources of dependence, and both the IMDRF document and the FDA web page present guiding principles as non-binding, so 'not a binding universal site-separation law' is a fair characterization; no invented requirement is present.\"\n    ]\n  }\n}",
+ "valid": true
+}

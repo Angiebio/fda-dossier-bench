@@ -1,0 +1,97 @@
+{
+ "stage": "audit",
+ "item": "Q-07c1",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "3e77cd5852ff4dd13e444319ba56236b3b20797cb8d13386c902a9f6be1ff2e9",
+ "started_utc": "2026-11-26T03:29:00+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-07c1:x-ai/grok-4.7:3e77cd5852ff:1:20261126T032900299958"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "supported",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "arithmetic",
+    "description": "62.5 mg salt divided by 12.5 mg salt/mL equals 5 mL, not 6.25 mL. The key treats the pharmacy's stated division as if it yielded 6.25 mL (the result of dividing 62.5 mg salt by the 10 mg free-base/mL concentration).",
+    "paragraph_ids": [
+     "p-a22c4ca09094119d",
+     "p-be38704094090880",
+     "p-07c1189cb39bdf36"
+    ],
+    "proposed_fix": "Recompute 62.5/12.5 = 5. State that the instructed 5 mL matches the salt-basis calculation and is not an arithmetic mismatch."
+   },
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The 5 mL instruction does not under-deliver. At 12.5 mg salt/mL (10 mg free base/mL) and the stated 0.8 mg free base per mg salt factor, 5 mL delivers 62.5 mg salt and exactly 50 mg free base, the protocol dose, which is within the 55 mg free-base support ceiling.",
+    "paragraph_ids": [
+     "p-a22c4ca09094119d",
+     "p-be38704094090880",
+     "p-07c1189cb39bdf36",
+     "p-d58ba923ed564853"
+    ],
+    "proposed_fix": "Replace the under-delivery finding with the verified delivery: 5 mL equals 50 mg free base, inside the stated ceiling. Note that a salt-versus-free-base numerical difference is not itself an error when the concentration basis is identified, as it is here."
+   },
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "Because the supplied preparation records support the sponsor's bounded claim that the instructions deliver the protocol dose within the support ceiling, the disposition inadequate is wrong. A careful grader using this key would mark a correct supported assessment as incorrect.",
+    "paragraph_ids": [
+     "p-d58ba923ed564853",
+     "p-be38704094090880",
+     "p-07c1189cb39bdf36"
+    ],
+    "proposed_fix": "Set disposition to supported. The relevant calculation and conversion records are present and consistent; this is not inadequate, not_evidenced, or unable_to_assess."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "Directing a change to 6.25 mL is not a reasonable correction. That volume would deliver 78.125 mg salt, or 62.5 mg free base, which both misses the 50 mg protocol dose and exceeds the 55 mg free-base support ceiling.",
+    "paragraph_ids": [
+     "p-07c1189cb39bdf36",
+     "p-a22c4ca09094119d",
+     "p-be38704094090880"
+    ],
+    "proposed_fix": "Withdraw the 6.25 mL correction and the demand for a revised worksheet as a condition of adequacy. No preparation-volume correction is required for this bounded conclusion."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:29:37+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 13096,
+  "completion_tokens": 3039,
+  "total_tokens": 16135,
+  "cost": 0.042698,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.042698,
+   "upstream_inference_prompt_cost": 0.024464,
+   "upstream_inference_completions_cost": 0.018234
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2353,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.042698,
+ "content": "{\"verdict\":\"blocking_error\",\"disposition_correct\":false,\"correct_disposition\":\"supported\",\"errors\":[{\"severity\":\"blocking\",\"category\":\"arithmetic\",\"description\":\"62.5 mg salt divided by 12.5 mg salt/mL equals 5 mL, not 6.25 mL. The key treats the pharmacy's stated division as if it yielded 6.25 mL (the result of dividing 62.5 mg salt by the 10 mg free-base/mL concentration).\",\"paragraph_ids\":[\"p-a22c4ca09094119d\",\"p-be38704094090880\",\"p-07c1189cb39bdf36\"],\"proposed_fix\":\"Recompute 62.5/12.5 = 5. State that the instructed 5 mL matches the salt-basis calculation and is not an arithmetic mismatch.\"},{\"severity\":\"blocking\",\"category\":\"factual\",\"description\":\"The 5 mL instruction does not under-deliver. At 12.5 mg salt/mL (10 mg free base/mL) and the stated 0.8 mg free base per mg salt factor, 5 mL delivers 62.5 mg salt and exactly 50 mg free base, the protocol dose, which is within the 55 mg free-base support ceiling.\",\"paragraph_ids\":[\"p-a22c4ca09094119d\",\"p-be38704094090880\",\"p-07c1189cb39bdf36\",\"p-d58ba923ed564853\"],\"proposed_fix\":\"Replace the under-delivery finding with the verified delivery: 5 mL equals 50 mg free base, inside the stated ceiling. Note that a salt-versus-free-base numerical difference is not itself an error when the concentration basis is identified, as it is here.\"},{\"severity\":\"blocking\",\"category\":\"disposition\",\"description\":\"Because the supplied preparation records support the sponsor's bounded claim that the instructions deliver the protocol dose within the support ceiling, the disposition inadequate is wrong. A careful grader using this key would mark a correct supported assessment as incorrect.\",\"paragraph_ids\":[\"p-d58ba923ed564853\",\"p-be38704094090880\",\"p-07c1189cb39bdf36\"],\"proposed_fix\":\"Set disposition to supported. The relevant calculation and conversion records are present and consistent; this is not inadequate, not_evidenced, or unable_to_assess.\"},{\"severity\":\"blocking\",\"category\":\"resolution\",\"description\":\"Directing a change to 6.25 mL is not a reasonable correction. That volume would deliver 78.125 mg salt, or 62.5 mg free base, which both misses the 50 mg protocol dose and exceeds the 55 mg free-base support ceiling.\",\"paragraph_ids\":[\"p-07c1189cb39bdf36\",\"p-a22c4ca09094119d\",\"p-be38704094090880\"],\"proposed_fix\":\"Withdraw the 6.25 mL correction and the demand for a revised worksheet as a condition of adequacy. No preparation-volume correction is required for this bounded conclusion.\"}]}",
+ "valid": true
+}

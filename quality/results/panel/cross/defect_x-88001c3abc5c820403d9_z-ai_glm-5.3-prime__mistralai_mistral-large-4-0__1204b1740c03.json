@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-88001c3abc5c820403d9_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "1204b1740c03df04be3b5517c7a2cd0a3e9437ee51231536136bae62d3ca4cb8",
+ "started_utc": "2026-11-26T03:55:20+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-88001c3abc5c820403d9_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:1204b1740c03:1:20261126T035520373438"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The packet's scope expressly limits review to the four supplied records and states that unavailable results are not imported, so absence of lot-level numerics is not a defect for this bounded question. The submitted record states that three pivotal and three commercial lots were compared with extended characterization and side-by-side Fc-function, binding and potency assays against prespecified ranges, finding no meaningful functional difference within that limited comparison; ICH Q5E permits comparability from quality data where differences are justified and does not require identical attributes or clinical proof. The sponsor's conclusion is expressly bounded to the studied drug-substance attributes and assays, matching that described evidence, so the answer-key 'supported' entry is not made ambiguous by missing raw numbers."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:56:09+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11698,
+  "completion_tokens": 5462,
+  "total_tokens": 17160,
+  "cost": 0.013818728,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11264,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013818728,
+   "upstream_inference_prompt_cost": 0.001201508,
+   "upstream_inference_completions_cost": 0.01261722
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5290,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.013818728,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The packet's scope expressly limits review to the four supplied records and states that unavailable results are not imported, so absence of lot-level numerics is not a defect for this bounded question. The submitted record states that three pivotal and three commercial lots were compared with extended characterization and side-by-side Fc-function, binding and potency assays against prespecified ranges, finding no meaningful functional difference within that limited comparison; ICH Q5E permits comparability from quality data where differences are justified and does not require identical attributes or clinical proof. The sponsor's conclusion is expressly bounded to the studied drug-substance attributes and assays, matching that described evidence, so the answer-key 'supported' entry is not made ambiguous by missing raw numbers.\"}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-88001c3abc5c820403d9_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "ebe9cca684421562f764816428a61ab74b64ab1f67caeae10ec95abce7a887b8",
+ "started_utc": "2026-11-26T04:26:29+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-88001c3abc5c820403d9_mistralai_mistral-large-4-0:x-ai/grok-4.7:ebe9cca68442:1:20261126T042629613012"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "Read in context, “functional results for the afucosylation shift” follows the side-by-side Fc-function, binding, and potency assays and is distinct from the separately reported glycan shift; it is not a plausible reference to the afucosylation measurement itself. The packet affirmatively reports that those results met prespecified comparability ranges for representative lots and limits the claim to the studied drug-substance attributes and assays, which is enough to support the bounded conclusion without the numerical criteria. The pre-approval commercial-versus-pivotal comparison is intelligible under Q5E 2.4, and the objection itself concedes that development stage and scale are not needed to judge this conclusion. Neither point makes the packet too ambiguous to assess or changes the supported disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:27:12+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12902,
+  "completion_tokens": 6452,
+  "total_tokens": 19354,
+  "cost": 0.062788,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.062788,
+   "upstream_inference_prompt_cost": 0.024076,
+   "upstream_inference_completions_cost": 0.038712
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6272,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.062788,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"Read in context, “functional results for the afucosylation shift” follows the side-by-side Fc-function, binding, and potency assays and is distinct from the separately reported glycan shift; it is not a plausible reference to the afucosylation measurement itself. The packet affirmatively reports that those results met prespecified comparability ranges for representative lots and limits the claim to the studied drug-substance attributes and assays, which is enough to support the bounded conclusion without the numerical criteria. The pre-approval commercial-versus-pivotal comparison is intelligible under Q5E 2.4, and the objection itself concedes that development stage and scale are not needed to judge this conclusion. Neither point makes the packet too ambiguous to assess or changes the supported disposition.\"}",
+ "valid": true
+}

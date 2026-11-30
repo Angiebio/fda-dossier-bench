@@ -1,0 +1,92 @@
+{
+  "schema_version": "tv4-mvp-observations-1",
+  "run_id": "synthetic-development-22NOV2026",
+  "source_artifact_sha256": "37920293b6c0a295fa00635712b7be197cc84c5ae063496d421514b1c5075b2e",
+  "resource_label": "low effort, 4,096-token generation cap",
+  "models": [
+    {
+      "model_id": "openai/gpt-6-astra",
+      "attempts": 30,
+      "succeeded_evaluations": 30,
+      "schema_valid": 30,
+      "status_agreements": 30,
+      "complete_witness_sets": 30,
+      "mechanical_agreements": 30,
+      "semantic_score": null,
+      "expert_correctness": null,
+      "cost_usd": "1.3216485",
+      "receipt_sha256": "196261652f13831955ae7a3264c3147ddfdcfb80bcf358dbbcb78f1fb144761b",
+      "notes": "Requested resource setting; see live-results.html for observed cap flags and whole-configuration eligibility. Evaluation counts retain every attempt. Answers remain agent-proposed."
+    },
+    {
+      "model_id": "anthropic/claude-fable-5.2",
+      "attempts": 30,
+      "succeeded_evaluations": 30,
+      "schema_valid": 30,
+      "status_agreements": 27,
+      "complete_witness_sets": 27,
+      "mechanical_agreements": 27,
+      "semantic_score": null,
+      "expert_correctness": null,
+      "cost_usd": "1.872200",
+      "receipt_sha256": "353aa3db2452b2f35d67e0f35c6fc57b7175b19a46567aa9717f403ba43a42ab",
+      "notes": "Requested resource setting; see live-results.html for observed cap flags and whole-configuration eligibility. Evaluation counts retain every attempt. Answers remain agent-proposed."
+    },
+    {
+      "model_id": "google/gemini-4-carbon",
+      "attempts": 30,
+      "succeeded_evaluations": 30,
+      "schema_valid": 30,
+      "status_agreements": 30,
+      "complete_witness_sets": 30,
+      "mechanical_agreements": 30,
+      "semantic_score": null,
+      "expert_correctness": null,
+      "cost_usd": "0.370034",
+      "receipt_sha256": "ead5514b031d4727ccc8faf7dd9b5a3f238a2a4bbbb53a51ca6880a68fc2b01b",
+      "notes": "Requested resource setting; see live-results.html for observed cap flags and whole-configuration eligibility. Evaluation counts retain every attempt. Answers remain agent-proposed."
+    },
+    {
+      "model_id": "deepseek/deepseek-v4-pro-0813",
+      "attempts": 30,
+      "succeeded_evaluations": 28,
+      "schema_valid": 28,
+      "status_agreements": 18,
+      "complete_witness_sets": 26,
+      "mechanical_agreements": 18,
+      "semantic_score": null,
+      "expert_correctness": null,
+      "cost_usd": "0.159688232",
+      "receipt_sha256": "ddef1fb00bb54eae77c40f7ac7fab3700a14b9dba7c56f47b8dc4a75a75ddf62",
+      "notes": "Requested resource setting; see live-results.html for observed cap flags and whole-configuration eligibility. Evaluation counts retain every attempt. Answers remain agent-proposed."
+    },
+    {
+      "model_id": "qwen/qwen4-max",
+      "attempts": 30,
+      "succeeded_evaluations": 30,
+      "schema_valid": 30,
+      "status_agreements": 28,
+      "complete_witness_sets": 29,
+      "mechanical_agreements": 28,
+      "semantic_score": null,
+      "expert_correctness": null,
+      "cost_usd": "0.228990945",
+      "receipt_sha256": "90c7803e40c02dc0b1f61d67ab5e909edc925b75e24ef1a8f61cc5585fbec80f",
+      "notes": "Requested resource setting; see live-results.html for observed cap flags and whole-configuration eligibility. Evaluation counts retain every attempt. Answers remain agent-proposed."
+    },
+    {
+      "model_id": "moonshotai/kimi-k3.1-pro",
+      "attempts": 30,
+      "succeeded_evaluations": 30,
+      "schema_valid": 30,
+      "status_agreements": 27,
+      "complete_witness_sets": 29,
+      "mechanical_agreements": 27,
+      "semantic_score": null,
+      "expert_correctness": null,
+      "cost_usd": "0.2582568",
+      "receipt_sha256": "a9381b3eca07094ed3a32fc33d2da23832eca34c7396740a5729169463d58cb7",
+      "notes": "Requested resource setting; see live-results.html for observed cap flags and whole-configuration eligibility. Evaluation counts retain every attempt. Answers remain agent-proposed."
+    }
+  ]
+}

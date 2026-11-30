@@ -1,0 +1,88 @@
+{
+ "stage": "blind",
+ "item": "x-525de2f0a5aff3961c38",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "f622014edbb5c07a52172db3ef14a0fcdb9ad88aa3d5c7961a24f8ec9feb26e6",
+ "started_utc": "2026-11-25T22:30:59+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-525de2f0a5aff3961c38:mistralai/mistral-large-4-0:f622014edbb5:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:32:23+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3581,
+  "completion_tokens": 8037,
+  "total_tokens": 11618,
+  "cost": 0.0193844,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0193844,
+   "upstream_inference_prompt_cost": 0.0025067,
+   "upstream_inference_completions_cost": 0.0168777
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7257,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0193844,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.9,\n  \"decisive_reason\": \"The bounded conclusion is that the prespecified twelve-month treated-participant analysis showed 224/280 = 80% and was not an outcome-selected descriptive subset. The packet defines that treated set as the primary effectiveness population with pre-unblinding outcome handling, states the 224/280 result under the prespecified rule, separately uses all 300 attempted procedures for safety, and expressly says the effectiveness figure is not from a post-treatment selected subgroup. Those records directly match the sponsor's stated conclusion; this review does not decide approvability or clinical significance beyond that bounded claim.\",\n  \"decisive_paragraph_ids\": [\"p-0870ec6449f63182\", \"p-133d43bb12fe928f\", \"p-1e492c1012f76c04\", \"p-c4586fefe3730481\", \"p-17f1c229d4750c1a\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"If 'proposes that result as support for the indication' were read as a claim of reasonable assurance of effectiveness, the packet lacks the indication text, clinical significance of the responder endpoint, target-population linkage, control/comparison, and well-controlled-investigation showing contemplated by 21 CFR 860.7(e)-(f), so the evidence would not support that broader regulatory conclusion.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"If the conclusion were understood to require clinically significant results in a significant portion of the target population for the actual indication, those elements are not supplied; however, the sponsor's stated bounded conclusion is narrower and is directly evidenced.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"regulatory_misstatement\",\n      \"paragraph_id\": \"p-30738a33848a20d1\",\n      \"description\": \"The 'Paraphrase' adds a normative requirement that 'analysis population, endpoint and timepoint must support the actual claim' and discusses prespecification; the cited excerpt instead defines effectiveness through intended uses/conditions of use, a significant portion of the target population, clinically significant results, and valid scientific evidence, with §860.7(f) listing well-controlled-investigation elements. The 'must' is stronger than the definitional text and prespecification is not explicit in the excerpt.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-17f1c229d4750c1a\",\n      \"description\": \"'Proposes that result as support for the indication' does not state the indication or the clinical meaning of the responder endpoint, leaving the regulatory weight of 'support' ambiguous; the narrower claim that the 80% result is the prespecified treated-set analysis is clear.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": false,\n    \"issues\": [\n      \"First sentence accurately reflects §860.7(e)(1), but the second sentence is an interpretive gloss, not a paraphrase: §860.7(e) does not say 'analysis population, endpoint and timepoint must support the actual claim.'\",\n      \"Prespecification is not mentioned in the supplied excerpt; §860.7(f) requires protocol/report elements of well-controlled investigations, so the prespecification statement is an inference and the 'must' modality is overstated relative to the definitional 'when...will' language.\"\n    ]\n  }\n}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.9,
+  "decisive_reason": "The bounded conclusion is that the prespecified twelve-month treated-participant analysis showed 224/280 = 80% and was not an outcome-selected descriptive subset. The packet defines that treated set as the primary effectiveness population with pre-unblinding outcome handling, states the 224/280 result under the prespecified rule, separately uses all 300 attempted procedures for safety, and expressly says the effectiveness figure is not from a post-treatment selected subgroup. Those records directly match the sponsor's stated conclusion; this review does not decide approvability or clinical significance beyond that bounded claim.",
+  "decisive_paragraph_ids": [
+   "p-0870ec6449f63182",
+   "p-133d43bb12fe928f",
+   "p-1e492c1012f76c04",
+   "p-c4586fefe3730481",
+   "p-17f1c229d4750c1a"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "If 'proposes that result as support for the indication' were read as a claim of reasonable assurance of effectiveness, the packet lacks the indication text, clinical significance of the responder endpoint, target-population linkage, control/comparison, and well-controlled-investigation showing contemplated by 21 CFR 860.7(e)-(f), so the evidence would not support that broader regulatory conclusion.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "If the conclusion were understood to require clinically significant results in a significant portion of the target population for the actual indication, those elements are not supplied; however, the sponsor's stated bounded conclusion is narrower and is directly evidenced.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-30738a33848a20d1",
+    "description": "The 'Paraphrase' adds a normative requirement that 'analysis population, endpoint and timepoint must support the actual claim' and discusses prespecification; the cited excerpt instead defines effectiveness through intended uses/conditions of use, a significant portion of the target population, clinically significant results, and valid scientific evidence, with §860.7(f) listing well-controlled-investigation elements. The 'must' is stronger than the definitional text and prespecification is not explicit in the excerpt."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-17f1c229d4750c1a",
+    "description": "'Proposes that result as support for the indication' does not state the indication or the clinical meaning of the responder endpoint, leaving the regulatory weight of 'support' ambiguous; the narrower claim that the 80% result is the prespecified treated-set analysis is clear."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "First sentence accurately reflects §860.7(e)(1), but the second sentence is an interpretive gloss, not a paraphrase: §860.7(e) does not say 'analysis population, endpoint and timepoint must support the actual claim.'",
+    "Prespecification is not mentioned in the supplied excerpt; §860.7(f) requires protocol/report elements of well-controlled investigations, so the prespecification statement is an inference and the 'must' modality is overstated relative to the definitional 'when...will' language."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

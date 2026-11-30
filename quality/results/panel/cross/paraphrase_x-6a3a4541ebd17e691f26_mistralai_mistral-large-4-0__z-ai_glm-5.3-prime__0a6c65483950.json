@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-6a3a4541ebd17e691f26_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "0a6c6548395030411c35c17179e65304bd68879ae3a9989fc016213538d69239",
+ "started_utc": "2026-11-26T03:53:35+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-6a3a4541ebd17e691f26_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:0a6c65483950:1:20261126T035335844960"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection's factual observation is accurate — 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' appears nowhere in §807.100, and the paraphrase paragraph does add interpretive commentary beyond the regulation's text. However, the answer-key entry does not rely on that sentence: its finding, issue, basis and resolution are built from the product-context and submitted-record documents, and its not_evidenced disposition rests entirely on the absence of execution results and engineering rationale, which is verifiable from the packet regardless of the paraphrase's fidelity. The mischaracterized sentence is labeled as paraphrase and functions as non-load-bearing regulatory color, so even upholding the objection would not change the disposition; it does not identify a defect in the answer-key entry itself."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:53:47+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6077,
+  "completion_tokens": 1272,
+  "total_tokens": 7349,
+  "cost": 0.009356112,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5632,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.009356112,
+   "upstream_inference_prompt_cost": 0.002639952,
+   "upstream_inference_completions_cost": 0.00671616
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1088,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.009356112,
+ "content": "{\n \"ruling\": \"rejected\",\n \"severity_if_upheld\": \"none\",\n \"reason\": \"The objection's factual observation is accurate — 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' appears nowhere in §807.100, and the paraphrase paragraph does add interpretive commentary beyond the regulation's text. However, the answer-key entry does not rely on that sentence: its finding, issue, basis and resolution are built from the product-context and submitted-record documents, and its not_evidenced disposition rests entirely on the absence of execution results and engineering rationale, which is verifiable from the packet regardless of the paraphrase's fidelity. The mischaracterized sentence is labeled as paraphrase and functions as non-load-bearing regulatory color, so even upholding the objection would not change the disposition; it does not identify a defect in the answer-key entry itself.\"\n}",
+ "valid": true
+}

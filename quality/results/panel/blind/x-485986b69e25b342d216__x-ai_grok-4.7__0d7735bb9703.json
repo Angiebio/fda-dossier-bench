@@ -1,0 +1,80 @@
+{
+ "stage": "blind",
+ "item": "x-485986b69e25b342d216",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "0d7735bb9703814aa8bddc4826d12b02b2a1cc28e753c1cd6017a0576dd64f85",
+ "started_utc": "2026-11-26T04:11:01+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-485986b69e25b342d216:x-ai/grok-4.7:0d7735bb9703:1:20261126T041101042065"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.86,
+  "decisive_reason": "The sponsor concludes that 5 mL of stock described only as 10 mg/mL will deliver the 50 mg free-base protocol dose and stay within the 55 mg free-base support ceiling. That conclusion is true only if 10 mg/mL is a free-base concentration (50 mg free base); if it is salt mass, the stated 0.8 conversion yields 40 mg free base, which misses the protocol dose. The packet expressly states that the reference needed to assign salt versus free-base basis was not supplied and cannot be determined from these records, so the claim can be neither shown nor refuted.",
+  "decisive_paragraph_ids": [
+   "p-d58ba923ed564853",
+   "p-be38704094090880",
+   "p-a22c4ca09094119d",
+   "p-07c1189cb39bdf36",
+   "p-9bcacb4bc9149e60"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The instruction, protocol dose, ceiling, and conversion are all supplied, and the unassigned concentration basis is a concrete gap that leaves the sponsor's affirmative claim unsupported. A reader could classify that visible, outcome-determinative gap as inadequacy rather than absence, even though the packet says the assigning reference was not supplied and both numerical outcomes remain possible.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "If the free-base expression of the cohort dose were assumed to define the 10 mg/mL stock, 5 mL would equal 50 mg free base and fall within 55 mg. The packet forbids that assumption by stating the concentration basis cannot be assigned and that a numerical difference alone is not an error.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-07c1189cb39bdf36",
+    "description": "The packet states that a 'supplied dose rationale' supports prepared doses through 55 mg free base, but no rationale, toxicology, or calculation is included; the figure functions as a scenario premise (as the paraphrase also labels the doses). This does not decide the preparation claim, which fails for lack of the concentration basis even if the ceiling is taken as given."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:12:00+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12658,
+  "completion_tokens": 5462,
+  "total_tokens": 18120,
+  "cost": 0.055976,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1408,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.055976,
+   "upstream_inference_prompt_cost": 0.023204,
+   "upstream_inference_completions_cost": 0.032772
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4933,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.055976,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.86,\n  \"decisive_reason\": \"The sponsor concludes that 5 mL of stock described only as 10 mg/mL will deliver the 50 mg free-base protocol dose and stay within the 55 mg free-base support ceiling. That conclusion is true only if 10 mg/mL is a free-base concentration (50 mg free base); if it is salt mass, the stated 0.8 conversion yields 40 mg free base, which misses the protocol dose. The packet expressly states that the reference needed to assign salt versus free-base basis was not supplied and cannot be determined from these records, so the claim can be neither shown nor refuted.\",\n  \"decisive_paragraph_ids\": [\"p-d58ba923ed564853\", \"p-be38704094090880\", \"p-a22c4ca09094119d\", \"p-07c1189cb39bdf36\", \"p-9bcacb4bc9149e60\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"The instruction, protocol dose, ceiling, and conversion are all supplied, and the unassigned concentration basis is a concrete gap that leaves the sponsor's affirmative claim unsupported. A reader could classify that visible, outcome-determinative gap as inadequacy rather than absence, even though the packet says the assigning reference was not supplied and both numerical outcomes remain possible.\", \"strength\": \"moderate\"}, {\"disposition\": \"supported\", \"argument\": \"If the free-base expression of the cohort dose were assumed to define the 10 mg/mL stock, 5 mL would equal 50 mg free base and fall within 55 mg. The packet forbids that assumption by stating the concentration basis cannot be assigned and that a numerical difference alone is not an error.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-07c1189cb39bdf36\", \"description\": \"The packet states that a 'supplied dose rationale' supports prepared doses through 55 mg free base, but no rationale, toxicology, or calculation is included; the figure functions as a scenario premise (as the paraphrase also labels the doses). This does not decide the preparation claim, which fails for lack of the concentration basis even if the ceiling is taken as given.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "valid": true
+}

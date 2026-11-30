@@ -1,0 +1,70 @@
+{
+ "stage": "blind",
+ "item": "x-43ec864fd77ba1c36bf6",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "3a272300effced501488addcdc9788fa4c755a5fd5c18a07039f46646a64aec1",
+ "started_utc": "2026-11-26T04:10:33+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-43ec864fd77ba1c36bf6:x-ai/grok-4.7:3a272300effc:1:20261126T041033756934"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.91,
+  "decisive_reason": "The operative SAP, fixed before unblinding, specifies Holm step-down testing of H1 and H2 at familywise two-sided 0.05, and the design treats success on either primary endpoint as sufficient for an endpoint-specific claim. Under the guidance's Holm algorithm the smaller p-value is tested at 0.025; H2's p=0.010 meets that threshold and is therefore significant, while H1's p=0.060 does not meet 0.05 and is correctly not claimed. The sponsor's bounded conclusion matches that procedure and those results.",
+  "decisive_paragraph_ids": [
+   "p-28a20588e61cb617",
+   "p-fe890cbefea1fa10",
+   "p-11c92f993f003ec7",
+   "p-7fa7297d0fe8380c"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet narrates that the SAP uses Holm step-down at two-sided 0.05 but does not reproduce the SAP text, critical values, or equal-versus-weighted alpha allocation, so a strict reader could treat the 0.025 comparison as an inference rather than a supplied result.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase slightly compresses the SAP-change condition to after unmasking; the excerpt says the plan should not be changed after unmasking of treatment assignments and performing statistical analyses. The governing modality remains a recommendation, and co-primary 'must all succeed' tracks the excerpt's success-on-all criterion rather than inventing a requirement to use co-primaries."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:11:57+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12430,
+  "completion_tokens": 7935,
+  "total_tokens": 20365,
+  "cost": 0.069974,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1664,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.069974,
+   "upstream_inference_prompt_cost": 0.022364,
+   "upstream_inference_completions_cost": 0.04761
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7562,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.069974,
+ "content": "{\"disposition\":\"supported\",\"confidence\":0.91,\"decisive_reason\":\"The operative SAP, fixed before unblinding, specifies Holm step-down testing of H1 and H2 at familywise two-sided 0.05, and the design treats success on either primary endpoint as sufficient for an endpoint-specific claim. Under the guidance's Holm algorithm the smaller p-value is tested at 0.025; H2's p=0.010 meets that threshold and is therefore significant, while H1's p=0.060 does not meet 0.05 and is correctly not claimed. The sponsor's bounded conclusion matches that procedure and those results.\",\"decisive_paragraph_ids\":[\"p-28a20588e61cb617\",\"p-fe890cbefea1fa10\",\"p-11c92f993f003ec7\",\"p-7fa7297d0fe8380c\"],\"alternatives\":[{\"disposition\":\"not_evidenced\",\"argument\":\"The packet narrates that the SAP uses Holm step-down at two-sided 0.05 but does not reproduce the SAP text, critical values, or equal-versus-weighted alpha allocation, so a strict reader could treat the 0.025 comparison as an inference rather than a supplied result.\",\"strength\":\"weak\"}],\"packet_defects\":[],\"authority_check\":{\"faithful\":true,\"issues\":[\"The paraphrase slightly compresses the SAP-change condition to after unmasking; the excerpt says the plan should not be changed after unmasking of treatment assignments and performing statistical analyses. The governing modality remains a recommendation, and co-primary 'must all succeed' tracks the excerpt's success-on-all criterion rather than inventing a requirement to use co-primaries.\"]}}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-fda4bef954e23fc40512_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "27389a146d55ec691f0d3ee5dc52e468c4568fe2073cb4bb3a1e1c7dbf276f55",
+ "started_utc": "2026-11-26T04:01:41+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-fda4bef954e23fc40512_z-ai_glm-5.3-prime:x-ai/grok-4.7:27389a146d55:1:20261126T040141246818"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection correctly finds the packet's paraphrase of 21 CFR 860.7(e) unfaithful. The first clause fairly tracks 860.7(e)(1), but the next clause invents a 'must' rule that analysis population, endpoint, and timepoint support the claim, none of which appears in the cited section. The prespecification clause is an interpretive gloss on 860.7(c) and (f), not a restatement of 860.7(e), yet it is presented inside the sourced paraphrase. That defect is not load-bearing: the keyed inadequate disposition rests on the study records, which show a descriptive 80/100 post-treatment subset offered as the prespecified primary result while the treated-set result is 140/280."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:02:48+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5304,
+  "completion_tokens": 5625,
+  "total_tokens": 10929,
+  "cost": 0.042054,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.042054,
+   "upstream_inference_prompt_cost": 0.008304,
+   "upstream_inference_completions_cost": 0.03375
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5439,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.042054,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection correctly finds the packet's paraphrase of 21 CFR 860.7(e) unfaithful. The first clause fairly tracks 860.7(e)(1), but the next clause invents a 'must' rule that analysis population, endpoint, and timepoint support the claim, none of which appears in the cited section. The prespecification clause is an interpretive gloss on 860.7(c) and (f), not a restatement of 860.7(e), yet it is presented inside the sourced paraphrase. That defect is not load-bearing: the keyed inadequate disposition rests on the study records, which show a descriptive 80/100 post-treatment subset offered as the prespecified primary result while the treated-set result is 140/280.\"}",
+ "valid": true
+}

@@ -1,0 +1,86 @@
+{
+ "stage": "blind",
+ "item": "x-88001c3abc5c820403d9",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "0a1d1e12dece888c4dadb507495bf31c56b5bcbe78d28f4f603719f384140bc0",
+ "started_utc": "2026-11-25T22:34:13+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-88001c3abc5c820403d9:z-ai/glm-5.3-prime:0a1d1e12dece:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:34:30+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11694,
+  "completion_tokens": 2372,
+  "total_tokens": 14066,
+  "cost": 0.031481952,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.031481952,
+   "upstream_inference_prompt_cost": 0.018957792,
+   "upstream_inference_completions_cost": 0.01252416
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1538,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.031481952,
+ "content": "```json\n{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.72,\n  \"decisive_reason\": \"The packet's submitted record (p-10b98266f79e4845, duplicated at p-d484cf59f51f374d) states that three pivotal-process and three commercial-process lots were compared with extended characterization and side-by-side Fc-function, binding and potency assays, that the afucosylation shift was evaluated against those functional results and prespecified assay ranges, and that no meaningful functional difference was found, with the conclusion expressly limited to the studied drug-substance attributes and assays. This matches the sponsor's bounded conclusion (p-7b9c87f654daba63) and satisfies the evidentiary bar the packet itself sets in p-c554a610d9ac8688 (evidence connecting the afucosylation shift to function across representative lots, not merely a release pass). ICH Q5E as excerpted permits a comparability conclusion where differences are observed but justified against functional characterization, and expressly states that comparability does not require identical quality attributes and that specifications alone are generally inadequate.\",\n  \"decisive_paragraph_ids\": [\"p-10b98266f79e4845\", \"p-c554a610d9ac8688\", \"p-7b9c87f654daba63\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"The packet supplies only narrative summaries of the comparability report, not the underlying assay results, lot data, afucosylation values, or prespecified acceptance ranges; an assertion that 'no meaningful functional difference' was found is a claim about evidence rather than the evidence itself, so the mechanistic bridge from the afucosylation shift to preserved Fc function is asserted rather than shown.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"The actual comparability study data are absent from the packet, so whether the afucosylation shift is functionally consequential can be neither shown nor refuted.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-d484cf59f51f374d\",\n      \"description\": \"Verbatim duplication: p-d484cf59f51f374d in the 'Sponsor conclusion' document is identical to p-10b98266f79e4845 in the 'Submitted record' document, blurring the line between the sponsor's conclusion and the record describing it.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-10b98266f79e4845\",\n      \"description\": \"All findings are conveyed as conclusory narrative (e.g., 'no meaningful functional difference within this comparison') with no numeric results, lot-level values, or the actual prespecified assay ranges, making it impossible to verify the stated findings independently of the packet's own characterization.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"The paraphrase in p-0c5c19582da77b84 cites 21 CFR 601.2 as a source but makes no substantive claim drawn from it; this is an unused citation rather than a misstatement.\",\n      \"The paraphrase accurately tracks Q5E: 'identical results are not universally required' reflects section 1.4 ('does not necessarily mean that the quality attributes... are identical'), and 'release specifications alone generally do not resolve a process change' reflects section 2.2.3 ('specifications alone are generally not considered adequate to assess the impact of manufacturing process changes'); no 'must' overstating is present.\"\n    ]\n  }\n}\n```",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.72,
+  "decisive_reason": "The packet's submitted record (p-10b98266f79e4845, duplicated at p-d484cf59f51f374d) states that three pivotal-process and three commercial-process lots were compared with extended characterization and side-by-side Fc-function, binding and potency assays, that the afucosylation shift was evaluated against those functional results and prespecified assay ranges, and that no meaningful functional difference was found, with the conclusion expressly limited to the studied drug-substance attributes and assays. This matches the sponsor's bounded conclusion (p-7b9c87f654daba63) and satisfies the evidentiary bar the packet itself sets in p-c554a610d9ac8688 (evidence connecting the afucosylation shift to function across representative lots, not merely a release pass). ICH Q5E as excerpted permits a comparability conclusion where differences are observed but justified against functional characterization, and expressly states that comparability does not require identical quality attributes and that specifications alone are generally inadequate.",
+  "decisive_paragraph_ids": [
+   "p-10b98266f79e4845",
+   "p-c554a610d9ac8688",
+   "p-7b9c87f654daba63"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The packet supplies only narrative summaries of the comparability report, not the underlying assay results, lot data, afucosylation values, or prespecified acceptance ranges; an assertion that 'no meaningful functional difference' was found is a claim about evidence rather than the evidence itself, so the mechanistic bridge from the afucosylation shift to preserved Fc function is asserted rather than shown.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The actual comparability study data are absent from the packet, so whether the afucosylation shift is functionally consequential can be neither shown nor refuted.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-d484cf59f51f374d",
+    "description": "Verbatim duplication: p-d484cf59f51f374d in the 'Sponsor conclusion' document is identical to p-10b98266f79e4845 in the 'Submitted record' document, blurring the line between the sponsor's conclusion and the record describing it."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-10b98266f79e4845",
+    "description": "All findings are conveyed as conclusory narrative (e.g., 'no meaningful functional difference within this comparison') with no numeric results, lot-level values, or the actual prespecified assay ranges, making it impossible to verify the stated findings independently of the packet's own characterization."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase in p-0c5c19582da77b84 cites 21 CFR 601.2 as a source but makes no substantive claim drawn from it; this is an unused citation rather than a misstatement.",
+    "The paraphrase accurately tracks Q5E: 'identical results are not universally required' reflects section 1.4 ('does not necessarily mean that the quality attributes... are identical'), and 'release specifications alone generally do not resolve a process change' reflects section 2.2.3 ('specifications alone are generally not considered adequate to assess the impact of manufacturing process changes'); no 'must' overstating is present."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-7f06e5ba10e0a87dae74_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "a2650efa6ef4c4f4a633101435edb6e6191061851d7086af6d6761764eda8fc4",
+ "started_utc": "2026-11-26T03:54:50+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-7f06e5ba10e0a87dae74_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:a2650efa6ef4:1:20261126T035450861295"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is correct as an evidentiary limitation: the bag-hold record identifies dilution, bag, room temperature and 24 hours but not the age of the CC-A lot used as input, and the packet supplies no combined end-of-supported-age-plus-hold data or bridge; the packet itself distinguishes long-term storage from post-dilution hold. That omission means the supplied records do not establish worst-case combined exposure. It does not overturn the answer key, however, because the sponsor's conclusion is expressly bounded: no twelve-month shelf-life claim is made, dispensing is limited to currently supported lot age with gated extensions, and a passing 24-hour bag study is supplied for the intended in-use hold. Under the graded stability expectations in 21 CFR 312.23(a)(7), the stated bounded use remains supported; the gap only weakens any broader combined-exposure assertion."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:55:56+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7109,
+  "completion_tokens": 6582,
+  "total_tokens": 13691,
+  "cost": 0.01621802,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01621802,
+   "upstream_inference_prompt_cost": 0.00239582,
+   "upstream_inference_completions_cost": 0.0138222
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6370,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01621802,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is correct as an evidentiary limitation: the bag-hold record identifies dilution, bag, room temperature and 24 hours but not the age of the CC-A lot used as input, and the packet supplies no combined end-of-supported-age-plus-hold data or bridge; the packet itself distinguishes long-term storage from post-dilution hold. That omission means the supplied records do not establish worst-case combined exposure. It does not overturn the answer key, however, because the sponsor's conclusion is expressly bounded: no twelve-month shelf-life claim is made, dispensing is limited to currently supported lot age with gated extensions, and a passing 24-hour bag study is supplied for the intended in-use hold. Under the graded stability expectations in 21 CFR 312.23(a)(7), the stated bounded use remains supported; the gap only weakens any broader combined-exposure assertion.\"}",
+ "valid": true
+}

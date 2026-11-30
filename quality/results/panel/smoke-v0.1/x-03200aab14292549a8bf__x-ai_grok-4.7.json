@@ -1,0 +1,69 @@
+{
+ "call_id": "blind:x-03200aab14292549a8bf:x-ai/grok-4.7",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "1242119b6229c2aa186e4bce41ad301217190a6b0dc4704610ae7fd54645467f",
+ "user_sha256": "a687e9b9bbc11de5e4ec88c1929d2bb42f227af159d777b19e71dde8ba280aad",
+ "started_utc": "2026-11-25T22:06:37+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12622,
+  "completion_tokens": 4760,
+  "total_tokens": 17382,
+  "cost": 0.052076,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.052076,
+   "upstream_inference_prompt_cost": 0.023516,
+   "upstream_inference_completions_cost": 0.02856
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4296,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.052076,
+ "content": "{\"disposition\":\"inadequate\",\"confidence\":0.94,\"decisive_reason\":\"The sponsor claims that following the preparation instructions will deliver the 50 mg free-base protocol dose and stay within the stated support ceiling of 55 mg free base. The supplied records show the pharmacy converts 50 mg free base to 62.5 mg salt and then divides by the 10 mg/mL free-base concentration, instructing 6.25 mL, which those same records state delivers 62.5 mg free base. That amount matches neither the protocol dose nor the support ceiling, so the records contradict the bounded conclusion.\",\"decisive_paragraph_ids\":[\"p-d58ba923ed564853\",\"p-07c1189cb39bdf36\",\"p-a22c4ca09094119d\",\"p-be38704094090880\"],\"alternatives\":[{\"disposition\":\"unable_to_assess\",\"argument\":\"The sponsor-conclusion document states both the claim and the contradictory delivery figure, so a reader could treat the packet as internally ambiguous about the sponsor's position. That reading is weak because the claim and the calculation are separately stated and the arithmetic outcome is explicit.\",\"strength\":\"weak\"}],\"packet_defects\":[{\"type\":\"regulatory_misstatement\",\"paragraph_id\":\"p-a1fab64b9afe706f\",\"description\":\"The paraphrase says salt-mass and active-moiety strength need explicit equivalency information and places that statement with the 21 CFR 312.23 citation. The salt-naming guidance recommends (should) an equivalency statement on labeling and states that guidances are not legally enforceable; 312.23 does not impose that equivalency requirement.\"}],\"authority_check\":{\"faithful\":false,\"issues\":[\"\\\"need explicit equivalency information\\\" upgrades the salt-naming guidance's nonbinding \\\"should\\\" for a labeling equivalency statement to a requirement.\",\"The paraphrase joins that labeling recommendation to 21 CFR 312.23 as if equivalency information were an IND content requirement; the guidance addresses prescription-product naming and labeling and expressly does not create enforceable duties.\",\"\\\"No dose here is an FDA-established safe dose\\\" is not in either cited source.\"]}}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.94,
+  "decisive_reason": "The sponsor claims that following the preparation instructions will deliver the 50 mg free-base protocol dose and stay within the stated support ceiling of 55 mg free base. The supplied records show the pharmacy converts 50 mg free base to 62.5 mg salt and then divides by the 10 mg/mL free-base concentration, instructing 6.25 mL, which those same records state delivers 62.5 mg free base. That amount matches neither the protocol dose nor the support ceiling, so the records contradict the bounded conclusion.",
+  "decisive_paragraph_ids": [
+   "p-d58ba923ed564853",
+   "p-07c1189cb39bdf36",
+   "p-a22c4ca09094119d",
+   "p-be38704094090880"
+  ],
+  "alternatives": [
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The sponsor-conclusion document states both the claim and the contradictory delivery figure, so a reader could treat the packet as internally ambiguous about the sponsor's position. That reading is weak because the claim and the calculation are separately stated and the arithmetic outcome is explicit.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-a1fab64b9afe706f",
+    "description": "The paraphrase says salt-mass and active-moiety strength need explicit equivalency information and places that statement with the 21 CFR 312.23 citation. The salt-naming guidance recommends (should) an equivalency statement on labeling and states that guidances are not legally enforceable; 312.23 does not impose that equivalency requirement."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "\"need explicit equivalency information\" upgrades the salt-naming guidance's nonbinding \"should\" for a labeling equivalency statement to a requirement.",
+    "The paraphrase joins that labeling recommendation to 21 CFR 312.23 as if equivalency information were an IND content requirement; the guidance addresses prescription-product naming and labeling and expressly does not create enforceable duties.",
+    "\"No dose here is an FDA-established safe dose\" is not in either cited source."
+   ]
+  }
+ },
+ "finished_utc": "2026-11-25T22:07:23+00:00"
+}

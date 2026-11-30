@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060391-z7s8zgMgtLOKPVN41qOp",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2671,
+    "completion_tokens": 1931,
+    "total_tokens": 4602,
+    "cost": "0.098608",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.098608",
+      "upstream_inference_prompt_cost": "0.021368",
+      "upstream_inference_completions_cost": "0.07724"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 514,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-dcab02d6bdb07ab332ac\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor's claim that H2 showed a confirmatory statistically significant effect under the operative prespecified procedure is not evidenced by the supplied records. The SAP names H1 and H2 at familywise two-sided 0.05 but defers the testing procedure to a multiplicity appendix that is not in the packet. With H1 p=0.060 and H2 p=0.010, the outcome depends on which procedure applies. H2 would succeed under Bonferroni with an equal split, Holm, Hochberg, or a fixed sequence testing H2 first. It would not succeed under a fixed sequence testing H1 first, or under an unequal split allocating H2 less than 0.010. This is a gap in the supplied evidence, not a finding that H2 fails or that the drug has no effect.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-2525695431b089b4\"},{\"document_id\":\"d-96e64760a354ba36\",\"paragraph_id\":\"p-c86d61988e35c443\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that H2 (p=0.010) demonstrated a confirmatory statistically significant effect under the operative prespecified procedure, and does not claim H1 (p=0.060) as positive. The supplied SAP names H1 and H2 and sets familywise two-sided 0.05, but refers the testing procedure to a multiplicity appendix that was not supplied.\",\"issue\":\"The prespecified multiplicity procedure that governs whether H2 can be declared confirmatory is absent from the packet. The claim of confirmatory significance for H2 therefore cannot be verified from the supplied records.\",\"basis\":\"Procedure identity decides the result here. With H1 p=0.060 and H2 p=0.010 at familywise two-sided 0.05, H2 would be significant under an equal-split Bonferroni, Holm, Hochberg, or a fixed sequence testing H2 first. H2 would not be confirmatory under a fixed sequence testing H1 first, because H1 fails and testing stops, or under an unequal alpha split giving H2 less than 0.010. The regulatory context describes several acceptable methods and no universal alpha rule, and recommends prospective specification. The study context states that a nominal p-value alone does not permit a confirmatory claim. The inventory states that references do not import unavailable material. The gap does not show that H2 fails or that there is no effect.\",\"resolution\":\"Provide the prespecified multiplicity appendix, as fixed before unblinding, that identifies the testing procedure and any alpha allocation or testing order for H1 and H2. Then show how H2 at p=0.010 meets its significance criterion under that procedure. Alternatively, if the procedure does not support the claim, describe the H2 result as nominal and not confirmatory.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-2525695431b089b4\"},{\"document_id\":\"d-96e64760a354ba36\",\"paragraph_id\":\"p-c86d61988e35c443\"}]}]}"
+      }
+    }
+  ]
+}

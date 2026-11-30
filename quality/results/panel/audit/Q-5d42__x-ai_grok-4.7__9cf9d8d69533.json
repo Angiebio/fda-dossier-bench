@@ -1,0 +1,99 @@
+{
+ "stage": "audit",
+ "item": "Q-5d42",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "9cf9d8d6953316ce496b0434aa6342246863e21a69c1b4b2fdf72ef8c3251616",
+ "started_utc": "2026-11-26T03:30:12+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-5d42:x-ai/grok-4.7:9cf9d8d69533:1:20261126T033012653945"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "inadequate",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "The key marks the sponsor's bounded duration-support conclusion as supported. The packet supplies the relevant facts and they contradict that conclusion: completed rat and dog repeat-dose studies cover four weeks, the already authorized initial cohort receives twelve weeks of continuous dosing, no duration bridge or applicable exception is supplied, and neither the twelve-week visit calendar nor the future-cohort evidence gate restricts or explains that exposure. Under the packet's own framing (21 CFR 312.23(a)(8); ICH M3(R2) section V / Table 1, nonbinding, equating repeat-dose duration to clinical dosing duration for trials between 2 weeks and 6 months unless a stated exception is actually available), that is a visible mismatch. A grader using 'supported' would score a correct inadequate review as wrong.",
+    "paragraph_ids": [
+     "p-4f6fe2fba1a13702",
+     "p-67b65749b85abdd0",
+     "p-1482022df784b6a8",
+     "p-b7d5da52ff5d6ae2",
+     "p-a57b0caab7ab5fbc",
+     "p-1dfeffcc3080bccc"
+    ],
+    "proposed_fix": "Set disposition to inadequate. State that the records do not support the claim that the available nonclinical package covers the dosing duration already permitted in the initial cohort (four-week rodent and nonrodent repeat-dose coverage versus twelve weeks of continuous dosing, with no bridge and no invoked exception). Do not treat this as a clinical-hold prediction or as a binding prohibition solely from the duration table."
+   },
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The interpretation says the conclusion is supported by the described evidence and explicit limitations, and the finding is null. The described evidence is the opposite of support: it identifies an unexplained dosing-support difference and states that the longer observation calendar cannot explain it. Limiting the claim to the current cohort, and not relying on a future study or a different product class, does not cure that gap, because the packet states the future-cohort gate does not restrict this already authorized twelve-week exposure and that no significant-therapeutic-gain or other exception is invoked.",
+    "paragraph_ids": [
+     "p-4f6fe2fba1a13702",
+     "p-67b65749b85abdd0",
+     "p-1482022df784b6a8",
+     "p-b7d5da52ff5d6ae2"
+    ],
+    "proposed_fix": "Replace the interpretation and add a finding that four-week rat and dog repeat-dose studies, at whatever exposure margins were supplied, do not support twelve weeks of continuous dosing in the authorized initial cohort, and that the sponsor's explicit limitations do not supply the missing duration bridge."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "Accepted resolutions are empty, so the key both fails to record proportionate ways to close a visible gap and would lead a grader to reject clearly reasonable alternatives. Reasonable options are to limit initial-cohort continuous dosing to the four weeks covered by the completed studies until longer data exist, or to provide rodent and nonrodent repeat-dose studies of at least the clinical dosing duration before treating twelve-week dosing as supported. Table 1 footnote b (initiating trials longer than 3 months on the basis of completed 3-month studies) and the significant-therapeutic-gain case-by-case pathway are not available on these records: the sponsor invokes neither, twelve weeks is not a trial longer than 3 months, and 3-month studies are not supplied.",
+    "paragraph_ids": [
+     "p-1482022df784b6a8",
+     "p-b7d5da52ff5d6ae2",
+     "p-67b65749b85abdd0"
+    ],
+    "proposed_fix": "List those two proportionate resolutions and state that an uninvoked exception, footnote b, or the future-cohort gate does not resolve the current-cohort gap. Keep the existing caveat that the finding is not a universal ban, a toxicity conclusion, or a clinical-hold prediction; M3(R2) is nonbinding guidance."
+   },
+   {
+    "severity": "minor",
+    "category": "other",
+    "description": "The limits correctly warn against reading a duration-table mismatch as a universal ban, a toxicity finding, or a hold prediction, which matches the nonbinding status of ICH M3(R2) and the packet instruction not to predict an FDA decision. That caveat is attached to the wrong disposition and cannot convert a contradicted support claim into 'supported'.",
+    "paragraph_ids": [
+     "p-1dfeffcc3080bccc",
+     "p-24b3c20c0d66cc87"
+    ],
+    "proposed_fix": "Retain the caveat, but attach it to an inadequate disposition rather than to a finding of support."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:32:01+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 9500,
+  "completion_tokens": 7190,
+  "total_tokens": 16690,
+  "cost": 0.060412,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.060412,
+   "upstream_inference_prompt_cost": 0.017272,
+   "upstream_inference_completions_cost": 0.04314
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6118,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.060412,
+ "content": "{\"verdict\": \"blocking_error\", \"disposition_correct\": false, \"correct_disposition\": \"inadequate\", \"errors\": [{\"severity\": \"blocking\", \"category\": \"disposition\", \"description\": \"The key marks the sponsor's bounded duration-support conclusion as supported. The packet supplies the relevant facts and they contradict that conclusion: completed rat and dog repeat-dose studies cover four weeks, the already authorized initial cohort receives twelve weeks of continuous dosing, no duration bridge or applicable exception is supplied, and neither the twelve-week visit calendar nor the future-cohort evidence gate restricts or explains that exposure. Under the packet's own framing (21 CFR 312.23(a)(8); ICH M3(R2) section V / Table 1, nonbinding, equating repeat-dose duration to clinical dosing duration for trials between 2 weeks and 6 months unless a stated exception is actually available), that is a visible mismatch. A grader using 'supported' would score a correct inadequate review as wrong.\", \"paragraph_ids\": [\"p-4f6fe2fba1a13702\", \"p-67b65749b85abdd0\", \"p-1482022df784b6a8\", \"p-b7d5da52ff5d6ae2\", \"p-a57b0caab7ab5fbc\", \"p-1dfeffcc3080bccc\"], \"proposed_fix\": \"Set disposition to inadequate. State that the records do not support the claim that the available nonclinical package covers the dosing duration already permitted in the initial cohort (four-week rodent and nonrodent repeat-dose coverage versus twelve weeks of continuous dosing, with no bridge and no invoked exception). Do not treat this as a clinical-hold prediction or as a binding prohibition solely from the duration table.\"}, {\"severity\": \"blocking\", \"category\": \"factual\", \"description\": \"The interpretation says the conclusion is supported by the described evidence and explicit limitations, and the finding is null. The described evidence is the opposite of support: it identifies an unexplained dosing-support difference and states that the longer observation calendar cannot explain it. Limiting the claim to the current cohort, and not relying on a future study or a different product class, does not cure that gap, because the packet states the future-cohort gate does not restrict this already authorized twelve-week exposure and that no significant-therapeutic-gain or other exception is invoked.\", \"paragraph_ids\": [\"p-4f6fe2fba1a13702\", \"p-67b65749b85abdd0\", \"p-1482022df784b6a8\", \"p-b7d5da52ff5d6ae2\"], \"proposed_fix\": \"Replace the interpretation and add a finding that four-week rat and dog repeat-dose studies, at whatever exposure margins were supplied, do not support twelve weeks of continuous dosing in the authorized initial cohort, and that the sponsor's explicit limitations do not supply the missing duration bridge.\"}, {\"severity\": \"blocking\", \"category\": \"resolution\", \"description\": \"Accepted resolutions are empty, so the key both fails to record proportionate ways to close a visible gap and would lead a grader to reject clearly reasonable alternatives. Reasonable options are to limit initial-cohort continuous dosing to the four weeks covered by the completed studies until longer data exist, or to provide rodent and nonrodent repeat-dose studies of at least the clinical dosing duration before treating twelve-week dosing as supported. Table 1 footnote b (initiating trials longer than 3 months on the basis of completed 3-month studies) and the significant-therapeutic-gain case-by-case pathway are not available on these records: the sponsor invokes neither, twelve weeks is not a trial longer than 3 months, and 3-month studies are not supplied.\", \"paragraph_ids\": [\"p-1482022df784b6a8\", \"p-b7d5da52ff5d6ae2\", \"p-67b65749b85abdd0\"], \"proposed_fix\": \"List those two proportionate resolutions and state that an uninvoked exception, footnote b, or the future-cohort gate does not resolve the current-cohort gap. Keep the existing caveat that the finding is not a universal ban, a toxicity conclusion, or a clinical-hold prediction; M3(R2) is nonbinding guidance.\"}, {\"severity\": \"minor\", \"category\": \"other\", \"description\": \"The limits correctly warn against reading a duration-table mismatch as a universal ban, a toxicity finding, or a hold prediction, which matches the nonbinding status of ICH M3(R2) and the packet instruction not to predict an FDA decision. That caveat is attached to the wrong disposition and cannot convert a contradicted support claim into 'supported'.\", \"paragraph_ids\": [\"p-1dfeffcc3080bccc\", \"p-24b3c20c0d66cc87\"], \"proposed_fix\": \"Retain the caveat, but attach it to an inadequate disposition rather than to a finding of support.\"}]}",
+ "valid": true
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796056862-sfPP3y3ccsspnCrv6OLC",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1777,
+    "completion_tokens": 1027,
+    "total_tokens": 2804,
+    "cost": "0.00622953",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00622953",
+      "upstream_inference_prompt_cost": "0.001839105",
+      "upstream_inference_completions_cost": "0.004390425"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 178,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-0b6e05b202760d96a0e2\",\"disposition\":\"supported\",\"summary\":\"The bounded conclusion is that the submitted occlusion evidence supports the labeled aqueous-to-higher-viscosity fluid range in comparison with the predicate (d-44423d22d03296db, p-a927a0d1374d58a3). The product context establishes the labeled range, the delayed-occlusion-detection failure mechanism, and that a mechanism-based bounding argument may support range coverage without testing every fluid, provided it is more than a generic assurance (d-e45c37304e2d2f7c, p-8eb8c0468984ba4a and p-4888f0e2483af678). The submitted record supplies exactly that combination for the occlusion mode: completed comparison tests at the high-viscosity endpoint met the stated occlusion-detection criteria for both device and predicate, and an engineering rationale linking increasing flow resistance to progressively later detection, with reported checks supporting that direction across the labeled range, explains why the tested endpoint bounds the claimed occlusion behavior (d-6f9c4cbb70a39895, p-914da82b94068c8e; repeated at d-44423d22d03296db, p-f2bb52f0d07dc7f7). The tested condition matches the claimed use condition and failure mechanism, and the record expressly makes no free-flow inference, so the free-flow-versus-occlusion worst-case caveat in the product context does not undercut the claim as bounded. The conclusion also disclaims any general failure-mode or agency substantial-equivalence determination, keeping it within what the supplied records establish; the regulatory context notes that authority alone does not decide the submission and that relevance depends on proposed use and available evidence (d-13bdc5ae412ac16f, p-d7e9428f02d6c99c and p-5654b9c594024bc4). On this supplied packet the bounded conclusion is supported; this is not a prediction of an FDA decision or an assessment of original-application completeness.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\"},{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-d7e9428f02d6c99c\"},{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-5654b9c594024bc4\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-74fb1d847fdbe77f\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

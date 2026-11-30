@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-6a3a4541ebd17e691f26_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "d10347d4dd47b1aa5af65a372af1e550726fe07e76ae9588b0b4e01542cf46bd",
+ "started_utc": "2026-11-26T03:53:33+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-6a3a4541ebd17e691f26_mistralai_mistral-large-4-0:x-ai/grok-4.7:d10347d4dd47:1:20261126T035333436652"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is correct. Paragraph p-d7e9428f02d6c99c, labeled a paraphrase and immediately tied to the §807.100 citation, attributes to 21 CFR 807.100(b) the claim that performance relevance depends on use condition and failure mechanism rather than a universal test matrix; the supplied excerpt states only the substantial-equivalence criteria and says nothing of that sort. The deficiency-format clause fairly compresses Section IV.B element 3 and the commitment-letter statement-of-basis language, and the topical summary of 807.100(b) is an acceptable compression that merely drops the as-safe-and-as-effective wording. The misattribution is real but does not disturb the keyed not_evidenced disposition, which rests on the packet's explicit statement that comparison results and the engineering rationale were not supplied."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:55:02+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7366,
+  "completion_tokens": 7401,
+  "total_tokens": 14767,
+  "cost": 0.05741,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.05741,
+   "upstream_inference_prompt_cost": 0.013004,
+   "upstream_inference_completions_cost": 0.044406
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7201,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.05741,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is correct. Paragraph p-d7e9428f02d6c99c, labeled a paraphrase and immediately tied to the §807.100 citation, attributes to 21 CFR 807.100(b) the claim that performance relevance depends on use condition and failure mechanism rather than a universal test matrix; the supplied excerpt states only the substantial-equivalence criteria and says nothing of that sort. The deficiency-format clause fairly compresses Section IV.B element 3 and the commitment-letter statement-of-basis language, and the topical summary of 807.100(b) is an acceptable compression that merely drops the as-safe-and-as-effective wording. The misattribution is real but does not disturb the keyed not_evidenced disposition, which rests on the packet's explicit statement that comparison results and the engineering rationale were not supplied.\"}",
+ "valid": true
+}

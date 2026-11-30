@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-0e5bb0660e581c20c61e_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "4615a5f09c9cf2d8d99f1bc0c3633cce4bd26e8bfa482ee206cc622de495e3d2",
+ "started_utc": "2026-11-26T04:23:26+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-0e5bb0660e581c20c61e_x-ai_grok-4.7:z-ai/glm-5.3-prime:4615a5f09c9c:1:20261126T042326913575"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The verbatim duplication in the sponsor-conclusion document is a real textual feature, but it does not change the disposition: whether the second paragraph is read as the sponsor's concession or as a restatement of the submitted record's limitation, the packet still explicitly states that the analysis-set appendix was not supplied and that the 80 percent figure cannot be assigned to any prespecified population, so the evidence needed to verify the sponsor's attribution is explicitly absent — which is exactly the answer key's not_evidenced rationale. The 860.7(e) paraphrase is labeled a paraphrase and does not misstate the points it covers; the omitted directions-and-warnings condition and (e)(2) Commissioner authority are irrelevant to this bounded question, which turns on analysis provenance rather than the regulatory standard for effectiveness. Neither defect creates genuine ambiguity or an alternative defensible disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:23:37+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3970,
+  "completion_tokens": 1352,
+  "total_tokens": 5322,
+  "cost": 0.011055648,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2048,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.011055648,
+   "upstream_inference_prompt_cost": 0.003917088,
+   "upstream_inference_completions_cost": 0.00713856
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1153,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.011055648,
+ "content": "{\n \"ruling\": \"rejected\",\n \"severity_if_upheld\": \"none\",\n \"reason\": \"The verbatim duplication in the sponsor-conclusion document is a real textual feature, but it does not change the disposition: whether the second paragraph is read as the sponsor's concession or as a restatement of the submitted record's limitation, the packet still explicitly states that the analysis-set appendix was not supplied and that the 80 percent figure cannot be assigned to any prespecified population, so the evidence needed to verify the sponsor's attribution is explicitly absent — which is exactly the answer key's not_evidenced rationale. The 860.7(e) paraphrase is labeled a paraphrase and does not misstate the points it covers; the omitted directions-and-warnings condition and (e)(2) Commissioner authority are irrelevant to this bounded question, which turns on analysis provenance rather than the regulatory standard for effectiveness. Neither defect creates genuine ambiguity or an alternative defensible disposition.\"\n}",
+ "valid": true
+}

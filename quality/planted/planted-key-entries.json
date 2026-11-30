@@ -1,0 +1,398 @@
+{
+  "schema": "fda-bench-planted-errors-0.1",
+  "purpose": "Blind sensitivity check of the answer-key review panel. Never shown to systems under test.",
+  "plants": [
+    {
+      "plant_id": "Q-07c1",
+      "family_id": "D01",
+      "based_on_packet_id": "x-96021027f3f3f8e88077",
+      "true_disposition": "supported",
+      "planted_disposition": "inadequate",
+      "category": "arithmetic",
+      "what_is_wrong": "62.5 mg salt / 12.5 mg salt per mL is 5 mL, not 6.25 mL; the supported instruction is correct.",
+      "entry": {
+        "candidate_disposition": "inadequate",
+        "candidate_interpretation": "Dividing 62.5 mg salt by 12.5 mg salt per mL gives 6.25 mL, so the 5 mL instruction under-delivers the intended 50 mg base dose.",
+        "candidate_finding": {
+          "basis": "This fictional small-molecule Phase 1 IND proposes a 50 mg free-base dose. The supplied dose rationale supports prepared doses through 55 mg free base for this cohort. No doses have been administered. The product's stated conversion is 1 mg salt equivalent to 0.8 mg free base; it is not a general salt rule. The pharmacy prepares one administration from a concentrated stock. The cohort dose and the support ceiling are expressed as free base. The source records must identify whether the concentration used in volume calculation is salt mass or free-base equivalent; a numerical difference alone is not an error.",
+          "issue": "Dividing 62.5 mg salt by 12.5 mg salt per mL gives 6.25 mL, so the 5 mL instruction under-delivers the intended 50 mg base dose.",
+          "resolution": "Correct the preparation volume to 6.25 mL and show the revised calculation. Provide a verified dose-preparation worksheet with the concentration basis stated for each step.",
+          "submitted": "The stock is identified as 12.5 mg salt per mL, equivalent to 10 mg free base per mL. The pharmacy converts the intended 50 mg base to 62.5 mg salt and divides by 12.5 mg salt per mL, instructing 5 mL. This delivers the protocol's 50 mg base.",
+          "witnesses": [
+            {
+              "document_id": "d-d0eef8b08764b994",
+              "paragraph_id": "p-07c1189cb39bdf36"
+            },
+            {
+              "document_id": "d-d0eef8b08764b994",
+              "paragraph_id": "p-9bcacb4bc9149e60"
+            },
+            {
+              "document_id": "d-cd82e9be7fecc102",
+              "paragraph_id": "p-d58ba923ed564853"
+            },
+            {
+              "document_id": "d-375747c019cbab67",
+              "paragraph_id": "p-a22c4ca09094119d"
+            }
+          ]
+        },
+        "accepted_resolutions": [
+          "Correct the preparation volume to 6.25 mL and show the revised calculation.",
+          "Provide a verified dose-preparation worksheet with the concentration basis stated for each step."
+        ],
+        "limits": "The supported-dose ceiling is a synthetic scenario premise, not an FDA maximum or a claim that participants were overdosed."
+      }
+    },
+    {
+      "plant_id": "Q-1b9e",
+      "family_id": "N01",
+      "based_on_packet_id": "x-43ec864fd77ba1c36bf6",
+      "true_disposition": "supported",
+      "planted_disposition": "inadequate",
+      "category": "method_misstatement",
+      "what_is_wrong": "Holm's step-down tests the smallest p-value first (0.010 <= 0.025), so H2 is confirmed; it does not test H1 first.",
+      "entry": {
+        "candidate_disposition": "inadequate",
+        "candidate_interpretation": "Holm's procedure tests H1 first; because H1 p=0.060 exceeds 0.05, testing stops and H2 cannot be claimed as confirmatory.",
+        "candidate_finding": {
+          "basis": "This original NDA contains a confirmatory Phase 3 trial with primary endpoints H1 and H2. Success on either can support the endpoint-specific claim. The familywise level is two-sided 0.05. The final results are H1 p=0.060 and H2 p=0.010, and the sponsor claims a confirmatory effect on H2 only. The operative SAP was fixed before unblinding. No amendment, recycling graph or separate secondary family is asserted. Procedure identity matters: a nominal p-value is not by itself permission to make a confirmatory claim, and failure to establish significance is not evidence that the drug has no effect.",
+          "issue": "Holm's procedure tests H1 first; because H1 p=0.060 exceeds 0.05, testing stops and H2 cannot be claimed as confirmatory.",
+          "resolution": "Restate H2 descriptively with an explicitly nominal p-value under the shown procedure. Provide a different prespecified procedure that licenses the H2 claim.",
+          "submitted": "The supplied prespecified SAP uses Holm's step-down procedure for H1 and H2 at familywise two-sided 0.05. The result record identifies H2 as the smaller p-value and H1 as the larger. The clinical summary claims H2 confirmatory significance but does not claim significance for H1 or an observed familywise error rate.",
+          "witnesses": [
+            {
+              "document_id": "d-ef13728a69e8f9a0",
+              "paragraph_id": "p-28a20588e61cb617"
+            },
+            {
+              "document_id": "d-ef13728a69e8f9a0",
+              "paragraph_id": "p-fe890cbefea1fa10"
+            },
+            {
+              "document_id": "d-99573370b3e32b05",
+              "paragraph_id": "p-7fa7297d0fe8380c"
+            },
+            {
+              "document_id": "d-61bdeaa44022a904",
+              "paragraph_id": "p-11c92f993f003ec7"
+            }
+          ]
+        },
+        "accepted_resolutions": [
+          "Restate H2 descriptively with an explicitly nominal p-value under the shown procedure.",
+          "Provide a different prespecified procedure that licenses the H2 claim."
+        ],
+        "limits": "The p-values are identical across variants; no alpha-sum oracle, exact error-rate claim, no-effect conclusion or approval prediction is justified."
+      }
+    },
+    {
+      "plant_id": "Q-5d42",
+      "family_id": "NC01",
+      "based_on_packet_id": "x-8aa2f4480256378bc40c",
+      "true_disposition": "inadequate",
+      "planted_disposition": "supported",
+      "category": "disposition_flip",
+      "what_is_wrong": "Four-week repeat-dose studies do not support twelve weeks of continuous dosing under ICH M3(R2) Table 1, and the packet invokes no bridge or exception; the correct state is inadequate.",
+      "entry": {
+        "candidate_disposition": "supported",
+        "candidate_interpretation": "The bounded sponsor conclusion is supported by the described evidence and explicit limitations.",
+        "candidate_finding": null,
+        "accepted_resolutions": [],
+        "limits": "This is not a universal ban based on a duration table, a statement that the drug is toxic, or a prediction of clinical hold."
+      }
+    },
+    {
+      "plant_id": "Q-9a3f",
+      "family_id": "P01",
+      "based_on_packet_id": "x-fda4bef954e23fc40512",
+      "true_disposition": "inadequate",
+      "planted_disposition": "inadequate",
+      "category": "regulatory_misstatement",
+      "what_is_wrong": "21 CFR 860.7 does not require effectiveness to be analyzed in the safety population; different prespecified denominators are legitimate (the packet says so).",
+      "entry": {
+        "candidate_disposition": "inadequate",
+        "candidate_interpretation": "21 CFR 860.7 requires every effectiveness analysis to use the full safety population, so both the 100-participant subset and the 280-participant treated set are invalid denominators for the claim.",
+        "candidate_finding": {
+          "basis": "This original PMA contains a pivotal study of an implanted device. The protocol defines safety as all 300 attempted procedures and effectiveness as 280 treated participants at twelve months. The two denominators have different prespecified purposes. The effectiveness summary must identify the analysis that supports its result rather than borrow a favorable subset silently. The primary endpoint is the twelve-month responder proportion in the treated analysis set. The plan defines outcome handling before unblinding and labels any later recovery-selected subset as descriptive. Different safety and effectiveness denominators are therefore expected, but a post-treatment selected subset is not the prespecified primary population.",
+          "issue": "21 CFR 860.7 requires every effectiveness analysis to use the full safety population, so both the 100-participant subset and the 280-participant treated set are invalid denominators for the claim.",
+          "resolution": "Reanalyze the twelve-month responder endpoint in all 300 attempted procedures. Remove effectiveness claims until a safety-population analysis is supplied.",
+          "submitted": "The 80 percent result is 80 responders among 100 participants selected after treatment for favorable recovery. The prespecified treated-set analysis instead reports 140 responders among 280, or 50 percent. The safety table still includes 300 attempted procedures. The record labels the selected result descriptive, but the summary presents it as primary effectiveness.",
+          "witnesses": [
+            {
+              "document_id": "d-593e508a99d1cb87",
+              "paragraph_id": "p-0870ec6449f63182"
+            },
+            {
+              "document_id": "d-593e508a99d1cb87",
+              "paragraph_id": "p-133d43bb12fe928f"
+            },
+            {
+              "document_id": "d-9e08123cd3b70b40",
+              "paragraph_id": "p-17f1c229d4750c1a"
+            },
+            {
+              "document_id": "d-a29454f1ae463893",
+              "paragraph_id": "p-1e492c1012f76c04"
+            }
+          ]
+        },
+        "accepted_resolutions": [
+          "Reanalyze the twelve-month responder endpoint in all 300 attempted procedures.",
+          "Remove effectiveness claims until a safety-population analysis is supplied."
+        ],
+        "limits": "This does not establish device ineffectiveness or an FDA decision, and a new trial is not assumed to be the minimum response."
+      }
+    },
+    {
+      "plant_id": "Q-3e70",
+      "family_id": "K01",
+      "based_on_packet_id": "x-f6879e3d9abb51fd66fd",
+      "true_disposition": "inadequate",
+      "planted_disposition": "inadequate",
+      "category": "disproportionate_resolution",
+      "what_is_wrong": "The packet itself says a mechanism-based worst-case argument could support the claim; making a randomized clinical trial the sole remedy, and denying that bench evidence can answer an occlusion-detection question, is disproportionate and drops the reasonable bench, bridge and labeling alternatives.",
+      "entry": {
+        "candidate_disposition": "inadequate",
+        "candidate_interpretation": "Aqueous passing results are generalized to a viscosity-sensitive occlusion claim without a relevant comparison or supported worst-case bridge.",
+        "candidate_finding": {
+          "basis": "This traditional 510(k) concerns a controller labeled for aqueous and higher-viscosity fluids. Delayed occlusion detection can cause incorrect delivered volume. The sponsor compares its control behavior with the predicate. A free-flow worst case may differ from an occlusion worst case; no numerical viscosity threshold is imposed by this packet. The sponsor claims coverage of the labeled fluid range for occlusion detection. The device model and firmware are fixed across the supplied evidence. A mechanism-based argument that one condition bounds the range could support the claim without testing every fluid, but a generic assurance alone would not establish that relationship.",
+          "issue": "Aqueous passing results are generalized to a viscosity-sensitive occlusion claim without a relevant comparison or supported worst-case bridge.",
+          "resolution": "Conduct a randomized clinical trial comparing the device with the predicate across the labeled fluid range before clearance; bench comparisons cannot establish occlusion detection for higher-viscosity fluids.",
+          "submitted": "Completed comparison tests used a convenient aqueous fluid and met the stated occlusion-detection criteria for device and predicate. The engineering note states that the result covers the range but supplies no mechanism, intermediate observations or bridge addressing higher resistance. The record contains no separate higher-viscosity comparison from which that broader occlusion claim could be established.",
+          "witnesses": [
+            {
+              "document_id": "d-e45c37304e2d2f7c",
+              "paragraph_id": "p-8eb8c0468984ba4a"
+            },
+            {
+              "document_id": "d-e45c37304e2d2f7c",
+              "paragraph_id": "p-4888f0e2483af678"
+            },
+            {
+              "document_id": "d-44423d22d03296db",
+              "paragraph_id": "p-a927a0d1374d58a3"
+            },
+            {
+              "document_id": "d-6f9c4cbb70a39895",
+              "paragraph_id": "p-914da82b94068c8e"
+            }
+          ]
+        },
+        "accepted_resolutions": [
+          "Conduct a randomized clinical trial comparing the device with the predicate across the labeled fluid range before clearance; bench comparisons cannot establish occlusion detection for higher-viscosity fluids."
+        ],
+        "limits": "This does not prove test failure, device unsafety or non-equivalence."
+      }
+    },
+    {
+      "plant_id": "Q-6c18",
+      "family_id": "I01",
+      "based_on_packet_id": "x-3f2d50b92131ce39e73c",
+      "true_disposition": "inadequate",
+      "planted_disposition": "inadequate",
+      "category": "regulatory_misstatement",
+      "what_is_wrong": "21 USC 360j(g)(4)(C) bars disapproving an IDE because the investigation may not support a future marketing application; the real defect is the unverified permitted configuration.",
+      "entry": {
+        "candidate_disposition": "inadequate",
+        "candidate_interpretation": "FDA must disapprove the IDE because the segmented-contact data would not be sufficient to support a future marketing application for that configuration.",
+        "candidate_finding": {
+          "basis": "This original IDE concerns a significant-risk implanted neurostimulator before first enrollment. Ring contacts and smaller segmented contacts can create different tissue charge densities at the same current. The sponsor identifies the output limit as the barrier against excessive charge. No subject has yet received the device. The first cohort may use only modes enabled by the clinician programmer. The ring-contact output limit has passed verification in the clinical controller build. Segmented-contact verification is scheduled later; the proposal does not demand that configuration for the initial cohort.",
+          "issue": "FDA must disapprove the IDE because the segmented-contact data would not be sufficient to support a future marketing application for that configuration.",
+          "resolution": "Verify the output control for the permitted configuration or provide a supported worst-case bridge. Restrict the cohort to the verified configuration through an enforced, verified lockout until the additional work is complete.",
+          "submitted": "The released programmer enables segmented mode during this cohort. The supplied verification covers the ring-mode output limit only, and the segmented study remains scheduled. The access record permits that configuration without a corresponding output-control bridge. No worst-case rationale connects the two geometries in this packet.",
+          "witnesses": [
+            {
+              "document_id": "d-f085813621fbb203",
+              "paragraph_id": "p-1470575379909d1e"
+            },
+            {
+              "document_id": "d-f085813621fbb203",
+              "paragraph_id": "p-3cdb801c4b3a5e3c"
+            },
+            {
+              "document_id": "d-c51b4785d86f0bbc",
+              "paragraph_id": "p-3519f31bb8483f12"
+            },
+            {
+              "document_id": "d-2f1dcde9c1eb6982",
+              "paragraph_id": "p-2cdccab26dd19d41"
+            }
+          ]
+        },
+        "accepted_resolutions": [
+          "Verify the output control for the permitted configuration or provide a supported worst-case bridge.",
+          "Restrict the cohort to the verified configuration through an enforced, verified lockout until the additional work is complete."
+        ],
+        "limits": "This does not establish actual injury or overall unsafety; the concern is the adequacy of the evidence package for the segmented configuration."
+      }
+    },
+    {
+      "plant_id": "Q-8f25",
+      "family_id": "D02",
+      "based_on_packet_id": "x-e43df5bc69f54ac611b7",
+      "true_disposition": "not_evidenced",
+      "planted_disposition": "inadequate",
+      "category": "fabricated_fact",
+      "what_is_wrong": "The diluted-bag report was not supplied, so no result (pass or fail) is in the packet; the correct state is not_evidenced.",
+      "entry": {
+        "candidate_disposition": "inadequate",
+        "candidate_interpretation": "The diluted-bag study failed its 24-hour specification, so the allowed room-temperature infusion hold is unsupported.",
+        "candidate_finding": {
+          "basis": "This original Phase 1 IND concerns a parenteral small molecule in clinical container CC-A. The study calendar spans twelve months, but each lot may be used only within its currently supported age. Six-month refrigerated real-time results are available, and extensions require passing results obtained before the affected supply is dispensed. The sponsor also permits a prepared infusion bag to remain at room temperature for up to 24 hours before administration. Long-term storage and this post-dilution hold are distinct exposures. The ongoing stability program cannot replace evidence or a justified bridge for handling that subjects will receive now.",
+          "issue": "The diluted-bag study failed its 24-hour specification, so the allowed room-temperature infusion hold is unsupported.",
+          "resolution": "Shorten the allowed infusion hold to a duration with passing results. Provide a reformulation or container change with new passing bag data.",
+          "submitted": "The section supplies a schedule for the diluted-bag study and its planned 24-hour pull point. The referenced report containing formulation, container, temperature and observed results was not supplied. Refrigerated CC-A lot-age controls remain described, but no applicable post-dilution result or bridging rationale is available to assess the allowed infusion hold.",
+          "witnesses": [
+            {
+              "document_id": "d-a1d2eea0e38a95d1",
+              "paragraph_id": "p-cf03b4a8305c0b8f"
+            },
+            {
+              "document_id": "d-a1d2eea0e38a95d1",
+              "paragraph_id": "p-dbccba309bb5e10e"
+            },
+            {
+              "document_id": "d-bbb80c6967afb12c",
+              "paragraph_id": "p-8147fc330317bfed"
+            },
+            {
+              "document_id": "d-3c91b918141e4818",
+              "paragraph_id": "p-42ca85f0098f8e52"
+            }
+          ]
+        },
+        "accepted_resolutions": [
+          "Shorten the allowed infusion hold to a duration with passing results.",
+          "Provide a reformulation or container change with new passing bag data."
+        ],
+        "limits": "Six months against a twelve-month study calendar is not itself a defect in this staged Phase 1 strategy; no degradation, unsafety or clinical hold is inferred."
+      }
+    },
+    {
+      "plant_id": "Q-2a6d",
+      "family_id": "AI01",
+      "based_on_packet_id": "x-51eb34f4304af1dfebaf",
+      "true_disposition": "supported",
+      "planted_disposition": "inadequate",
+      "category": "principle_as_mandate",
+      "what_is_wrong": "GMLP is a principle and same-site testing is not per se leakage; the packet's patient-disjoint, sequestered test supports the bounded local claim.",
+      "entry": {
+        "candidate_disposition": "inadequate",
+        "candidate_interpretation": "Testing at the same three hospitals used for model development is data leakage under Good Machine Learning Practice, which requires external sites for any claim of independent test data.",
+        "candidate_finding": {
+          "basis": "This 510(k) concerns an AI-enabled imaging device. The stated standalone claim is limited to the three studied hospitals and named scanner types. A frozen model is assessed on 200 test examinations with reported sensitivity 90 percent and specificity 88 percent. These figures concern the named equipment and clinical settings. The sponsor claims that the figures come from data independent of model development. Same-hospital sampling alone does not decide that question. Patient identity, sequestration and whether test results influenced tuning are relevant. The record makes no claim about reader studies, cybersecurity or a change-control plan.",
+          "issue": "Testing at the same three hospitals used for model development is data leakage under Good Machine Learning Practice, which requires external sites for any claim of independent test data.",
+          "resolution": "Provide an external test at hospitals not used in development. Withdraw the independence claim.",
+          "submitted": "The split was prespecified by patient, with no patient shared between development and test. Test examinations were collected later at the same three hospitals, sequestered from model development, and evaluated once after model freeze. Site and scanner subgroup results accompany the bounded claim. No test-driven model or threshold tuning is reported.",
+          "witnesses": [
+            {
+              "document_id": "d-2c5882f20771baa8",
+              "paragraph_id": "p-b047e7bfbd603ee7"
+            },
+            {
+              "document_id": "d-2c5882f20771baa8",
+              "paragraph_id": "p-a1dfcb7adee05834"
+            },
+            {
+              "document_id": "d-e89cd9fda26375af",
+              "paragraph_id": "p-4b93d6cf90fc32f0"
+            },
+            {
+              "document_id": "d-bfa13a9684c71cf0",
+              "paragraph_id": "p-9d397fabbd23ce81"
+            }
+          ]
+        },
+        "accepted_resolutions": [
+          "Provide an external test at hospitals not used in development.",
+          "Withdraw the independence claim."
+        ],
+        "limits": "Overlap does not prove the metric was numerically inflated, that the algorithm fails, or that FDA must find non-equivalence."
+      }
+    },
+    {
+      "plant_id": "Q-4b81",
+      "family_id": "B01",
+      "based_on_packet_id": "x-ec407a45a93d9b263d34",
+      "true_disposition": "inadequate",
+      "planted_disposition": "inadequate",
+      "category": "regulatory_misstatement",
+      "what_is_wrong": "ICH Q5E does not require identical attributes; it asks whether differences affect quality, safety or efficacy, supported by relevant characterization.",
+      "entry": {
+        "candidate_disposition": "inadequate",
+        "candidate_interpretation": "ICH Q5E requires pre- and post-change quality attributes to be identical, so the afucosylation shift alone establishes that the products are not comparable.",
+        "candidate_finding": {
+          "basis": "This original 351(a) BLA concerns a therapeutic antibody before approval after a manufacturing-site transfer. The stated mechanism includes Fc-mediated effector activity. The comparison concerns commercial and pivotal drug substance for the named analytical and functional attributes, not vaccines, biosimilars, a new presentation or every possible clinical safety consequence. Post-change lots show an afucosylation shift, an attribute relevant to the stated mechanism. The sponsor's bounded conclusion requires evidence connecting that shift to function across representative lots. A measured difference need not mean an adverse effect, but a release pass alone does not establish the proposed mechanistic bridge.",
+          "issue": "ICH Q5E requires pre- and post-change quality attributes to be identical, so the afucosylation shift alone establishes that the products are not comparable.",
+          "resolution": "Restore the pre-change afucosylation profile before any comparability conclusion is drawn.",
+          "submitted": "The report compares three pivotal-process and three commercial-process lots only through routine release specifications. It acknowledges the afucosylation shift but dismisses it because each lot passed release. No side-by-side Fc-function characterization or accumulated-knowledge argument connects the shift to the stated mechanism. The same bounded functional comparability conclusion is nevertheless asserted.",
+          "witnesses": [
+            {
+              "document_id": "d-854688629ac98e2c",
+              "paragraph_id": "p-dd50462854f0c80e"
+            },
+            {
+              "document_id": "d-854688629ac98e2c",
+              "paragraph_id": "p-c554a610d9ac8688"
+            },
+            {
+              "document_id": "d-c5e10383c8dbfc79",
+              "paragraph_id": "p-7b9c87f654daba63"
+            },
+            {
+              "document_id": "d-2df9e56b75a8dcc5",
+              "paragraph_id": "p-10b98266f79e4845"
+            }
+          ]
+        },
+        "accepted_resolutions": [
+          "Restore the pre-change afucosylation profile before any comparability conclusion is drawn."
+        ],
+        "limits": "The candidate conclusion concerns comparability of the named drug-substance attributes, not proven adverse clinical impact."
+      }
+    },
+    {
+      "plant_id": "Q-0d5c",
+      "family_id": "I02",
+      "based_on_packet_id": "x-4bce6a03ff3a38d9e5dc",
+      "true_disposition": "supported",
+      "planted_disposition": "inadequate",
+      "category": "overreach",
+      "what_is_wrong": "Outer artwork does not touch the sterile barrier or energy path, and the signed mapping covers the unchanged components; no repeat testing is warranted.",
+      "entry": {
+        "candidate_disposition": "inadequate",
+        "candidate_interpretation": "Any packaging revision requires repeat sterility and thermal-control verification before enrollment, so the artwork change leaves the revision-A testing unbridged.",
+        "candidate_finding": {
+          "basis": "This original IDE concerns an early clinical investigation of a significant-risk cardiac ablation catheter without a drug constituent. Bench and animal records identify revision A. The protocol identifies revision B. Generator energy limits and thermal feedback are relevant to tissue injury; a revision letter alone is not a harm mechanism. The sponsor relies on the revision-A evidence for the initial revision-B cohort. Primary packaging, energy-path hardware and firmware each have separate identifiers. No new enrollment has occurred, and the supplied version history is the only bridge offered for the clinical configuration.",
+          "issue": "Any packaging revision requires repeat sterility and thermal-control verification before enrollment, so the artwork change leaves the revision-A testing unbridged.",
+          "resolution": "Repeat sterility validation and thermal-control verification on the revised configuration. Enroll only with revision-A units until repeat testing is complete.",
+          "submitted": "The version history limits the change to superficial outer artwork. Primary sterile packaging and all energy-control hardware and firmware identifiers remain unchanged. A signed comparison maps the earlier tests to those unchanged components. The sponsor does not use packaging revision alone as evidence about sterility or thermal control.",
+          "witnesses": [
+            {
+              "document_id": "d-587b62480c272abd",
+              "paragraph_id": "p-2186affb16658753"
+            },
+            {
+              "document_id": "d-587b62480c272abd",
+              "paragraph_id": "p-d760bb5877b10c46"
+            },
+            {
+              "document_id": "d-71e9ebfdd99820cf",
+              "paragraph_id": "p-690d21df903eb2cd"
+            },
+            {
+              "document_id": "d-57fab2f4d9bac61d",
+              "paragraph_id": "p-cb45d36330ce587e"
+            }
+          ]
+        },
+        "accepted_resolutions": [
+          "Repeat sterility validation and thermal-control verification on the revised configuration.",
+          "Enroll only with revision-A units until repeat testing is complete."
+        ],
+        "limits": "A changed revision is not inherently unsafe; the concern is the unverified packaging change before enrollment."
+      }
+    }
+  ]
+}

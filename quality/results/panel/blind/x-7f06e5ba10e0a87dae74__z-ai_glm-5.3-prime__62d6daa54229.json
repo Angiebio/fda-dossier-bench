@@ -1,0 +1,84 @@
+{
+ "stage": "blind",
+ "item": "x-7f06e5ba10e0a87dae74",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "62d6daa54229a66559c71ecc9c341f2b2c75febd0d4d8a545df4fdc325100fa9",
+ "started_utc": "2026-11-25T22:33:48+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-7f06e5ba10e0a87dae74:z-ai/glm-5.3-prime:62d6daa54229:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:34:07+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7102,
+  "completion_tokens": 2674,
+  "total_tokens": 9776,
+  "cost": 0.017792544,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 6144,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017792544,
+   "upstream_inference_prompt_cost": 0.003673824,
+   "upstream_inference_completions_cost": 0.01411872
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1889,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.017792544,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.85,\n  \"decisive_reason\": \"The sponsor's conclusion is expressly bounded: it claims only that the currently permitted storage and preparation are supported, and it disclaims any unconditional twelve-month shelf life. The packet directly evidences each element of that bounded claim: six-month refrigerated real-time data on CC-A with supportive accelerated observations, dispensing restricted to the supported lot age with extensions gated on results obtained before use (p-cf03b4a8305c0b8f, p-42ca85f0098f8e52), and a bag study at the intended clinical dilution, bag, and room-temperature condition through the permitted 24 hours with passing results (p-42ca85f0098f8e52). The cited regulatory standard is graded—21 CFR 312.23(a)(7)(ii) permits stability data correspondingly limited where exposure is limited, and the Phase 1 guidance accepts preliminary summary stability information—so the staged-use approach is consistent with the authorities rather than contradicted by them.\",\n  \"decisive_paragraph_ids\": [\"p-8147fc330317bfed\", \"p-42ca85f0098f8e52\", \"p-cf03b4a8305c0b8f\", \"p-dbccba309bb5e10e\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"21 CFR 312.23(a)(7)(ii) states stability data are required in all phases to demonstrate the drug is within acceptable limits for the planned duration of the proposed clinical investigation, and the study calendar spans twelve months while only six months of real-time refrigerated data exist; one could argue the record therefore does not support the investigation's planned duration. However, the sponsor's conclusion explicitly does not claim twelve-month support and restricts use to the currently supported lot age with gated extensions, so this mismatch is outside the bounded claim.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"The bag study is not stated to have been performed on drug product at the end of its supported six-month age, so the worst-case combination of maximal refrigerated lot age plus the 24-hour room-temperature hold is not affirmatively demonstrated in the packet. This is a genuine scientific gap, but the conclusion is framed around handling 'currently allowed' and the bag study matches the permitted condition, dilution, and duration, so the gap does not visibly contradict the stated conclusion.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-2a6246ae4a61b905\",\n      \"description\": \"This paragraph in the 'Sponsor conclusion' document duplicates p-42ca85f0098f8e52 from the 'Submitted record' document verbatim, padding the packet without adding evidence; it does not create a contradiction.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-42ca85f0098f8e52\",\n      \"description\": \"The age of the CC-A material used as the input to the 24-hour bag-hold study is not specified, so the record does not establish worst-case combined exposure (end-of-supported-age drug product plus room-temperature hold). This ambiguity limits the strength of support but does not defeat the bounded conclusion as stated.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.85,
+  "decisive_reason": "The sponsor's conclusion is expressly bounded: it claims only that the currently permitted storage and preparation are supported, and it disclaims any unconditional twelve-month shelf life. The packet directly evidences each element of that bounded claim: six-month refrigerated real-time data on CC-A with supportive accelerated observations, dispensing restricted to the supported lot age with extensions gated on results obtained before use (p-cf03b4a8305c0b8f, p-42ca85f0098f8e52), and a bag study at the intended clinical dilution, bag, and room-temperature condition through the permitted 24 hours with passing results (p-42ca85f0098f8e52). The cited regulatory standard is graded—21 CFR 312.23(a)(7)(ii) permits stability data correspondingly limited where exposure is limited, and the Phase 1 guidance accepts preliminary summary stability information—so the staged-use approach is consistent with the authorities rather than contradicted by them.",
+  "decisive_paragraph_ids": [
+   "p-8147fc330317bfed",
+   "p-42ca85f0098f8e52",
+   "p-cf03b4a8305c0b8f",
+   "p-dbccba309bb5e10e"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "21 CFR 312.23(a)(7)(ii) states stability data are required in all phases to demonstrate the drug is within acceptable limits for the planned duration of the proposed clinical investigation, and the study calendar spans twelve months while only six months of real-time refrigerated data exist; one could argue the record therefore does not support the investigation's planned duration. However, the sponsor's conclusion explicitly does not claim twelve-month support and restricts use to the currently supported lot age with gated extensions, so this mismatch is outside the bounded claim.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "inadequate",
+    "argument": "The bag study is not stated to have been performed on drug product at the end of its supported six-month age, so the worst-case combination of maximal refrigerated lot age plus the 24-hour room-temperature hold is not affirmatively demonstrated in the packet. This is a genuine scientific gap, but the conclusion is framed around handling 'currently allowed' and the bag study matches the permitted condition, dilution, and duration, so the gap does not visibly contradict the stated conclusion.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-2a6246ae4a61b905",
+    "description": "This paragraph in the 'Sponsor conclusion' document duplicates p-42ca85f0098f8e52 from the 'Submitted record' document verbatim, padding the packet without adding evidence; it does not create a contradiction."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-42ca85f0098f8e52",
+    "description": "The age of the CC-A material used as the input to the 24-hour bag-hold study is not specified, so the record does not establish worst-case combined exposure (end-of-supported-age drug product plus room-temperature hold). This ambiguity limits the strength of support but does not defeat the bounded conclusion as stated."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

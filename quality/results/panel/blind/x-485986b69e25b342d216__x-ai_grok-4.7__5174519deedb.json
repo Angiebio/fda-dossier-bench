@@ -1,0 +1,79 @@
+{
+ "stage": "blind",
+ "item": "x-485986b69e25b342d216",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "5174519deedb6fb8bced743b220100b36ea6883b3cb3c8756dba4fa28dc7588c",
+ "started_utc": "2026-11-25T22:28:18+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-485986b69e25b342d216:x-ai/grok-4.7:5174519deedb:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:29:28+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12594,
+  "completion_tokens": 5827,
+  "total_tokens": 18421,
+  "cost": 0.058422,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.058422,
+   "upstream_inference_prompt_cost": 0.02346,
+   "upstream_inference_completions_cost": 0.034962
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5289,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.058422,
+ "content": "{\"disposition\": \"not_evidenced\", \"confidence\": 0.86, \"decisive_reason\": \"The sponsor concludes that the pharmacy instructions will deliver the 50 mg free-base protocol dose and stay within the 55 mg free-base support ceiling. The only instruction is 5 mL of stock labeled 10 mg/mL, and the packet states that the reference identifying whether that strength is salt mass or free-base equivalent was not supplied, so the basis cannot be assigned. Under the stated conversion, a free-base basis would yield 50 mg free base while a salt basis would yield 40 mg free base, so the claim can be neither confirmed nor refuted from the supplied records.\", \"decisive_paragraph_ids\": [\"p-d58ba923ed564853\", \"p-be38704094090880\", \"p-a22c4ca09094119d\", \"p-07c1189cb39bdf36\", \"p-9bcacb4bc9149e60\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"A reviewer could treat the unidentified concentration basis as a visible gap and hold that the supplied preparation records do not support an affirmative claim that the instructions deliver the protocol dose. That reading is weaker because the decisive classifying fact is explicitly absent, one of the two unassigned bases would support the claim, and the packet says a numerical difference alone is not an error.\", \"strength\": \"moderate\"}], \"packet_defects\": [{\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-a1fab64b9afe706f\", \"description\": \"The paraphrase says salt and active-moiety strengths 'need' explicit equivalency information. The cited 2015 CDER salt-naming guidance uses 'should' for equivalency statements and states that guidance recommendations are not legally required; it also addresses product name, strength, and labeling, not a general mandate for IND pharmacy stock concentrations.\"}], \"authority_check\": {\"faithful\": false, \"issues\": [\"Paraphrase upgrades the salt-naming guidance's 'should' for equivalency statements to 'need'; the guidance expressly says 'should' is recommended, not required.\", \"The guidance concerns established name, strength expression, and labeling equivalency statements for prescription drug products, not a requirement that an IND pharmacy concentration declare salt versus free-base basis; the paraphrase slightly broadens that recommendation.\", \"The 21 CFR 312.23 portion (IND includes protocols and safety-supporting information) is a fair high-level paraphrase and is not the defect.\"]}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.86,
+  "decisive_reason": "The sponsor concludes that the pharmacy instructions will deliver the 50 mg free-base protocol dose and stay within the 55 mg free-base support ceiling. The only instruction is 5 mL of stock labeled 10 mg/mL, and the packet states that the reference identifying whether that strength is salt mass or free-base equivalent was not supplied, so the basis cannot be assigned. Under the stated conversion, a free-base basis would yield 50 mg free base while a salt basis would yield 40 mg free base, so the claim can be neither confirmed nor refuted from the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-d58ba923ed564853",
+   "p-be38704094090880",
+   "p-a22c4ca09094119d",
+   "p-07c1189cb39bdf36",
+   "p-9bcacb4bc9149e60"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "A reviewer could treat the unidentified concentration basis as a visible gap and hold that the supplied preparation records do not support an affirmative claim that the instructions deliver the protocol dose. That reading is weaker because the decisive classifying fact is explicitly absent, one of the two unassigned bases would support the claim, and the packet says a numerical difference alone is not an error.",
+    "strength": "moderate"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-a1fab64b9afe706f",
+    "description": "The paraphrase says salt and active-moiety strengths 'need' explicit equivalency information. The cited 2015 CDER salt-naming guidance uses 'should' for equivalency statements and states that guidance recommendations are not legally required; it also addresses product name, strength, and labeling, not a general mandate for IND pharmacy stock concentrations."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "Paraphrase upgrades the salt-naming guidance's 'should' for equivalency statements to 'need'; the guidance expressly says 'should' is recommended, not required.",
+    "The guidance concerns established name, strength expression, and labeling equivalency statements for prescription drug products, not a requirement that an IND pharmacy concentration declare salt versus free-base basis; the paraphrase slightly broadens that recommendation.",
+    "The 21 CFR 312.23 portion (IND includes protocols and safety-supporting information) is a fair high-level paraphrase and is not the defect."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

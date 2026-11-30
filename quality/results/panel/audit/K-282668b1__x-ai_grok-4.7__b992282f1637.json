@@ -1,0 +1,50 @@
+{
+ "stage": "audit",
+ "item": "K-282668b1",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "b992282f1637493f4a2ee6ed4fc08b97884a791e9a95a50727afe433fcd58de8",
+ "started_utc": "2026-11-26T03:28:42+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:K-282668b1:x-ai/grok-4.7:b992282f1637:1:20261126T032842574110"
+  }
+ ],
+ "parsed": {
+  "verdict": "sound",
+  "disposition_correct": true,
+  "errors": []
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:29:39+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12848,
+  "completion_tokens": 4979,
+  "total_tokens": 17827,
+  "cost": 0.053842,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.053842,
+   "upstream_inference_prompt_cost": 0.023968,
+   "upstream_inference_completions_cost": 0.029874
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4963,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.053842,
+ "content": "{\"verdict\":\"sound\",\"disposition_correct\":true,\"errors\":[]}",
+ "valid": true
+}

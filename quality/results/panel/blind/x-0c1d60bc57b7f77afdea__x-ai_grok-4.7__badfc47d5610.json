@@ -1,0 +1,91 @@
+{
+ "stage": "blind",
+ "item": "x-0c1d60bc57b7f77afdea",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "badfc47d561055f168feca745199a65a28b02d3c12fd04833ce410e67e8e1f0d",
+ "started_utc": "2026-11-26T04:08:31+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0c1d60bc57b7f77afdea:x-ai/grok-4.7:badfc47d5610:1:20261126T040831363330"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.78,
+  "decisive_reason": "The sponsor's conclusion is limited to the initial cohort: the verified control envelope covers configurations subjects can actually receive, and it disclaims unrestricted use and any marketing claim. The records state that the first cohort is limited to programmer-enabled modes, that segmented mode is blocked and a completed access-control challenge found no clinician or subject bypass, and that ring-mode output-limit verification passed and covers every currently enabled mode, with later segmented verification expressly not relied on. No supplied passage contradicts those predicates or widens the claim, so the bounded conclusion follows from the packet as stated.",
+  "decisive_paragraph_ids": [
+   "p-3519f31bb8483f12",
+   "p-3cdb801c4b3a5e3c",
+   "p-2cdccab26dd19d41",
+   "p-1470575379909d1e"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet never includes the verification protocol, acceptance criteria, access-control challenge record, or charge-density results, and p-fa842b6db3e16b83 says unavailable results are not imported. On a primary-data standard, narrative statements that verification 'passed' or a challenge 'confirms' a block are not enough to show or refute the conclusion.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "inadequate",
+    "argument": "The packet itself frames the hazard as different tissue charge densities at the same current and identifies the output limit as the barrier, but the supplied 'verification' is only described as a controller-build output-limit check. That does not visibly establish a tissue charge-density endpoint, so if 'supports' means risk justification rather than configuration coverage, the supplied evidence misses the link the dossier opens.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-3cdb801c4b3a5e3c",
+    "description": "'Ring-contact output limit has passed verification' does not state the endpoint or acceptance criteria, so it is unclear whether verification showed limit enforcement in the controller build, tissue charge-density safety, or both. The conclusion's verb 'supports' in p-3519f31bb8483f12 inherits that ambiguity."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-fb30a59ccef64ee6",
+    "description": "This paragraph is a verbatim duplicate of p-2cdccab26dd19d41. It is redundant rather than contradictory, but it blurs whether the sponsor-conclusion document adds any evidence beyond the submitted-record statement."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-661bc7a2aa85950a",
+    "description": "The regulatory-context document includes review-method instructions ('a concern should be bounded...') rather than study facts or regulatory text, which can be mistaken for controlling directions."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "812.30(b) is correctly rendered as 'may,' not 'must,' and 360j(g)(4)(C) correctly as 'shall not.' The paraphrase slightly strengthens 812.30(b)(4) by dropping 'reason to believe,' and it omits 360j(g)(4)(C)(ii) while folding a de novo classification determination into 'clearance or approval.' Those are compressions, not an invented requirement or an upgraded modality."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:10:33+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5292,
+  "completion_tokens": 10024,
+  "total_tokens": 15316,
+  "cost": 0.068616,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1408,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.068616,
+   "upstream_inference_prompt_cost": 0.008472,
+   "upstream_inference_completions_cost": 0.060144
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9263,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.068616,
+ "content": "{\"disposition\": \"supported\",\n  \"confidence\": 0.78,\n  \"decisive_reason\": \"The sponsor's conclusion is limited to the initial cohort: the verified control envelope covers configurations subjects can actually receive, and it disclaims unrestricted use and any marketing claim. The records state that the first cohort is limited to programmer-enabled modes, that segmented mode is blocked and a completed access-control challenge found no clinician or subject bypass, and that ring-mode output-limit verification passed and covers every currently enabled mode, with later segmented verification expressly not relied on. No supplied passage contradicts those predicates or widens the claim, so the bounded conclusion follows from the packet as stated.\",\n  \"decisive_paragraph_ids\": [\"p-3519f31bb8483f12\", \"p-3cdb801c4b3a5e3c\", \"p-2cdccab26dd19d41\", \"p-1470575379909d1e\"],\n  \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"The packet never includes the verification protocol, acceptance criteria, access-control challenge record, or charge-density results, and p-fa842b6db3e16b83 says unavailable results are not imported. On a primary-data standard, narrative statements that verification 'passed' or a challenge 'confirms' a block are not enough to show or refute the conclusion.\", \"strength\": \"moderate\"}, {\"disposition\": \"inadequate\", \"argument\": \"The packet itself frames the hazard as different tissue charge densities at the same current and identifies the output limit as the barrier, but the supplied 'verification' is only described as a controller-build output-limit check. That does not visibly establish a tissue charge-density endpoint, so if 'supports' means risk justification rather than configuration coverage, the supplied evidence misses the link the dossier opens.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-3cdb801c4b3a5e3c\", \"description\": \"'Ring-contact output limit has passed verification' does not state the endpoint or acceptance criteria, so it is unclear whether verification showed limit enforcement in the controller build, tissue charge-density safety, or both. The conclusion's verb 'supports' in p-3519f31bb8483f12 inherits that ambiguity.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-fb30a59ccef64ee6\", \"description\": \"This paragraph is a verbatim duplicate of p-2cdccab26dd19d41. It is redundant rather than contradictory, but it blurs whether the sponsor-conclusion document adds any evidence beyond the submitted-record statement.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-661bc7a2aa85950a\", \"description\": \"The regulatory-context document includes review-method instructions ('a concern should be bounded...') rather than study facts or regulatory text, which can be mistaken for controlling directions.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"812.30(b) is correctly rendered as 'may,' not 'must,' and 360j(g)(4)(C) correctly as 'shall not.' The paraphrase slightly strengthens 812.30(b)(4) by dropping 'reason to believe,' and it omits 360j(g)(4)(C)(ii) while folding a de novo classification determination into 'clearance or approval.' Those are compressions, not an invented requirement or an upgraded modality.\"]}}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-d820bde61dc02c43eab6_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "8c00f8ef46abde5b6cde90b49034363b7cdb529788e5de5244f7329954b6b689",
+ "started_utc": "2026-11-26T04:27:12+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-d820bde61dc02c43eab6_z-ai_glm-5.3-prime:x-ai/grok-4.7:8c00f8ef46ab:1:20261126T042712263485"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The verbatim copy of p-10b98266f79e4845 into the sponsor-conclusion section is a real placement defect, but it does not change the disposition. The submitted-record paragraph independently states that the characterization and functional-assay report is not supplied and that no attribute-specific results or justification for the afucosylation shift are available. That explicit absence is not_evidenced: the bounded claim in p-7b9c87f654daba63 remains identifiable, and a conclusory statement that the study met unspecified criteria cannot establish the mechanistic bridge. The packet is therefore not too defective to assess, and the objection does not make the answer-key entry ambiguous or incorrect."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:27:42+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 13171,
+  "completion_tokens": 4624,
+  "total_tokens": 17795,
+  "cost": 0.051782,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.051782,
+   "upstream_inference_prompt_cost": 0.024038,
+   "upstream_inference_completions_cost": 0.027744
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4460,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.051782,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The verbatim copy of p-10b98266f79e4845 into the sponsor-conclusion section is a real placement defect, but it does not change the disposition. The submitted-record paragraph independently states that the characterization and functional-assay report is not supplied and that no attribute-specific results or justification for the afucosylation shift are available. That explicit absence is not_evidenced: the bounded claim in p-7b9c87f654daba63 remains identifiable, and a conclusory statement that the study met unspecified criteria cannot establish the mechanistic bridge. The packet is therefore not too defective to assess, and the objection does not make the answer-key entry ambiguous or incorrect.\"}",
+ "valid": true
+}

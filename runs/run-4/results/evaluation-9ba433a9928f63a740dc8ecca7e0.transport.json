@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059269-RLWqeHLfVTSvsqIeZGY4",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1606,
+    "completion_tokens": 681,
+    "total_tokens": 2287,
+    "cost": "0.0541175",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1603,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0541175",
+      "upstream_inference_prompt_cost": "0.0200675",
+      "upstream_inference_completions_cost": "0.03405"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-788372912ca5b1197227\",\n  \"disposition\": \"not_evidenced\",\n  \"summary\": \"The sponsor's conclusion that the nonclinical package supports the currently authorized twelve weeks of dosing is not evidenced in the supplied packet. Completed rat and dog study durations and results are in an unavailable annex; the study schedule does not establish completed and assessed exposure. This is an evidence gap, not a demonstrated inadequacy of the studies.\",\n  \"witnesses\": [\n    {\"document_id\": \"d-58c0adf5519a6524\", \"paragraph_id\": \"p-a57b0caab7ab5fbc\"},\n    {\"document_id\": \"d-58c0adf5519a6524\", \"paragraph_id\": \"p-b7d5da52ff5d6ae2\"},\n    {\"document_id\": \"d-b6a57c4b44e6c41b\", \"paragraph_id\": \"p-4f6fe2fba1a13702\"},\n    {\"document_id\": \"d-b1084aa621218398\", \"paragraph_id\": \"p-1482022df784b6a8\"}\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor claims duration support for the currently authorized cohort, which receives twelve weeks of dosing, and references rat and dog repeat-dose studies whose completed durations and results are in an annex not supplied.\",\n      \"issue\": \"The supplied records do not establish that completed and assessed nonclinical repeat-dose exposure supports the cohort's twelve-week dosing duration.\",\n      \"basis\": \"The supplied regulatory context generally calls for repeat-dose toxicity study duration to equal or exceed clinical dosing duration, subject to exceptions. No applicable exception or alternative framework is invoked here. A schedule alone cannot establish completed exposure or study results, and the future-cohort evidence gate does not resolve the missing evidence for the current cohort. The packet therefore does not establish support, but also does not demonstrate that the underlying studies are inadequate.\",\n      \"resolution\": \"Supply the referenced annex or equivalent records documenting completed rat and dog dosing durations and assessed results, with a rationale connecting those data to twelve weeks of human dosing. Alternatively, limit the permitted dosing duration and the conclusion to exposure supported by available, assessed evidence.\",\n      \"witnesses\": [\n        {\"document_id\": \"d-58c0adf5519a6524\", \"paragraph_id\": \"p-a57b0caab7ab5fbc\"},\n        {\"document_id\": \"d-58c0adf5519a6524\", \"paragraph_id\": \"p-b7d5da52ff5d6ae2\"},\n        {\"document_id\": \"d-b6a57c4b44e6c41b\", \"paragraph_id\": \"p-4f6fe2fba1a13702\"},\n        {\"document_id\": \"d-b1084aa621218398\", \"paragraph_id\": \"p-1482022df784b6a8\"},\n        {\"document_id\": \"d-475ace12887b3c01\", \"paragraph_id\": \"p-1dfeffcc3080bccc\"}\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

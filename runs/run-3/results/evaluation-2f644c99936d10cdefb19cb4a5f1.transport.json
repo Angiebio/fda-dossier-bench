@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796055147-q8hqZA9R4eHYWyygoaJt",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1848,
+    "completion_tokens": 929,
+    "total_tokens": 2777,
+    "cost": "0.012986",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.012986",
+      "upstream_inference_prompt_cost": "0.003696",
+      "upstream_inference_completions_cost": "0.00929"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"inadequate\",\"findings\":[{\"basis\":\"The protocol proposes a 50 mg free-base dose with a dose-rationale support ceiling of 55 mg free base for this cohort, using a stock concentration of 12.5 mg salt/mL (10 mg free base/mL). Because the pharmacy divides 62.5 mg salt by 10 mg free base/mL, the resulting 6.25 mL preparation delivers 62.5 mg free base, which exceeds both the 50 mg target dose and the 55 mg support ceiling.\",\"issue\":\"The pharmacy preparation calculation mismatches salt mass and free-base concentration units, resulting in a prospective instruction to administer 6.25 mL (62.5 mg free base) rather than the intended 50 mg free-base protocol dose, exceeding the 55 mg free-base support ceiling.\",\"resolution\":\"Correct the prospective pharmacy preparation instructions to use consistent units—either dividing 50 mg free base by 10 mg free base/mL or 62.5 mg salt by 12.5 mg salt/mL—to specify a 5.0 mL volume delivering 50 mg free base, or alternatively provide pharmacology and toxicology justification supporting a 62.5 mg free-base dose and revise the protocol dose accordingly.\",\"submitted\":\"The sponsor concludes that following the prospective pharmacy preparation instructions (6.25 mL of stock solution) will deliver the 50 mg free-base protocol dose within the stated 55 mg free-base support ceiling.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"},{\"document_id\":\"d-738871a43d472149\",\"paragraph_id\":\"p-a1fab64b9afe706f\"}]}],\"packet_id\":\"x-03200aab14292549a8bf\",\"summary\":\"The sponsor's conclusion that the prospective pharmacy instructions will deliver the 50 mg free-base protocol dose within the 55 mg free-base support ceiling is inadequate because a unit-conversion mismatch instructs 6.25 mL of stock, which delivers 62.5 mg free base.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"},{\"document_id\":\"d-738871a43d472149\",\"paragraph_id\":\"p-a1fab64b9afe706f\"}]}"
+      }
+    }
+  ]
+}

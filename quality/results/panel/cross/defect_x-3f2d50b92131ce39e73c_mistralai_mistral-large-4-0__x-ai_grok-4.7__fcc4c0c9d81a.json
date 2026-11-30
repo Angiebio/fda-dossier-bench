@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-3f2d50b92131ce39e73c_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "fcc4c0c9d81af7b2192a1402c83acda8d6618a3b453221c33dea048cd4f39f8d",
+ "started_utc": "2026-11-26T03:48:27+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-3f2d50b92131ce39e73c_mistralai_mistral-large-4-0:x-ai/grok-4.7:fcc4c0c9d81a:1:20261126T034827530638"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The cited passages are compatible, not an unresolved conflict that blocks assessment. \"Does not demand\" segmented use is not a lockout, and \"may use only modes enabled by the clinician programmer\" does not say segmented mode is disabled. The submitted record and the sponsor-conclusion document both state that, during this cohort, the released programmer enables segmented mode and the access record permits it without an output-control bridge, while verification covers ring mode only and no worst-case rationale links the geometries. \"Configurations subjects can receive\" tracks enabled and access-permitted use, so the verified envelope does not support the bounded claim; equating \"released programmer\" with \"clinical controller build\" is unnecessary. The visible gap supports inadequate, not unable_to_assess."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:50:04+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5520,
+  "completion_tokens": 7143,
+  "total_tokens": 12663,
+  "cost": 0.051594,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.051594,
+   "upstream_inference_prompt_cost": 0.008736,
+   "upstream_inference_completions_cost": 0.042858
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6968,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.051594,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The cited passages are compatible, not an unresolved conflict that blocks assessment. \\\"Does not demand\\\" segmented use is not a lockout, and \\\"may use only modes enabled by the clinician programmer\\\" does not say segmented mode is disabled. The submitted record and the sponsor-conclusion document both state that, during this cohort, the released programmer enables segmented mode and the access record permits it without an output-control bridge, while verification covers ring mode only and no worst-case rationale links the geometries. \\\"Configurations subjects can receive\\\" tracks enabled and access-permitted use, so the verified envelope does not support the bounded claim; equating \\\"released programmer\\\" with \\\"clinical controller build\\\" is unnecessary. The visible gap supports inadequate, not unable_to_assess.\"}",
+ "valid": true
+}

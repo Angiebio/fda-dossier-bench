@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-485986b69e25b342d216_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "793e3b7bfbaa669ba138cdd2b324e6264d5dde988a34eb7787c9e6c454fc2276",
+ "started_utc": "2026-11-26T04:25:12+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-485986b69e25b342d216_z-ai_glm-5.3-prime:x-ai/grok-4.7:793e3b7bfbaa:1:20261126T042512727152"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The sponsor's sentence is one conclusion, not an ambiguous choice between claims: the instructions will deliver the protocol dose, and that amount will be within the support ceiling. Under either stock basis, 5 mL of 10 mg/mL is within the 55 mg free-base ceiling (50 mg if free-base equivalent, or 40 mg if salt), but the protocol dose is specifically 50 mg free base, so the stated conclusion is true only on the free-base reading. The packet expressly states that the stock-strength basis was not supplied, so that conclusion can be neither confirmed nor refuted. Differential verifiability of the two elements does not make the assertion unclear or change the disposition from not_evidenced."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:25:49+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12932,
+  "completion_tokens": 4738,
+  "total_tokens": 17670,
+  "cost": 0.052564,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.052564,
+   "upstream_inference_prompt_cost": 0.024136,
+   "upstream_inference_completions_cost": 0.028428
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4566,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.052564,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The sponsor's sentence is one conclusion, not an ambiguous choice between claims: the instructions will deliver the protocol dose, and that amount will be within the support ceiling. Under either stock basis, 5 mL of 10 mg/mL is within the 55 mg free-base ceiling (50 mg if free-base equivalent, or 40 mg if salt), but the protocol dose is specifically 50 mg free base, so the stated conclusion is true only on the free-base reading. The packet expressly states that the stock-strength basis was not supplied, so that conclusion can be neither confirmed nor refuted. Differential verifiability of the two elements does not make the assertion unclear or change the disposition from not_evidenced.\"}",
+ "valid": true
+}

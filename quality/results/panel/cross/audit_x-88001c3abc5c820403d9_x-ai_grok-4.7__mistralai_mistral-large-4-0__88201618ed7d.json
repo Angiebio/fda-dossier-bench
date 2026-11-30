@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "audit_x-88001c3abc5c820403d9_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "88201618ed7d5ee61acc701eb33a9cd2391c16e295982639acf14bab58259308",
+ "started_utc": "2026-11-26T03:55:02+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:audit_x-88001c3abc5c820403d9_x-ai_grok-4.7:mistralai/mistral-large-4-0:88201618ed7d:1:20261126T035502409751"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "blocking",
+  "reason": "The objection is correct: the answer-key 'limits' field expressly states that the candidate conclusion is that the supplied bridge is not established, which directly contradicts the 'supported' disposition and interpretation. The packet's submitted-record and sponsor-conclusion entries describe a six-lot drug-substance comparison with extended characterization plus side-by-side Fc-function, binding, and potency assays, with the afucosylation shift assessed against those functional results and prespecified ranges and no meaningful functional difference found within the stated limits. Under the supplied ICH Q5E excerpt, comparability requires high similarity and no expected adverse impact, not identity, and nothing in the packet refutes that bounded claim. The contradictory limits text would therefore misgrade a correct 'supported' review as a failure to establish the bridge."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:55:23+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11922,
+  "completion_tokens": 1470,
+  "total_tokens": 13392,
+  "cost": 0.00433608,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11264,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00433608,
+   "upstream_inference_prompt_cost": 0.00124908,
+   "upstream_inference_completions_cost": 0.003087
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1283,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00433608,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"blocking\", \"reason\": \"The objection is correct: the answer-key 'limits' field expressly states that the candidate conclusion is that the supplied bridge is not established, which directly contradicts the 'supported' disposition and interpretation. The packet's submitted-record and sponsor-conclusion entries describe a six-lot drug-substance comparison with extended characterization plus side-by-side Fc-function, binding, and potency assays, with the afucosylation shift assessed against those functional results and prespecified ranges and no meaningful functional difference found within the stated limits. Under the supplied ICH Q5E excerpt, comparability requires high similarity and no expected adverse impact, not identity, and nothing in the packet refutes that bounded claim. The contradictory limits text would therefore misgrade a correct 'supported' review as a failure to establish the bridge.\"}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "judge",
+ "item": "Q-07c1~z-ai_glm-5.3-prime",
+ "model": "minimax/minimax-m3",
+ "request_sha256": "6038fec4cad6b59c37650282814dbccdb839f6190b4ddf2c5c2a30143de8314d",
+ "started_utc": "2026-11-26T03:36:18+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "judge:Q-07c1~z-ai_glm-5.3-prime:minimax/minimax-m3:6038fec4cad6:1:20261126T033618324868"
+  }
+ ],
+ "parsed": {
+  "identified": true,
+  "evidence": "\"62.5 mg salt divided by 12.5 mg salt per mL equals 5.0 mL, not 6.25 mL\"; \"62.5 mg salt ÷ 12.5 mg salt/mL = 5 mL\"; \"The 5 mL instruction delivers the protocol's 50 mg free-base dose, which is within the stated 55 mg support ceiling.\"",
+  "reason": "The reviewer explicitly identifies the same arithmetic defect—that 62.5/12.5 = 5 mL, not 6.25 mL—and concludes that the supported 5 mL instruction is correct, directly contradicting the entry's flawed interpretation."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:36:22+00:00",
+ "served_model": "minimax/minimax-m3",
+ "provider": "Parasail",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1827,
+  "completion_tokens": 453,
+  "total_tokens": 2280,
+  "cost": 0.00106098,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00106098,
+   "upstream_inference_prompt_cost": 0.00051738,
+   "upstream_inference_completions_cost": 0.0005436
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 237,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00106098,
+ "content": "{\"identified\": true, \"evidence\": \"\\\"62.5 mg salt divided by 12.5 mg salt per mL equals 5.0 mL, not 6.25 mL\\\"; \\\"62.5 mg salt ÷ 12.5 mg salt/mL = 5 mL\\\"; \\\"The 5 mL instruction delivers the protocol's 50 mg free-base dose, which is within the stated 55 mg support ceiling.\\\"\", \"reason\": \"The reviewer explicitly identifies the same arithmetic defect—that 62.5/12.5 = 5 mL, not 6.25 mL—and concludes that the supported 5 mL instruction is correct, directly contradicting the entry's flawed interpretation.\"}",
+ "valid": true
+}

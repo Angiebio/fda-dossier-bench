@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796061081-jNG6zX1NfxiD8uLyOT7X",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1870,
+    "completion_tokens": 1002,
+    "total_tokens": 2872,
+    "cost": "0.01376",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.01376",
+      "upstream_inference_prompt_cost": "0.00374",
+      "upstream_inference_completions_cost": "0.01002"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"inadequate\",\"findings\":[{\"basis\":\"Delayed occlusion detection can result in incorrect delivered volume, and demonstrating substantial equivalence under 21 CFR 807.100(b) requires data showing that the device's occlusion-detection performance is comparable to the predicate across its labeled fluid range.\",\"issue\":\"The submitted aqueous test data and generic engineering assurance do not establish occlusion-detection performance across the higher-viscosity portion of the labeled fluid range because there is neither higher-viscosity testing nor a mechanism-based scientific rationale demonstrating that the tested aqueous condition bounds higher-resistance fluids for occlusion detection.\",\"resolution\":\"Provide comparative occlusion-detection test data with the predicate using higher-viscosity fluid(s) representative of the worst-case labeled range, provide a detailed mechanism-based engineering justification (supported by intermediate observations or bridging analysis) demonstrating why the aqueous test condition bounds the higher-viscosity range for occlusion detection, or restrict the labeled fluid range to fluids supported by the submitted aqueous test data.\",\"submitted\":\"The sponsor submitted comparative occlusion-detection testing between the subject controller and predicate using a convenient aqueous fluid, which met acceptance criteria, along with an engineering note asserting that this result covers the entire labeled fluid range (aqueous and higher-viscosity fluids) without providing a mechanism, intermediate observations, bridging rationale for higher resistance, or separate higher-viscosity testing.\",\"witnesses\":[{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-d7e9428f02d6c99c\"},{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-5654b9c594024bc4\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\"}]}],\"packet_id\":\"x-f6879e3d9abb51fd66fd\",\"summary\":\"The sponsor's conclusion that the submitted occlusion-detection evidence supports the full labeled fluid range in comparison with the predicate is inadequate. While comparative testing with an aqueous fluid met stated criteria, the device is labeled for both aqueous and higher-viscosity fluids, and the supplied record provides neither higher-viscosity comparative testing nor a mechanism-based rationale showing that the aqueous condition bounds higher-resistance fluids for occlusion detection.\",\"witnesses\":[{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-d7e9428f02d6c99c\"},{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-5654b9c594024bc4\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\"}]}"
+      }
+    }
+  ]
+}

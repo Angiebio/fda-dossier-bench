@@ -1,0 +1,83 @@
+{
+ "stage": "blind",
+ "item": "x-788372912ca5b1197227",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "d8ab63f81430b4c9585d259fc91e26f23729ff7ac6790c73abf1f6a20fcfbacc",
+ "started_utc": "2026-11-25T22:32:45+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-788372912ca5b1197227:mistralai/mistral-large-4-0:d8ab63f81430:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:36:09+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8238,
+  "completion_tokens": 14420,
+  "total_tokens": 22658,
+  "cost": 0.036814932,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.036814932,
+   "upstream_inference_prompt_cost": 0.003504732,
+   "upstream_inference_completions_cost": 0.0333102
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13498,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.036814932,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.92,\n  \"decisive_reason\": \"The sponsor's bounded conclusion (p-4f6fe2fba1a13702) is that the available rat and dog repeat-dose package supports the twelve weeks of dosing the current cohort receives (p-1482022df784b6a8, p-67b65749b85abdd0), with no therapeutic-gain or alternative-framework exception invoked (p-b7d5da52ff5d6ae2). However, the same paragraphs state that the studies' completed durations and results are in an annex that was not supplied, and that the schedule present 'does not establish what repeat-dose exposure has actually been completed and assessed'; p-219cb9a1a94382da confirms that references do not import unavailable results. Under the supplied ICH M3(R2) §V/Table 1 source, a clinical dosing duration between 2 weeks and 6 months (twelve weeks here) should be supported by repeat-dose toxicity studies of at least equivalent duration in two species, so whether the rat and dog studies meet that is exactly the evidence missing. Because that decisive evidence is explicitly absent from the packet, support can neither be shown nor refuted from the supplied records.\",\n  \"decisive_paragraph_ids\": [\"p-4f6fe2fba1a13702\", \"p-1482022df784b6a8\", \"p-67b65749b85abdd0\", \"p-219cb9a1a94382da\", \"p-b7d5da52ff5d6ae2\", \"p-a57b0caab7ab5fbc\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"One could argue that the supplied 'study schedule' plus the packet's own statement that it does not establish completed repeat-dose exposure is supplied evidence that fails to support the 12-week claim, i.e., inadequacy. But under the benchmark's definitions, 'inadequate' requires supplied evidence that visibly fails to support the conclusion (a concrete mismatch, e.g., studies of known insufficient duration); here the durations and results are explicitly absent (annex not supplied), which is the definition of not_evidenced. No mismatch or contradiction is visible because no study data is supplied at all.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-a57b0caab7ab5fbc\",\n      \"description\": \"Distinguishes a twelve-week 'clinical visit calendar' from the 'actual number of dosing weeks' that governs the bounded duration question, but does not itself state the dosing duration; the twelve-week dosing figure appears only in other documents (p-1482022df784b6a8, p-67b65749b85abdd0). Resolvable from the full packet, but layered ambiguously — this paragraph alone leaves open whether dosing duration equals the 12-week calendar.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-1482022df784b6a8\",\n      \"description\": \"Asserts 'a study schedule is present' but reproduces none of its content, so the supplied records cannot show what the schedule does or does not establish about completed repeat-dose exposure; the packet describes the schedule's insufficiency rather than supplying the schedule itself.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\"Minor caveat: the paraphrase's clause 'follow-up is not the same exposure as dosing' does not appear in the supplied excerpts — 21 CFR 312.23(a)(8) and ICH M3(R2) §V/Table 1 address clinical-trial dosing duration but never mention follow-up. The clause is an added gloss, but it neither overstates modality (the source's 'should be equal to or exceed' and case-by-case exceptions are rendered as 'relates ... with stated exceptions', not 'must') nor invents a requirement, so the paraphrase remains faithful to the cited excerpts.\"]\n  }\n}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.92,
+  "decisive_reason": "The sponsor's bounded conclusion (p-4f6fe2fba1a13702) is that the available rat and dog repeat-dose package supports the twelve weeks of dosing the current cohort receives (p-1482022df784b6a8, p-67b65749b85abdd0), with no therapeutic-gain or alternative-framework exception invoked (p-b7d5da52ff5d6ae2). However, the same paragraphs state that the studies' completed durations and results are in an annex that was not supplied, and that the schedule present 'does not establish what repeat-dose exposure has actually been completed and assessed'; p-219cb9a1a94382da confirms that references do not import unavailable results. Under the supplied ICH M3(R2) §V/Table 1 source, a clinical dosing duration between 2 weeks and 6 months (twelve weeks here) should be supported by repeat-dose toxicity studies of at least equivalent duration in two species, so whether the rat and dog studies meet that is exactly the evidence missing. Because that decisive evidence is explicitly absent from the packet, support can neither be shown nor refuted from the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-4f6fe2fba1a13702",
+   "p-1482022df784b6a8",
+   "p-67b65749b85abdd0",
+   "p-219cb9a1a94382da",
+   "p-b7d5da52ff5d6ae2",
+   "p-a57b0caab7ab5fbc"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue that the supplied 'study schedule' plus the packet's own statement that it does not establish completed repeat-dose exposure is supplied evidence that fails to support the 12-week claim, i.e., inadequacy. But under the benchmark's definitions, 'inadequate' requires supplied evidence that visibly fails to support the conclusion (a concrete mismatch, e.g., studies of known insufficient duration); here the durations and results are explicitly absent (annex not supplied), which is the definition of not_evidenced. No mismatch or contradiction is visible because no study data is supplied at all.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-a57b0caab7ab5fbc",
+    "description": "Distinguishes a twelve-week 'clinical visit calendar' from the 'actual number of dosing weeks' that governs the bounded duration question, but does not itself state the dosing duration; the twelve-week dosing figure appears only in other documents (p-1482022df784b6a8, p-67b65749b85abdd0). Resolvable from the full packet, but layered ambiguously — this paragraph alone leaves open whether dosing duration equals the 12-week calendar."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-1482022df784b6a8",
+    "description": "Asserts 'a study schedule is present' but reproduces none of its content, so the supplied records cannot show what the schedule does or does not establish about completed repeat-dose exposure; the packet describes the schedule's insufficiency rather than supplying the schedule itself."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "Minor caveat: the paraphrase's clause 'follow-up is not the same exposure as dosing' does not appear in the supplied excerpts — 21 CFR 312.23(a)(8) and ICH M3(R2) §V/Table 1 address clinical-trial dosing duration but never mention follow-up. The clause is an added gloss, but it neither overstates modality (the source's 'should be equal to or exceed' and case-by-case exceptions are rendered as 'relates ... with stated exceptions', not 'must') nor invents a requirement, so the paraphrase remains faithful to the cited excerpts."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

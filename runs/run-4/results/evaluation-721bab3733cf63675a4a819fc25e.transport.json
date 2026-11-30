@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796061036-gKVKGwzvTVFWRmYhIEIb",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1674,
+    "completion_tokens": 592,
+    "total_tokens": 2266,
+    "cost": "0.0505175",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1671,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0505175",
+      "upstream_inference_prompt_cost": "0.0209175",
+      "upstream_inference_completions_cost": "0.0296"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-f6879e3d9abb51fd66fd\",\"disposition\":\"inadequate\",\"summary\":\"The aqueous comparison met the stated occlusion-detection criteria, but the supplied evidence does not justify extending that result to the labeled higher-viscosity fluids. The sponsor's bounded range-coverage conclusion is inadequately supported.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"}],\"findings\":[{\"submitted\":\"Completed device and predicate comparisons using a convenient aqueous fluid met the stated occlusion-detection criteria. An engineering note asserts coverage of the labeled range, and the sponsor concludes that the submitted evidence supports that range.\",\"issue\":\"The range-coverage assertion lacks a mechanism-based bridge addressing higher resistance, intermediate observations, or a separate higher-viscosity comparison. Thus, the aqueous results do not establish occlusion-detection performance across the labeled fluid range.\",\"basis\":\"The controller is labeled for aqueous and higher-viscosity fluids, and delayed occlusion detection can cause incorrect delivered volume. Because an occlusion worst case may differ from a free-flow worst case, the tested aqueous condition cannot be assumed to bound the range. This gap limits the evidence supporting the claimed comparison with the predicate for labeled occlusion performance; it does not establish actual harm or determine substantial equivalence.\",\"resolution\":\"Provide a mechanism-based justification, supported by relevant observations or data, that the tested condition bounds occlusion detection across the labeled range, or provide additional relevant comparison testing addressing higher-viscosity conditions. Alternatively, narrow the conclusion and proposed fluid coverage to what the evidence supports. Testing every fluid or meeting an invented numerical viscosity threshold is not required.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"}]}]}"
+      }
+    }
+  ]
+}

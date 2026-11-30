@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-dcab02d6bdb07ab332ac_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "3488d290162d8833e6b9959f871b3df37411bb75fb04a4f414932bb01795e975",
+ "started_utc": "2026-11-26T03:58:38+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-dcab02d6bdb07ab332ac_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:3488d290162d:1:20261126T035838318858"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The packet is not too ambiguous to assess; it expressly states that the prespecified SAP names H1/H2 and the familywise 0.05 level but refers the testing procedure to an unsupplied multiplicity appendix. That is a concrete, explicitly identified absence of the evidence needed to decide the confirmatory claim, which matches not_evidenced rather than unable_to_assess. The supplied p-values cannot resolve the claim because valid prespecified procedures can diverge (e.g., Bonferroni/Holm versus a fixed sequence where H1’s failure can block H2, or weighted allocations), so H2 p=0.010 neither confirms nor refutes the sponsor’s stated conclusion from the packet alone."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:58:52+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11487,
+  "completion_tokens": 1408,
+  "total_tokens": 12895,
+  "cost": 0.004291518,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11264,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.004291518,
+   "upstream_inference_prompt_cost": 0.001039038,
+   "upstream_inference_completions_cost": 0.00325248
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1237,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.004291518,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The packet is not too ambiguous to assess; it expressly states that the prespecified SAP names H1/H2 and the familywise 0.05 level but refers the testing procedure to an unsupplied multiplicity appendix. That is a concrete, explicitly identified absence of the evidence needed to decide the confirmatory claim, which matches not_evidenced rather than unable_to_assess. The supplied p-values cannot resolve the claim because valid prespecified procedures can diverge (e.g., Bonferroni/Holm versus a fixed sequence where H1’s failure can block H2, or weighted allocations), so H2 p=0.010 neither confirms nor refutes the sponsor’s stated conclusion from the packet alone.\"}",
+ "valid": true
+}

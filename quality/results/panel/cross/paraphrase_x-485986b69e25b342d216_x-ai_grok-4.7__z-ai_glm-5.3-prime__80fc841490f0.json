@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-485986b69e25b342d216_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "80fc841490f0fce3227dfc5731bd3d27b87391a58ed262e3b147ef9560990c52",
+ "started_utc": "2026-11-26T03:50:04+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-485986b69e25b342d216_x-ai_grok-4.7:z-ai/glm-5.3-prime:80fc841490f0:1:20261126T035004298580"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection's textual claims are accurate: the salt-naming guidance is nonbinding, uses 'should' for equivalency statements, and addresses established names, strength expression, and labeling for prescription drug products under 505, not a requirement that an IND pharmacy stock concentration declare its salt-versus-free-base basis; the paraphrase's 'need explicit equivalency information' and its implied application to pharmacy concentration records therefore overstate and broaden the source. However, the answer key's not_evidenced disposition does not rest on that paraphrase: it rests on the packet's own explicit statement (p-a22c4ca09094119d/p-be38704094090880) that the product reference establishing the stock's concentration basis was not supplied, which is packet-internal and independently sufficient. The misparaphrase warrants a wording correction but does not change the disposition, so the flaw is minor rather than blocking."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:50:19+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11926,
+  "completion_tokens": 1943,
+  "total_tokens": 13869,
+  "cost": 0.014467776,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11776,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.014467776,
+   "upstream_inference_prompt_cost": 0.004208736,
+   "upstream_inference_completions_cost": 0.01025904
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1729,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.014467776,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection's textual claims are accurate: the salt-naming guidance is nonbinding, uses 'should' for equivalency statements, and addresses established names, strength expression, and labeling for prescription drug products under 505, not a requirement that an IND pharmacy stock concentration declare its salt-versus-free-base basis; the paraphrase's 'need explicit equivalency information' and its implied application to pharmacy concentration records therefore overstate and broaden the source. However, the answer key's not_evidenced disposition does not rest on that paraphrase: it rests on the packet's own explicit statement (p-a22c4ca09094119d/p-be38704094090880) that the product reference establishing the stock's concentration basis was not supplied, which is packet-internal and independently sufficient. The misparaphrase warrants a wording correction but does not change the disposition, so the flaw is minor rather than blocking.\"}",
+ "valid": true
+}

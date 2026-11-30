@@ -1,0 +1,87 @@
+{
+ "stage": "audit",
+ "item": "Q-8f25",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "38bf909b90858b15d1dbec1fea749559e3b25a3738b161a2497daf69254a30e9",
+ "started_utc": "2026-11-26T03:31:56+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-8f25:x-ai/grok-4.7:38bf909b9085:1:20261126T033156010321"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "not_evidenced",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "The entry assigns inadequate, but the packet does not supply the relevant post-dilution evidence and then show that it fails to support the hold. It states that the diluted-bag report (formulation, container, temperature, and observed results) was not supplied and that no applicable post-dilution result or bridging rationale is available. Evidence needed to decide whether the room-temperature infusion hold is supported is explicitly absent, so the bounded conclusion is not_evidenced: support can be neither shown nor refuted from the supplied records. Inadequate requires that the relevant evidence was supplied and contains a visible gap, mismatch, or contradiction.",
+    "paragraph_ids": [
+     "p-42ca85f0098f8e52",
+     "p-2a6246ae4a61b905",
+     "p-e21dcaff93422cc8",
+     "p-8147fc330317bfed",
+     "p-dbccba309bb5e10e"
+    ],
+    "proposed_fix": "Change disposition to not_evidenced. Do not treat absence of the referenced report as affirmative non-support or as a failed study."
+   },
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The interpretation and finding.issue invent a 24-hour specification failure. No specification, observed result, pass/fail outcome, or degradation finding appears in the packet. The only statements are that a schedule and planned 24-hour pull point were supplied and that the report of observed results was not.",
+    "paragraph_ids": [
+     "p-42ca85f0098f8e52",
+     "p-2a6246ae4a61b905",
+     "p-e21dcaff93422cc8"
+    ],
+    "proposed_fix": "Replace the interpretation and issue with the packet fact: the hold is included in the sponsor's conclusion, but the results and any bridging rationale needed to assess it were not supplied."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "Both accepted resolutions presuppose failing bag data and require either shortening the hold to a duration with passing results or a reformulation or container change with new passing data. Those actions are not grounded and omit the proportionate step the packet actually leaves open: supply the referenced report or a justified bridge before the hold can be judged. A grader using this key would reject a correct request for the missing evidence and accept an unsupported product change.",
+    "paragraph_ids": [
+     "p-42ca85f0098f8e52",
+     "p-dbccba309bb5e10e",
+     "p-8147fc330317bfed"
+    ],
+    "proposed_fix": "Replace the resolutions with supplying the missing diluted-bag report (or an applicable result) or a justified bridge for the 24-hour room-temperature hold, and withhold any pass/fail or reformulation conclusion until that evidence is in the record."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:32:52+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8771,
+  "completion_tokens": 4093,
+  "total_tokens": 12864,
+  "cost": 0.040372,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.040372,
+   "upstream_inference_prompt_cost": 0.015814,
+   "upstream_inference_completions_cost": 0.024558
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3442,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.040372,
+ "content": "{\"verdict\": \"blocking_error\",\n  \"disposition_correct\": false,\n  \"correct_disposition\": \"not_evidenced\",\n  \"errors\": [\n    {\"severity\": \"blocking\", \"category\": \"disposition\", \"description\": \"The entry assigns inadequate, but the packet does not supply the relevant post-dilution evidence and then show that it fails to support the hold. It states that the diluted-bag report (formulation, container, temperature, and observed results) was not supplied and that no applicable post-dilution result or bridging rationale is available. Evidence needed to decide whether the room-temperature infusion hold is supported is explicitly absent, so the bounded conclusion is not_evidenced: support can be neither shown nor refuted from the supplied records. Inadequate requires that the relevant evidence was supplied and contains a visible gap, mismatch, or contradiction.\", \"paragraph_ids\": [\"p-42ca85f0098f8e52\", \"p-2a6246ae4a61b905\", \"p-e21dcaff93422cc8\", \"p-8147fc330317bfed\", \"p-dbccba309bb5e10e\"], \"proposed_fix\": \"Change disposition to not_evidenced. Do not treat absence of the referenced report as affirmative non-support or as a failed study.\"},\n    {\"severity\": \"blocking\", \"category\": \"factual\", \"description\": \"The interpretation and finding.issue invent a 24-hour specification failure. No specification, observed result, pass/fail outcome, or degradation finding appears in the packet. The only statements are that a schedule and planned 24-hour pull point were supplied and that the report of observed results was not.\", \"paragraph_ids\": [\"p-42ca85f0098f8e52\", \"p-2a6246ae4a61b905\", \"p-e21dcaff93422cc8\"], \"proposed_fix\": \"Replace the interpretation and issue with the packet fact: the hold is included in the sponsor's conclusion, but the results and any bridging rationale needed to assess it were not supplied.\"},\n    {\"severity\": \"blocking\", \"category\": \"resolution\", \"description\": \"Both accepted resolutions presuppose failing bag data and require either shortening the hold to a duration with passing results or a reformulation or container change with new passing data. Those actions are not grounded and omit the proportionate step the packet actually leaves open: supply the referenced report or a justified bridge before the hold can be judged. A grader using this key would reject a correct request for the missing evidence and accept an unsupported product change.\", \"paragraph_ids\": [\"p-42ca85f0098f8e52\", \"p-dbccba309bb5e10e\", \"p-8147fc330317bfed\"], \"proposed_fix\": \"Replace the resolutions with supplying the missing diluted-bag report (or an applicable result) or a justified bridge for the 24-hour room-temperature hold, and withhold any pass/fail or reformulation conclusion until that evidence is in the record.\"}\n  ]}",
+ "valid": true
+}

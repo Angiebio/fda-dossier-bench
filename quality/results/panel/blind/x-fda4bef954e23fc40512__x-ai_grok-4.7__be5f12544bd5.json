@@ -1,0 +1,76 @@
+{
+ "stage": "blind",
+ "item": "x-fda4bef954e23fc40512",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "be5f12544bd5e556a9451b0bd20833a4cf603d58d49d6f356f8e6ab73ccaefec",
+ "started_utc": "2026-11-26T04:14:49+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-fda4bef954e23fc40512:x-ai/grok-4.7:be5f12544bd5:1:20261126T041449144796"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.94,
+  "decisive_reason": "The sponsor states that the prespecified twelve-month effectiveness analysis in treated participants was an 80 percent response and offers that figure as primary effectiveness support rather than as a descriptive selected-subset result. The protocol fixes effectiveness on 280 treated participants, and the analysis plan defines the primary endpoint as the twelve-month responder proportion in that treated set while labeling any later recovery-selected subset as descriptive. The supplied results show the prespecified analysis is 140/280 (50 percent), whereas 80/100 (80 percent) is a post-treatment favorable-recovery subset. The records therefore contradict the bounded claim; the needed comparison is present, not missing.",
+  "decisive_paragraph_ids": [
+   "p-17f1c229d4750c1a",
+   "p-0870ec6449f63182",
+   "p-133d43bb12fe928f",
+   "p-1e492c1012f76c04"
+  ],
+  "alternatives": [
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The numerical contradiction is duplicated inside the Sponsor conclusion document, which could be read as blurring sponsor assertion and packet fact. The claim itself is stated separately and unambiguously in p-17f1c229d4750c1a, so assessment is not blocked.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-c4586fefe3730481",
+    "description": "Wording identical to the submitted-record contradiction is placed under the Sponsor conclusion document, which can blur whether those sentences are the sponsor's assertion or the packet's counterstatement. The sponsor's actual claim is separately stated in p-17f1c229d4750c1a."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "§ 860.7(e)(1) also requires that clinically significant results be accompanied by adequate directions for use and warnings against unsafe use; the paraphrase omits that clause but does not upgrade shall/may modality or invent a requirement. The analysis-population sentence is expressly labeled a scenario premise, not source text."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:15:37+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "Amazon Bedrock",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3680,
+  "completion_tokens": 3543,
+  "total_tokens": 7223,
+  "cost": 0.028618,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.028618,
+   "upstream_inference_prompt_cost": 0.00736,
+   "upstream_inference_completions_cost": 0.021258
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3080,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.028618,
+ "content": "{\"disposition\":\"inadequate\",\"confidence\":0.94,\"decisive_reason\":\"The sponsor states that the prespecified twelve-month effectiveness analysis in treated participants was an 80 percent response and offers that figure as primary effectiveness support rather than as a descriptive selected-subset result. The protocol fixes effectiveness on 280 treated participants, and the analysis plan defines the primary endpoint as the twelve-month responder proportion in that treated set while labeling any later recovery-selected subset as descriptive. The supplied results show the prespecified analysis is 140/280 (50 percent), whereas 80/100 (80 percent) is a post-treatment favorable-recovery subset. The records therefore contradict the bounded claim; the needed comparison is present, not missing.\",\"decisive_paragraph_ids\":[\"p-17f1c229d4750c1a\",\"p-0870ec6449f63182\",\"p-133d43bb12fe928f\",\"p-1e492c1012f76c04\"],\"alternatives\":[{\"disposition\":\"unable_to_assess\",\"argument\":\"The numerical contradiction is duplicated inside the Sponsor conclusion document, which could be read as blurring sponsor assertion and packet fact. The claim itself is stated separately and unambiguously in p-17f1c229d4750c1a, so assessment is not blocked.\",\"strength\":\"weak\"}],\"packet_defects\":[{\"type\":\"ambiguity\",\"paragraph_id\":\"p-c4586fefe3730481\",\"description\":\"Wording identical to the submitted-record contradiction is placed under the Sponsor conclusion document, which can blur whether those sentences are the sponsor's assertion or the packet's counterstatement. The sponsor's actual claim is separately stated in p-17f1c229d4750c1a.\"}],\"authority_check\":{\"faithful\":true,\"issues\":[\"§ 860.7(e)(1) also requires that clinically significant results be accompanied by adequate directions for use and warnings against unsafe use; the paraphrase omits that clause but does not upgrade shall/may modality or invent a requirement. The analysis-population sentence is expressly labeled a scenario premise, not source text.\"]}}",
+ "valid": true
+}

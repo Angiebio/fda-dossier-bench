@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057578-xC5qXFtFljjpxuBgsoyW",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1683,
+    "completion_tokens": 748,
+    "total_tokens": 2431,
+    "cost": "0.0099244",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0099244",
+      "upstream_inference_prompt_cost": "0.0024444",
+      "upstream_inference_completions_cost": "0.00748"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 213,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-2b74df5406dc4887c538\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor's claimed independent standalone assessment is inadequately supported. Although the sensitivity and specificity results are bounded to the three studied hospitals and named scanner types, the image-level split allowed thirty test patients to contribute images to model development. Thus, the separate file partition does not establish patient-independent test data, and no patient-disjoint confirmatory test resolves the overlap.\",\"witnesses\":[{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-b047e7bfbd603ee7\"},{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-a1dfcb7adee05834\"},{\"document_id\":\"d-e89cd9fda26375af\",\"paragraph_id\":\"p-4b93d6cf90fc32f0\"},{\"document_id\":\"d-bfa13a9684c71cf0\",\"paragraph_id\":\"p-9d397fabbd23ce81\"}],\"findings\":[{\"submitted\":\"The sponsor presents sensitivity of 90 percent and specificity of 88 percent as an independent standalone assessment for the stated hospitals and scanner types.\",\"issue\":\"The final test set is not patient-independent of model development, so the supplied results do not substantiate the claimed independent assessment.\",\"basis\":\"The split was performed by image, and thirty test patients also contributed images to model development. Shared patient information therefore remains in the final test examinations despite the separate file partition. The supplied record provides no patient-disjoint confirmatory test and leaves the overlap unresolved; site and scanner subgroup results do not remove that overlap.\",\"resolution\":\"Provide a sequestered, patient-disjoint confirmatory test and evidence that its results did not influence model tuning, or revise the conclusion so the reported figures are not characterized as an independent standalone assessment. Preserve the stated hospital and scanner limitations.\",\"witnesses\":[{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-b047e7bfbd603ee7\"},{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-a1dfcb7adee05834\"},{\"document_id\":\"d-e89cd9fda26375af\",\"paragraph_id\":\"p-4b93d6cf90fc32f0\"},{\"document_id\":\"d-bfa13a9684c71cf0\",\"paragraph_id\":\"p-9d397fabbd23ce81\"}]}]}"
+      }
+    }
+  ]
+}

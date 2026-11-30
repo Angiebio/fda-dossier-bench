@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059553-ZLy7y9YKfsqAAvWjeKeK",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1711,
+    "completion_tokens": 354,
+    "total_tokens": 2065,
+    "cost": "0.0060404",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0060404",
+      "upstream_inference_prompt_cost": "0.0025004",
+      "upstream_inference_completions_cost": "0.00354"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 89,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-7f06e5ba10e0a87dae74\",\"disposition\":\"supported\",\"summary\":\"The supplied record supports the sponsor's bounded conclusion. Passing six-month refrigerated real-time CC-A results, with supportive accelerated observations, support current use when dispensing is limited to each lot's supported age and extensions require passing results obtained before dispensing. A separate study using the intended clinical dilution, bag, and room-temperature condition passed through 24 hours, supporting the permitted infusion-bag hold. The conclusion does not claim an unconditional twelve-month shelf life.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

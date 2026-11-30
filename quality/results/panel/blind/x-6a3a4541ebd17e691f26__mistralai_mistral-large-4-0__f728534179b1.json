@@ -1,0 +1,94 @@
+{
+ "stage": "blind",
+ "item": "x-6a3a4541ebd17e691f26",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "f728534179b1917942279676122499ac775f2ae74caff07403dce46922698ed9",
+ "started_utc": "2026-11-25T22:32:32+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-6a3a4541ebd17e691f26:mistralai/mistral-large-4-0:f728534179b1:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:33:53+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5639,
+  "completion_tokens": 9698,
+  "total_tokens": 15337,
+  "cost": 0.0243131,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0243131,
+   "upstream_inference_prompt_cost": 0.0039473,
+   "upstream_inference_completions_cost": 0.0203658
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8539,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0243131,
+ "content": "{\"disposition\": \"not_evidenced\", \"confidence\": 0.85, \"decisive_reason\": \"The sponsor's bounded conclusion (p-a927a0d1374d58a3) asserts that the submitted occlusion evidence supports coverage of the labeled fluid range versus the predicate, but the packet explicitly states that execution results and the referenced engineering rationale 'were not supplied' and that it contains 'neither observed comparative performance nor an available worst-case argument' (p-914da82b94068c8e, duplicated at p-f2bb52f0d07dc7f7), while p-74fb1d847fdbe77f confirms that references do not import unavailable results. The only supplied occlusion material is a planned single-endpoint protocol, and p-4888f0e2483af678 notes that only a mechanism-based bounding argument could establish range coverage without testing every fluid — which is absent. The evidence needed to decide the conclusion is therefore explicitly absent from the packet: support can be neither shown nor refuted from the supplied records.\", \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-f2bb52f0d07dc7f7\", \"p-74fb1d847fdbe77f\", \"p-4888f0e2483af678\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"If 'the submitted occlusion evidence' is read as limited to what this packet itself supplies — the 'Submitted record' consisting only of a planned high-viscosity-endpoint comparison protocol with stated criteria — then the supplied evidence visibly fails to support the conclusion: the packet states it contains neither observed comparative performance nor a worst-case bounding argument, and p-4888f0e2483af678 says only a mechanism-based argument could bound the labeled range, which is not present. On that reading the gap is concrete and visible in the supplied records, favoring 'inadequate' over 'not_evidenced'.\", \"strength\": \"moderate\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"The conclusion's referent ('the submitted occlusion evidence') is ambiguous between the full 510(k) submission and the packet-limited records, and the verbatim duplicated absence statement inside the 'Sponsor conclusion' document compounds the ambiguity; a strict reader could find the packet too ambiguous to assess the conclusion at all.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-a927a0d1374d58a3\", \"description\": \"'The submitted occlusion evidence' does not specify whether it means evidence in the full 510(k) submission (outside this packet) or only the packet's 'Submitted record'; p-74fb1d847fdbe77f says the inventory describes only the packet, so the conclusion's referent — and hence the correct disposition — turns on this ambiguity.\"}, {\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-f2bb52f0d07dc7f7\", \"description\": \"Verbatim duplicate of p-914da82b94068c8e (from the 'Submitted record' document) placed inside the 'Sponsor conclusion' document, where it states that execution results and the engineering rationale 'were not supplied' — sitting in unresolved tension with p-a927a0d1374d58a3 in the same document, which claims the submitted evidence supports the labeled range.\"}, {\"type\": \"factual_error\", \"paragraph_id\": \"p-d7e9428f02d6c99c\", \"description\": \"The 'Paraphrase:' paragraph attributes to 21 CFR 807.100(b) the claim that 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix'; neither supplied primary-source excerpt contains or implies this, so the packet misstates its cited authority (see authority_check).\"}], \"authority_check\": {\"faithful\": false, \"issues\": [\"p-d7e9428f02d6c99c presents as a paraphrase of 21 CFR 807.100(b) the sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix,' which appears nowhere in the supplied §807.100 excerpt; the regulation sets substantial-equivalence criteria (same intended use; same technological characteristics, or different characteristics with data demonstrating the device is as safe and as effective as a legally marketed device and raises no different questions of safety and effectiveness) and says nothing about performance relevance, use conditions, failure mechanisms, or any 'universal test matrix' — an invented characterization attributed to the source.\", \"The deficiency-guidance clause ('FDA's deficiency format also asks for the concern's decision-relevant scientific basis') is a fair compression of Section IV.B element 3 and the MDUFA V commitment-letter language (statement of basis with effect/impact on the marketing authorization decision; the specific scientific issue and the information to support it); 'asks' does not overstate the guidance's nonbinding 'should' modality.\", \"Minor compression: 'the evidence supporting substantial equivalence' elides that 807.100(b)(2)(ii)(B) specifically requires data demonstrating the device is 'as safe and as effective as a legally marketed device'; acceptable paraphrase but the safety/effectiveness standard is dropped.\"]}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.85,
+  "decisive_reason": "The sponsor's bounded conclusion (p-a927a0d1374d58a3) asserts that the submitted occlusion evidence supports coverage of the labeled fluid range versus the predicate, but the packet explicitly states that execution results and the referenced engineering rationale 'were not supplied' and that it contains 'neither observed comparative performance nor an available worst-case argument' (p-914da82b94068c8e, duplicated at p-f2bb52f0d07dc7f7), while p-74fb1d847fdbe77f confirms that references do not import unavailable results. The only supplied occlusion material is a planned single-endpoint protocol, and p-4888f0e2483af678 notes that only a mechanism-based bounding argument could establish range coverage without testing every fluid — which is absent. The evidence needed to decide the conclusion is therefore explicitly absent from the packet: support can be neither shown nor refuted from the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-914da82b94068c8e",
+   "p-f2bb52f0d07dc7f7",
+   "p-74fb1d847fdbe77f",
+   "p-4888f0e2483af678"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "If 'the submitted occlusion evidence' is read as limited to what this packet itself supplies — the 'Submitted record' consisting only of a planned high-viscosity-endpoint comparison protocol with stated criteria — then the supplied evidence visibly fails to support the conclusion: the packet states it contains neither observed comparative performance nor a worst-case bounding argument, and p-4888f0e2483af678 says only a mechanism-based argument could bound the labeled range, which is not present. On that reading the gap is concrete and visible in the supplied records, favoring 'inadequate' over 'not_evidenced'.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The conclusion's referent ('the submitted occlusion evidence') is ambiguous between the full 510(k) submission and the packet-limited records, and the verbatim duplicated absence statement inside the 'Sponsor conclusion' document compounds the ambiguity; a strict reader could find the packet too ambiguous to assess the conclusion at all.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-a927a0d1374d58a3",
+    "description": "'The submitted occlusion evidence' does not specify whether it means evidence in the full 510(k) submission (outside this packet) or only the packet's 'Submitted record'; p-74fb1d847fdbe77f says the inventory describes only the packet, so the conclusion's referent — and hence the correct disposition — turns on this ambiguity."
+   },
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "Verbatim duplicate of p-914da82b94068c8e (from the 'Submitted record' document) placed inside the 'Sponsor conclusion' document, where it states that execution results and the engineering rationale 'were not supplied' — sitting in unresolved tension with p-a927a0d1374d58a3 in the same document, which claims the submitted evidence supports the labeled range."
+   },
+   {
+    "type": "factual_error",
+    "paragraph_id": "p-d7e9428f02d6c99c",
+    "description": "The 'Paraphrase:' paragraph attributes to 21 CFR 807.100(b) the claim that 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix'; neither supplied primary-source excerpt contains or implies this, so the packet misstates its cited authority (see authority_check)."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "p-d7e9428f02d6c99c presents as a paraphrase of 21 CFR 807.100(b) the sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix,' which appears nowhere in the supplied §807.100 excerpt; the regulation sets substantial-equivalence criteria (same intended use; same technological characteristics, or different characteristics with data demonstrating the device is as safe and as effective as a legally marketed device and raises no different questions of safety and effectiveness) and says nothing about performance relevance, use conditions, failure mechanisms, or any 'universal test matrix' — an invented characterization attributed to the source.",
+    "The deficiency-guidance clause ('FDA's deficiency format also asks for the concern's decision-relevant scientific basis') is a fair compression of Section IV.B element 3 and the MDUFA V commitment-letter language (statement of basis with effect/impact on the marketing authorization decision; the specific scientific issue and the information to support it); 'asks' does not overstate the guidance's nonbinding 'should' modality.",
+    "Minor compression: 'the evidence supporting substantial equivalence' elides that 807.100(b)(2)(ii)(B) specifically requires data demonstrating the device is 'as safe and as effective as a legally marketed device'; acceptable paraphrase but the safety/effectiveness standard is dropped."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

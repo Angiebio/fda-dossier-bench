@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-03200aab14292549a8bf_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "afb9036bea985da61347501a987e606016075a895a07e85ed5f762c48a3c4045",
+ "started_utc": "2026-11-26T03:41:58+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-03200aab14292549a8bf_x-ai_grok-4.7:mistralai/mistral-large-4-0:afb9036bea98:1:20261126T034158414780"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is correct on source fidelity. The supplied 21 CFR 312.23 text lists IND contents such as protocols, CMC, and pharmacology/toxicology but contains no salt/active-moiety equivalency requirement and no sentence stating that no dose is an FDA-established safe dose. FDA-87247 is expressly nonbinding, addresses prescription drug product naming/labeling under section 505 rather than IND content, and uses 'should' for equivalency statements, so 'need explicit equivalency information' cannot be treated as a 312.23 requirement. The answer key's 'inadequate' disposition is independently supported by the arithmetic mismatch (6.25 mL at 10 mg free-base/mL delivers 62.5 mg free base, not 50 mg and above the 55 mg ceiling), so this source-paraphrase defect is not blocking."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:42:29+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11852,
+  "completion_tokens": 2964,
+  "total_tokens": 14816,
+  "cost": 0.0145208,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0145208,
+   "upstream_inference_prompt_cost": 0.0082964,
+   "upstream_inference_completions_cost": 0.0062244
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2758,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0145208,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is correct on source fidelity. The supplied 21 CFR 312.23 text lists IND contents such as protocols, CMC, and pharmacology/toxicology but contains no salt/active-moiety equivalency requirement and no sentence stating that no dose is an FDA-established safe dose. FDA-87247 is expressly nonbinding, addresses prescription drug product naming/labeling under section 505 rather than IND content, and uses 'should' for equivalency statements, so 'need explicit equivalency information' cannot be treated as a 312.23 requirement. The answer key's 'inadequate' disposition is independently supported by the arithmetic mismatch (6.25 mL at 10 mg free-base/mL delivers 62.5 mg free base, not 50 mg and above the 55 mg ceiling), so this source-paraphrase defect is not blocking.\"}",
+ "valid": true
+}

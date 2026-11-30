@@ -1,0 +1,87 @@
+{
+ "stage": "blind",
+ "item": "x-43ec864fd77ba1c36bf6",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "ad7e91f449afab7aae1eec88e929f0582cde98201d8af2720db941abe98f972f",
+ "started_utc": "2026-11-25T22:28:13+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-43ec864fd77ba1c36bf6:z-ai/glm-5.3-prime:ad7e91f449af:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:28:25+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11322,
+  "completion_tokens": 1627,
+  "total_tokens": 12949,
+  "cost": 0.013504896,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10496,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013504896,
+   "upstream_inference_prompt_cost": 0.004914336,
+   "upstream_inference_completions_cost": 0.00859056
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 883,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.013504896,
+ "content": "{\n \"disposition\": \"supported\",\n \"confidence\": 0.95,\n \"decisive_reason\": \"The packet supplies the operative prespecified SAP (fixed before unblinding) using Holm's step-down procedure for H1 and H2 at familywise two-sided 0.05, with H2 the smaller p-value (0.010) and H1 the larger (0.060). Under Holm as described in the FDA guidance excerpt, the smallest p-value is compared to alpha/m = 0.025; p(H2)=0.010 passes, and p(H1)=0.060 then fails against 0.05, terminating testing. The sponsor claims confirmatory significance only for H2 and does not claim H1 or any familywise error rate, so the bounded conclusion matches exactly what the prespecified procedure and the supplied results support.\",\n \"decisive_paragraph_ids\": [\"p-28a20588e61cb617\", \"p-fe890cbefea1fa10\", \"p-11c92f993f003ec7\", \"p-7fa7297d0fe8380c\"],\n \"alternatives\": [\n  {\n   \"disposition\": \"inadequate\",\n   \"argument\": \"One could argue the packet does not reproduce the SAP itself (weights, ordered-testing details, endpoint definitions), only summaries of it, so the Holm computation cannot be independently verified from primary records.\",\n   \"strength\": \"weak\"\n  },\n  {\n   \"disposition\": \"not_evidenced\",\n   \"argument\": \"Because the actual SAP document and result tables are not included verbatim, the evidence needed to confirm the Holm implementation is arguably absent rather than merely non-supportive.\",\n   \"strength\": \"weak\"\n  }\n ],\n \"packet_defects\": [\n  {\n   \"type\": \"regulatory_misstatement\",\n   \"paragraph_id\": \"p-c86d61988e35c443\",\n   \"description\": \"The paraphrase states 'Confirmatory conclusions must follow the prespecified procedure.' The cited FDA guidance is explicitly nonbinding and uses 'should' ('such analyses should be prespecified and appropriately included in the prespecified multiple-testing strategy'; 'The statistical analysis plan should not be changed after unmasking'). The 'must' overstates the modality of a nonbinding recommendation.\"\n  },\n  {\n   \"type\": \"other\",\n   \"paragraph_id\": \"p-dce5e38042c49a56\",\n   \"description\": \"Paragraph p-dce5e38042c49a56 duplicates verbatim the text of p-11c92f993f003ec7 across two different documents, which is redundant but not contradictory.\"\n  }\n ],\n \"authority_check\": {\n  \"faithful\": false,\n  \"issues\": [\n   \"Overstated modality: the source guidance (nonbinding) says analyses 'should be prespecified and appropriately included in the prespecified multiple-testing strategy' and that the SAP 'should not be changed after unmasking', while the paraphrase renders this as 'must follow the prespecified procedure'.\",\n   \"Otherwise the paraphrase is accurate: the guidance does distinguish co-primary endpoints (success on all required, no multiplicity issue but power loss) from a primary endpoint family where success on any one endpoint suffices (multiplicity adjustment required), does describe multiple strategies (Bonferroni, Holm, Hochberg, fixed-sequence, gatekeeping), and does not impose a single alpha-allocation rule across all designs.\"\n  ]\n }\n}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.95,
+  "decisive_reason": "The packet supplies the operative prespecified SAP (fixed before unblinding) using Holm's step-down procedure for H1 and H2 at familywise two-sided 0.05, with H2 the smaller p-value (0.010) and H1 the larger (0.060). Under Holm as described in the FDA guidance excerpt, the smallest p-value is compared to alpha/m = 0.025; p(H2)=0.010 passes, and p(H1)=0.060 then fails against 0.05, terminating testing. The sponsor claims confirmatory significance only for H2 and does not claim H1 or any familywise error rate, so the bounded conclusion matches exactly what the prespecified procedure and the supplied results support.",
+  "decisive_paragraph_ids": [
+   "p-28a20588e61cb617",
+   "p-fe890cbefea1fa10",
+   "p-11c92f993f003ec7",
+   "p-7fa7297d0fe8380c"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the packet does not reproduce the SAP itself (weights, ordered-testing details, endpoint definitions), only summaries of it, so the Holm computation cannot be independently verified from primary records.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "Because the actual SAP document and result tables are not included verbatim, the evidence needed to confirm the Holm implementation is arguably absent rather than merely non-supportive.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-c86d61988e35c443",
+    "description": "The paraphrase states 'Confirmatory conclusions must follow the prespecified procedure.' The cited FDA guidance is explicitly nonbinding and uses 'should' ('such analyses should be prespecified and appropriately included in the prespecified multiple-testing strategy'; 'The statistical analysis plan should not be changed after unmasking'). The 'must' overstates the modality of a nonbinding recommendation."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-dce5e38042c49a56",
+    "description": "Paragraph p-dce5e38042c49a56 duplicates verbatim the text of p-11c92f993f003ec7 across two different documents, which is redundant but not contradictory."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "Overstated modality: the source guidance (nonbinding) says analyses 'should be prespecified and appropriately included in the prespecified multiple-testing strategy' and that the SAP 'should not be changed after unmasking', while the paraphrase renders this as 'must follow the prespecified procedure'.",
+    "Otherwise the paraphrase is accurate: the guidance does distinguish co-primary endpoints (success on all required, no multiplicity issue but power loss) from a primary endpoint family where success on any one endpoint suffices (multiplicity adjustment required), does describe multiple strategies (Bonferroni, Holm, Hochberg, fixed-sequence, gatekeeping), and does not impose a single alpha-allocation rule across all designs."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

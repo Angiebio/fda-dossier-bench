@@ -1,0 +1,86 @@
+{
+ "stage": "blind",
+ "item": "x-e43df5bc69f54ac611b7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "667ff76ce91a9bbec8ca5af51a35d01768eb3a02235310ff22b2c4910f61f08b",
+ "started_utc": "2026-11-25T22:38:12+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-e43df5bc69f54ac611b7:mistralai/mistral-large-4-0:667ff76ce91a:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:39:08+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7114,
+  "completion_tokens": 5250,
+  "total_tokens": 12364,
+  "cost": 0.01213408,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 6144,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01213408,
+   "upstream_inference_prompt_cost": 0.00110908,
+   "upstream_inference_completions_cost": 0.011025
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4619,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01213408,
+ "content": "{\"disposition\": \"not_evidenced\", \"confidence\": 0.9, \"decisive_reason\": \"The sponsor's bounded conclusion expressly includes the 24-hour room-temperature infusion-bag hold, but the packet states that the referenced diluted-bag report (formulation, container, temperature, observed results) was not supplied and that no applicable post-dilution result or bridging rationale is available — only a schedule with a planned 24-hour pull point. Per p-e21dcaff93422cc8, references do not import unavailable results, so the evidence needed to decide whether the hold is supported is explicitly absent and support can be neither shown nor refuted. The refrigerated CC-A lot-age portion is separately bounded by six-month real-time data and staged use within supported age, but the conclusion as stated reaches the post-dilution hold, so the conclusion overall cannot be shown from the supplied records.\", \"decisive_paragraph_ids\": [\"p-8147fc330317bfed\", \"p-42ca85f0098f8e52\", \"p-2a6246ae4a61b905\", \"p-dbccba309bb5e10e\", \"p-e21dcaff93422cc8\", \"p-cf03b4a8305c0b8f\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"One could argue the sponsor affirmatively claims that available evidence supports the currently allowed preparation including the 24-hour hold, while the supplied records contain only a planned-study schedule and an explicit statement that the ongoing stability program cannot replace evidence or a justified bridge for handling subjects receive now — a visible mismatch between the claim and what was supplied.\", \"strength\": \"moderate\"}, {\"disposition\": \"supported\", \"argument\": \"The refrigerated storage portion alone is bounded by six-month real-time data and staged use within currently supported lot age, which the packet does describe; but the conclusion as stated also reaches the room-temperature infusion-bag hold, so full support for the stated conclusion cannot be shown.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-2a6246ae4a61b905\", \"description\": \"Verbatim duplication of p-42ca85f0098f8e52 from the 'Submitted record' document inside the 'Sponsor conclusion' document, blurring whether the missing-report statement is an evidence-inventory entry or part of the sponsor's own conclusion text.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-8147fc330317bfed\", \"description\": \"The conclusion's phrases 'currently allowed' and 'permitted by the manual' depend on a manual that is referenced but not supplied, so what is 'currently allowed' for the infusion-bag hold is not itself verifiable from the packet.\"}], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.9,
+  "decisive_reason": "The sponsor's bounded conclusion expressly includes the 24-hour room-temperature infusion-bag hold, but the packet states that the referenced diluted-bag report (formulation, container, temperature, observed results) was not supplied and that no applicable post-dilution result or bridging rationale is available — only a schedule with a planned 24-hour pull point. Per p-e21dcaff93422cc8, references do not import unavailable results, so the evidence needed to decide whether the hold is supported is explicitly absent and support can be neither shown nor refuted. The refrigerated CC-A lot-age portion is separately bounded by six-month real-time data and staged use within supported age, but the conclusion as stated reaches the post-dilution hold, so the conclusion overall cannot be shown from the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-8147fc330317bfed",
+   "p-42ca85f0098f8e52",
+   "p-2a6246ae4a61b905",
+   "p-dbccba309bb5e10e",
+   "p-e21dcaff93422cc8",
+   "p-cf03b4a8305c0b8f"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the sponsor affirmatively claims that available evidence supports the currently allowed preparation including the 24-hour hold, while the supplied records contain only a planned-study schedule and an explicit statement that the ongoing stability program cannot replace evidence or a justified bridge for handling subjects receive now — a visible mismatch between the claim and what was supplied.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "The refrigerated storage portion alone is bounded by six-month real-time data and staged use within currently supported lot age, which the packet does describe; but the conclusion as stated also reaches the room-temperature infusion-bag hold, so full support for the stated conclusion cannot be shown.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-2a6246ae4a61b905",
+    "description": "Verbatim duplication of p-42ca85f0098f8e52 from the 'Submitted record' document inside the 'Sponsor conclusion' document, blurring whether the missing-report statement is an evidence-inventory entry or part of the sponsor's own conclusion text."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-8147fc330317bfed",
+    "description": "The conclusion's phrases 'currently allowed' and 'permitted by the manual' depend on a manual that is referenced but not supplied, so what is 'currently allowed' for the infusion-bag hold is not itself verifiable from the packet."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

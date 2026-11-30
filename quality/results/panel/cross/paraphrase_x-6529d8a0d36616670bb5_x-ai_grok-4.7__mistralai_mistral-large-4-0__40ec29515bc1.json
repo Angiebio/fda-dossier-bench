@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-6529d8a0d36616670bb5_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "40ec29515bc12b9455068a3361098e14a26cff678bef603dae3d9fd377df64e4",
+ "started_utc": "2026-11-26T03:52:41+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-6529d8a0d36616670bb5_x-ai_grok-4.7:mistralai/mistral-large-4-0:40ec29515bc1:1:20261126T035241075469"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is factually correct against the supplied excerpts: neither 21 CFR 812.25 nor 812.30 contains the marketing-evidence limitation, which appears only in 21 USC 360j(g)(4)(C) (supplied as USC-21-360j) and is absent from the paragraph's Sources line, while 812.27 is discussed in the text but omitted from that Sources line; 'not automatically' also softens the statute's 'shall not disapprove.' This is a citation/fidelity defect in the packet's regulatory-context paragraph; it does not disturb the answer-key's not_evidenced disposition, which rests independently on the absent access-control annex, enabled-mode list, and verified lockout result."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:53:39+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4178,
+  "completion_tokens": 8104,
+  "total_tokens": 12282,
+  "cost": 0.01768508,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01768508,
+   "upstream_inference_prompt_cost": 0.00066668,
+   "upstream_inference_completions_cost": 0.0170184
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7921,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01768508,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is factually correct against the supplied excerpts: neither 21 CFR 812.25 nor 812.30 contains the marketing-evidence limitation, which appears only in 21 USC 360j(g)(4)(C) (supplied as USC-21-360j) and is absent from the paragraph's Sources line, while 812.27 is discussed in the text but omitted from that Sources line; 'not automatically' also softens the statute's 'shall not disapprove.' This is a citation/fidelity defect in the packet's regulatory-context paragraph; it does not disturb the answer-key's not_evidenced disposition, which rests independently on the absent access-control annex, enabled-mode list, and verified lockout result.\"}",
+ "valid": true
+}

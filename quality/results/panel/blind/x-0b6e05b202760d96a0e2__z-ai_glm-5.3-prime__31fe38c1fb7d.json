@@ -1,0 +1,91 @@
+{
+ "stage": "blind",
+ "item": "x-0b6e05b202760d96a0e2",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "31fe38c1fb7d7d55caec3f580a592cfed7ac571141e5938d32c8d818e9cbb9b1",
+ "started_utc": "2026-11-25T22:24:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0b6e05b202760d96a0e2:z-ai/glm-5.3-prime:31fe38c1fb7d:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:24:30+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5631,
+  "completion_tokens": 2046,
+  "total_tokens": 7677,
+  "cost": 0.02026296,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02026296,
+   "upstream_inference_prompt_cost": 0.00946008,
+   "upstream_inference_completions_cost": 0.01080288
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1115,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.02026296,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.75,\n  \"decisive_reason\": \"The sponsor's conclusion is expressly bounded to occlusion-detection performance over the labeled fluid range versus the predicate, with no claim about free flow, other failure modes, or any FDA substantial-equivalence decision (p-a927a0d1374d58a3). The supplied record states that comparison testing was performed at the high-viscosity endpoint and met the stated occlusion-detection criteria for both device and predicate, and that the engineering rationale links increasing flow resistance to progressively later detection with checks supporting that monotonic direction across the labeled range (p-914da82b94068c8e, p-f2bb52f0d07dc7f7). The packet itself sets out the correct standard — a mechanism-based argument that one condition bounds the range can support the claim without testing every fluid, provided the bounding relationship is established rather than a generic assurance (p-4888f0e2483af678) — and the record as supplied describes exactly that relationship, while disclaiming the free-flow inference that would otherwise be a mismatch.\",\n  \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-4888f0e2483af678\", \"p-914da82b94068c8e\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"Only the high-viscosity endpoint was actually tested, and the 'checks supporting that direction across the labeled range' are described but not themselves supplied or characterized; the low-viscosity end of the labeled range rests entirely on a narrated engineering rationale rather than test data, so the claimed coverage of the full labeled range is not fully demonstrated by the supplied records.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"The underlying test reports, acceptance criteria values, and the 'checks' referenced in the rationale are not included as primary documents, so one could argue the evidence needed to verify the bounding claim is absent from the packet.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-f2bb52f0d07dc7f7\",\n      \"description\": \"Verbatim duplication: p-f2bb52f0d07dc7f7 (in 'Sponsor conclusion') repeats p-914da82b94068c8e (in 'Submitted record') word-for-word, blurring the line between the evidentiary record and the sponsor's own conclusion.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-914da82b94068c8e\",\n      \"description\": \"'reports checks supporting that direction across the labeled range' is vague: the nature, number, and results of the 'checks' are not specified, leaving the strength of the monotonic-trend support indeterminate.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-8eb8c0468984ba4a\",\n      \"description\": \"The 'stated occlusion-detection criteria' are referenced but never stated numerically anywhere in the packet, so the reader cannot verify what the tests actually met.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"The paraphrase of 21 CFR 807.100(b) in p-d7e9428f02d6c99c accurately reflects the regulation's substance (intended use, technological characteristics, and data demonstrating substantial equivalence), and the sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is an interpretive gloss not found in the CFR, though it is framed as reasoning rather than as a quoted requirement.\",\n      \"The characterization of FDA's deficiency-letter guidance ('asks for the concern's decision-relevant scientific basis') is consistent with the guidance's 'should' framing of the statement-of-basis element (effect or impact on the marketing authorization decision); 'asks for' is slightly stronger than 'should' but does not invent a requirement or overstate binding modality.\"\n    ]\n  }\n}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.75,
+  "decisive_reason": "The sponsor's conclusion is expressly bounded to occlusion-detection performance over the labeled fluid range versus the predicate, with no claim about free flow, other failure modes, or any FDA substantial-equivalence decision (p-a927a0d1374d58a3). The supplied record states that comparison testing was performed at the high-viscosity endpoint and met the stated occlusion-detection criteria for both device and predicate, and that the engineering rationale links increasing flow resistance to progressively later detection with checks supporting that monotonic direction across the labeled range (p-914da82b94068c8e, p-f2bb52f0d07dc7f7). The packet itself sets out the correct standard — a mechanism-based argument that one condition bounds the range can support the claim without testing every fluid, provided the bounding relationship is established rather than a generic assurance (p-4888f0e2483af678) — and the record as supplied describes exactly that relationship, while disclaiming the free-flow inference that would otherwise be a mismatch.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-4888f0e2483af678",
+   "p-914da82b94068c8e"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "Only the high-viscosity endpoint was actually tested, and the 'checks supporting that direction across the labeled range' are described but not themselves supplied or characterized; the low-viscosity end of the labeled range rests entirely on a narrated engineering rationale rather than test data, so the claimed coverage of the full labeled range is not fully demonstrated by the supplied records.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The underlying test reports, acceptance criteria values, and the 'checks' referenced in the rationale are not included as primary documents, so one could argue the evidence needed to verify the bounding claim is absent from the packet.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "Verbatim duplication: p-f2bb52f0d07dc7f7 (in 'Sponsor conclusion') repeats p-914da82b94068c8e (in 'Submitted record') word-for-word, blurring the line between the evidentiary record and the sponsor's own conclusion."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-914da82b94068c8e",
+    "description": "'reports checks supporting that direction across the labeled range' is vague: the nature, number, and results of the 'checks' are not specified, leaving the strength of the monotonic-trend support indeterminate."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-8eb8c0468984ba4a",
+    "description": "The 'stated occlusion-detection criteria' are referenced but never stated numerically anywhere in the packet, so the reader cannot verify what the tests actually met."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase of 21 CFR 807.100(b) in p-d7e9428f02d6c99c accurately reflects the regulation's substance (intended use, technological characteristics, and data demonstrating substantial equivalence), and the sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is an interpretive gloss not found in the CFR, though it is framed as reasoning rather than as a quoted requirement.",
+    "The characterization of FDA's deficiency-letter guidance ('asks for the concern's decision-relevant scientific basis') is consistent with the guidance's 'should' framing of the statement-of-basis element (effect or impact on the marketing authorization decision); 'asks for' is slightly stronger than 'should' but does not invent a requirement or overstate binding modality."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

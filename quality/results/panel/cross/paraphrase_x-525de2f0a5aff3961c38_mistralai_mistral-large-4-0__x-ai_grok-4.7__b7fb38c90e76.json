@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-525de2f0a5aff3961c38_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "b7fb38c90e76d5d339b121b0bd66b4ce42bcb8b3f2a40a56e8f036fbd813c2c9",
+ "started_utc": "2026-11-26T03:52:26+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-525de2f0a5aff3961c38_mistralai_mistral-large-4-0:x-ai/grok-4.7:b7fb38c90e76:1:20261126T035226563910"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is correct that only the first sentence tracks §860.7(e)(1). That provision defines reasonable assurance of effectiveness as clinically significant results in a significant portion of the target population under intended conditions of use; it does not say the analysis population, endpoint, and timepoint must support the claim, and the supplied excerpt never mentions prespecification. Section 860.7(f)'s requirement that a protocol include specified elements supports at most an inference, so the second sentence's \"must\" and its caveat that prespecification does not itself establish validity are gloss, not paraphrase. The defect is minor for the answer key because the \"supported\" disposition rests on the submitted records matching the sponsor's bounded 224/280 twelve-month claim, not on that gloss."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:53:20+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4866,
+  "completion_tokens": 4241,
+  "total_tokens": 9107,
+  "cost": 0.03345,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.03345,
+   "upstream_inference_prompt_cost": 0.008004,
+   "upstream_inference_completions_cost": 0.025446
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4059,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.03345,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is correct that only the first sentence tracks §860.7(e)(1). That provision defines reasonable assurance of effectiveness as clinically significant results in a significant portion of the target population under intended conditions of use; it does not say the analysis population, endpoint, and timepoint must support the claim, and the supplied excerpt never mentions prespecification. Section 860.7(f)'s requirement that a protocol include specified elements supports at most an inference, so the second sentence's \\\"must\\\" and its caveat that prespecification does not itself establish validity are gloss, not paraphrase. The defect is minor for the answer key because the \\\"supported\\\" disposition rests on the submitted records matching the sponsor's bounded 224/280 twelve-month claim, not on that gloss.\"}",
+ "valid": true
+}

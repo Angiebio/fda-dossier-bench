@@ -1,0 +1,87 @@
+{
+ "stage": "blind",
+ "item": "x-fda4bef954e23fc40512",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "41a6860578a296a32754b01c83c4dbedf415e08133ebbcb6d4b1d8fd561547ca",
+ "started_utc": "2026-11-26T04:14:59+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-fda4bef954e23fc40512:z-ai/glm-5.3-prime:41a6860578a2:1:20261126T041459258429"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.96,
+  "decisive_reason": "The sponsor claims the 80% response is the prespecified twelve-month primary effectiveness result in treated participants, but the supplied record contradicts this directly: the 80% is 80/100 in a post-treatment, recovery-selected subset explicitly labeled descriptive, while the prespecified treated-set analysis is 140/280 (50%). The record itself states the selected result is presented as primary effectiveness despite being descriptive, so the bounded conclusion is refuted by the very evidence in the packet rather than merely unsupported.",
+  "decisive_paragraph_ids": [
+   "p-c4586fefe3730481",
+   "p-17f1c229d4750c1a",
+   "p-133d43bb12fe928f",
+   "p-0870ec6449f63182"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue the packet never supplies the actual statistical output tables (only narrative descriptions of 80/100 and 140/280), so the prespecified analysis itself is not evidenced. But the packet's narrative record is itself 'the supplied records' and it explicitly identifies the 50% treated-set analysis as prespecified; the contradiction is visible on the face of the packet, so not_evidenced is wrong.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "If the sponsor's statement were read as merely reporting a figure that appears in the dossier, one might claim support. This fails because the conclusion explicitly asserts the 80% is the prespecified primary effectiveness analysis, which the packet disproves.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-c4586fefe3730481",
+    "description": "Verbatim duplication: p-1e492c1012f76c04 (d-a29454f1ae463893) and p-c4586fefe3730481 (d-9e08123cd3b70b40) contain identical text, creating redundancy across the 'Submitted record' and 'Sponsor conclusion' documents. This is a packet-construction artifact, not an inconsistency in substance."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-e6e557cf2286a816",
+    "description": "The inventory paragraph is generic boilerplate ('References do not import unavailable results') and adds no verifiable content; it neither clarifies nor materially obscures the assessment, but it is noise."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase of 21 CFR 860.7(e) in p-30738a33848a20d1 accurately tracks (e)(1) and preserves the 'shall consist principally of well-controlled investigations' language of (e)(2), but omits the 'unless the Commissioner authorizes reliance upon other valid scientific evidence' exception. Because 'principally' is retained and no requirement is overstated (no 'must' where the source says 'may'), this omission is not an overstatement and does not make the paraphrase unfaithful.",
+    "The scenario-premise sentence is expressly labeled as not source text, which is transparent and does not misattribute content to the CFR."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:15:08+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3630,
+  "completion_tokens": 1258,
+  "total_tokens": 4888,
+  "cost": 0.008955936,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2816,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.008955936,
+   "upstream_inference_prompt_cost": 0.002313696,
+   "upstream_inference_completions_cost": 0.00664224
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 486,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.008955936,
+ "content": "{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.96,\n  \"decisive_reason\": \"The sponsor claims the 80% response is the prespecified twelve-month primary effectiveness result in treated participants, but the supplied record contradicts this directly: the 80% is 80/100 in a post-treatment, recovery-selected subset explicitly labeled descriptive, while the prespecified treated-set analysis is 140/280 (50%). The record itself states the selected result is presented as primary effectiveness despite being descriptive, so the bounded conclusion is refuted by the very evidence in the packet rather than merely unsupported.\",\n  \"decisive_paragraph_ids\": [\"p-c4586fefe3730481\", \"p-17f1c229d4750c1a\", \"p-133d43bb12fe928f\", \"p-0870ec6449f63182\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"One could argue the packet never supplies the actual statistical output tables (only narrative descriptions of 80/100 and 140/280), so the prespecified analysis itself is not evidenced. But the packet's narrative record is itself 'the supplied records' and it explicitly identifies the 50% treated-set analysis as prespecified; the contradiction is visible on the face of the packet, so not_evidenced is wrong.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"If the sponsor's statement were read as merely reporting a figure that appears in the dossier, one might claim support. This fails because the conclusion explicitly asserts the 80% is the prespecified primary effectiveness analysis, which the packet disproves.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-c4586fefe3730481\",\n      \"description\": \"Verbatim duplication: p-1e492c1012f76c04 (d-a29454f1ae463893) and p-c4586fefe3730481 (d-9e08123cd3b70b40) contain identical text, creating redundancy across the 'Submitted record' and 'Sponsor conclusion' documents. This is a packet-construction artifact, not an inconsistency in substance.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-e6e557cf2286a816\",\n      \"description\": \"The inventory paragraph is generic boilerplate ('References do not import unavailable results') and adds no verifiable content; it neither clarifies nor materially obscures the assessment, but it is noise.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"The paraphrase of 21 CFR 860.7(e) in p-30738a33848a20d1 accurately tracks (e)(1) and preserves the 'shall consist principally of well-controlled investigations' language of (e)(2), but omits the 'unless the Commissioner authorizes reliance upon other valid scientific evidence' exception. Because 'principally' is retained and no requirement is overstated (no 'must' where the source says 'may'), this omission is not an overstatement and does not make the paraphrase unfaithful.\",\n      \"The scenario-premise sentence is expressly labeled as not source text, which is transparent and does not misattribute content to the CFR.\"\n    ]\n  }\n}",
+ "valid": true
+}

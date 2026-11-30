@@ -1,0 +1,63 @@
+{
+ "stage": "audit",
+ "item": "K-43ec864f",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "01f28360cc48927bbcc08562aa335bf4baec53e40467f8b53866a79ae86880bc",
+ "started_utc": "2026-11-26T04:20:06+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:K-43ec864f:mistralai/mistral-large-4-0:01f28360cc48:1:20261126T042006772538"
+  }
+ ],
+ "parsed": {
+  "verdict": "minor_issues",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "minor",
+    "category": "other",
+    "description": "The disposition 'supported' is correct: the packet supplies everything needed to decide the bounded question. The prespecified SAP uses Holm's step-down procedure for H1 and H2 at familywise two-sided 0.05, with H2 the smaller p-value (0.010) and H1 the larger (0.060). Under Holm with m=2, p(1)=0.010 is compared to alpha/m=0.025 and is significant, so the sponsor's claim of confirmatory significance for H2 only (H1 not claimed) is supported; H1 at 0.060 then fails the alpha/(m-1)=0.05 step, consistent with the sponsor not claiming it. The conclusion is even robust to Bonferroni and Hochberg. However, the entry itself records none of this decisive arithmetic, and its limits field states 'The p-values are identical across variants' although no variants appear anywhere in the supplied packet — an ungrounded reference. Neither issue changes grading, but the key would be clearer and harder to misread if it showed the Holm threshold comparison and dropped the extraneous 'variants' phrase.",
+    "paragraph_ids": [
+     "p-28a20588e61cb617",
+     "p-11c92f993f003ec7",
+     "p-7fa7297d0fe8380c",
+     "p-dce5e38042c49a56"
+    ],
+    "proposed_fix": "Add to the interpretation/finding: 'Under the prespecified Holm procedure at two-sided FWER 0.05 with m=2, the smaller p-value H2=0.010 < 0.05/2=0.025 is statistically significant; the next p-value H1=0.060 is compared with 0.05/1=0.05 and is not significant, exactly matching the sponsor's bounded claim of confirmatory significance for H2 only.' Remove or source the phrase 'identical across variants' in the limits field."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:20:43+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11408,
+  "completion_tokens": 4373,
+  "total_tokens": 15781,
+  "cost": 0.0171689,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0171689,
+   "upstream_inference_prompt_cost": 0.0079856,
+   "upstream_inference_completions_cost": 0.0091833
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3898,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0171689,
+ "content": "```json\n{\n  \"verdict\": \"minor_issues\",\n  \"disposition_correct\": true,\n  \"errors\": [\n    {\n      \"severity\": \"minor\",\n      \"category\": \"other\",\n      \"description\": \"The disposition 'supported' is correct: the packet supplies everything needed to decide the bounded question. The prespecified SAP uses Holm's step-down procedure for H1 and H2 at familywise two-sided 0.05, with H2 the smaller p-value (0.010) and H1 the larger (0.060). Under Holm with m=2, p(1)=0.010 is compared to alpha/m=0.025 and is significant, so the sponsor's claim of confirmatory significance for H2 only (H1 not claimed) is supported; H1 at 0.060 then fails the alpha/(m-1)=0.05 step, consistent with the sponsor not claiming it. The conclusion is even robust to Bonferroni and Hochberg. However, the entry itself records none of this decisive arithmetic, and its limits field states 'The p-values are identical across variants' although no variants appear anywhere in the supplied packet — an ungrounded reference. Neither issue changes grading, but the key would be clearer and harder to misread if it showed the Holm threshold comparison and dropped the extraneous 'variants' phrase.\",\n      \"paragraph_ids\": [\"p-28a20588e61cb617\", \"p-11c92f993f003ec7\", \"p-7fa7297d0fe8380c\", \"p-dce5e38042c49a56\"],\n      \"proposed_fix\": \"Add to the interpretation/finding: 'Under the prespecified Holm procedure at two-sided FWER 0.05 with m=2, the smaller p-value H2=0.010 < 0.05/2=0.025 is statistically significant; the next p-value H1=0.060 is compared with 0.05/1=0.05 and is not significant, exactly matching the sponsor's bounded claim of confirmatory significance for H2 only.' Remove or source the phrase 'identical across variants' in the limits field.\"\n    }\n  ]\n}\n```",
+ "valid": true
+}

@@ -1,0 +1,91 @@
+{
+ "stage": "blind",
+ "item": "x-88001c3abc5c820403d9",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "a4a95d1038ea5516065bc49582db581f74382892b621b9db8ede4837c7cd8e90",
+ "started_utc": "2026-11-26T04:12:51+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-88001c3abc5c820403d9:x-ai/grok-4.7:a4a95d1038ea:1:20261126T041251732827"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.78,
+  "decisive_reason": "The sponsor's conclusion is limited to commercial-to-pivotal drug-substance comparability for the studied mechanistic attributes and functional assays, and it expressly disclaims coverage of every quality difference, a new presentation, and all safety outcomes. The supplied record states that three lots of each process, identified as representative, were compared by extended characterization and side-by-side Fc-function, binding, and potency assays, and that functional results for the mechanistically relevant afucosylation shift fell within prespecified comparability ranges. That is the functional bridge the packet itself says is required, and it is more than a release-specification pass, consistent with Q5E's position that attributes need not be identical when observed differences are evaluated for the attributes under study. No supplied passage contradicts that bounded claim.",
+  "decisive_paragraph_ids": [
+   "p-7b9c87f654daba63",
+   "p-10b98266f79e4845",
+   "p-c554a610d9ac8688",
+   "p-dd50462854f0c80e"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "A mechanistically relevant afucosylation shift is documented, but the packet gives only a conclusory statement that functional results fell within unspecified prespecified ranges. It does not show shift magnitude, range justification, or that the biological assays were precise enough to detect an afucosylation-related functional difference, which Q5E flags as a known limitation. A reviewer could treat that thinness as a visible gap that does not carry even the bounded comparability claim.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The inventory states that references do not import unavailable results, and no primary tables, acceptance criteria, or assay-performance data are included, so the empirical comparison cannot be independently verified. That argument is weak because the packet does contain an affirmative finding that the functional results met the prespecified ranges; the needed finding is summarized, not explicitly absent.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-7b9c87f654daba63",
+    "description": "The conclusion refers to 'named mechanistic attributes and functional assays,' and p-dd50462854f0c80e similarly refers to 'named analytical and functional attributes,' but the packet never enumerates those names. The studied items can be inferred (afucosylation; Fc-function, binding, and potency) but are not specified as a closed list."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-d484cf59f51f374d",
+    "description": "This paragraph is a verbatim duplicate of the submitted-record finding in p-10b98266f79e4845 and is placed in the Sponsor conclusion document, which blurs the evidence statement and the conclusion without adding new facts."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-0c5c19582da77b84",
+    "description": "21 CFR 601.2 is listed as a source for a paraphrase whose substance is ICH Q5E comparability principles. Section 601.2 is a BLA filing rule (safety, purity, potency, manufacturing description, stability, and related submission contents) and does not state those comparability principles."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The Q5E portion is faithful: comparability does not require identical quality attributes (section 1.4, 'does not necessarily mean ... identical'), and release specifications alone are 'generally not considered adequate' to assess a process change (section 2.2.3). The paraphrase keeps 'generally' and does not upgrade 'should' or 'does not necessarily' to 'must,' and it does not invent a requirement. 21 CFR 601.2 is cited but is not the source of those statements and is not misquoted as imposing them."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:15:25+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12805,
+  "completion_tokens": 11770,
+  "total_tokens": 24575,
+  "cost": 0.094502,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.094502,
+   "upstream_inference_prompt_cost": 0.023882,
+   "upstream_inference_completions_cost": 0.07062
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10921,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.094502,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.78, \"decisive_reason\": \"The sponsor's conclusion is limited to commercial-to-pivotal drug-substance comparability for the studied mechanistic attributes and functional assays, and it expressly disclaims coverage of every quality difference, a new presentation, and all safety outcomes. The supplied record states that three lots of each process, identified as representative, were compared by extended characterization and side-by-side Fc-function, binding, and potency assays, and that functional results for the mechanistically relevant afucosylation shift fell within prespecified comparability ranges. That is the functional bridge the packet itself says is required, and it is more than a release-specification pass, consistent with Q5E's position that attributes need not be identical when observed differences are evaluated for the attributes under study. No supplied passage contradicts that bounded claim.\", \"decisive_paragraph_ids\": [\"p-7b9c87f654daba63\", \"p-10b98266f79e4845\", \"p-c554a610d9ac8688\", \"p-dd50462854f0c80e\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"A mechanistically relevant afucosylation shift is documented, but the packet gives only a conclusory statement that functional results fell within unspecified prespecified ranges. It does not show shift magnitude, range justification, or that the biological assays were precise enough to detect an afucosylation-related functional difference, which Q5E flags as a known limitation. A reviewer could treat that thinness as a visible gap that does not carry even the bounded comparability claim.\", \"strength\": \"moderate\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"The inventory states that references do not import unavailable results, and no primary tables, acceptance criteria, or assay-performance data are included, so the empirical comparison cannot be independently verified. That argument is weak because the packet does contain an affirmative finding that the functional results met the prespecified ranges; the needed finding is summarized, not explicitly absent.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-7b9c87f654daba63\", \"description\": \"The conclusion refers to 'named mechanistic attributes and functional assays,' and p-dd50462854f0c80e similarly refers to 'named analytical and functional attributes,' but the packet never enumerates those names. The studied items can be inferred (afucosylation; Fc-function, binding, and potency) but are not specified as a closed list.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-d484cf59f51f374d\", \"description\": \"This paragraph is a verbatim duplicate of the submitted-record finding in p-10b98266f79e4845 and is placed in the Sponsor conclusion document, which blurs the evidence statement and the conclusion without adding new facts.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-0c5c19582da77b84\", \"description\": \"21 CFR 601.2 is listed as a source for a paraphrase whose substance is ICH Q5E comparability principles. Section 601.2 is a BLA filing rule (safety, purity, potency, manufacturing description, stability, and related submission contents) and does not state those comparability principles.\"}], \"authority_check\": {\"faithful\": true, \"issues\": [\"The Q5E portion is faithful: comparability does not require identical quality attributes (section 1.4, 'does not necessarily mean ... identical'), and release specifications alone are 'generally not considered adequate' to assess a process change (section 2.2.3). The paraphrase keeps 'generally' and does not upgrade 'should' or 'does not necessarily' to 'must,' and it does not invent a requirement. 21 CFR 601.2 is cited but is not the source of those statements and is not misquoted as imposing them.\"]}}",
+ "valid": true
+}

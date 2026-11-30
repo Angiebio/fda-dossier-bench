@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-8aa2f4480256378bc40c_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "aa8be0dd844ab03625cf8760558ad5674f62674c31f8d98715aabf4665460bb3",
+ "started_utc": "2026-11-26T03:55:56+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-8aa2f4480256378bc40c_z-ai_glm-5.3-prime:x-ai/grok-4.7:aa8be0dd844a:1:20261126T035556645946"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection does not identify a defect that changes the disposition or makes the packet unassessable. The bounded conclusion is duration support, and the supplied records state that completed rat and dog repeat-dose studies cover four weeks while the current cohort receives twelve weeks of continuous dosing, with no duration bridge, applicable exception, or gate on that already authorized exposure. Unquantified exposure margins are immaterial to that mismatch, as the objection itself concedes. The twelve-week continuous-dosing figure is stated in the submitted-record and sponsor-conclusion passages; the visit-calendar sentence does not leave dosing duration unspecified, and this packet's scope treats those passages as the complete record rather than requiring a separate protocol excerpt."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:56:44+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 9733,
+  "completion_tokens": 4173,
+  "total_tokens": 13906,
+  "cost": 0.0422,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0422,
+   "upstream_inference_prompt_cost": 0.017162,
+   "upstream_inference_completions_cost": 0.025038
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4009,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0422,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection does not identify a defect that changes the disposition or makes the packet unassessable. The bounded conclusion is duration support, and the supplied records state that completed rat and dog repeat-dose studies cover four weeks while the current cohort receives twelve weeks of continuous dosing, with no duration bridge, applicable exception, or gate on that already authorized exposure. Unquantified exposure margins are immaterial to that mismatch, as the objection itself concedes. The twelve-week continuous-dosing figure is stated in the submitted-record and sponsor-conclusion passages; the visit-calendar sentence does not leave dosing duration unspecified, and this packet's scope treats those passages as the complete record rather than requiring a separate protocol excerpt.\"}",
+ "valid": true
+}

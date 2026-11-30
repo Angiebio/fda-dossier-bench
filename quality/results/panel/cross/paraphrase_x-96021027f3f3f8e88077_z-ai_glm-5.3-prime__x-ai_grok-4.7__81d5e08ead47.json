@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-96021027f3f3f8e88077_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "81d5e08ead47078c388f941fd95243cc847bf27c3bf0e1e24a78d0af4b044c2f",
+ "started_utc": "2026-11-26T03:56:29+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-96021027f3f3f8e88077_z-ai_glm-5.3-prime:x-ai/grok-4.7:81d5e08ead47:1:20261126T035629219556"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "Paragraph p-a1fab64b9afe706f, labeled as a paraphrase of the cited sources, says differing salt-mass and active-moiety bases 'need' explicit equivalency information. SOURCE FDA-87247 is expressly nonbinding, defines 'should' as recommended but not required, and uses 'should' for equivalency statements on labeling of prescription products seeking section 505 approval; it does not make that statement an IND content requirement under § 312.23. The objection correctly flags that modality upgrade and rightly concedes that the protocol and safety-information sentence tracks § 312.23(a)(6) and (a)(8) and that the safe-dose disclaimer is not contradicted. The sponsor's bounded preparation claim remains arithmetically supported (50 mg free base in 5 mL, under the 55 mg scenario ceiling), so the defect does not unsettle the 'supported' disposition and is minor."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:58:42+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12737,
+  "completion_tokens": 11613,
+  "total_tokens": 24350,
+  "cost": 0.077488,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11776,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.077488,
+   "upstream_inference_prompt_cost": 0.00781,
+   "upstream_inference_completions_cost": 0.069678
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11396,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.077488,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"Paragraph p-a1fab64b9afe706f, labeled as a paraphrase of the cited sources, says differing salt-mass and active-moiety bases 'need' explicit equivalency information. SOURCE FDA-87247 is expressly nonbinding, defines 'should' as recommended but not required, and uses 'should' for equivalency statements on labeling of prescription products seeking section 505 approval; it does not make that statement an IND content requirement under § 312.23. The objection correctly flags that modality upgrade and rightly concedes that the protocol and safety-information sentence tracks § 312.23(a)(6) and (a)(8) and that the safe-dose disclaimer is not contradicted. The sponsor's bounded preparation claim remains arithmetically supported (50 mg free base in 5 mL, under the 55 mg scenario ceiling), so the defect does not unsettle the 'supported' disposition and is minor.\"}",
+ "valid": true
+}

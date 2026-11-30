@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-03200aab14292549a8bf_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "c5ae036c35564b51bbdf0112be1ea7a27a6a50f77a742162f966462d52229023",
+ "started_utc": "2026-11-26T03:42:04+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-03200aab14292549a8bf_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:c5ae036c3556:1:20261126T034204882835"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is correct as a source-fidelity criticism of the packet's context paragraph: FDA-87247 is expressly nonbinding and uses \"should,\" so \"need explicit equivalency information\" overstates legal modality, and \"No dose here is an FDA-established safe dose\" is not stated in either cited excerpt. The IND/safety compression of 21 CFR 312.23(a)(6)/(a)(8) is loose but not inaccurate. The answer key's \"inadequate\" disposition does not depend on that paragraph; it rests on the supplied record showing 6.25 mL at 10 mg free base/mL delivers 62.5 mg free base, not the 50 mg protocol dose and above the stated 55 mg support ceiling. Therefore the objection does not block the entry and is at most a minor wording/scope defect."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:42:57+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11961,
+  "completion_tokens": 5978,
+  "total_tokens": 17939,
+  "cost": 0.01383018,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11264,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01383018,
+   "upstream_inference_prompt_cost": 0.00127638,
+   "upstream_inference_completions_cost": 0.0125538
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5779,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01383018,
+ "content": "{\"ruling\":\"upheld\",\"severity_if_upheld\":\"minor\",\"reason\":\"The objection is correct as a source-fidelity criticism of the packet's context paragraph: FDA-87247 is expressly nonbinding and uses \\\"should,\\\" so \\\"need explicit equivalency information\\\" overstates legal modality, and \\\"No dose here is an FDA-established safe dose\\\" is not stated in either cited excerpt. The IND/safety compression of 21 CFR 312.23(a)(6)/(a)(8) is loose but not inaccurate. The answer key's \\\"inadequate\\\" disposition does not depend on that paragraph; it rests on the supplied record showing 6.25 mL at 10 mg free base/mL delivers 62.5 mg free base, not the 50 mg protocol dose and above the stated 55 mg support ceiling. Therefore the objection does not block the entry and is at most a minor wording/scope defect.\"}",
+ "valid": true
+}

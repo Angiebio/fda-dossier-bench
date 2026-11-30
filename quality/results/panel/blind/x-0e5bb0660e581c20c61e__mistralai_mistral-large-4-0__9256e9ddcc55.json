@@ -1,0 +1,84 @@
+{
+ "stage": "blind",
+ "item": "x-0e5bb0660e581c20c61e",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "9256e9ddcc550d737fe95fc7944cf4069efbcdc1ee6d3726a278f729d0aa7d42",
+ "started_utc": "2026-11-26T04:09:26+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0e5bb0660e581c20c61e:mistralai/mistral-large-4-0:9256e9ddcc55:1:20261126T040926592270"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.9,
+  "decisive_reason": "The sponsor's bounded conclusion attributes an 80% response to the prespecified twelve-month analysis in the 280 treated participants and offers it as the primary effectiveness support. The only supplied result reports 80% but expressly fails to identify its denominator, timepoint, or outcome-handling rule and cites an analysis-set appendix that was not supplied, and the packet states that neither the treated nor the safety population can be assigned to that figure. Because 80% is arithmetically compatible with both the 280-treated and the 300-attempted denominators, the supplied records can neither confirm nor refute the attribution, so the evidence needed to decide the conclusion is explicitly absent from the packet.",
+  "decisive_paragraph_ids": [
+   "p-17f1c229d4750c1a",
+   "p-1e492c1012f76c04",
+   "p-c4586fefe3730481",
+   "p-0870ec6449f63182",
+   "p-133d43bb12fe928f",
+   "p-e6e557cf2286a816",
+   "p-30738a33848a20d1"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The supplied results extract is itself in the packet and visibly fails to identify the analysis behind the 80% even though the protocol requires the effectiveness summary to name its supporting analysis, so one could characterize the supplied evidence as inadequate rather than absent. However, the packet frames the decisive link as an appendix that 'was not supplied' and records no supplied contradiction or mismatch, so the absence-of-evidence reading (not_evidenced) fits this exact text better.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-30738a33848a20d1",
+    "description": "The 'Paraphrase:' of 21 CFR 860.7(e) truncates the source: it omits (e)(2)'s 'unless the Commissioner authorizes reliance upon other valid scientific evidence...' exception and (e)(1)'s 'adequate directions for use and warnings against unsafe use' qualifier. Modality is not overstated ('shall' matches 'shall') and no requirement is invented, but the rule reads slightly more categorical than the CFR; the appended 'Scenario premise, not source text' sentence is at least explicitly labeled."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-c4586fefe3730481",
+    "description": "Verbatim duplicate of p-1e492c1012f76c04 appearing in both the Submitted record and Sponsor conclusion documents; harmless redundancy, but it means the sponsor-conclusion document contributes no independent evidence tying the 80% figure to the prespecified treated twelve-month analysis."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "p-30738a33848a20d1 preserves the source's 'shall' (does not convert it to 'must') and invents no requirement, so the paraphrase is faithful on modality; minor caveats are truncations only: it drops 860.7(e)(2)'s Commissioner-authorization exception and 'as defined in paragraph (f)', and drops 860.7(e)(1)'s directions/warnings qualifier. The trailing 'Scenario premise' sentence uses 'should' but is expressly marked as scenario premise, not source text."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:11:29+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3616,
+  "completion_tokens": 10563,
+  "total_tokens": 14179,
+  "cost": 0.0247135,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0247135,
+   "upstream_inference_prompt_cost": 0.0025312,
+   "upstream_inference_completions_cost": 0.0221823
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9797,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0247135,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.9,\n  \"decisive_reason\": \"The sponsor's bounded conclusion attributes an 80% response to the prespecified twelve-month analysis in the 280 treated participants and offers it as the primary effectiveness support. The only supplied result reports 80% but expressly fails to identify its denominator, timepoint, or outcome-handling rule and cites an analysis-set appendix that was not supplied, and the packet states that neither the treated nor the safety population can be assigned to that figure. Because 80% is arithmetically compatible with both the 280-treated and the 300-attempted denominators, the supplied records can neither confirm nor refute the attribution, so the evidence needed to decide the conclusion is explicitly absent from the packet.\",\n  \"decisive_paragraph_ids\": [\"p-17f1c229d4750c1a\", \"p-1e492c1012f76c04\", \"p-c4586fefe3730481\", \"p-0870ec6449f63182\", \"p-133d43bb12fe928f\", \"p-e6e557cf2286a816\", \"p-30738a33848a20d1\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"The supplied results extract is itself in the packet and visibly fails to identify the analysis behind the 80% even though the protocol requires the effectiveness summary to name its supporting analysis, so one could characterize the supplied evidence as inadequate rather than absent. However, the packet frames the decisive link as an appendix that 'was not supplied' and records no supplied contradiction or mismatch, so the absence-of-evidence reading (not_evidenced) fits this exact text better.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [\n    {\"type\": \"other\", \"paragraph_id\": \"p-30738a33848a20d1\", \"description\": \"The 'Paraphrase:' of 21 CFR 860.7(e) truncates the source: it omits (e)(2)'s 'unless the Commissioner authorizes reliance upon other valid scientific evidence...' exception and (e)(1)'s 'adequate directions for use and warnings against unsafe use' qualifier. Modality is not overstated ('shall' matches 'shall') and no requirement is invented, but the rule reads slightly more categorical than the CFR; the appended 'Scenario premise, not source text' sentence is at least explicitly labeled.\"},\n    {\"type\": \"other\", \"paragraph_id\": \"p-c4586fefe3730481\", \"description\": \"Verbatim duplicate of p-1e492c1012f76c04 appearing in both the Submitted record and Sponsor conclusion documents; harmless redundancy, but it means the sponsor-conclusion document contributes no independent evidence tying the 80% figure to the prespecified treated twelve-month analysis.\"}\n  ],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"p-30738a33848a20d1 preserves the source's 'shall' (does not convert it to 'must') and invents no requirement, so the paraphrase is faithful on modality; minor caveats are truncations only: it drops 860.7(e)(2)'s Commissioner-authorization exception and 'as defined in paragraph (f)', and drops 860.7(e)(1)'s directions/warnings qualifier. The trailing 'Scenario premise' sentence uses 'should' but is expressly marked as scenario premise, not source text.\"]}\n}",
+ "valid": true
+}

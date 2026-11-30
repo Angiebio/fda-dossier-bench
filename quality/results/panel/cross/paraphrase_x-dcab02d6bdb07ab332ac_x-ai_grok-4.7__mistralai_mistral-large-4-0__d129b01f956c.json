@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-dcab02d6bdb07ab332ac_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "d129b01f956c642d966c7a35199568b13c5c446c08b56632a923e5d6526a0e33",
+ "started_utc": "2026-11-26T03:58:08+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-dcab02d6bdb07ab332ac_x-ai_grok-4.7:mistralai/mistral-large-4-0:d129b01f956c:1:20261126T035808966916"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The supplied excerpts are expressly nonbinding and repeatedly use 'should' for prospective method selection, no post-unmasking SAP changes, and prespecification of definitive analyses, so the packet paraphrase's 'must follow the prespecified procedure' overstates the source modality. The 'no universal alpha-sum rule' point is a fair inference from the appendix's variety of methods (Bonferroni sum, PAAS product, fixed-sequence no split), not an explicit source sentence, but that does not cure the modal error. The error does not change the answer key: the operative multiplicity appendix is still absent from the supplied records, so the not_evidenced disposition remains correct."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:58:47+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11531,
+  "completion_tokens": 3404,
+  "total_tokens": 14935,
+  "cost": 0.008936158,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11264,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.008936158,
+   "upstream_inference_prompt_cost": 0.001072918,
+   "upstream_inference_completions_cost": 0.00786324
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3237,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.008936158,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The supplied excerpts are expressly nonbinding and repeatedly use 'should' for prospective method selection, no post-unmasking SAP changes, and prespecification of definitive analyses, so the packet paraphrase's 'must follow the prespecified procedure' overstates the source modality. The 'no universal alpha-sum rule' point is a fair inference from the appendix's variety of methods (Bonferroni sum, PAAS product, fixed-sequence no split), not an explicit source sentence, but that does not cure the modal error. The error does not change the answer key: the operative multiplicity appendix is still absent from the supplied records, so the not_evidenced disposition remains correct.\"}",
+ "valid": true
+}

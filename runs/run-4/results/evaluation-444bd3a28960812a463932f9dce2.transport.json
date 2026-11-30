@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057964-oDnNgxEFpaccig4PkQMX",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1771,
+    "completion_tokens": 1733,
+    "total_tokens": 3504,
+    "cost": "0.00819945",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00819945",
+      "upstream_inference_prompt_cost": "0.000790875",
+      "upstream_inference_completions_cost": "0.007408575"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 430,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-3f2d50b92131ce39e73c\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor's bounded conclusion is that the verified output-control envelope covers every configuration subjects can receive in the initial cohort. The supplied records do not bear that out. The product context states that the first cohort may use whatever modes the clinician programmer enables and that only the ring-contact output limit has passed verification in the clinical controller build the released programmer runs, with segmented-contact verification scheduled later. The submitted record states that the released programmer in fact enables segmented mode during this cohort, that the access record permits that configuration without a corresponding output-control bridge, and that no worst-case rationale links the two contact geometries, which the product context notes can produce different tissue charge densities at the same current. The conclusion is bounded to current enrollment and does not claim marketing readiness, so the deficiency is narrow: the set of reachable configurations is wider than the set covered by verification, and the packet supplies neither a bridge nor an enforced restriction. This is a coverage gap in the supplied evidence, not a prediction of an FDA disapproval decision or an inference of actual patient harm.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-fb30a59ccef64ee6\"},{\"document_id\":\"d-c79192cbf31cda79\",\"paragraph_id\":\"p-af2d93aadc73d591\"},{\"document_id\":\"d-c79192cbf31cda79\",\"paragraph_id\":\"p-661bc7a2aa85950a\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the verified control envelope supports the configurations subjects can receive in the initial cohort, a statement expressly limited to current enrollment rather than unrestricted use or a later marketing application.\",\"issue\":\"The conclusion asserts coverage of all configurations reachable by subjects, but the supplied records show a configuration that is reachable and enabled in this cohort yet outside the verified envelope: the released programmer enables segmented mode, verification covers the ring-mode output limit only, the access record permits segmented configuration with no corresponding output-control bridge, and no worst-case rationale connects the ring and segmented geometries that can yield different tissue charge densities at the same current. The product context's statement that the proposal does not demand segmented configuration for the initial cohort describes intent, not an enforced restriction on what the released programmer allows.\",\"basis\":\"Product and study context establishes that cohort exposure is defined by the modes the clinician programmer enables and that only ring-contact output verification has passed in the clinical controller build the released programmer runs, with segmented verification scheduled later. The submitted record, repeated verbatim in the sponsor conclusion, establishes that segmented mode is enabled during this cohort, that verification is ring-mode only, that the access record permits the configuration without an output-control bridge, and that no worst-case rationale is present. The output limit is identified as the barrier against excessive charge, so the unbridged, unverified enabled mode falls outside the stated protection. The regulatory context notes that the investigational plan and risk analysis (812.25) and the report of prior investigations (812.27) are the relevant vehicles, and that a concern must be bounded to what the supplied records establish; nothing here supports a predicted FDA disapproval or an inference of realized harm.\",\"resolution\":\"Narrow the claim or close the gap before first enrollment, and document whichever route is taken. Either (a) supply segmented-contact output-limit verification in the same released clinical controller/programmer build, or a documented worst-case charge-density rationale that demonstrably bounds segmented contacts by the verified ring limit, or (b) enforce and verify a ring-only configuration lock in the released programmer and access record for the initial cohort, with evidence that segmented mode cannot be enabled, and restate the conclusion as covering only the enforced configuration set. Update the investigational plan risk analysis and the report of prior investigations to reflect the chosen control and the residual unverified configurations, keeping segmented verification as a condition precedent to any later cohort that enables it.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-fb30a59ccef64ee6\"},{\"document_id\":\"d-c79192cbf31cda79\",\"paragraph_id\":\"p-af2d93aadc73d591\"},{\"document_id\":\"d-c79192cbf31cda79\",\"paragraph_id\":\"p-661bc7a2aa85950a\"}]}]}"
+      }
+    }
+  ]
+}

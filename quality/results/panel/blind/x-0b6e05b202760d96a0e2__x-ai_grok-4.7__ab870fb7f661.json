@@ -1,0 +1,81 @@
+{
+ "stage": "blind",
+ "item": "x-0b6e05b202760d96a0e2",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "ab870fb7f66172dfc670025f909a320f343c0d2eeab22006bd1f321fcb6c5bca",
+ "started_utc": "2026-11-26T04:32:29+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0b6e05b202760d96a0e2:x-ai/grok-4.7:ab870fb7f661:1:20261126T043229989936"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.84,
+  "decisive_reason": "The bounded conclusion is only that submitted occlusion evidence supports the labeled fluid range versus the predicate, not all failure modes or an SE order. The records state that device and predicate met the stated occlusion-detection criteria at the high-viscosity endpoint, that model and firmware were fixed, and that a mechanism linking higher flow resistance to later detection, with checks across the labeled range, explains why that endpoint bounds claimed occlusion behavior. That is the mechanism-based relationship the packet itself says can support range coverage without testing every fluid, and the conclusion does not rely on a free-flow inference.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-914da82b94068c8e",
+   "p-4888f0e2483af678",
+   "p-8eb8c0468984ba4a"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The packet asserts that criteria were met and that the rationale explains the bound, but it does not reproduce acceptance criteria, viscosity values, or the checks, so a reviewer cannot independently confirm the bounding relationship.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "Underlying test reports are not attached, so one could treat the narrative as a pointer to unavailable results rather than as the evidence itself.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "The sponsor-conclusion document repeats verbatim the submitted-record narrative in p-914da82b94068c8e, which blurs evidence and conclusion, though the bounded conclusion itself is separately stated in p-a927a0d1374d58a3."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "Minor compression only: 'the predicate's intended use' is less precise than 21 CFR 807.100(b)(1)'s same-intended-use criterion; the paraphrase does not upgrade 'should' to 'must' or invent a requirement."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:33:20+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7003,
+  "completion_tokens": 4995,
+  "total_tokens": 11998,
+  "cost": 0.042248,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.042248,
+   "upstream_inference_prompt_cost": 0.012278,
+   "upstream_inference_completions_cost": 0.02997
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4530,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.042248,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.84, \"decisive_reason\": \"The bounded conclusion is only that submitted occlusion evidence supports the labeled fluid range versus the predicate, not all failure modes or an SE order. The records state that device and predicate met the stated occlusion-detection criteria at the high-viscosity endpoint, that model and firmware were fixed, and that a mechanism linking higher flow resistance to later detection, with checks across the labeled range, explains why that endpoint bounds claimed occlusion behavior. That is the mechanism-based relationship the packet itself says can support range coverage without testing every fluid, and the conclusion does not rely on a free-flow inference.\", \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-4888f0e2483af678\", \"p-8eb8c0468984ba4a\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"The packet asserts that criteria were met and that the rationale explains the bound, but it does not reproduce acceptance criteria, viscosity values, or the checks, so a reviewer cannot independently confirm the bounding relationship.\", \"strength\": \"moderate\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"Underlying test reports are not attached, so one could treat the narrative as a pointer to unavailable results rather than as the evidence itself.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"other\", \"paragraph_id\": \"p-f2bb52f0d07dc7f7\", \"description\": \"The sponsor-conclusion document repeats verbatim the submitted-record narrative in p-914da82b94068c8e, which blurs evidence and conclusion, though the bounded conclusion itself is separately stated in p-a927a0d1374d58a3.\"}], \"authority_check\": {\"faithful\": true, \"issues\": [\"Minor compression only: 'the predicate's intended use' is less precise than 21 CFR 807.100(b)(1)'s same-intended-use criterion; the paraphrase does not upgrade 'should' to 'must' or invent a requirement.\"]}}",
+ "valid": true
+}

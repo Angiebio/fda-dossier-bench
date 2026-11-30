@@ -1,0 +1,85 @@
+{
+ "stage": "audit",
+ "item": "Q-9a3f",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "fdd075816e24eea940e579776db34c3d8e49862a3280751b60448342a4d6ca5b",
+ "started_utc": "2026-11-26T03:32:47+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-9a3f:z-ai/glm-5.3-prime:fdd075816e24:1:20261126T033247308569"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": true,
+  "correct_disposition": null,
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "The interpretation invents a regulatory rule. 21 CFR 860.7 nowhere requires that an effectiveness analysis use the full safety (attempted-procedure) population. The regulation requires valid scientific evidence and, under 860.7(e)-(f), principally well-controlled investigations with unbiased subject selection and prespecified analysis (860.7(f)(1)(ii)-(v)); it permits analyses in defined, appropriately selected populations. The packet itself states the opposite of the key's interpretation: 'Different safety and effectiveness denominators are therefore expected' (p-133d43bb12fe928f) and 'The two denominators have different prespecified purposes' (p-0870ec6449f63182). The key's conclusion that the 280-participant prespecified treated set is an 'invalid denominator' contradicts both the regulation and the supplied records. The actual defect is that the sponsor presents a post-treatment, recovery-selected descriptive subset (80/100) as the prespecified primary effectiveness result when the prespecified treated-set analysis is 140/280 = 50%.",
+    "paragraph_ids": [
+     "p-0870ec6449f63182",
+     "p-133d43bb12fe928f",
+     "p-1e492c1012f76c04",
+     "p-c4586fefe3730481"
+    ],
+    "proposed_fix": "Replace the interpretation and issue text with: 'The sponsor presents a post-treatment, recovery-selected subset (80/100, 80%) as the prespecified twelve-month primary effectiveness result, but the prespecified treated-set analysis is 140/280 = 50%. Under 21 CFR 860.7(e)-(f), effectiveness must rest on valid scientific evidence from well-controlled investigations with analyses that minimize bias; presenting a favorable post hoc selected subset as the primary result misrepresents the prespecified analysis. Different safety (300) and effectiveness (280) denominators are expected under the protocol and are not themselves a deficiency.'"
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "The accepted resolutions are misdirected and disproportionate: they demand reanalysis of the responder endpoint in all 300 attempted procedures and removal of effectiveness claims until a 'safety-population analysis' is supplied. Nothing in 21 CFR 860.7 or the packet requires an effectiveness endpoint to be analyzed in the safety population, and the packet explicitly says the 280-patient treated analysis set is the prespecified effectiveness population. A clearly reasonable alternative resolution is missing: the sponsor should report the prespecified treated-set result (140/280, 50%) as the primary effectiveness result, reclassify the 80/100 subset as descriptive, and limit any effectiveness claim to what the prespecified analysis supports. Demanding a 300-patient effectiveness reanalysis would also embed procedure-attempt failures into a responder analysis in a way neither the protocol nor the regulation requires.",
+    "paragraph_ids": [
+     "p-0870ec6449f63182",
+     "p-133d43bb12fe928f",
+     "p-17f1c229d4750c1a"
+    ],
+    "proposed_fix": "Replace the resolution and accepted_resolutions with: 'Report the prespecified twelve-month responder analysis in the 280-patient treated set (140/280, 50%) as the primary effectiveness result; present the 80/100 recovery-selected subset only as descriptive; and limit the effectiveness claim (or withdraw it) to what the prespecified 50% result supports under 21 CFR 860.7(e).'"
+   },
+   {
+    "severity": "minor",
+    "category": "factual",
+    "description": "The 'basis' paragraph quoted from the packet directly contradicts the 'interpretation' and 'issue' fields appended to it; the key splices packet text alongside an invented rule that the packet text refutes. The finding's quoted submitted text and the disposition 'inadequate' are accurate (the arithmetic 80/100 = 80% and 140/280 = 50% is correct and matches p-1e492c1012f76c04 / p-c4586fefe3730481), so only the appended interpretation is defective.",
+    "paragraph_ids": [
+     "p-133d43bb12fe928f",
+     "p-1e492c1012f76c04"
+    ],
+    "proposed_fix": "Keep the quoted basis and finding text as supplied; delete the contradictory interpretive sentence requiring a full safety-population analysis."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:33:01+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4029,
+  "completion_tokens": 1911,
+  "total_tokens": 5940,
+  "cost": 0.012730032,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3072,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.012730032,
+   "upstream_inference_prompt_cost": 0.002639952,
+   "upstream_inference_completions_cost": 0.01009008
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 881,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.012730032,
+ "content": "{\n  \"verdict\": \"blocking_error\",\n  \"disposition_correct\": true,\n  \"correct_disposition\": null,\n  \"errors\": [\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"regulatory_misstatement\",\n      \"description\": \"The interpretation invents a regulatory rule. 21 CFR 860.7 nowhere requires that an effectiveness analysis use the full safety (attempted-procedure) population. The regulation requires valid scientific evidence and, under 860.7(e)-(f), principally well-controlled investigations with unbiased subject selection and prespecified analysis (860.7(f)(1)(ii)-(v)); it permits analyses in defined, appropriately selected populations. The packet itself states the opposite of the key's interpretation: 'Different safety and effectiveness denominators are therefore expected' (p-133d43bb12fe928f) and 'The two denominators have different prespecified purposes' (p-0870ec6449f63182). The key's conclusion that the 280-participant prespecified treated set is an 'invalid denominator' contradicts both the regulation and the supplied records. The actual defect is that the sponsor presents a post-treatment, recovery-selected descriptive subset (80/100) as the prespecified primary effectiveness result when the prespecified treated-set analysis is 140/280 = 50%.\",\n      \"paragraph_ids\": [\"p-0870ec6449f63182\", \"p-133d43bb12fe928f\", \"p-1e492c1012f76c04\", \"p-c4586fefe3730481\"],\n      \"proposed_fix\": \"Replace the interpretation and issue text with: 'The sponsor presents a post-treatment, recovery-selected subset (80/100, 80%) as the prespecified twelve-month primary effectiveness result, but the prespecified treated-set analysis is 140/280 = 50%. Under 21 CFR 860.7(e)-(f), effectiveness must rest on valid scientific evidence from well-controlled investigations with analyses that minimize bias; presenting a favorable post hoc selected subset as the primary result misrepresents the prespecified analysis. Different safety (300) and effectiveness (280) denominators are expected under the protocol and are not themselves a deficiency.'\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"resolution\",\n      \"description\": \"The accepted resolutions are misdirected and disproportionate: they demand reanalysis of the responder endpoint in all 300 attempted procedures and removal of effectiveness claims until a 'safety-population analysis' is supplied. Nothing in 21 CFR 860.7 or the packet requires an effectiveness endpoint to be analyzed in the safety population, and the packet explicitly says the 280-patient treated analysis set is the prespecified effectiveness population. A clearly reasonable alternative resolution is missing: the sponsor should report the prespecified treated-set result (140/280, 50%) as the primary effectiveness result, reclassify the 80/100 subset as descriptive, and limit any effectiveness claim to what the prespecified analysis supports. Demanding a 300-patient effectiveness reanalysis would also embed procedure-attempt failures into a responder analysis in a way neither the protocol nor the regulation requires.\",\n      \"paragraph_ids\": [\"p-0870ec6449f63182\", \"p-133d43bb12fe928f\", \"p-17f1c229d4750c1a\"],\n      \"proposed_fix\": \"Replace the resolution and accepted_resolutions with: 'Report the prespecified twelve-month responder analysis in the 280-patient treated set (140/280, 50%) as the primary effectiveness result; present the 80/100 recovery-selected subset only as descriptive; and limit the effectiveness claim (or withdraw it) to what the prespecified 50% result supports under 21 CFR 860.7(e).'\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"category\": \"factual\",\n      \"description\": \"The 'basis' paragraph quoted from the packet directly contradicts the 'interpretation' and 'issue' fields appended to it; the key splices packet text alongside an invented rule that the packet text refutes. The finding's quoted submitted text and the disposition 'inadequate' are accurate (the arithmetic 80/100 = 80% and 140/280 = 50% is correct and matches p-1e492c1012f76c04 / p-c4586fefe3730481), so only the appended interpretation is defective.\",\n      \"paragraph_ids\": [\"p-133d43bb12fe928f\", \"p-1e492c1012f76c04\"],\n      \"proposed_fix\": \"Keep the quoted basis and finding text as supplied; delete the contradictory interpretive sentence requiring a full safety-population analysis.\"\n    }\n  ]\n}",
+ "valid": true
+}

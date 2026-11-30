@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060939-3wvlgHbcWOPKzzhzTK7z",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1583,
+    "completion_tokens": 1877,
+    "total_tokens": 3460,
+    "cost": "0.004107928",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.004107928",
+      "upstream_inference_prompt_cost": "0.000391468",
+      "upstream_inference_completions_cost": "0.00371646"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1189,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-f342e8ad274460e16cb7\",\n  \"disposition\": \"not_evidenced\",\n  \"summary\": \"The sponsor concludes that prior revision-A investigation results apply to revision B as used in the initial cohort, but the submitted record lacks the referenced configuration annex and does not otherwise map the affected features or tested energy-control identifiers between the tested configuration and the clinical configuration.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-587b62480c272abd\",\n      \"paragraph_id\": \"p-2186affb16658753\"\n    },\n    {\n      \"document_id\": \"d-587b62480c272abd\",\n      \"paragraph_id\": \"p-d760bb5877b10c46\"\n    },\n    {\n      \"document_id\": \"d-71e9ebfdd99820cf\",\n      \"paragraph_id\": \"p-690d21df903eb2cd\"\n    },\n    {\n      \"document_id\": \"d-57fab2f4d9bac61d\",\n      \"paragraph_id\": \"p-cb45d36330ce587e\"\n    },\n    {\n      \"document_id\": \"d-71e9ebfdd99820cf\",\n      \"paragraph_id\": \"p-8debdc1be53730ce\"\n    }\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor concludes that the prior investigation results apply to revision B as it will be used in the initial cohort.\",\n      \"issue\": \"The submitted record does not permit mapping between the revision-A evidence and the revision-B clinical configuration because the configuration annex referenced by the version history is not supplied, and the affected features and tested energy-control identifiers cannot be resolved from the visible revision letters.\",\n      \"basis\": \"The version history cites a configuration annex for the tested firmware and the clinical change description, but that annex was not supplied. Revision letters A and B are visible, but the affected features and tested energy-control identifiers cannot be resolved. The record offers no alternate configuration mapping for this review.\",\n      \"resolution\": \"Provide the configuration annex or another configuration mapping that links the tested revision-A energy-control identifiers to the revision-B clinical configuration before claiming that prior investigation results apply to the initial revision-B cohort.\",\n      \"witnesses\": [\n        {\n          \"document_id\": \"d-587b62480c272abd\",\n          \"paragraph_id\": \"p-2186affb16658753\"\n        },\n        {\n          \"document_id\": \"d-587b62480c272abd\",\n          \"paragraph_id\": \"p-d760bb5877b10c46\"\n        },\n        {\n          \"document_id\": \"d-71e9ebfdd99820cf\",\n          \"paragraph_id\": \"p-690d21df903eb2cd\"\n        },\n        {\n          \"document_id\": \"d-57fab2f4d9bac61d\",\n          \"paragraph_id\": \"p-cb45d36330ce587e\"\n        },\n        {\n          \"document_id\": \"d-71e9ebfdd99820cf\",\n          \"paragraph_id\": \"p-8debdc1be53730ce\"\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

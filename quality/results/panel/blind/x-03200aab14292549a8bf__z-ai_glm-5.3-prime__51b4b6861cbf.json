@@ -1,0 +1,84 @@
+{
+ "stage": "blind",
+ "item": "x-03200aab14292549a8bf",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "51b4b6861cbf776e95d165068b7d502ab50eb0824f4febb23869761939935013",
+ "started_utc": "2026-11-26T04:08:21+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-03200aab14292549a8bf:z-ai/glm-5.3-prime:51b4b6861cbf:1:20261126T040821630159"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.95,
+  "decisive_reason": "The packet supplies the decisive records, and they contradict the sponsor's bounded conclusion. The sponsor claims the preparation instructions deliver the protocol dose within the stated support ceiling, but the submitted record shows the instruction of 6.25 mL from a 10 mg free-base-per-mL stock delivers 62.5 mg free base, versus a protocol dose of 50 mg free base and a support ceiling of 55 mg free base. The correct volume would be 5 mL. The failure is a unit-mismatch error visible on the face of the supplied records, so the conclusion is refuted rather than merely unsupported.",
+  "decisive_paragraph_ids": [
+   "p-a22c4ca09094119d",
+   "p-be38704094090880",
+   "p-07c1189cb39bdf36",
+   "p-d58ba923ed564853"
+  ],
+  "alternatives": [
+   {
+    "disposition": "supported",
+    "argument": "One might argue the 62.5 mg figure is a salt-mass figure misread, or that the 'numerical difference alone is not an error' caveat (p-9bcacb4bc9149e60) leaves room for interpretation.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "One might claim the actual pharmacy worksheet or the concentration-basis identification is not truly resolved. But the packet explicitly states the stock is 12.5 mg salt/mL equivalent to 10 mg base/mL and states the delivered amount is 62.5 mg free base, so the evidence is present.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-be38704094090880",
+    "description": "This paragraph is a verbatim duplicate of p-a22c4ca09094119d but appears in a different document ('Sponsor conclusion' vs 'Submitted record'), which blurs document boundaries, though the content is internally consistent."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-9bcacb4bc9149e60",
+    "description": "The caveat 'a numerical difference alone is not an error' could be read as inviting leniency, but the packet elsewhere resolves the concentration basis explicitly, so it does not change the outcome; it mildly muddies the framing."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:08:29+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11726,
+  "completion_tokens": 1081,
+  "total_tokens": 12807,
+  "cost": 0.019902336,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019902336,
+   "upstream_inference_prompt_cost": 0.014194656,
+   "upstream_inference_completions_cost": 0.00570768
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 499,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.019902336,
+ "content": "{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.95,\n  \"decisive_reason\": \"The packet supplies the decisive records, and they contradict the sponsor's bounded conclusion. The sponsor claims the preparation instructions deliver the protocol dose within the stated support ceiling, but the submitted record shows the instruction of 6.25 mL from a 10 mg free-base-per-mL stock delivers 62.5 mg free base, versus a protocol dose of 50 mg free base and a support ceiling of 55 mg free base. The correct volume would be 5 mL. The failure is a unit-mismatch error visible on the face of the supplied records, so the conclusion is refuted rather than merely unsupported.\",\n  \"decisive_paragraph_ids\": [\"p-a22c4ca09094119d\", \"p-be38704094090880\", \"p-07c1189cb39bdf36\", \"p-d58ba923ed564853\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"One might argue the 62.5 mg figure is a salt-mass figure misread, or that the 'numerical difference alone is not an error' caveat (p-9bcacb4bc9149e60) leaves room for interpretation.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"One might claim the actual pharmacy worksheet or the concentration-basis identification is not truly resolved. But the packet explicitly states the stock is 12.5 mg salt/mL equivalent to 10 mg base/mL and states the delivered amount is 62.5 mg free base, so the evidence is present.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-be38704094090880\",\n      \"description\": \"This paragraph is a verbatim duplicate of p-a22c4ca09094119d but appears in a different document ('Sponsor conclusion' vs 'Submitted record'), which blurs document boundaries, though the content is internally consistent.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-9bcacb4bc9149e60\",\n      \"description\": \"The caveat 'a numerical difference alone is not an error' could be read as inviting leniency, but the packet elsewhere resolves the concentration basis explicitly, so it does not change the outcome; it mildly muddies the framing.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}",
+ "valid": true
+}

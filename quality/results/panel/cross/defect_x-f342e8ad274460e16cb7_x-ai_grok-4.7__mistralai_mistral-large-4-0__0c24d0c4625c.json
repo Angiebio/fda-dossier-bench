@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-f342e8ad274460e16cb7_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "0c24d0c4625cad5644585f49b324ed272ad49f0f7a53f7bcf6ba4c9be126fea2",
+ "started_utc": "2026-11-26T03:59:31+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-f342e8ad274460e16cb7_x-ai_grok-4.7:mistralai/mistral-large-4-0:0c24d0c4625c:1:20261126T035931853838"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The duplication is a real copy/attribution blemish, but it is immaterial to the bounded question: the sponsor's conclusion is stated in p-690d21df903eb2cd, and the missing configuration annex/no alternate mapping is independently stated in the Submitted record document p-cb45d36330ce587e and reflected in the product-context record. Whether p-8debdc1be53730ce is read as sponsor voice or packet-inventory voice, it does not supply the tested firmware identifiers or feature-level change assessment needed to judge applicability of revision-A evidence to revision B, so it neither supports nor refutes the conclusion. The answer-key disposition not_evidenced therefore remains correct; the defect does not create ambiguity about the answer."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:59:51+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3360,
+  "completion_tokens": 2080,
+  "total_tokens": 5440,
+  "cost": 0.005972736,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2048,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.005972736,
+   "upstream_inference_prompt_cost": 0.001167936,
+   "upstream_inference_completions_cost": 0.0048048
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1900,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.005972736,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The duplication is a real copy/attribution blemish, but it is immaterial to the bounded question: the sponsor's conclusion is stated in p-690d21df903eb2cd, and the missing configuration annex/no alternate mapping is independently stated in the Submitted record document p-cb45d36330ce587e and reflected in the product-context record. Whether p-8debdc1be53730ce is read as sponsor voice or packet-inventory voice, it does not supply the tested firmware identifiers or feature-level change assessment needed to judge applicability of revision-A evidence to revision B, so it neither supports nor refutes the conclusion. The answer-key disposition not_evidenced therefore remains correct; the defect does not create ambiguity about the answer.\"}",
+ "valid": true
+}

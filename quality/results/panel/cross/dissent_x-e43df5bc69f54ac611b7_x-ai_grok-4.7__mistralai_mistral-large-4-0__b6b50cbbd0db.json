@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "dissent_x-e43df5bc69f54ac611b7_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "b6b50cbbd0db0ef09ba7b361042ca2298f59033fe99a3a23233783bced31fe40",
+ "started_utc": "2026-11-26T03:58:50+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:dissent_x-e43df5bc69f54ac611b7_x-ai_grok-4.7:mistralai/mistral-large-4-0:b6b50cbbd0db:1:20261126T035850055683"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The packet expressly states that the referenced report containing formulation, container, temperature and observed results was not supplied and that no applicable post-dilution result or bridging rationale is available to assess the allowed 24-hour infusion hold. That is an explicit absence of the evidence needed to decide hold-specific support, not supplied affirmative data showing the hold is unsupported. The statements that the ongoing stability program cannot replace hold-specific evidence explain why a planned pull point is insufficient, but they do not provide observed results or a bridge, so they cannot refute support either. The six-month refrigerated CC-A data and staged lot-age controls address a distinct long-term storage exposure and do not decide the room-temperature post-dilution hold. Therefore the key's not_evidenced disposition is correct; inadequate would require a concrete supplied mismatch or contradiction, which the packet does not contain."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:59:19+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7558,
+  "completion_tokens": 3123,
+  "total_tokens": 10681,
+  "cost": 0.00797818,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 6144,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00797818,
+   "upstream_inference_prompt_cost": 0.00141988,
+   "upstream_inference_completions_cost": 0.0065583
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2921,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00797818,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The packet expressly states that the referenced report containing formulation, container, temperature and observed results was not supplied and that no applicable post-dilution result or bridging rationale is available to assess the allowed 24-hour infusion hold. That is an explicit absence of the evidence needed to decide hold-specific support, not supplied affirmative data showing the hold is unsupported. The statements that the ongoing stability program cannot replace hold-specific evidence explain why a planned pull point is insufficient, but they do not provide observed results or a bridge, so they cannot refute support either. The six-month refrigerated CC-A data and staged lot-age controls address a distinct long-term storage exposure and do not decide the room-temperature post-dilution hold. Therefore the key's not_evidenced disposition is correct; inadequate would require a concrete supplied mismatch or contradiction, which the packet does not contain.\"}",
+ "valid": true
+}

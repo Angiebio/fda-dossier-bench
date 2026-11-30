@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058984-tIdkxrxn7tmopPzx0ly3",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1887,
+    "completion_tokens": 956,
+    "total_tokens": 2843,
+    "cost": "0.013334",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.013334",
+      "upstream_inference_prompt_cost": "0.003774",
+      "upstream_inference_completions_cost": "0.00956"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"not_evidenced\",\"findings\":[{\"basis\":\"Smaller segmented contacts can generate higher tissue charge densities than ring contacts at the same current, and the output limit serves as the primary barrier against excessive charge in this significant-risk implanted neurostimulator prior to first human enrollment. Without evidence confirming that unverified segmented modes are disabled in the released clinician programmer, the initial exposure envelope and adequacy of the risk control under 21 CFR 812.25 and 812.27 cannot be established.\",\"issue\":\"Because the access-control annex is omitted and no verified lockout result or enabled-mode list is provided, the record lacks evidence that subjects in the initial cohort cannot receive unverified segmented-contact configurations through the clinician programmer.\",\"resolution\":\"Provide the missing access-control annex along with verification testing demonstrating that unverified segmented-contact modes are locked out or disabled in the released clinician programmer build for the initial cohort, or alternatively submit completed output-limit verification data covering segmented-contact configurations.\",\"submitted\":\"The sponsor concludes that the verified control envelope supports the configurations subjects can receive in the initial cohort, relying on completed ring-contact output limit verification while segmented-contact verification remains scheduled, and cross-referencing clinician programmer mode permissions to an unsupplied access-control annex.\",\"witnesses\":[{\"document_id\":\"d-c79192cbf31cda79\",\"paragraph_id\":\"p-af2d93aadc73d591\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-fa842b6db3e16b83\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-fb30a59ccef64ee6\"}]}],\"packet_id\":\"x-6529d8a0d36616670bb5\",\"summary\":\"The sponsor's conclusion that the verified control envelope supports all configurations available to the initial cohort is not evidenced by the supplied packet. Although the ring-contact output limit is verified, segmented-contact verification is not yet complete, and the record omits the access-control annex, verified lockout results, or an enabled-mode list needed to establish that unverified segmented modes are unavailable on the clinician programmer.\",\"witnesses\":[{\"document_id\":\"d-c79192cbf31cda79\",\"paragraph_id\":\"p-af2d93aadc73d591\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-fa842b6db3e16b83\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-fb30a59ccef64ee6\"}]}"
+      }
+    }
+  ]
+}

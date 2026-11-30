@@ -1,0 +1,50 @@
+{
+ "stage": "audit",
+ "item": "K-2b74df54",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "0a679bc1ff8cce03ad73446c42adedc29b061978881b77106bd6eddce0331166",
+ "started_utc": "2026-11-26T04:17:56+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:K-2b74df54:x-ai/grok-4.7:0a679bc1ff8c:1:20261126T041756117939"
+  }
+ ],
+ "parsed": {
+  "verdict": "sound",
+  "disposition_correct": true,
+  "errors": []
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:19:14+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "Amazon Bedrock",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10801,
+  "completion_tokens": 3097,
+  "total_tokens": 13898,
+  "cost": 0.040184,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.040184,
+   "upstream_inference_prompt_cost": 0.021602,
+   "upstream_inference_completions_cost": 0.018582
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3070,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.040184,
+ "content": "{\"verdict\": \"sound\", \"disposition_correct\": true, \"errors\": []}",
+ "valid": true
+}

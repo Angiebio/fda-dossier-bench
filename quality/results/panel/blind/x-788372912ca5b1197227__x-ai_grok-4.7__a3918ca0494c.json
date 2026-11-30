@@ -1,0 +1,91 @@
+{
+ "stage": "blind",
+ "item": "x-788372912ca5b1197227",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "a3918ca0494cedf17ff9882b8188fcb77ec6404cb6698326c3560eb9a7bb3308",
+ "started_utc": "2026-11-25T22:32:38+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-788372912ca5b1197227:x-ai/grok-4.7:a3918ca0494c:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:34:13+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 9388,
+  "completion_tokens": 7898,
+  "total_tokens": 17286,
+  "cost": 0.064436,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.064436,
+   "upstream_inference_prompt_cost": 0.017048,
+   "upstream_inference_completions_cost": 0.047388
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7109,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.064436,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.86,\n  \"decisive_reason\": \"The sponsor concludes that the available nonclinical package supports the dosing duration currently permitted for the initial cohort. The packet states that the rat and dog repeat-dose durations and results are in an annex that was not supplied, that references do not import unavailable results, and that the study schedule does not establish what repeat-dose exposure was completed and assessed. Under ICH M3(R2) section V and Table 1, a conventional trial in the 2-week to 6-month range is supported by rodent and nonrodent repeated-dose studies of at least equivalent duration, and no exception is invoked. Those study facts are explicitly absent, so the conclusion can be neither shown nor refuted from the supplied records.\",\n  \"decisive_paragraph_ids\": [\"p-4f6fe2fba1a13702\", \"p-1482022df784b6a8\", \"p-67b65749b85abdd0\", \"p-219cb9a1a94382da\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"The only duration facts supplied are that the cohort is dosed for twelve weeks while the nonclinical durations and results were not provided, so a claim of present support fails on a visible gap rather than mere absence.\", \"strength\": \"moderate\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"Product context treats a twelve-week visit calendar as distinct from the dosing weeks that decide the question, so the permitted clinical duration itself is too unclear to apply Table 1.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-a57b0caab7ab5fbc\", \"description\": \"This paragraph says the visit calendar is twelve weeks and that actual dosing weeks determine the duration question, while p-1482022df784b6a8 and p-67b65749b85abdd0 assert that the current cohort receives twelve weeks of dosing. The texts can be reconciled, but they do not use one duration metric consistently.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-67b65749b85abdd0\", \"description\": \"This paragraph is duplicated verbatim as p-1482022df784b6a8, once under the submitted record and once under the sponsor conclusion, which blurs whether the missing-annex statement is an inventory limit or part of the sponsor's own conclusion.\"}, {\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-1dfeffcc3080bccc\", \"description\": \"The paraphrase attributes to ICH M3(R2) the proposition that follow-up is not the same exposure as dosing. Section V and Table 1 key recommended repeated-dose duration to clinical-trial duration, and in places to extending dosing, but do not state that follow-up exclusion.\"}],\n  \"authority_check\": {\"faithful\": false, \"issues\": [\"The clause that follow-up is not the same exposure as dosing is not in the cited 21 CFR 312.23(a)(8) text or the ICH M3(R2) section V excerpts. Table 1 uses maximum duration of the clinical trial, and the narrative uses 'should' for equating or exceeding clinical-trial duration, with stated exceptions; the paraphrase does not wrongly upgrade that 'should' to 'must'. The statements that 312.23(a)(8) concerns nonclinical information supporting reasonable safety, and that M3(R2) relates repeated-dose support to clinical duration with exceptions, are otherwise faithful.\"]}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.86,
+  "decisive_reason": "The sponsor concludes that the available nonclinical package supports the dosing duration currently permitted for the initial cohort. The packet states that the rat and dog repeat-dose durations and results are in an annex that was not supplied, that references do not import unavailable results, and that the study schedule does not establish what repeat-dose exposure was completed and assessed. Under ICH M3(R2) section V and Table 1, a conventional trial in the 2-week to 6-month range is supported by rodent and nonrodent repeated-dose studies of at least equivalent duration, and no exception is invoked. Those study facts are explicitly absent, so the conclusion can be neither shown nor refuted from the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-4f6fe2fba1a13702",
+   "p-1482022df784b6a8",
+   "p-67b65749b85abdd0",
+   "p-219cb9a1a94382da"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The only duration facts supplied are that the cohort is dosed for twelve weeks while the nonclinical durations and results were not provided, so a claim of present support fails on a visible gap rather than mere absence.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "Product context treats a twelve-week visit calendar as distinct from the dosing weeks that decide the question, so the permitted clinical duration itself is too unclear to apply Table 1.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-a57b0caab7ab5fbc",
+    "description": "This paragraph says the visit calendar is twelve weeks and that actual dosing weeks determine the duration question, while p-1482022df784b6a8 and p-67b65749b85abdd0 assert that the current cohort receives twelve weeks of dosing. The texts can be reconciled, but they do not use one duration metric consistently."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-67b65749b85abdd0",
+    "description": "This paragraph is duplicated verbatim as p-1482022df784b6a8, once under the submitted record and once under the sponsor conclusion, which blurs whether the missing-annex statement is an inventory limit or part of the sponsor's own conclusion."
+   },
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-1dfeffcc3080bccc",
+    "description": "The paraphrase attributes to ICH M3(R2) the proposition that follow-up is not the same exposure as dosing. Section V and Table 1 key recommended repeated-dose duration to clinical-trial duration, and in places to extending dosing, but do not state that follow-up exclusion."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "The clause that follow-up is not the same exposure as dosing is not in the cited 21 CFR 312.23(a)(8) text or the ICH M3(R2) section V excerpts. Table 1 uses maximum duration of the clinical trial, and the narrative uses 'should' for equating or exceeding clinical-trial duration, with stated exceptions; the paraphrase does not wrongly upgrade that 'should' to 'must'. The statements that 312.23(a)(8) concerns nonclinical information supporting reasonable safety, and that M3(R2) relates repeated-dose support to clinical duration with exceptions, are otherwise faithful."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

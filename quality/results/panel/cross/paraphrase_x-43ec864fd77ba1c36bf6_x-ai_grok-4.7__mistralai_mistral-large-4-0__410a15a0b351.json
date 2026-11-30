@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-43ec864fd77ba1c36bf6_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "410a15a0b3510fc59bdc88c2110581d19800481cf0774d460732ea81b6020ee0",
+ "started_utc": "2026-11-26T03:48:49+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-43ec864fd77ba1c36bf6_x-ai_grok-4.7:mistralai/mistral-large-4-0:410a15a0b351:1:20261126T034849192805"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The cited excerpt is explicitly labeled \"Contains Nonbinding Recommendations\" and repeatedly uses \"should\" rather than \"must\" (e.g., the SAP should not be changed after unmasking; definitive analyses should be prespecified), so p-c86d61988e35c443's statement that confirmatory conclusions \"must follow\" the prespecified procedure overstates the source modality. The objection is therefore correct. It is minor rather than blocking because the answer-key disposition does not depend on that paraphrase: the supplied SAP fixes Holm for H1/H2 at familywise two-sided 0.05, H2 p=0.010 is below the first Holm threshold 0.025, and H1 p=0.060 fails the next threshold 0.05, so the bounded H2-only confirmatory conclusion remains supported on the supplied records."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:49:07+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11193,
+  "completion_tokens": 2267,
+  "total_tokens": 13460,
+  "cost": 0.006404244,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.006404244,
+   "upstream_inference_prompt_cost": 0.001167474,
+   "upstream_inference_completions_cost": 0.00523677
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2065,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.006404244,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The cited excerpt is explicitly labeled \\\"Contains Nonbinding Recommendations\\\" and repeatedly uses \\\"should\\\" rather than \\\"must\\\" (e.g., the SAP should not be changed after unmasking; definitive analyses should be prespecified), so p-c86d61988e35c443's statement that confirmatory conclusions \\\"must follow\\\" the prespecified procedure overstates the source modality. The objection is therefore correct. It is minor rather than blocking because the answer-key disposition does not depend on that paraphrase: the supplied SAP fixes Holm for H1/H2 at familywise two-sided 0.05, H2 p=0.010 is below the first Holm threshold 0.025, and H1 p=0.060 fails the next threshold 0.05, so the bounded H2-only confirmatory conclusion remains supported on the supplied records.\"}",
+ "valid": true
+}

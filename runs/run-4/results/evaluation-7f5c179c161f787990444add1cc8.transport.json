@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059867-HOf8FFcMUL7p0GpJjCsU",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1630,
+    "completion_tokens": 261,
+    "total_tokens": 1891,
+    "cost": "0.0334175",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1627,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0334175",
+      "upstream_inference_prompt_cost": "0.0203675",
+      "upstream_inference_completions_cost": "0.01305"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-96021027f3f3f8e88077\",\"disposition\":\"supported\",\"summary\":\"The supplied records support the sponsor's prospective conclusion. The stock contains 12.5 mg salt/mL, equivalent to 10 mg free base/mL. Converting the intended 50 mg free-base dose to 62.5 mg salt and dividing by 12.5 mg salt/mL correctly yields 5 mL. This delivers the protocol's 50 mg free-base dose, below the stated 55 mg free-base support ceiling. No doses have been administered; this conclusion is limited to the preparation instructions.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

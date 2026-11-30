@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "audit_x-88001c3abc5c820403d9_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "3e71b0743431fd7793a3d775b97dca25cc61ad40841ce108f9f7688557bab85d",
+ "started_utc": "2026-11-26T03:55:23+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:audit_x-88001c3abc5c820403d9_z-ai_glm-5.3-prime:x-ai/grok-4.7:3e71b0743431:1:20261126T035523194457"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "blocking",
+  "reason": "The limits field states that the candidate conclusion is that the supplied bridge is not established, which directly contradicts the entry's disposition of supported and its interpretation that the bounded sponsor conclusion is supported. The packet requires a functional link for the afucosylation shift across representative lots and then describes a 3-versus-3 side-by-side comparison with extended characterization and Fc-function, binding, and potency assays finding no meaningful functional difference within prespecified ranges, limited to the studied drug-substance attributes. Under ICH Q5E, a justified quality difference can support comparability without identical products or clinical studies when analytical and functional data provide that assurance. This inverted limits text would cause a correct supported answer to be scored wrong, so the defect is blocking."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:55:45+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 13124,
+  "completion_tokens": 2062,
+  "total_tokens": 15186,
+  "cost": 0.036316,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.036316,
+   "upstream_inference_prompt_cost": 0.023944,
+   "upstream_inference_completions_cost": 0.012372
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1889,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.036316,
+ "content": "{\"ruling\":\"upheld\",\"severity_if_upheld\":\"blocking\",\"reason\":\"The limits field states that the candidate conclusion is that the supplied bridge is not established, which directly contradicts the entry's disposition of supported and its interpretation that the bounded sponsor conclusion is supported. The packet requires a functional link for the afucosylation shift across representative lots and then describes a 3-versus-3 side-by-side comparison with extended characterization and Fc-function, binding, and potency assays finding no meaningful functional difference within prespecified ranges, limited to the studied drug-substance attributes. Under ICH Q5E, a justified quality difference can support comparability without identical products or clinical studies when analytical and functional data provide that assurance. This inverted limits text would cause a correct supported answer to be scored wrong, so the defect is blocking.\"}",
+ "valid": true
+}

@@ -1,0 +1,15 @@
+{
+  "run": "run-1",
+  "plan_sha256": "7d169ccc2858ed5e6470e62da6332ef9bf5ea2bebe41a1d7f03e760472b283e5",
+  "ledger_sha256": "d135026b47e36e5263288a89c545a061b43401a0c2c1bef5d0555608c976fc75",
+  "cap_usd": "45.000000000",
+  "holdback_usd": "6.000000000",
+  "holdback_available_usd": "6.000000000",
+  "exposure_usd": "6.086898000",
+  "settled_usd": "0.000000000",
+  "unsettled_known_charges_usd": "0.000000000",
+  "halted": true,
+  "unresolved_batches": [
+    "smoke_echo-89331dd528ea9d2f8a820b88e790"
+  ]
+}

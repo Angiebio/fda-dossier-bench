@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-0a05b686c106c5c824b9_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "c206bf054855e05246ab3409314fc2e81ba1a108222676a0120df20c493a8935",
+ "started_utc": "2026-11-26T03:42:41+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-0a05b686c106c5c824b9_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:c206bf054855:1:20261126T034241999162"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection correctly notes that the packet references 'supplied exposure margins' without stating numeric values, but it then concedes this does not undermine the duration-only conclusion. The sponsor's bounded conclusion concerns only dosing duration: two weeks of human dosing supported by four-week rat and dog repeat-dose studies, which satisfies the duration principle in ICH M3(R2) section V/Table 1 (studies of at least equivalent duration in two species, one nonrodent). Exposure margin values are not needed to evaluate the duration question as bounded, and the packet nowhere claims the conclusion depends on margin adequacy, so the disposition 'supported' is unchanged and the packet is not made ambiguous."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:42:46+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8154,
+  "completion_tokens": 443,
+  "total_tokens": 8597,
+  "cost": 0.005371776,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 7936,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.005371776,
+   "upstream_inference_prompt_cost": 0.003032736,
+   "upstream_inference_completions_cost": 0.00233904
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 281,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.005371776,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection correctly notes that the packet references 'supplied exposure margins' without stating numeric values, but it then concedes this does not undermine the duration-only conclusion. The sponsor's bounded conclusion concerns only dosing duration: two weeks of human dosing supported by four-week rat and dog repeat-dose studies, which satisfies the duration principle in ICH M3(R2) section V/Table 1 (studies of at least equivalent duration in two species, one nonrodent). Exposure margin values are not needed to evaluate the duration question as bounded, and the packet nowhere claims the conclusion depends on margin adequacy, so the disposition 'supported' is unchanged and the packet is not made ambiguous.\"}",
+ "valid": true
+}

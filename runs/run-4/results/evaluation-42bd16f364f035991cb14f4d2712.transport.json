@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058505-uOJ5YwIwNlk3S9JSuUjp",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1532,
+    "completion_tokens": 552,
+    "total_tokens": 2084,
+    "cost": "0.0467425",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1529,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0467425",
+      "upstream_inference_prompt_cost": "0.0191425",
+      "upstream_inference_completions_cost": "0.0276"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-51c321d7bef3a3f9ed74\",\"disposition\":\"inadequate\",\"summary\":\"The supplied bridge does not adequately support applying revision-A investigation results to revision B for the initial cohort. The generator power-limit firmware changed, but the record neither maps affected testing nor shows that the tested energy limit bounds the clinical limit. This is a configuration-bridging deficiency, not evidence of actual patient harm.\",\"witnesses\":[{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"}],\"findings\":[{\"submitted\":\"The sponsor relies on revision-A bench and animal evidence for the initial revision-B cohort. The sole supplied bridge is a version history identifying a generator power-limit firmware change and asserting no safety impact; primary sterile packaging is unchanged.\",\"issue\":\"The bridge inadequately establishes that the prior investigation results apply to the clinical revision-B energy-control configuration.\",\"basis\":\"Generator energy limits and thermal feedback are relevant to tissue injury. The supplied record contains no affected-test mapping or repeat energy-control results and does not demonstrate that the earlier tested limit bounds the clinical limit. Unchanged packaging does not resolve this energy-control question. The concern arises from the identified firmware change and unsupported bridge, not merely the revision letter, and does not establish actual harm or that additional work was never performed.\",\"resolution\":\"Provide a configuration-specific bridge identifying the power-limit change and mapping it to relevant prior tests. Demonstrate with technical justification and available results that revision-A testing bounds revision-B clinical operation, or supply targeted revision-B energy-control testing and any additional affected evidence needed to substantiate applicability to the initial cohort.\",\"witnesses\":[{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"}]}]}"
+      }
+    }
+  ]
+}

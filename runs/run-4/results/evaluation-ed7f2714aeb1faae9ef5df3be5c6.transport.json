@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057885-pH8hRjxUOCXANUBM3eok",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1883,
+    "completion_tokens": 813,
+    "total_tokens": 2696,
+    "cost": "0.011896",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.011896",
+      "upstream_inference_prompt_cost": "0.003766",
+      "upstream_inference_completions_cost": "0.00813"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"inadequate\",\"findings\":[{\"basis\":\"Smaller segmented contacts can generate different tissue charge densities than ring contacts at the same current, and the output limit serves as the specified barrier against excessive charge. Under 21 CFR 812.25 and 812.27, the investigational plan and report of prior investigations must ensure that accessible clinical configurations have adequate risk controls verified prior to subject exposure.\",\"issue\":\"Because the first cohort can use any mode enabled by the clinician programmer and the released programmer enables segmented mode, subjects can receive an unverified configuration without an output-control bridge or worst-case rationale connecting the ring and segmented geometries.\",\"resolution\":\"Either restrict the clinician programmer via a verified software or access control to disable segmented mode for the initial cohort, or provide completed output-limit verification for segmented contacts (or a scientifically valid worst-case rationale bridging the verified ring-mode limit to segmented contacts) prior to enrollment.\",\"submitted\":\"The sponsor concludes that the verified control envelope supports the configurations subjects can receive in the initial cohort, relying on verified ring-contact output limits while segmented-contact verification remains scheduled for later.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-fb30a59ccef64ee6\"},{\"document_id\":\"d-c79192cbf31cda79\",\"paragraph_id\":\"p-af2d93aadc73d591\"}]}],\"packet_id\":\"x-3f2d50b92131ce39e73c\",\"summary\":\"The sponsor's conclusion that the verified control envelope supports the configurations subjects can receive in the initial cohort is inadequate because the released clinician programmer enables segmented-contact mode, for which output-limit verification has not been completed and no bridging rationale is supplied.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-fb30a59ccef64ee6\"},{\"document_id\":\"d-c79192cbf31cda79\",\"paragraph_id\":\"p-af2d93aadc73d591\"}]}"
+      }
+    }
+  ]
+}

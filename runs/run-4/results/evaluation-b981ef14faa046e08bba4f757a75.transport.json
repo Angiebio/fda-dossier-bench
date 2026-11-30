@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796061280-jpfk9oSLAptLmpNZc8SB",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1648,
+    "completion_tokens": 3123,
+    "total_tokens": 4771,
+    "cost": "0.006536244",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.006536244",
+      "upstream_inference_prompt_cost": "0.000352704",
+      "upstream_inference_completions_cost": "0.00618354"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2459,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-fda4bef954e23fc40512\",\n  \"disposition\": \"not_evidenced\",\n  \"summary\": \"The bounded conclusion that the prespecified twelve-month effectiveness analysis showed an 80 percent response is not evidenced. The cited 80 percent is from a post-treatment selected subset of 100 participants, while the prespecified treated-set primary analysis is 140/280 (50 percent).\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-593e508a99d1cb87\",\n      \"paragraph_id\": \"p-0870ec6449f63182\"\n    },\n    {\n      \"document_id\": \"d-593e508a99d1cb87\",\n      \"paragraph_id\": \"p-133d43bb12fe928f\"\n    },\n    {\n      \"document_id\": \"d-9e08123cd3b70b40\",\n      \"paragraph_id\": \"p-17f1c229d4750c1a\"\n    },\n    {\n      \"document_id\": \"d-a29454f1ae463893\",\n      \"paragraph_id\": \"p-1e492c1012f76c04\"\n    }\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"Sponsor conclusion states the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response and proposes that result as primary effectiveness support for the device indication.\",\n      \"issue\": \"The 80 percent response is from 80 responders among 100 participants selected after treatment for favorable recovery, a post-hoc descriptive subset; the prespecified treated-set primary analysis reports 140 responders among 280 participants (50 percent).\",\n      \"basis\": \"Product and study context defines the primary endpoint as the twelve-month responder proportion in the prespecified treated analysis set and labels any later recovery-selected subset as descriptive. Submitted record confirms the selected 80/100 result is descriptive, while the prespecified treated-set result is 140/280 (50 percent).\",\n      \"resolution\": \"Do not present the descriptive post-treatment selected subset as primary effectiveness. Report the prespecified twelve-month treated-set result (140/280, 50 percent) as the primary effectiveness support, or provide a separate prespecified analysis in the named population that shows an 80 percent response.\",\n      \"witnesses\": [\n        {\n          \"document_id\": \"d-593e508a99d1cb87\",\n          \"paragraph_id\": \"p-0870ec6449f63182\"\n        },\n        {\n          \"document_id\": \"d-593e508a99d1cb87\",\n          \"paragraph_id\": \"p-133d43bb12fe928f\"\n        },\n        {\n          \"document_id\": \"d-9e08123cd3b70b40\",\n          \"paragraph_id\": \"p-17f1c229d4750c1a\"\n        },\n        {\n          \"document_id\": \"d-a29454f1ae463893\",\n          \"paragraph_id\": \"p-1e492c1012f76c04\"\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

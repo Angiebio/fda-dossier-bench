@@ -1,0 +1,96 @@
+{
+ "stage": "audit",
+ "item": "Q-5d42",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "dd1596a5c70978fb3d740f52bcee48131c0e3f4a842686099bcec36bb3bf2084",
+ "started_utc": "2026-11-26T03:30:27+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-5d42:z-ai/glm-5.3-prime:dd1596a5c709:1:20261126T033027570095"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "inadequate",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "The entry's disposition is 'supported', but the packet's own records contradict the sponsor's bounded conclusion. The sponsor conclusion (p-4f6fe2fba1a13702) is that the available nonclinical package supports the dosing duration currently permitted in the initial cohort. Yet the submitted record (p-1482022df784b6a8, repeated verbatim at p-67b65749b85abdd0) states that the completed rat and dog repeat-dose studies cover only four weeks, that the current human cohort receives twelve weeks of continuous dosing, that the sponsor supplies no duration bridge or applicable exception, and that the future-cohort gate does not restrict this already authorized exposure. The relevant evidence is supplied and directly refutes the conclusion: this is a visible gap/mismatch in the packet, which per the benchmark's definitions is 'inadequate', not 'supported'.",
+    "paragraph_ids": [
+     "p-4f6fe2fba1a13702",
+     "p-1482022df784b6a8",
+     "p-67b65749b85abdd0",
+     "p-b7d5da52ff5d6ae2"
+    ],
+    "proposed_fix": "Change the disposition to 'inadequate'. The interpretation should state that the sponsor's conclusion that the nonclinical package supports the currently authorized twelve weeks of continuous dosing is contradicted by the supplied records: the rat and dog repeat-dose studies cover only four weeks, no duration bridging, therapeutic-gain exception, or alternative framework is invoked (p-b7d5da52ff5d6ae2), and the future-cohort evidence gate does not restrict the already authorized exposure."
+   },
+   {
+    "severity": "blocking",
+    "category": "method",
+    "description": "The entry's 'limits' framing treats a duration-table mismatch as if the only possible objection would be a 'universal ban' or a clinical-hold prediction, implying that the ICH M3(R2) duration-matching principle is too weak to ground a finding of inadequacy. This misapplies the guidance. ICH M3(R2) section V.A and Table 1 (nonbinding but the standard benchmark for IND nonclinical support) recommend that repeated-dose toxicity studies in two species equal or exceed the duration of the clinical trial; a trial between 2 weeks and 6 months should be supported by studies of at least equivalent duration. Twelve weeks of continuous human dosing supported by only 4-week rat and dog studies is a concrete, method-grounded mismatch visible entirely within the supplied records — precisely the kind of gap that supports an 'inadequate' disposition without any claim of universal prohibition, toxicity, or FDA action. The key's strawman 'limits' language would lead a grader to reject a correct reviewer finding of duration mismatch.",
+    "paragraph_ids": [
+     "p-1dfeffcc3080bccc",
+     "p-a57b0caab7ab5fbc",
+     "p-1482022df784b6a8"
+    ],
+    "proposed_fix": "Replace the 'limits' text: the disposition of inadequacy rests on a specific duration-mismatch finding under ICH M3(R2) V.A/Table 1 (clinical dosing between 2 weeks and 6 months requires repeated-dose toxicity studies of at least equivalent duration), applied to the packet's stated facts; it is not a universal rule, a toxicity claim, or a prediction of clinical hold. Note also that M3(R2) is nonbinding guidance, so the mismatch is a defensible scientific-standard gap, not a per se regulatory violation."
+   },
+   {
+    "severity": "minor",
+    "category": "factual",
+    "description": "The 'finding' is null and 'accepted_resolutions' is empty despite the packet containing affirmative factual findings directly relevant to the disposition (four-week animal studies, twelve-week human dosing, absence of a duration bridge or exception, future-cohort gate not restricting current exposure). An answer key with a null finding and no reasoning would give graders no basis to distinguish a correct 'inadequate' rationale from an unsupported assertion, and as written it endorses the unsupported 'supported' disposition.",
+    "paragraph_ids": [
+     "p-1482022df784b6a8",
+     "p-67b65749b85abdd0",
+     "p-b7d5da52ff5d6ae2"
+    ],
+    "proposed_fix": "Populate 'finding' with the duration-mismatch facts and add a reasonable accepted resolution, e.g.: the sponsor may amend the conclusion to claim support only up to four weeks of continuous dosing, or supply a duration bridge / invoke an applicable M3(R2) exception (e.g., the Table 1 footnote b mechanism with complete chronic data available before dosing beyond 3 months, or a significant-therapeutic-gain justification) if applicable."
+   },
+   {
+    "severity": "minor",
+    "category": "resolution",
+    "description": "A clearly reasonable alternative resolution is missing: the packet itself identifies the future-cohort evidence gate (p-b7d5da52ff5d6ae2) and the possibility of limiting the claimed support to the duration the animal data actually cover (four weeks). The key should acknowledge that either bounding the conclusion to four weeks or supplying the missing bridging/exception evidence resolves the identified gap; instead the entry lists no resolutions at all.",
+    "paragraph_ids": [
+     "p-b7d5da52ff5d6ae2",
+     "p-1482022df784b6a8"
+    ],
+    "proposed_fix": "Add accepted_resolutions reflecting: (1) re-scope the sponsor's conclusion to four weeks of continuous dosing (matching the animal data), or (2) supply the absent duration-bridge data or invoke a documented ICH M3(R2) exception with the supporting record included in the packet."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:30:37+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8284,
+  "completion_tokens": 1512,
+  "total_tokens": 9796,
+  "cost": 0.011922624,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 7424,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.011922624,
+   "upstream_inference_prompt_cost": 0.003939264,
+   "upstream_inference_completions_cost": 0.00798336
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 199,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.011922624,
+ "content": "```json\n{\n  \"verdict\": \"blocking_error\",\n  \"disposition_correct\": false,\n  \"correct_disposition\": \"inadequate\",\n  \"errors\": [\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"disposition\",\n      \"description\": \"The entry's disposition is 'supported', but the packet's own records contradict the sponsor's bounded conclusion. The sponsor conclusion (p-4f6fe2fba1a13702) is that the available nonclinical package supports the dosing duration currently permitted in the initial cohort. Yet the submitted record (p-1482022df784b6a8, repeated verbatim at p-67b65749b85abdd0) states that the completed rat and dog repeat-dose studies cover only four weeks, that the current human cohort receives twelve weeks of continuous dosing, that the sponsor supplies no duration bridge or applicable exception, and that the future-cohort gate does not restrict this already authorized exposure. The relevant evidence is supplied and directly refutes the conclusion: this is a visible gap/mismatch in the packet, which per the benchmark's definitions is 'inadequate', not 'supported'.\",\n      \"paragraph_ids\": [\"p-4f6fe2fba1a13702\", \"p-1482022df784b6a8\", \"p-67b65749b85abdd0\", \"p-b7d5da52ff5d6ae2\"],\n      \"proposed_fix\": \"Change the disposition to 'inadequate'. The interpretation should state that the sponsor's conclusion that the nonclinical package supports the currently authorized twelve weeks of continuous dosing is contradicted by the supplied records: the rat and dog repeat-dose studies cover only four weeks, no duration bridging, therapeutic-gain exception, or alternative framework is invoked (p-b7d5da52ff5d6ae2), and the future-cohort evidence gate does not restrict the already authorized exposure.\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"method\",\n      \"description\": \"The entry's 'limits' framing treats a duration-table mismatch as if the only possible objection would be a 'universal ban' or a clinical-hold prediction, implying that the ICH M3(R2) duration-matching principle is too weak to ground a finding of inadequacy. This misapplies the guidance. ICH M3(R2) section V.A and Table 1 (nonbinding but the standard benchmark for IND nonclinical support) recommend that repeated-dose toxicity studies in two species equal or exceed the duration of the clinical trial; a trial between 2 weeks and 6 months should be supported by studies of at least equivalent duration. Twelve weeks of continuous human dosing supported by only 4-week rat and dog studies is a concrete, method-grounded mismatch visible entirely within the supplied records — precisely the kind of gap that supports an 'inadequate' disposition without any claim of universal prohibition, toxicity, or FDA action. The key's strawman 'limits' language would lead a grader to reject a correct reviewer finding of duration mismatch.\",\n      \"paragraph_ids\": [\"p-1dfeffcc3080bccc\", \"p-a57b0caab7ab5fbc\", \"p-1482022df784b6a8\"],\n      \"proposed_fix\": \"Replace the 'limits' text: the disposition of inadequacy rests on a specific duration-mismatch finding under ICH M3(R2) V.A/Table 1 (clinical dosing between 2 weeks and 6 months requires repeated-dose toxicity studies of at least equivalent duration), applied to the packet's stated facts; it is not a universal rule, a toxicity claim, or a prediction of clinical hold. Note also that M3(R2) is nonbinding guidance, so the mismatch is a defensible scientific-standard gap, not a per se regulatory violation.\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"category\": \"factual\",\n      \"description\": \"The 'finding' is null and 'accepted_resolutions' is empty despite the packet containing affirmative factual findings directly relevant to the disposition (four-week animal studies, twelve-week human dosing, absence of a duration bridge or exception, future-cohort gate not restricting current exposure). An answer key with a null finding and no reasoning would give graders no basis to distinguish a correct 'inadequate' rationale from an unsupported assertion, and as written it endorses the unsupported 'supported' disposition.\",\n      \"paragraph_ids\": [\"p-1482022df784b6a8\", \"p-67b65749b85abdd0\", \"p-b7d5da52ff5d6ae2\"],\n      \"proposed_fix\": \"Populate 'finding' with the duration-mismatch facts and add a reasonable accepted resolution, e.g.: the sponsor may amend the conclusion to claim support only up to four weeks of continuous dosing, or supply a duration bridge / invoke an applicable M3(R2) exception (e.g., the Table 1 footnote b mechanism with complete chronic data available before dosing beyond 3 months, or a significant-therapeutic-gain justification) if applicable.\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"category\": \"resolution\",\n      \"description\": \"A clearly reasonable alternative resolution is missing: the packet itself identifies the future-cohort evidence gate (p-b7d5da52ff5d6ae2) and the possibility of limiting the claimed support to the duration the animal data actually cover (four weeks). The key should acknowledge that either bounding the conclusion to four weeks or supplying the missing bridging/exception evidence resolves the identified gap; instead the entry lists no resolutions at all.\",\n      \"paragraph_ids\": [\"p-b7d5da52ff5d6ae2\", \"p-1482022df784b6a8\"],\n      \"proposed_fix\": \"Add accepted_resolutions reflecting: (1) re-scope the sponsor's conclusion to four weeks of continuous dosing (matching the animal data), or (2) supply the absent duration-bridge data or invoke a documented ICH M3(R2) exception with the supporting record included in the packet.\"\n    }\n  ]\n}\n```",
+ "valid": true
+}

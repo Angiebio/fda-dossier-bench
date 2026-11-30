@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059445-PseCYo7xQsgPZVWynsjK",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1587,
+    "completion_tokens": 254,
+    "total_tokens": 1841,
+    "cost": "0.03253",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1584,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.03253",
+      "upstream_inference_prompt_cost": "0.01983",
+      "upstream_inference_completions_cost": "0.0127"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-7f06e5ba10e0a87dae74\",\"disposition\":\"supported\",\"summary\":\"The supplied records support the sponsor's bounded conclusion for currently permitted storage and preparation. Six-month refrigerated CC-A results support use within the currently supported lot age, with extensions contingent on passing results before dispensing; the twelve-month study calendar does not imply an unconditional twelve-month shelf life. The separate infusion-bag study matches the intended clinical dilution, bag and room-temperature condition and reports passing results through the permitted 24-hour hold.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

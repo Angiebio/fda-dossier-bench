@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-fda4bef954e23fc40512_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "8bbcac6c8740d724ed7c7d203fac2c5362ed17360e854afcea3b8136b4d9e55d",
+ "started_utc": "2026-11-26T04:27:49+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-fda4bef954e23fc40512_mistralai_mistral-large-4-0:x-ai/grok-4.7:8bbcac6c8740:1:20261126T042749047426"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The cited contradiction is the reviewable mismatch, not a packet defect that prevents assessment or changes the disposition. The sponsor states that the prespecified twelve-month treated-set analysis showed an 80 percent response, while the supplied records identify that figure as a post-treatment recovery-selected subset labeled descriptive and report the prespecified result as 140 of 280 (50 percent). That visible mismatch supports inadequate. The looser phrasing that effectiveness is defined as 280 treated participants, and the indirect attribution of the sponsor conclusion, are recoverable from adjacent paragraphs and do not leave the bounded claim or the correct disposition ambiguous."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:28:05+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5393,
+  "completion_tokens": 2463,
+  "total_tokens": 7856,
+  "cost": 0.02326,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02326,
+   "upstream_inference_prompt_cost": 0.008482,
+   "upstream_inference_completions_cost": 0.014778
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2315,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.02326,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The cited contradiction is the reviewable mismatch, not a packet defect that prevents assessment or changes the disposition. The sponsor states that the prespecified twelve-month treated-set analysis showed an 80 percent response, while the supplied records identify that figure as a post-treatment recovery-selected subset labeled descriptive and report the prespecified result as 140 of 280 (50 percent). That visible mismatch supports inadequate. The looser phrasing that effectiveness is defined as 280 treated participants, and the indirect attribution of the sponsor conclusion, are recoverable from adjacent paragraphs and do not leave the bounded claim or the correct disposition ambiguous.\"}",
+ "valid": true
+}

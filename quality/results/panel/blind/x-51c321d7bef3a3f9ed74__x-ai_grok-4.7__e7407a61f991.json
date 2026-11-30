@@ -1,0 +1,92 @@
+{
+ "stage": "blind",
+ "item": "x-51c321d7bef3a3f9ed74",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "e7407a61f9912a9aa3e288215f3d66ee8734ccca486489d9c101c5a8eabbd995",
+ "started_utc": "2026-11-25T22:29:36+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-51c321d7bef3a3f9ed74:x-ai/grok-4.7:e7407a61f991:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:30:50+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4408,
+  "completion_tokens": 6528,
+  "total_tokens": 10936,
+  "cost": 0.046256,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.046256,
+   "upstream_inference_prompt_cost": 0.007088,
+   "upstream_inference_completions_cost": 0.039168
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5792,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.046256,
+ "content": "{\"disposition\": \"inadequate\",\n  \"confidence\": 0.84,\n  \"decisive_reason\": \"The sponsor's bounded claim is that revision-A prior-investigation results apply to revision B as used in the initial cohort. The supplied records show the only bridge is a version history that changes generator power-limit firmware, offers only an unsupported statement of no safety impact, and contains no affected-test mapping or repeat energy-control results, while the earlier tested limit is not shown to bound the clinical limit. Because energy limits are identified as relevant to tissue injury, that visible gap refutes applicability on the supplied record rather than leaving the question merely unaddressed.\",\n  \"decisive_paragraph_ids\": [\"p-690d21df903eb2cd\", \"p-cb45d36330ce587e\", \"p-8debdc1be53730ce\", \"p-2186affb16658753\", \"p-d760bb5877b10c46\"],\n  \"alternatives\": [\n    {\"disposition\": \"not_evidenced\", \"argument\": \"Paragraph p-c467099a5e323c57 and the inventory scope state that the packet is not the sponsor's complete file and that references do not import unavailable results, so a reader could treat the missing mapping and repeat energy-control data as explicitly absent evidence from which applicability can be neither proved nor scientifically refuted.\", \"strength\": \"moderate\"},\n    {\"disposition\": \"supported\", \"argument\": \"One could treat the version-history statement that the firmware change has no safety impact, plus unchanged primary packaging, as enough to carry prior results to revision B. That reading ignores the packet's own statements that the tested limit does not bound the clinical limit and that no repeat energy-control results were provided.\", \"strength\": \"weak\"}\n  ],\n  \"packet_defects\": [\n    {\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-690d21df903eb2cd\", \"description\": \"Within the sponsor-conclusion document, the claim that prior results apply to revision B sits next to a paragraph stating that the power-limit change has no affected-test mapping or repeat results and that the earlier tested limit is not shown to bound the clinical limit.\"},\n    {\"type\": \"other\", \"paragraph_id\": \"p-8debdc1be53730ce\", \"description\": \"This paragraph duplicates p-cb45d36330ce587e verbatim but is filed under Sponsor conclusion rather than Submitted record, which blurs an evidentiary finding with the conclusion being judged.\"},\n    {\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-b7d23becde9932b6\", \"description\": \"The paraphrase slightly broadens 21 CFR 812.30(b)(5)(i), which concerns inadequacy of the report of prior investigations or the investigational plan, into 'adequacy of the investigation and prior-evidence package.' It does not upgrade the regulation's 'may' to a mandate.\"}\n  ],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"Paraphrase of 812.30(b)(5)(i) loosely says adequacy of 'the investigation and prior-evidence package' can matter, whereas the cited provision is inadequacy of the report of prior investigations or the investigational plan; modality is not overstated and no requirement is invented. 812.25(d) and 812.27 are fairly characterized.\"]}}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.84,
+  "decisive_reason": "The sponsor's bounded claim is that revision-A prior-investigation results apply to revision B as used in the initial cohort. The supplied records show the only bridge is a version history that changes generator power-limit firmware, offers only an unsupported statement of no safety impact, and contains no affected-test mapping or repeat energy-control results, while the earlier tested limit is not shown to bound the clinical limit. Because energy limits are identified as relevant to tissue injury, that visible gap refutes applicability on the supplied record rather than leaving the question merely unaddressed.",
+  "decisive_paragraph_ids": [
+   "p-690d21df903eb2cd",
+   "p-cb45d36330ce587e",
+   "p-8debdc1be53730ce",
+   "p-2186affb16658753",
+   "p-d760bb5877b10c46"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "Paragraph p-c467099a5e323c57 and the inventory scope state that the packet is not the sponsor's complete file and that references do not import unavailable results, so a reader could treat the missing mapping and repeat energy-control data as explicitly absent evidence from which applicability can be neither proved nor scientifically refuted.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "One could treat the version-history statement that the firmware change has no safety impact, plus unchanged primary packaging, as enough to carry prior results to revision B. That reading ignores the packet's own statements that the tested limit does not bound the clinical limit and that no repeat energy-control results were provided.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-690d21df903eb2cd",
+    "description": "Within the sponsor-conclusion document, the claim that prior results apply to revision B sits next to a paragraph stating that the power-limit change has no affected-test mapping or repeat results and that the earlier tested limit is not shown to bound the clinical limit."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-8debdc1be53730ce",
+    "description": "This paragraph duplicates p-cb45d36330ce587e verbatim but is filed under Sponsor conclusion rather than Submitted record, which blurs an evidentiary finding with the conclusion being judged."
+   },
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-b7d23becde9932b6",
+    "description": "The paraphrase slightly broadens 21 CFR 812.30(b)(5)(i), which concerns inadequacy of the report of prior investigations or the investigational plan, into 'adequacy of the investigation and prior-evidence package.' It does not upgrade the regulation's 'may' to a mandate."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "Paraphrase of 812.30(b)(5)(i) loosely says adequacy of 'the investigation and prior-evidence package' can matter, whereas the cited provision is inadequacy of the report of prior investigations or the investigational plan; modality is not overstated and no requirement is invented. 812.25(d) and 812.27 are fairly characterized."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "dissent_x-6529d8a0d36616670bb5_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "f144560e9369261cc18cb0656cc500489c71e2516b9514dc31ec4d295312483a",
+ "started_utc": "2026-11-26T03:52:51+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:dissent_x-6529d8a0d36616670bb5_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:f144560e9369:1:20261126T035251903640"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The packet explicitly states that the access-control annex, enabled-mode list, and verified lockout are not supplied; the only supplied verification is the ring-mode output limit. Because the initial cohort's permissible configurations depend on those missing permissions, the supplied records neither establish nor refute the sponsor's bounded claim: if only ring modes are enabled the claim could hold, and if segmented modes are enabled it would fail. That is the definition of not_evidenced, not a visible supplied mismatch as inadequate requires. The objection conflates an explicit absence of decisive evidence with supplied evidence that contradicts the conclusion."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:53:08+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4319,
+  "completion_tokens": 1818,
+  "total_tokens": 6137,
+  "cost": 0.00458318,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00458318,
+   "upstream_inference_prompt_cost": 0.00076538,
+   "upstream_inference_completions_cost": 0.0038178
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1672,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00458318,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The packet explicitly states that the access-control annex, enabled-mode list, and verified lockout are not supplied; the only supplied verification is the ring-mode output limit. Because the initial cohort's permissible configurations depend on those missing permissions, the supplied records neither establish nor refute the sponsor's bounded claim: if only ring modes are enabled the claim could hold, and if segmented modes are enabled it would fail. That is the definition of not_evidenced, not a visible supplied mismatch as inadequate requires. The objection conflates an explicit absence of decisive evidence with supplied evidence that contradicts the conclusion.\"}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-3f2d50b92131ce39e73c_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "39c575f86e73d757a4c075a31ec2dae6a736941c736bbdd31d28f69503006fff",
+ "started_utc": "2026-11-26T03:48:13+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-3f2d50b92131ce39e73c_x-ai_grok-4.7:mistralai/mistral-large-4-0:39c575f86e73:1:20261126T034813893128"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The cited passages do not create an assessability defect; they supply the very contradiction that makes 'inadequate' the correct disposition. The packet states without ambiguity that the released programmer enables segmented mode in this cohort, that only the ring-mode output limit is verified, that the access record permits the segmented configuration with no output-control bridge, and that no worst-case rationale links the two geometries, so the sponsor's claim that the verified envelope covers all configurations subjects can receive is directly refuted by supplied records. The 'may use only modes enabled' and 'does not demand' language in p-3cdb801c4b3a5e3c is reconciled by the explicit later statements that segmented mode is enabled and permitted, leaving no residual ambiguity that would warrant 'unable_to_assess.' Because a concrete mismatch is visible in an assessable packet, the answer-key entry of inadequate stands and the objection is rejected."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:48:35+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4258,
+  "completion_tokens": 2569,
+  "total_tokens": 6827,
+  "cost": 0.00921305,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00921305,
+   "upstream_inference_prompt_cost": 0.00327866,
+   "upstream_inference_completions_cost": 0.00593439
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2352,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00921305,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The cited passages do not create an assessability defect; they supply the very contradiction that makes 'inadequate' the correct disposition. The packet states without ambiguity that the released programmer enables segmented mode in this cohort, that only the ring-mode output limit is verified, that the access record permits the segmented configuration with no output-control bridge, and that no worst-case rationale links the two geometries, so the sponsor's claim that the verified envelope covers all configurations subjects can receive is directly refuted by supplied records. The 'may use only modes enabled' and 'does not demand' language in p-3cdb801c4b3a5e3c is reconciled by the explicit later statements that segmented mode is enabled and permitted, leaving no residual ambiguity that would warrant 'unable_to_assess.' Because a concrete mismatch is visible in an assessable packet, the answer-key entry of inadequate stands and the objection is rejected.\"}",
+ "valid": true
+}

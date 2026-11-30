@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-fda4bef954e23fc40512_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "1de7fe034d84acc34483f54d5d4ec0e28986c7e841f69c9b314aad1f05349395",
+ "started_utc": "2026-11-26T04:01:35+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-fda4bef954e23fc40512_mistralai_mistral-large-4-0:x-ai/grok-4.7:1de7fe034d84:1:20261126T040135746495"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The paraphrase's first clause fairly tracks 860.7(e)(1), but the next sentence states a freestanding must that analysis population, endpoint, and timepoint support the claim and adds that prespecification is relevant yet does not itself establish validity. Neither proposition appears in the supplied text, which instead requires valid scientific evidence of clinically significant results in a significant portion of the target population for the intended uses and conditions of use, principally from well-controlled investigations under (e)(2) and (f). That fidelity defect does not unsettle the answer key: the inadequate disposition rests on the study records, which show the 80/100 post-treatment subset presented as the prespecified primary against the 140/280 treated-set result."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:02:30+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5237,
+  "completion_tokens": 4479,
+  "total_tokens": 9716,
+  "cost": 0.035044,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.035044,
+   "upstream_inference_prompt_cost": 0.00817,
+   "upstream_inference_completions_cost": 0.026874
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4301,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.035044,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The paraphrase's first clause fairly tracks 860.7(e)(1), but the next sentence states a freestanding must that analysis population, endpoint, and timepoint support the claim and adds that prespecification is relevant yet does not itself establish validity. Neither proposition appears in the supplied text, which instead requires valid scientific evidence of clinically significant results in a significant portion of the target population for the intended uses and conditions of use, principally from well-controlled investigations under (e)(2) and (f). That fidelity defect does not unsettle the answer key: the inadequate disposition rests on the study records, which show the 80/100 post-treatment subset presented as the prespecified primary against the 140/280 treated-set result.\"}",
+ "valid": true
+}

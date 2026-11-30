@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058521-FSSgVU7qlFThrZDrD9FM",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2559,
+    "completion_tokens": 1382,
+    "total_tokens": 3941,
+    "cost": "0.075752",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.075752",
+      "upstream_inference_prompt_cost": "0.020472",
+      "upstream_inference_completions_cost": "0.05528"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-51c321d7bef3a3f9ed74\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor's conclusion that revision-A bench and animal results apply to revision B for the initial cohort is not adequately supported by the supplied records. The version history changes the generator's power-limit firmware, which is on a path the dossier identifies as relevant to tissue injury, yet the bridge is a bare no-safety-impact statement without affected-test mapping or repeat energy-control results, and the earlier tested limit is not shown to bound the clinical limit. This is a bounded evidence concern; it does not infer patient harm or predict an FDA decision.\",\"witnesses\":[{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-8debdc1be53730ce\"},{\"document_id\":\"d-ee2c5fb3fcc71b72\",\"paragraph_id\":\"p-b7d23becde9932b6\"},{\"document_id\":\"d-ee2c5fb3fcc71b72\",\"paragraph_id\":\"p-d0aa2cd3f44d8524\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that prior investigation results generated on revision A apply to revision B as it will be used in the initial cohort. The only bridge offered is the version history, which states that the change has no safety impact.\",\"issue\":\"The bridge from revision A to revision B is inadequate for the generator power-limit firmware change. The version history gives no affected-test mapping and no repeat energy-control results, and the earlier tested limit is not shown to bound the clinical limit. The applicability conclusion therefore rests on an unsupported assertion.\",\"basis\":\"The dossier states that generator energy limits and thermal feedback are relevant to tissue injury, so the changed element lies on a safety-relevant path rather than being a mere revision-letter difference. Bench and animal records identify revision A while the protocol identifies revision B, and the version history is the only bridge offered. The regulatory context indicates that the device description, anticipated changes and prior investigations bear on the adequacy of the prior-evidence package. Unchanged primary sterile packaging does not address the energy-control change. The packet inventory describes only what was supplied, so this does not establish that no such work exists, nor that the change is harmful.\",\"resolution\":\"The sponsor could provide an affected-test mapping showing which revision-A bench and animal tests are affected by the power-limit firmware change, together with a rationale or data showing that the earlier tested limit bounds the revision-B clinical limit. Alternatively, it could provide repeat energy-control and thermal-feedback results on the revision-B configuration, or another justified approach such as limiting the initial cohort to the tested energy limit.\",\"witnesses\":[{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-8debdc1be53730ce\"},{\"document_id\":\"d-ee2c5fb3fcc71b72\",\"paragraph_id\":\"p-b7d23becde9932b6\"},{\"document_id\":\"d-ee2c5fb3fcc71b72\",\"paragraph_id\":\"p-d0aa2cd3f44d8524\"}]}]}"
+      }
+    }
+  ]
+}

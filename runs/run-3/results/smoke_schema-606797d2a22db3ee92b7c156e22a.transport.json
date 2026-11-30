@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796054979-S6raSGS1cV3eeAbLLeCo",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1746,
+    "completion_tokens": 638,
+    "total_tokens": 2384,
+    "cost": "0.009872",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.009872",
+      "upstream_inference_prompt_cost": "0.003492",
+      "upstream_inference_completions_cost": "0.00638"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 90,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-03200aab14292549a8bf\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor's conclusion is contradicted by the supplied preparation calculation. The 6.25 mL instruction provides 62.5 mg free base, exceeding both the 50 mg protocol dose and the 55 mg free-base support ceiling.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"}],\"findings\":[{\"submitted\":\"The sponsor states that following the preparation instructions will deliver the 50 mg protocol dose within the 55 mg free-base support ceiling.\",\"issue\":\"The instructions direct 6.25 mL of a 10 mg free-base-equivalent/mL stock, delivering 62.5 mg free base rather than 50 mg and exceeding the 55 mg support ceiling.\",\"basis\":\"The record explicitly identifies the stock concentration and states that the instructed volume delivers 62.5 mg free base. Multiplying 6.25 mL by 10 mg free base/mL confirms that amount; the pharmacy's conversion to 62.5 mg salt does not justify dividing by the free-base-equivalent concentration.\",\"resolution\":\"Correct the volume calculation to use consistent units: for the 10 mg free-base-equivalent/mL stock, instruct 5 mL to deliver 50 mg free base, and verify the revised instructions against the protocol dose and support ceiling before use.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"}]}]}"
+      }
+    }
+  ]
+}

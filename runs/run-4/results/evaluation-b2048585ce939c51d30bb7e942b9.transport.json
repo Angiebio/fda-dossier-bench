@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060588-dgJML2JATTbVtulHisjP",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1770,
+    "completion_tokens": 1090,
+    "total_tokens": 2860,
+    "cost": "0.01444",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.01444",
+      "upstream_inference_prompt_cost": "0.00354",
+      "upstream_inference_completions_cost": "0.0109"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"not_evidenced\",\"findings\":[{\"basis\":\"Under 21 CFR 312.23(a)(7) and Phase 1 IND guidance, stability information must be appropriate to the planned clinical handling conditions. Long-term refrigerated storage of CC-A and a 24-hour room-temperature post-dilution hold are distinct exposures, and ongoing long-term stability controls cannot substitute for data or a justified bridge supporting immediate post-dilution handling by study subjects.\",\"issue\":\"The sponsor's conclusion that the permitted up-to-24-hour room-temperature hold for prepared infusion bags is supported is not evidenced in the supplied packet, as only a study schedule was provided without observed results, formulation, container, temperature details, or a bridging rationale.\",\"resolution\":\"Submit the referenced diluted-bag stability report containing formulation, container, temperature, and observed 24-hour results, provide a scientifically justified bridging rationale, or restrict the clinical preparation manual to remove the unsupported 24-hour room-temperature hold until supporting data are available.\",\"submitted\":\"The sponsor concludes that available six-month refrigerated real-time data and staged lot-age controls for container CC-A, alongside a schedule for a diluted-bag study with a 24-hour pull point, support currently allowed storage and preparation, specifically including an up-to-24-hour room-temperature hold for prepared infusion bags prior to administration. However, the referenced diluted-bag report with formulation, container, temperature, and observed results was not supplied.\",\"witnesses\":[{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-1523eb4b2b8fffa2\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-e21dcaff93422cc8\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-2a6246ae4a61b905\"}]}],\"packet_id\":\"x-e43df5bc69f54ac611b7\",\"summary\":\"While staged-use controls and six-month refrigerated real-time data are described for container CC-A, the sponsor's bounded conclusion is not evidenced because it specifically includes a 24-hour room-temperature hold for prepared infusion bags for which only a study schedule was supplied, without observed stability results or a bridging rationale.\",\"witnesses\":[{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-1523eb4b2b8fffa2\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-e21dcaff93422cc8\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-2a6246ae4a61b905\"}]}"
+      }
+    }
+  ]
+}

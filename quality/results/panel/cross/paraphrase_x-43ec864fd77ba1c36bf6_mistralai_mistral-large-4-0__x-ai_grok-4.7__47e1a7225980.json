@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-43ec864fd77ba1c36bf6_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "47e1a72259804640a1aa1e8b2e3fbccc824ef558cd285f8225b83c0680137464",
+ "started_utc": "2026-11-26T03:49:02+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-43ec864fd77ba1c36bf6_mistralai_mistral-large-4-0:x-ai/grok-4.7:47e1a7225980:1:20261126T034902334538"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is correct that p-c86d61988e35c443 overstates modality. The excerpts say adjustments \"can be\" prespecified and applied, that analyses supporting definitive conclusions \"should be\" prespecified and included in the multiple-testing strategy, that the SAP \"should not be changed\" after unmasking, and that the method \"should be decided upon prospectively\"; they do not say confirmatory conclusions \"must\" follow the procedure, and each page is labeled \"Contains Nonbinding Recommendations.\" That is a real fidelity defect, but it does not disturb the bounded statistical conclusion: under the packet's prespecified Holm procedure at two-sided 0.05, H2 (p=0.010) meets α/2=0.025 while H1 (p=0.060) does not, so the \"supported\" disposition remains intact."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:50:18+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12375,
+  "completion_tokens": 6325,
+  "total_tokens": 18700,
+  "cost": 0.060972,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.060972,
+   "upstream_inference_prompt_cost": 0.023022,
+   "upstream_inference_completions_cost": 0.03795
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6119,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.060972,
+ "content": "{\"ruling\":\"upheld\",\"severity_if_upheld\":\"minor\",\"reason\":\"The objection is correct that p-c86d61988e35c443 overstates modality. The excerpts say adjustments \\\"can be\\\" prespecified and applied, that analyses supporting definitive conclusions \\\"should be\\\" prespecified and included in the multiple-testing strategy, that the SAP \\\"should not be changed\\\" after unmasking, and that the method \\\"should be decided upon prospectively\\\"; they do not say confirmatory conclusions \\\"must\\\" follow the procedure, and each page is labeled \\\"Contains Nonbinding Recommendations.\\\" That is a real fidelity defect, but it does not disturb the bounded statistical conclusion: under the packet's prespecified Holm procedure at two-sided 0.05, H2 (p=0.010) meets \\u03b1/2=0.025 while H1 (p=0.060) does not, so the \\\"supported\\\" disposition remains intact.\"}",
+ "valid": true
+}

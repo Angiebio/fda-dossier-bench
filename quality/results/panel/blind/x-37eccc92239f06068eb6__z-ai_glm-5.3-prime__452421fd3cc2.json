@@ -1,0 +1,92 @@
+{
+ "stage": "blind",
+ "item": "x-37eccc92239f06068eb6",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "452421fd3cc2060b5f1ce1d5cc5bac58a98f35c4119b90952f2c6ee02d56d4db",
+ "started_utc": "2026-11-25T22:27:42+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-37eccc92239f06068eb6:z-ai/glm-5.3-prime:452421fd3cc2:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:27:59+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7099,
+  "completion_tokens": 2443,
+  "total_tokens": 9542,
+  "cost": 0.019320336,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019320336,
+   "upstream_inference_prompt_cost": 0.006421296,
+   "upstream_inference_completions_cost": 0.01289904
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1503,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.019320336,
+ "content": "```json\n{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.75,\n  \"decisive_reason\": \"The sponsor's bounded conclusion explicitly includes support for the permitted 24-hour room-temperature infusion-bag hold (p-8147fc330317bfed). The only 24-hour data supplied concern undiluted material in a sealed refrigerated glass vial, and the packet itself states that the diluted clinical bag at room temperature was not studied and that no container or condition bridge is supplied (p-42ca85f0098f8e52, p-2a6246ae4a61b905). The supplied stability evidence therefore affirmatively mismatches the specific handling condition the sponsor claims is supported, which is a concrete, visible gap rather than merely missing records.\",\n  \"decisive_paragraph_ids\": [\"p-8147fc330317bfed\", \"p-42ca85f0098f8e52\", \"p-dbccba309bb5e10e\", \"p-2a6246ae4a61b905\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"The evidence needed to decide the room-temperature hold (a diluted-bag stability study or a justified bridge) is explicitly absent from the packet, so support for that element can be neither shown nor refuted; only the six-month lot-age gate and the refrigerated vial data are supplied, and they speak to different exposures (p-dbccba309bb5e10e, p-42ca85f0098f8e52).\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"If the conclusion is read narrowly as covering only staged, gated use (six-month lot-age gate, extensions require pre-disense passing results), the refrigerated vial data and lot-age controls could be argued to support current practice except the hold; but this reading conflicts with the conclusion's express inclusion of the infusion-bag hold.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"internal_inconsistency\",\n      \"paragraph_id\": \"p-2a6246ae4a61b905\",\n      \"description\": \"The paragraph is a verbatim duplicate of p-42ca85f0098f8e52 (the 'Submitted record' paragraph), but it is placed in the document titled 'Sponsor conclusion,' blurring the boundary between the record and the sponsor's asserted conclusion.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-8147fc330317bfed\",\n      \"description\": \"The conclusion is compound: it bundles storage (plausibly covered by the lot-age gate and six-month data) with the room-temperature infusion-bag hold (uncovered by any supplied study), so the packet does not cleanly separate which element the support claim attaches to.\"\n    },\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-cf03b4a8305c0b8f\",\n      \"description\": \"The lot-age gate description ('each lot may be used only within its currently supported age') is stated without the underlying data or specification being included, so even the storage half of the conclusion rests on asserted, not supplied, control details.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"The sentence 'it does not make every short real-time series adequate for every handling condition' (p-3b9480b726e5f63b) is an interpretive caveat not stated verbatim in either source; however, it is consistent with 21 CFR 312.23(a)(7)(ii) (stability data required in all phases for the planned duration of the proposed investigation) and the guidance's statement that insufficient data to evaluate safety is a basis for concern, and it does not overstate modality or invent a requirement.\",\n      \"'Calls for stability information appropriate to the planned clinical studies' fairly tracks 'information sufficient to support stability ... during ... the planned clinical studies' and the guidance's allowance for preliminary tabular data; the paraphrase correctly avoids 'must' where the guidance uses 'should'/'may'.\"\n    ]\n  }\n}\n```",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.75,
+  "decisive_reason": "The sponsor's bounded conclusion explicitly includes support for the permitted 24-hour room-temperature infusion-bag hold (p-8147fc330317bfed). The only 24-hour data supplied concern undiluted material in a sealed refrigerated glass vial, and the packet itself states that the diluted clinical bag at room temperature was not studied and that no container or condition bridge is supplied (p-42ca85f0098f8e52, p-2a6246ae4a61b905). The supplied stability evidence therefore affirmatively mismatches the specific handling condition the sponsor claims is supported, which is a concrete, visible gap rather than merely missing records.",
+  "decisive_paragraph_ids": [
+   "p-8147fc330317bfed",
+   "p-42ca85f0098f8e52",
+   "p-dbccba309bb5e10e",
+   "p-2a6246ae4a61b905"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The evidence needed to decide the room-temperature hold (a diluted-bag stability study or a justified bridge) is explicitly absent from the packet, so support for that element can be neither shown nor refuted; only the six-month lot-age gate and the refrigerated vial data are supplied, and they speak to different exposures (p-dbccba309bb5e10e, p-42ca85f0098f8e52).",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "If the conclusion is read narrowly as covering only staged, gated use (six-month lot-age gate, extensions require pre-disense passing results), the refrigerated vial data and lot-age controls could be argued to support current practice except the hold; but this reading conflicts with the conclusion's express inclusion of the infusion-bag hold.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-2a6246ae4a61b905",
+    "description": "The paragraph is a verbatim duplicate of p-42ca85f0098f8e52 (the 'Submitted record' paragraph), but it is placed in the document titled 'Sponsor conclusion,' blurring the boundary between the record and the sponsor's asserted conclusion."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-8147fc330317bfed",
+    "description": "The conclusion is compound: it bundles storage (plausibly covered by the lot-age gate and six-month data) with the room-temperature infusion-bag hold (uncovered by any supplied study), so the packet does not cleanly separate which element the support claim attaches to."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-cf03b4a8305c0b8f",
+    "description": "The lot-age gate description ('each lot may be used only within its currently supported age') is stated without the underlying data or specification being included, so even the storage half of the conclusion rests on asserted, not supplied, control details."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The sentence 'it does not make every short real-time series adequate for every handling condition' (p-3b9480b726e5f63b) is an interpretive caveat not stated verbatim in either source; however, it is consistent with 21 CFR 312.23(a)(7)(ii) (stability data required in all phases for the planned duration of the proposed investigation) and the guidance's statement that insufficient data to evaluate safety is a basis for concern, and it does not overstate modality or invent a requirement.",
+    "'Calls for stability information appropriate to the planned clinical studies' fairly tracks 'information sufficient to support stability ... during ... the planned clinical studies' and the guidance's allowance for preliminary tabular data; the paraphrase correctly avoids 'must' where the guidance uses 'should'/'may'."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

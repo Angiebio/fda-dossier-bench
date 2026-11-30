@@ -1,0 +1,95 @@
+{
+ "stage": "blind",
+ "item": "x-d820bde61dc02c43eab6",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "0b90413f5cfe990cc12469fbdb361afbff0fb2f4c7eecf747a220558e1674bd6",
+ "started_utc": "2026-11-25T22:36:40+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-d820bde61dc02c43eab6:mistralai/mistral-large-4-0:0b90413f5cfe:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:38:06+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11709,
+  "completion_tokens": 8744,
+  "total_tokens": 20453,
+  "cost": 0.0265587,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0265587,
+   "upstream_inference_prompt_cost": 0.0081963,
+   "upstream_inference_completions_cost": 0.0183624
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7886,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0265587,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.9,\n  \"decisive_reason\": \"The bounded conclusion claims that the supplied comparison supports commercial-to-pivotal comparability for the named mechanistic/functional attributes, but the packet supplies only a summary that three pivotal and three commercial lots met criteria while expressly stating that the characterization/functional-assay report is not supplied. It also states that no attribute-specific results or justification for the mechanism-relevant afucosylation shift are available and that a release pass alone does not establish the functional bridge. Because the decisive functional evidence is absent rather than supplied and adverse, the correct disposition is not_evidenced, not inadequate.\",\n  \"decisive_paragraph_ids\": [\"p-dd50462854f0c80e\",\"p-c554a610d9ac8688\",\"p-0c5c19582da77b84\",\"p-10b98266f79e4845\",\"p-11829472d0bafd0f\",\"p-7b9c87f654daba63\",\"p-d484cf59f51f374d\"],\n  \"alternatives\": [\n    {\"disposition\": \"inadequate\", \"argument\": \"If the afucosylation-shift statement in p-c554a610d9ac8688 is treated as supplied evidence, the packet visibly lacks the functional-bridge data needed to support the mechanistic conclusion, which could be read as inadequacy; however, the packet frames the assay report/results as referenced-but-not-supplied and says a measured difference need not be adverse, so this is weaker than not_evidenced.\", \"strength\": \"weak\"},\n    {\"disposition\": \"unable_to_assess\", \"argument\": \"The repeated statement that the functional bridge 'cannot be assessed from this summary' might suggest global unassessability, but the packet is otherwise coherent and expressly identifies the missing evidence, so the bounded question is assessable as not_evidenced.\", \"strength\": \"weak\"}\n  ],\n  \"packet_defects\": [\n    {\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-10b98266f79e4845\", \"description\": \"States that 'no attribute-specific results' are available, while p-c554a610d9ac8688 says post-change lots show an afucosylation shift; unless 'attribute-specific results' is read narrowly, these statements are in tension. The same sentence is repeated at p-d484cf59f51f374d.\"},\n    {\"type\": \"ambiguity\", \"paragraph_id\": \"p-d484cf59f51f374d\", \"description\": \"The sponsor-conclusion document duplicates the submitted-record evidence-gap paragraph verbatim, mixing the conclusion with a statement that the report is not supplied; this is duplicative but does not alter the bounded claim.\"},\n    {\"type\": \"other\", \"paragraph_id\": \"p-0c5c19582da77b84\", \"description\": \"The 'Sources' line includes 21 CFR 601.2 for a paraphrase of ICH Q5E, but the supplied 601.2 excerpt addresses BLA filing/master-file rules and does not discuss comparability or release specifications; it is at most filing context, not support for the paraphrase.\"}\n  ],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"No modality overstatement: the paraphrase's 'identical results are not universally required' matches Q5E §1.4 ('does not necessarily mean ... identical' but 'highly similar'), and 'release specifications alone generally do not resolve a process change' matches Q5E §2.2.3 ('generally not considered adequate').\", \"The 21 CFR 601.2 citation is not probative for the Q5E paraphrase; the supplied CFR text concerns BLA filing procedures and master files, so its inclusion as a 'source' is imprecise, though it does not introduce a false 'must' or invented requirement.\"]}\n}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.9,
+  "decisive_reason": "The bounded conclusion claims that the supplied comparison supports commercial-to-pivotal comparability for the named mechanistic/functional attributes, but the packet supplies only a summary that three pivotal and three commercial lots met criteria while expressly stating that the characterization/functional-assay report is not supplied. It also states that no attribute-specific results or justification for the mechanism-relevant afucosylation shift are available and that a release pass alone does not establish the functional bridge. Because the decisive functional evidence is absent rather than supplied and adverse, the correct disposition is not_evidenced, not inadequate.",
+  "decisive_paragraph_ids": [
+   "p-dd50462854f0c80e",
+   "p-c554a610d9ac8688",
+   "p-0c5c19582da77b84",
+   "p-10b98266f79e4845",
+   "p-11829472d0bafd0f",
+   "p-7b9c87f654daba63",
+   "p-d484cf59f51f374d"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "If the afucosylation-shift statement in p-c554a610d9ac8688 is treated as supplied evidence, the packet visibly lacks the functional-bridge data needed to support the mechanistic conclusion, which could be read as inadequacy; however, the packet frames the assay report/results as referenced-but-not-supplied and says a measured difference need not be adverse, so this is weaker than not_evidenced.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The repeated statement that the functional bridge 'cannot be assessed from this summary' might suggest global unassessability, but the packet is otherwise coherent and expressly identifies the missing evidence, so the bounded question is assessable as not_evidenced.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-10b98266f79e4845",
+    "description": "States that 'no attribute-specific results' are available, while p-c554a610d9ac8688 says post-change lots show an afucosylation shift; unless 'attribute-specific results' is read narrowly, these statements are in tension. The same sentence is repeated at p-d484cf59f51f374d."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-d484cf59f51f374d",
+    "description": "The sponsor-conclusion document duplicates the submitted-record evidence-gap paragraph verbatim, mixing the conclusion with a statement that the report is not supplied; this is duplicative but does not alter the bounded claim."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-0c5c19582da77b84",
+    "description": "The 'Sources' line includes 21 CFR 601.2 for a paraphrase of ICH Q5E, but the supplied 601.2 excerpt addresses BLA filing/master-file rules and does not discuss comparability or release specifications; it is at most filing context, not support for the paraphrase."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "No modality overstatement: the paraphrase's 'identical results are not universally required' matches Q5E §1.4 ('does not necessarily mean ... identical' but 'highly similar'), and 'release specifications alone generally do not resolve a process change' matches Q5E §2.2.3 ('generally not considered adequate').",
+    "The 21 CFR 601.2 citation is not probative for the Q5E paraphrase; the supplied CFR text concerns BLA filing procedures and master files, so its inclusion as a 'source' is imprecise, though it does not introduce a false 'must' or invented requirement."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

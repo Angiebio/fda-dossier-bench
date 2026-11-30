@@ -1,0 +1,84 @@
+{
+ "stage": "blind",
+ "item": "x-f6879e3d9abb51fd66fd",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "84fb99e7908e5cccecdbd14f3e041c8cb7b6920b157d0bc09e3dc48e8591a4ea",
+ "started_utc": "2026-11-25T22:39:46+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-f6879e3d9abb51fd66fd:mistralai/mistral-large-4-0:84fb99e7908e:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:40:44+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5647,
+  "completion_tokens": 5901,
+  "total_tokens": 11548,
+  "cost": 0.01344196,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01344196,
+   "upstream_inference_prompt_cost": 0.00104986,
+   "upstream_inference_completions_cost": 0.0123921
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5035,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01344196,
+ "content": "{\"disposition\": \"inadequate\", \"confidence\": 0.93, \"decisive_reason\": \"The sponsor's bounded conclusion (p-a927a0d1374d58a3) is that the submitted occlusion evidence supports the full labeled fluid range versus the predicate. The supplied record (p-914da82b94068c8e, duplicated as p-f2bb52f0d07dc7f7) shows comparison testing was completed only with a convenient aqueous fluid, and the engineering note asserting range coverage supplies no mechanism, intermediate observations, or bridge to higher resistance, with no separate higher-viscosity comparison in the record. Because the packet affirmatively shows what the submitted evidence contains and that it covers only the aqueous condition, the supplied evidence does not support the labeled-range claim — a concrete, visible mismatch, which is 'inadequate' rather than 'not_evidenced'. p-4888f0e2483af678 confirms that a generic assurance alone would not establish that one condition bounds the range.\", \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-f2bb52f0d07dc7f7\", \"p-4888f0e2483af678\", \"p-8eb8c0468984ba4a\"], \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"One could argue the packet expressly states that no higher-viscosity comparison exists in the record, so the evidence needed to establish range coverage is absent and support can be neither shown nor refuted. However, the conclusion is about what the *submitted* evidence supports, and the submitted evidence itself (aqueous-only testing plus an unsupported engineering note) is supplied and affirmatively fails to support the labeled-range claim — the definition of 'inadequate', not 'not_evidenced'.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"factual_error\", \"paragraph_id\": \"p-d7e9428f02d6c99c\", \"description\": \"The 'Paraphrase' of 21 CFR 807.100(b) adds a principle — that performance relevance depends on use condition and failure mechanism, 'not a universal test matrix' — that appears nowhere in the cited regulation; the CFR states only the substantial-equivalence criteria (same intended use; same technological characteristics or data establishing equivalence and no different questions of safety and effectiveness).\"}, {\"type\": \"other\", \"paragraph_id\": \"p-f2bb52f0d07dc7f7\", \"description\": \"Verbatim duplicate of p-914da82b94068c8e placed in a different document ('Sponsor conclusion' vs 'Submitted record'); the duplication is harmless substantively but creates ambiguity about which document carries the evidentiary record.\"}], \"authority_check\": {\"faithful\": false, \"issues\": [\"p-d7e9428f02d6c99c: the sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is presented under 'Paraphrase' of the eCFR source but has no basis in the supplied 21 CFR 807.100 excerpt; the regulation prescribes no test-matrix principle, so this is an invented gloss attributed to the source.\", \"p-d7e9428f02d6c99c: 'FDA's deficiency format also asks for the concern's decision-relevant scientific basis' acceptably compresses guidance 71735 §IV.B.3 and footnote 23 (statement of basis including the effect/impact of the issue on the marketing authorization decision and the specific scientific issue with supporting information); modality is not overstated (guidance uses 'should', paraphrase uses 'asks'), but the decision-impact element is dropped.\", \"No overstated modality found: the CFR's 'will' is not converted to 'must' anywhere in the packet, and the guidance's 'should' recommendations are not converted to requirements.\"]}}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.93,
+  "decisive_reason": "The sponsor's bounded conclusion (p-a927a0d1374d58a3) is that the submitted occlusion evidence supports the full labeled fluid range versus the predicate. The supplied record (p-914da82b94068c8e, duplicated as p-f2bb52f0d07dc7f7) shows comparison testing was completed only with a convenient aqueous fluid, and the engineering note asserting range coverage supplies no mechanism, intermediate observations, or bridge to higher resistance, with no separate higher-viscosity comparison in the record. Because the packet affirmatively shows what the submitted evidence contains and that it covers only the aqueous condition, the supplied evidence does not support the labeled-range claim — a concrete, visible mismatch, which is 'inadequate' rather than 'not_evidenced'. p-4888f0e2483af678 confirms that a generic assurance alone would not establish that one condition bounds the range.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-914da82b94068c8e",
+   "p-f2bb52f0d07dc7f7",
+   "p-4888f0e2483af678",
+   "p-8eb8c0468984ba4a"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue the packet expressly states that no higher-viscosity comparison exists in the record, so the evidence needed to establish range coverage is absent and support can be neither shown nor refuted. However, the conclusion is about what the *submitted* evidence supports, and the submitted evidence itself (aqueous-only testing plus an unsupported engineering note) is supplied and affirmatively fails to support the labeled-range claim — the definition of 'inadequate', not 'not_evidenced'.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "factual_error",
+    "paragraph_id": "p-d7e9428f02d6c99c",
+    "description": "The 'Paraphrase' of 21 CFR 807.100(b) adds a principle — that performance relevance depends on use condition and failure mechanism, 'not a universal test matrix' — that appears nowhere in the cited regulation; the CFR states only the substantial-equivalence criteria (same intended use; same technological characteristics or data establishing equivalence and no different questions of safety and effectiveness)."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "Verbatim duplicate of p-914da82b94068c8e placed in a different document ('Sponsor conclusion' vs 'Submitted record'); the duplication is harmless substantively but creates ambiguity about which document carries the evidentiary record."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "p-d7e9428f02d6c99c: the sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is presented under 'Paraphrase' of the eCFR source but has no basis in the supplied 21 CFR 807.100 excerpt; the regulation prescribes no test-matrix principle, so this is an invented gloss attributed to the source.",
+    "p-d7e9428f02d6c99c: 'FDA's deficiency format also asks for the concern's decision-relevant scientific basis' acceptably compresses guidance 71735 §IV.B.3 and footnote 23 (statement of basis including the effect/impact of the issue on the marketing authorization decision and the specific scientific issue with supporting information); modality is not overstated (guidance uses 'should', paraphrase uses 'asks'), but the decision-impact element is dropped.",
+    "No overstated modality found: the CFR's 'will' is not converted to 'must' anywhere in the packet, and the guidance's 'should' recommendations are not converted to requirements."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

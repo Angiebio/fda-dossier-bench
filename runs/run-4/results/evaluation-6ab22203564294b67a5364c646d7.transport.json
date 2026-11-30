@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058641-s6Zb9zGTMODIOaXqk2YI",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1653,
+    "completion_tokens": 695,
+    "total_tokens": 2348,
+    "cost": "0.0084128",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0084128",
+      "upstream_inference_prompt_cost": "0.0014628",
+      "upstream_inference_completions_cost": "0.00695"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 164,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-51c321d7bef3a3f9ed74\",\"disposition\":\"inadequate\",\"summary\":\"The supplied bridge is inadequate to establish that the revision-A bench and animal results apply to revision B in the initial cohort. Revision B changes the generator's power-limit firmware, a feature relevant to tissue injury, but the record supplies neither affected-test mapping nor repeat energy-control results, and does not show that the earlier tested limit bounds the clinical limit.\",\"witnesses\":[{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the prior investigation results apply to revision B as used in the initial cohort, relying on revision-A evidence and the supplied version history as the only bridge.\",\"issue\":\"The configuration bridge does not substantiate applicability of the revision-A evidence to revision B's changed power-limit firmware.\",\"basis\":\"Generator energy limits and thermal feedback are relevant to tissue injury. Although primary sterile packaging is unchanged, the version history identifies a power-limit firmware change and provides no affected-test mapping or repeat energy-control results; its statement that the change has no safety impact is unsupported, and the earlier tested limit is not shown to bound the clinical limit.\",\"resolution\":\"Provide a configuration-specific bridge that maps the firmware change to affected energy-control and thermal-safety testing, supported by repeat results or other supplied evidence demonstrating that the revision-A tested energy-limit conditions bound and remain applicable to the revision-B clinical configuration.\",\"witnesses\":[{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"}]}]}"
+      }
+    }
+  ]
+}

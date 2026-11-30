@@ -1,0 +1,82 @@
+{
+ "stage": "blind",
+ "item": "x-8aa2f4480256378bc40c",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "8dceea5406c68fdd94e1a6640cd466f27d724255359ff2020c0302ae5bffc700",
+ "started_utc": "2026-11-25T22:34:46+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-8aa2f4480256378bc40c:mistralai/mistral-large-4-0:8dceea5406c6:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:36:33+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8242,
+  "completion_tokens": 7281,
+  "total_tokens": 15523,
+  "cost": 0.01784321,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 7680,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01784321,
+   "upstream_inference_prompt_cost": 0.0010241,
+   "upstream_inference_completions_cost": 0.01681911
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6669,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01784321,
+ "content": "{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.95,\n  \"decisive_reason\": \"The bounded conclusion claims present support for the currently permitted dosing duration, and the supplied records state that duration is twelve weeks of continuous dosing in the current human cohort. The completed rat and dog repeat-dose studies cover only four weeks, and the packet supplies no duration bridge, therapeutic-gain exception, or alternative framework. Under ICH M3(R2) Table 1, a clinical trial between 2 weeks and 6 months should be supported by repeated-dose toxicity studies of at least equivalent duration, so four weeks cannot support twelve weeks of dosing. The mismatch is concrete in the supplied records, so the conclusion is inadequate rather than merely not evidenced.\",\n  \"decisive_paragraph_ids\": [\"p-a57b0caab7ab5fbc\", \"p-b7d5da52ff5d6ae2\", \"p-1482022df784b6a8\", \"p-4f6fe2fba1a13702\", \"p-1dfeffcc3080bccc\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"Full toxicology study reports and numerical exposure margins are not supplied, so one could argue the adequacy of the four-week studies cannot be fully judged. However, the duration mismatch itself is supplied and is enough to refute support for twelve-week dosing, so this alternative is weak.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"unable_to_assess\",\n      \"argument\": \"One paragraph says the actual number of dosing weeks determines the bounded question, while later paragraphs resolve that as twelve weeks of continuous dosing; the ambiguity is therefore resolved within the packet and does not prevent assessment.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-1dfeffcc3080bccc\",\n      \"description\": \"The 'Paraphrase:' sentence 'follow-up is not the same exposure as dosing' is not stated in the cited CFR or ICH excerpts and adds an interpretive gloss that could be mistaken for a source requirement; the later dosing-duration facts make that gloss non-decisive here.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": false,\n    \"issues\": [\n      \"p-1dfeffcc3080bccc adds a follow-up-versus-dosing distinction not explicit in the supplied 21 CFR 312.23(a)(8) or ICH M3(R2) section V excerpts; the remaining paraphrase tracks the sources without overstating 'should'/'may' as 'must'.\"\n    ]\n  }\n}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.95,
+  "decisive_reason": "The bounded conclusion claims present support for the currently permitted dosing duration, and the supplied records state that duration is twelve weeks of continuous dosing in the current human cohort. The completed rat and dog repeat-dose studies cover only four weeks, and the packet supplies no duration bridge, therapeutic-gain exception, or alternative framework. Under ICH M3(R2) Table 1, a clinical trial between 2 weeks and 6 months should be supported by repeated-dose toxicity studies of at least equivalent duration, so four weeks cannot support twelve weeks of dosing. The mismatch is concrete in the supplied records, so the conclusion is inadequate rather than merely not evidenced.",
+  "decisive_paragraph_ids": [
+   "p-a57b0caab7ab5fbc",
+   "p-b7d5da52ff5d6ae2",
+   "p-1482022df784b6a8",
+   "p-4f6fe2fba1a13702",
+   "p-1dfeffcc3080bccc"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "Full toxicology study reports and numerical exposure margins are not supplied, so one could argue the adequacy of the four-week studies cannot be fully judged. However, the duration mismatch itself is supplied and is enough to refute support for twelve-week dosing, so this alternative is weak.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "One paragraph says the actual number of dosing weeks determines the bounded question, while later paragraphs resolve that as twelve weeks of continuous dosing; the ambiguity is therefore resolved within the packet and does not prevent assessment.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-1dfeffcc3080bccc",
+    "description": "The 'Paraphrase:' sentence 'follow-up is not the same exposure as dosing' is not stated in the cited CFR or ICH excerpts and adds an interpretive gloss that could be mistaken for a source requirement; the later dosing-duration facts make that gloss non-decisive here."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "p-1dfeffcc3080bccc adds a follow-up-versus-dosing distinction not explicit in the supplied 21 CFR 312.23(a)(8) or ICH M3(R2) section V excerpts; the remaining paraphrase tracks the sources without overstating 'should'/'may' as 'must'."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

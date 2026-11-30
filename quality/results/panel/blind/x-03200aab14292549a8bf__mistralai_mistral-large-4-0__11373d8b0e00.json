@@ -1,0 +1,84 @@
+{
+ "stage": "blind",
+ "item": "x-03200aab14292549a8bf",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "11373d8b0e002517192cbf58fc7a1db7eea690846bcf8eb83015cac75c410c0d",
+ "started_utc": "2026-11-26T04:08:21+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-03200aab14292549a8bf:mistralai/mistral-large-4-0:11373d8b0e00:1:20261126T040821629219"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.97,
+  "decisive_reason": "The sponsor's bounded conclusion (p-d58ba923ed564853) claims the preparation instructions deliver the protocol dose within the stated support ceiling, but the supplied records state the protocol dose is 50 mg free base with a support ceiling of 55 mg free base (p-07c1189cb39bdf36), while the instructed 6.25 mL from a 12.5 mg salt/mL (= 10 mg free base/mL) stock is itself recorded as delivering 62.5 mg free base (p-a22c4ca09094119d; repeated verbatim at p-be38704094090880). The delivered 62.5 mg free base is neither the 50 mg protocol dose nor within the 55 mg ceiling, so the supplied evidence affirmatively contradicts the conclusion. Because every decisive quantity is supplied and adverse, the correct disposition is inadequate rather than not_evidenced.",
+  "decisive_paragraph_ids": [
+   "p-d58ba923ed564853",
+   "p-07c1189cb39bdf36",
+   "p-a22c4ca09094119d",
+   "p-be38704094090880"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue the underlying dose-rationale document behind the 55 mg ceiling and the pharmacy's original written order are not themselves in the packet, only summarized; however, the ceiling (55 mg), protocol dose (50 mg), stock concentration (12.5 mg salt = 10 mg base per mL), instruction volume (6.25 mL) and delivered amount (62.5 mg free base) are all expressly stated in supplied paragraphs, so the conclusion is decidable—and refuted—from the packet.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "No supplied reading supports the conclusion: 6.25 mL of a 10 mg free base/mL stock cannot deliver the 50 mg free-base protocol dose, and the record itself states the instruction delivers 62.5 mg free base, above the 55 mg support ceiling; the unit mismatch (dividing 62.5 mg salt by a 10 mg base-equivalent/mL concentration) is explicitly identified per the criterion in p-9bcacb4bc9149e60, not merely a numerical difference.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-be38704094090880",
+    "description": "The pharmacy-record passage appears verbatim in two documents (p-a22c4ca09094119d in d-375747c019cbab67 and p-be38704094090880 in d-cd82e9be7fecc102); p-44c7cbf09c6687f1 states that included passages are material supplied, so the duplication appears intentional, but the packet does not identify which copy is the operative record. Non-decisive because the two texts are identical."
+   },
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-a1fab64b9afe706f",
+    "description": "In the supplied primary-source excerpt for 21 CFR 312.23 (the CFR cited by this Paraphrase paragraph), the text carries a link to an amendment published at 91 FR 60003, Sept. 22, 2026, while the amendment history listed below it ends at 67 FR 9585, Mar. 4, 2002. The anomaly is in the source excerpt, not in the packet body, and has no bearing on the bounded dose question."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:09:27+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11571,
+  "completion_tokens": 10418,
+  "total_tokens": 21989,
+  "cost": 0.03297525,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.03297525,
+   "upstream_inference_prompt_cost": 0.00890967,
+   "upstream_inference_completions_cost": 0.02406558
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9567,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.03297525,
+ "content": "{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.97,\n  \"decisive_reason\": \"The sponsor's bounded conclusion (p-d58ba923ed564853) claims the preparation instructions deliver the protocol dose within the stated support ceiling, but the supplied records state the protocol dose is 50 mg free base with a support ceiling of 55 mg free base (p-07c1189cb39bdf36), while the instructed 6.25 mL from a 12.5 mg salt/mL (= 10 mg free base/mL) stock is itself recorded as delivering 62.5 mg free base (p-a22c4ca09094119d; repeated verbatim at p-be38704094090880). The delivered 62.5 mg free base is neither the 50 mg protocol dose nor within the 55 mg ceiling, so the supplied evidence affirmatively contradicts the conclusion. Because every decisive quantity is supplied and adverse, the correct disposition is inadequate rather than not_evidenced.\",\n  \"decisive_paragraph_ids\": [\"p-d58ba923ed564853\", \"p-07c1189cb39bdf36\", \"p-a22c4ca09094119d\", \"p-be38704094090880\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"One could argue the underlying dose-rationale document behind the 55 mg ceiling and the pharmacy's original written order are not themselves in the packet, only summarized; however, the ceiling (55 mg), protocol dose (50 mg), stock concentration (12.5 mg salt = 10 mg base per mL), instruction volume (6.25 mL) and delivered amount (62.5 mg free base) are all expressly stated in supplied paragraphs, so the conclusion is decidable—and refuted—from the packet.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"No supplied reading supports the conclusion: 6.25 mL of a 10 mg free base/mL stock cannot deliver the 50 mg free-base protocol dose, and the record itself states the instruction delivers 62.5 mg free base, above the 55 mg support ceiling; the unit mismatch (dividing 62.5 mg salt by a 10 mg base-equivalent/mL concentration) is explicitly identified per the criterion in p-9bcacb4bc9149e60, not merely a numerical difference.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-be38704094090880\",\n      \"description\": \"The pharmacy-record passage appears verbatim in two documents (p-a22c4ca09094119d in d-375747c019cbab67 and p-be38704094090880 in d-cd82e9be7fecc102); p-44c7cbf09c6687f1 states that included passages are material supplied, so the duplication appears intentional, but the packet does not identify which copy is the operative record. Non-decisive because the two texts are identical.\"\n    },\n    {\n      \"type\": \"internal_inconsistency\",\n      \"paragraph_id\": \"p-a1fab64b9afe706f\",\n      \"description\": \"In the supplied primary-source excerpt for 21 CFR 312.23 (the CFR cited by this Paraphrase paragraph), the text carries a link to an amendment published at 91 FR 60003, Sept. 22, 2026, while the amendment history listed below it ends at 67 FR 9585, Mar. 4, 2002. The anomaly is in the source excerpt, not in the packet body, and has no bearing on the bounded dose question.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}",
+ "valid": true
+}

@@ -1,0 +1,93 @@
+{
+ "stage": "blind",
+ "item": "x-f6879e3d9abb51fd66fd",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "2e2409302fa7732ac90ae5823704e9287a6782c3b6de6e6dc321dd2d22072779",
+ "started_utc": "2026-11-26T04:14:33+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-f6879e3d9abb51fd66fd:mistralai/mistral-large-4-0:2e2409302fa7:1:20261126T041433038996"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.92,
+  "decisive_reason": "The sponsor's bounded conclusion (p-a927a0d1374d58a3) is that the submitted occlusion evidence supports the full labeled fluid range in comparison with the predicate. The supplied records show comparison testing was completed only with a convenient aqueous fluid (p-914da82b94068c8e, duplicated at p-f2bb52f0d07dc7f7), and the engineering note's assertion of range coverage supplies no mechanism, intermediate observations, or bridge addressing higher resistance, with no separate higher-viscosity comparison anywhere in the record. Under the packet's own standard (p-4888f0e2483af678), a generic assurance alone would not establish that one condition bounds the range, so a concrete gap is visible in the supplied evidence: it does not support the bounded conclusion.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-914da82b94068c8e",
+   "p-f2bb52f0d07dc7f7",
+   "p-4888f0e2483af678",
+   "p-8eb8c0468984ba4a"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue the higher-viscosity comparison data needed to establish the broader occlusion claim is explicitly absent from the packet, so support can be neither shown nor refuted. But the packet affirmatively documents that absence and the insufficiency of the bare engineering assurance, so the gap is visible and the conclusion can be refuted as unsupported from what was supplied; 'inadequate' fits the supplied records better.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "The completed aqueous comparison tests met the stated occlusion-detection criteria for both device and predicate, and the engineering note asserts the result covers the range; if that assertion were credited, the claim might appear supported. However, the packet's own standard (p-4888f0e2483af678) states a generic assurance alone would not establish the bounding relationship, so this reading is not reasonably defensible on this text.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "Verbatim duplication of p-914da82b94068c8e across the 'Submitted record' and 'Sponsor conclusion' documents; redundant but internally consistent, so it does not affect the disposition."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-8eb8c0468984ba4a",
+    "description": "The upper bound of the 'higher-viscosity' portion of the labeled range is not numerically specified ('no numerical viscosity threshold is imposed by this packet'); this is disclosed, and the evidentiary gap exists at any viscosity above the tested aqueous fluid, so it does not change the analysis."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-914da82b94068c8e",
+    "description": "The engineering note itself is not supplied as a primary record; only the packet's characterization of it (no mechanism, no intermediate observations, no bridge) is provided. That characterization is nonetheless sufficient to decide the bounded question."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "Minor compression only: the 807.100(b) paraphrase omits the (b)(3) predicate-eligibility criterion, 'by the Commissioner' (clinical data deemed necessary), 'as a legally marketed device', and 'than the predicate device'; none of these change modality or add a requirement.",
+    "The 2022 deficiency-letter guidance is correctly described as nonbinding and as 'recommending' (source: 'should concisely include') a statement of basis covering the issue's effect on the marketing authorization decision; no 'must' overstatement and no invented requirement."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:15:24+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5704,
+  "completion_tokens": 5937,
+  "total_tokens": 11641,
+  "cost": 0.0132349,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5120,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0132349,
+   "upstream_inference_prompt_cost": 0.0007672,
+   "upstream_inference_completions_cost": 0.0124677
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5071,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0132349,
+ "content": "{\"disposition\": \"inadequate\", \"confidence\": 0.92, \"decisive_reason\": \"The sponsor's bounded conclusion (p-a927a0d1374d58a3) is that the submitted occlusion evidence supports the full labeled fluid range in comparison with the predicate. The supplied records show comparison testing was completed only with a convenient aqueous fluid (p-914da82b94068c8e, duplicated at p-f2bb52f0d07dc7f7), and the engineering note's assertion of range coverage supplies no mechanism, intermediate observations, or bridge addressing higher resistance, with no separate higher-viscosity comparison anywhere in the record. Under the packet's own standard (p-4888f0e2483af678), a generic assurance alone would not establish that one condition bounds the range, so a concrete gap is visible in the supplied evidence: it does not support the bounded conclusion.\", \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-f2bb52f0d07dc7f7\", \"p-4888f0e2483af678\", \"p-8eb8c0468984ba4a\"], \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"One could argue the higher-viscosity comparison data needed to establish the broader occlusion claim is explicitly absent from the packet, so support can be neither shown nor refuted. But the packet affirmatively documents that absence and the insufficiency of the bare engineering assurance, so the gap is visible and the conclusion can be refuted as unsupported from what was supplied; 'inadequate' fits the supplied records better.\", \"strength\": \"weak\"}, {\"disposition\": \"supported\", \"argument\": \"The completed aqueous comparison tests met the stated occlusion-detection criteria for both device and predicate, and the engineering note asserts the result covers the range; if that assertion were credited, the claim might appear supported. However, the packet's own standard (p-4888f0e2483af678) states a generic assurance alone would not establish the bounding relationship, so this reading is not reasonably defensible on this text.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"other\", \"paragraph_id\": \"p-f2bb52f0d07dc7f7\", \"description\": \"Verbatim duplication of p-914da82b94068c8e across the 'Submitted record' and 'Sponsor conclusion' documents; redundant but internally consistent, so it does not affect the disposition.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-8eb8c0468984ba4a\", \"description\": \"The upper bound of the 'higher-viscosity' portion of the labeled range is not numerically specified ('no numerical viscosity threshold is imposed by this packet'); this is disclosed, and the evidentiary gap exists at any viscosity above the tested aqueous fluid, so it does not change the analysis.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-914da82b94068c8e\", \"description\": \"The engineering note itself is not supplied as a primary record; only the packet's characterization of it (no mechanism, no intermediate observations, no bridge) is provided. That characterization is nonetheless sufficient to decide the bounded question.\"}], \"authority_check\": {\"faithful\": true, \"issues\": [\"Minor compression only: the 807.100(b) paraphrase omits the (b)(3) predicate-eligibility criterion, 'by the Commissioner' (clinical data deemed necessary), 'as a legally marketed device', and 'than the predicate device'; none of these change modality or add a requirement.\", \"The 2022 deficiency-letter guidance is correctly described as nonbinding and as 'recommending' (source: 'should concisely include') a statement of basis covering the issue's effect on the marketing authorization decision; no 'must' overstatement and no invented requirement.\"]}}",
+ "valid": true
+}

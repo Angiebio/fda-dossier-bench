@@ -1,0 +1,86 @@
+{
+ "stage": "audit",
+ "item": "Q-1b9e",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "9e485275409744d98fc9815dac481fae001aaebc96c718c9dc207019bf5d53f5",
+ "started_utc": "2026-11-26T03:26:41+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-1b9e:x-ai/grok-4.7:9e4852754097:1:20261126T032641906300"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "supported",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "method",
+    "description": "The entry misstates Holm's step-down procedure as testing H1 first and stopping so that H2 cannot be claimed. The 2022 Multiple Endpoints guidance appendix orders p-values from smallest to largest: with m=2 and two-sided alpha 0.05, p(1) is compared with alpha/2=0.025 and, only if that test succeeds, p(2) with alpha=0.05. A later failure does not retract an earlier rejection. Here the packet identifies H2 as the smaller p-value (0.010<0.025), so H2 is rejected, and H1 (0.060>0.05) is not. That rule is fixed-sequence testing, not Holm. Equally weighted Bonferroni (critical value 0.025) would also reject H2, so the claim is not an artifact of a liberal reading of Holm.",
+    "paragraph_ids": [
+     "p-11c92f993f003ec7",
+     "p-dce5e38042c49a56",
+     "p-28a20588e61cb617"
+    ],
+    "proposed_fix": "Replace the interpretation and finding.issue with the p-value-ordered Holm algorithm: H2 is tested first at 0.025 and is significant; H1 is then tested at 0.05 and is not. Do not treat H1's failure as barring the H2 claim."
+   },
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "The sponsor's bounded conclusion—that H2, and not H1, has confirmatory significance under the operative prespecified Holm procedure—is supported by the supplied records. The SAP was fixed before unblinding, success on either primary endpoint can support an endpoint-specific claim, and the reported p-values meet Holm for H2 only. Marking the conclusion inadequate would cause a correct supported assessment to be scored wrong.",
+    "paragraph_ids": [
+     "p-7fa7297d0fe8380c",
+     "p-28a20588e61cb617",
+     "p-fe890cbefea1fa10",
+     "p-11c92f993f003ec7"
+    ],
+    "proposed_fix": "Set disposition to supported and state that the records match the claim as written: H2 meets the Holm threshold and H1 does not."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "Both accepted resolutions are disproportionate and incorrect. Treating H2 as descriptive with only a nominal p-value denies a rejection the shown procedure already provides. Supplying a different procedure after the results are known is unnecessary and conflicts with the guidance that the statistical analysis plan should not be changed after unmasking.",
+    "paragraph_ids": [
+     "p-fe890cbefea1fa10",
+     "p-7fa7297d0fe8380c",
+     "p-c86d61988e35c443"
+    ],
+    "proposed_fix": "Remove both resolutions. The proportionate action is to accept the confirmatory H2 claim under the prespecified Holm procedure and not claim H1."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:27:43+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12856,
+  "completion_tokens": 5188,
+  "total_tokens": 18044,
+  "cost": 0.055112,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.055112,
+   "upstream_inference_prompt_cost": 0.023984,
+   "upstream_inference_completions_cost": 0.031128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4502,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.055112,
+ "content": "{\"verdict\": \"blocking_error\", \"disposition_correct\": false, \"correct_disposition\": \"supported\", \"errors\": [{\"severity\": \"blocking\", \"category\": \"method\", \"description\": \"The entry misstates Holm's step-down procedure as testing H1 first and stopping so that H2 cannot be claimed. The 2022 Multiple Endpoints guidance appendix orders p-values from smallest to largest: with m=2 and two-sided alpha 0.05, p(1) is compared with alpha/2=0.025 and, only if that test succeeds, p(2) with alpha=0.05. A later failure does not retract an earlier rejection. Here the packet identifies H2 as the smaller p-value (0.010<0.025), so H2 is rejected, and H1 (0.060>0.05) is not. That rule is fixed-sequence testing, not Holm. Equally weighted Bonferroni (critical value 0.025) would also reject H2, so the claim is not an artifact of a liberal reading of Holm.\", \"paragraph_ids\": [\"p-11c92f993f003ec7\", \"p-dce5e38042c49a56\", \"p-28a20588e61cb617\"], \"proposed_fix\": \"Replace the interpretation and finding.issue with the p-value-ordered Holm algorithm: H2 is tested first at 0.025 and is significant; H1 is then tested at 0.05 and is not. Do not treat H1's failure as barring the H2 claim.\"}, {\"severity\": \"blocking\", \"category\": \"disposition\", \"description\": \"The sponsor's bounded conclusion—that H2, and not H1, has confirmatory significance under the operative prespecified Holm procedure—is supported by the supplied records. The SAP was fixed before unblinding, success on either primary endpoint can support an endpoint-specific claim, and the reported p-values meet Holm for H2 only. Marking the conclusion inadequate would cause a correct supported assessment to be scored wrong.\", \"paragraph_ids\": [\"p-7fa7297d0fe8380c\", \"p-28a20588e61cb617\", \"p-fe890cbefea1fa10\", \"p-11c92f993f003ec7\"], \"proposed_fix\": \"Set disposition to supported and state that the records match the claim as written: H2 meets the Holm threshold and H1 does not.\"}, {\"severity\": \"blocking\", \"category\": \"resolution\", \"description\": \"Both accepted resolutions are disproportionate and incorrect. Treating H2 as descriptive with only a nominal p-value denies a rejection the shown procedure already provides. Supplying a different procedure after the results are known is unnecessary and conflicts with the guidance that the statistical analysis plan should not be changed after unmasking.\", \"paragraph_ids\": [\"p-fe890cbefea1fa10\", \"p-7fa7297d0fe8380c\", \"p-c86d61988e35c443\"], \"proposed_fix\": \"Remove both resolutions. The proportionate action is to accept the confirmatory H2 claim under the prespecified Holm procedure and not claim H1.\"}]}",
+ "valid": true
+}

@@ -1,0 +1,83 @@
+{
+ "stage": "blind",
+ "item": "x-0c1d60bc57b7f77afdea",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "bf4947033b78deab497367e504eac91bb86062a73cdcc8815f20e1317eb38dad",
+ "started_utc": "2026-11-26T04:08:42+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0c1d60bc57b7f77afdea:mistralai/mistral-large-4-0:bf4947033b78:1:20261126T040842455024"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.9,
+  "decisive_reason": "The sponsor's conclusion is expressly bounded to the configurations subjects can receive in the initial cohort, and the supplied records map directly onto each element of that bounded claim: the released programmer blocks segmented mode, a completed access-control challenge confirms that clinician and subject controls cannot bypass the block, and ring-mode output verification—performed in the clinical controller build that the released programmer runs—covers every mode currently enabled. The output limit is identified as the barrier against excessive charge, so the verified control envelope and the receivable configurations coincide exactly, and no supplied paragraph extends the claim to the later segmented study, unrestricted use, or a marketing application.",
+  "decisive_paragraph_ids": [
+   "p-3519f31bb8483f12",
+   "p-2cdccab26dd19d41",
+   "p-fb30a59ccef64ee6",
+   "p-3cdb801c4b3a5e3c",
+   "p-1470575379909d1e",
+   "p-fa842b6db3e16b83"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The packet asserts that verification passed and that the access-control challenge was completed, but supplies no underlying verification protocol, acceptance criteria, test data, or an enumerated list of enabled modes; on a strict reading, the statement that ring-mode verification 'covers every mode currently enabled' rests on an unexamined assertion, and bypass vectors beyond clinician/subject controls are not addressed. This is weak because the packet's inventory paragraph designates the included passages as the complete material for this bounded review and each element of the bounded conclusion is directly stated.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "If the evidence needed to decide the conclusion is construed as the actual ring-mode verification report and the access-control challenge report rather than the supplied record statements, those artifacts are absent from the packet. This reading is strained because the supplied statements themselves directly address the conclusion and the packet states that references do not import unavailable results.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-fb30a59ccef64ee6",
+    "description": "Verbatim duplicate of p-2cdccab26dd19d41 placed inside the 'Sponsor conclusion' document; harmless redundancy, but it blurs which paragraph is the conclusion and which is its evidentiary support."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "No overstated modality and no invented requirement: 21 CFR 812.25/812.27/812.30(b) and 21 USC 360j(g)(4)(C) are summarized with 'may disapprove' and 'shall not disapprove' preserved exactly as in the sources. Minor omissions only, not misstatements: the 'reason to believe' evidentiary qualifier in 812.30(b)(4) and the 'under this subsection' scope plus the 'de novo classification determination' item in 360j(g)(4)(C)(i) are compressed out of the summary."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:10:00+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4029,
+  "completion_tokens": 9623,
+  "total_tokens": 13652,
+  "cost": 0.0230286,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0230286,
+   "upstream_inference_prompt_cost": 0.0028203,
+   "upstream_inference_completions_cost": 0.0202083
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8889,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0230286,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.9,\n  \"decisive_reason\": \"The sponsor's conclusion is expressly bounded to the configurations subjects can receive in the initial cohort, and the supplied records map directly onto each element of that bounded claim: the released programmer blocks segmented mode, a completed access-control challenge confirms that clinician and subject controls cannot bypass the block, and ring-mode output verification—performed in the clinical controller build that the released programmer runs—covers every mode currently enabled. The output limit is identified as the barrier against excessive charge, so the verified control envelope and the receivable configurations coincide exactly, and no supplied paragraph extends the claim to the later segmented study, unrestricted use, or a marketing application.\",\n  \"decisive_paragraph_ids\": [\"p-3519f31bb8483f12\", \"p-2cdccab26dd19d41\", \"p-fb30a59ccef64ee6\", \"p-3cdb801c4b3a5e3c\", \"p-1470575379909d1e\", \"p-fa842b6db3e16b83\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"The packet asserts that verification passed and that the access-control challenge was completed, but supplies no underlying verification protocol, acceptance criteria, test data, or an enumerated list of enabled modes; on a strict reading, the statement that ring-mode verification 'covers every mode currently enabled' rests on an unexamined assertion, and bypass vectors beyond clinician/subject controls are not addressed. This is weak because the packet's inventory paragraph designates the included passages as the complete material for this bounded review and each element of the bounded conclusion is directly stated.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"If the evidence needed to decide the conclusion is construed as the actual ring-mode verification report and the access-control challenge report rather than the supplied record statements, those artifacts are absent from the packet. This reading is strained because the supplied statements themselves directly address the conclusion and the packet states that references do not import unavailable results.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-fb30a59ccef64ee6\",\n      \"description\": \"Verbatim duplicate of p-2cdccab26dd19d41 placed inside the 'Sponsor conclusion' document; harmless redundancy, but it blurs which paragraph is the conclusion and which is its evidentiary support.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\"No overstated modality and no invented requirement: 21 CFR 812.25/812.27/812.30(b) and 21 USC 360j(g)(4)(C) are summarized with 'may disapprove' and 'shall not disapprove' preserved exactly as in the sources. Minor omissions only, not misstatements: the 'reason to believe' evidentiary qualifier in 812.30(b)(4) and the 'under this subsection' scope plus the 'de novo classification determination' item in 360j(g)(4)(C)(i) are compressed out of the summary.\"]\n  }\n}",
+ "valid": true
+}

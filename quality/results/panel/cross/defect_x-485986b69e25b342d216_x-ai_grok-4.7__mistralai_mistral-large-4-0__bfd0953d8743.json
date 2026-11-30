@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-485986b69e25b342d216_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "bfd0953d8743e7f2c15b15cc83958c786fb6368f7b75dc9d6eae80cf82c43fb5",
+ "started_utc": "2026-11-26T03:49:44+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-485986b69e25b342d216_x-ai_grok-4.7:mistralai/mistral-large-4-0:bfd0953d8743:1:20261126T034944761799"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection correctly notes that the 2015 salt-naming guidance is nonbinding, uses should language, and concerns approved prescription product naming and labeling rather than IND pharmacy stock concentrations. But the answer key does not rest on a legal need for equivalency; it rests on the packet's repeated statements that the 10 mg/mL stock basis, salt mass versus free-base equivalent, was not supplied and cannot be assigned from these records. On those supplied facts the delivered free-base dose is indeterminate, so the sponsor's bounded conclusion can be neither shown nor refuted, leaving not_evidenced correct. The paraphrase's wording is immaterial to that disposition and does not make the packet ambiguous."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:50:13+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11746,
+  "completion_tokens": 2796,
+  "total_tokens": 14542,
+  "cost": 0.01151332,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01151332,
+   "upstream_inference_prompt_cost": 0.00564172,
+   "upstream_inference_completions_cost": 0.0058716
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2629,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01151332,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection correctly notes that the 2015 salt-naming guidance is nonbinding, uses should language, and concerns approved prescription product naming and labeling rather than IND pharmacy stock concentrations. But the answer key does not rest on a legal need for equivalency; it rests on the packet's repeated statements that the 10 mg/mL stock basis, salt mass versus free-base equivalent, was not supplied and cannot be assigned from these records. On those supplied facts the delivered free-base dose is indeterminate, so the sponsor's bounded conclusion can be neither shown nor refuted, leaving not_evidenced correct. The paraphrase's wording is immaterial to that disposition and does not make the packet ambiguous.\"}",
+ "valid": true
+}

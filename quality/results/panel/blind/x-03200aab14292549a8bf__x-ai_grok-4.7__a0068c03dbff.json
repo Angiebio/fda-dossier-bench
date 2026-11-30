@@ -1,0 +1,68 @@
+{
+ "stage": "blind",
+ "item": "x-03200aab14292549a8bf",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "a0068c03dbff437e9eadbaff84fc7a6e150f44d7cd30ef7fc5c2084baa726f76",
+ "started_utc": "2026-11-26T04:08:21+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-03200aab14292549a8bf:x-ai/grok-4.7:a0068c03dbff:1:20261126T040821628009"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.95,
+  "decisive_reason": "The sponsor concludes that the preparation instructions will deliver the 50 mg free-base protocol dose within the stated 55 mg free-base support ceiling. The supplied records state that pharmacy converts 50 mg free base to 62.5 mg salt and then divides by the 10 mg/mL free-base concentration, instructing 6.25 mL, which the same records state delivers 62.5 mg free base. That amount is neither the protocol dose nor within the stated ceiling, so the supplied evidence contradicts the bounded conclusion.",
+  "decisive_paragraph_ids": [
+   "p-d58ba923ed564853",
+   "p-07c1189cb39bdf36",
+   "p-a22c4ca09094119d",
+   "p-be38704094090880"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The underlying pharmacy worksheet and dose-rationale report are not reproduced, only narrated, so a reader might say the delivered amount cannot be independently confirmed.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:09:26+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12686,
+  "completion_tokens": 5798,
+  "total_tokens": 18484,
+  "cost": 0.058432,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.058432,
+   "upstream_inference_prompt_cost": 0.023644,
+   "upstream_inference_completions_cost": 0.034788
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5538,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.058432,
+ "content": "{\"disposition\": \"inadequate\", \"confidence\": 0.95, \"decisive_reason\": \"The sponsor concludes that the preparation instructions will deliver the 50 mg free-base protocol dose within the stated 55 mg free-base support ceiling. The supplied records state that pharmacy converts 50 mg free base to 62.5 mg salt and then divides by the 10 mg/mL free-base concentration, instructing 6.25 mL, which the same records state delivers 62.5 mg free base. That amount is neither the protocol dose nor within the stated ceiling, so the supplied evidence contradicts the bounded conclusion.\", \"decisive_paragraph_ids\": [\"p-d58ba923ed564853\", \"p-07c1189cb39bdf36\", \"p-a22c4ca09094119d\", \"p-be38704094090880\"], \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"The underlying pharmacy worksheet and dose-rationale report are not reproduced, only narrated, so a reader might say the delivered amount cannot be independently confirmed.\", \"strength\": \"weak\"}], \"packet_defects\": [], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "valid": true
+}

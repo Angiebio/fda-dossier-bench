@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796061182-7BKp3p9fckmauwwh1qBS",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1780,
+    "completion_tokens": 763,
+    "total_tokens": 2543,
+    "cost": "0.0102684",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0102684",
+      "upstream_inference_prompt_cost": "0.0026384",
+      "upstream_inference_completions_cost": "0.00763"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 209,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-f6879e3d9abb51fd66fd\",\"disposition\":\"not_evidenced\",\"summary\":\"The submitted aqueous-fluid comparison met the stated occlusion-detection criteria for the device and predicate, but it does not establish the sponsor's broader conclusion across the labeled fluid range. The engineering note asserts coverage without a mechanism, intermediate observations, or a bridge addressing higher resistance, and no separate higher-viscosity comparison is supplied.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the submitted occlusion evidence supports the labeled fluid range in comparison with the predicate.\",\"issue\":\"The supplied evidence demonstrates acceptable comparative occlusion detection only with a convenient aqueous fluid; the broader labeled-range claim is not evidenced because the engineering note merely asserts coverage and supplies no scientific bridge or higher-viscosity comparison.\",\"basis\":\"The device is labeled for aqueous and higher-viscosity fluids. The study context allows a mechanism-based bounding argument but states that a generic assurance is insufficient. The submitted record expressly identifies no mechanism, intermediate observations, or bridge addressing higher resistance, and no separate higher-viscosity comparison capable of establishing the broader claim.\",\"resolution\":\"Provide a mechanism-based analysis, supported by relevant intermediate observations, explaining why the aqueous test bounds occlusion-detection performance across the labeled fluid range, or submit comparative testing at representative higher-viscosity conditions sufficient to support the claimed coverage.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"}]}]}"
+      }
+    }
+  ]
+}

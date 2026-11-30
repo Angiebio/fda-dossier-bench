@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060761-rLnTbBAe2zFPoV4ceK9W",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1774,
+    "completion_tokens": 928,
+    "total_tokens": 2702,
+    "cost": "0.012828",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.012828",
+      "upstream_inference_prompt_cost": "0.003548",
+      "upstream_inference_completions_cost": "0.00928"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"inadequate\",\"findings\":[{\"basis\":\"Because the therapeutic antibody's stated mechanism includes Fc-mediated effector activity and afucosylation is relevant to that mechanism, routine release specification passes alone do not resolve the post-transfer process change or establish the necessary mechanistic bridge across representative lots, consistent with ICH Q5E comparability principles.\",\"issue\":\"The sponsor dismisses a post-change shift in afucosylation solely because each lot passed routine release specifications, without providing side-by-side Fc-function characterization or an accumulated-knowledge justification connecting the shift to the stated Fc-mediated mechanism.\",\"resolution\":\"Provide side-by-side Fc-effector functional characterization across representative pivotal-process and commercial-process lots, or submit a well-supported accumulated-knowledge justification demonstrating that the observed afucosylation shift does not meaningfully affect Fc-mediated functional comparability.\",\"submitted\":\"The sponsor compares three pivotal-process and three commercial-process drug-substance lots only through routine release specifications and concludes that functional and mechanistic comparability is supported after a manufacturing-site transfer.\",\"witnesses\":[{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-9fc90565b67c75ea\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-d484cf59f51f374d\"}]}],\"packet_id\":\"x-ec407a45a93d9b263d34\",\"summary\":\"The sponsor's bounded conclusion of commercial-to-pivotal drug-substance comparability for named mechanistic attributes and functional assays is inadequate because it relies solely on routine release specification passes across three pivotal and three commercial lots, dismissing a mechanistically relevant afucosylation shift without side-by-side Fc-function characterization or an accumulated-knowledge argument.\",\"witnesses\":[{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-9fc90565b67c75ea\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-d484cf59f51f374d\"}]}"
+      }
+    }
+  ]
+}

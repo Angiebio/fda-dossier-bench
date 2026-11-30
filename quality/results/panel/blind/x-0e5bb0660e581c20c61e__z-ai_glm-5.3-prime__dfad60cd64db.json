@@ -1,0 +1,85 @@
+{
+ "stage": "blind",
+ "item": "x-0e5bb0660e581c20c61e",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "dfad60cd64dbf9e918f9ed438c3f65c3f17953b196f3f15942155dbe8ea63854",
+ "started_utc": "2026-11-26T04:09:27+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0e5bb0660e581c20c61e:z-ai/glm-5.3-prime:dfad60cd64db:1:20261126T040927371106"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.85,
+  "decisive_reason": "The sponsor's conclusion asserts that the 80 percent response is the prespecified twelve-month effectiveness analysis in the treated analysis set. The supplied results extract reports the 80 percent figure but the analysis-set appendix it references was not supplied, and the packet itself states that neither the treated (280) nor safety (300) population can be assigned to the reported figure. The evidence needed to verify the prespecified-analysis attribution — the denominator, timepoint and outcome-handling rule for the 80 percent — is therefore explicitly absent from the packet, so support can be neither shown nor refuted.",
+  "decisive_paragraph_ids": [
+   "p-17f1c229d4750c1a",
+   "p-c4586fefe3730481",
+   "p-133d43bb12fe928f",
+   "p-e6e557cf2286a816"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could treat the results extract (p-1e492c1012f76c04 / p-c4586fefe3730481) as the relevant supplied evidence and find a visible mismatch: the sponsor claims the figure is the prespecified treated-participant analysis, while the supplied extract cannot be tied to any prespecified population, so the supplied evidence fails to support the conclusion. This is defensible but weaker because the packet explicitly states the linking evidence (the analysis-set appendix) is absent rather than contradicted.",
+    "strength": "moderate"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-c4586fefe3730481",
+    "description": "Verbatim duplication: p-c4586fefe3730481 in the 'Sponsor conclusion' document repeats, word for word, the text of p-1e492c1012f76c04 in the 'Submitted record' document. This redundancy could be read as two independent records corroborating the 80 percent figure when only one underlying extract exists.",
+    "paragraph_id_note": "same text as p-1e492c1012f76c04"
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-1e492c1012f76c04",
+    "description": "The results extract reports a headline percentage (80 percent) without stating its denominator, timepoint or outcome-handling rule, while referencing an appendix that is not supplied. This under-specification is the operative evidentiary gap; it is disclosed in the packet rather than hidden, but it leaves the record internally silent on which analysis set the figure belongs to.",
+    "paragraph_id_note": "see also p-c4586fefe3730481"
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase in p-30738a33848a20d1 accurately tracks 21 CFR 860.7(e)(1) ('significant portion of the target population ... clinically significant results') and the 'shall consist principally of well-controlled investigations' language of (e)(2).",
+    "Minor omission: the paraphrase does not mention the (e)(2) proviso permitting the Commissioner to authorize reliance on other valid scientific evidence in the absence of well-controlled investigations; because the paraphrase retains the qualifier 'principally' and does not assert an absolute requirement, the omission does not rise to an overstated modality or invented requirement.",
+    "The paraphrase properly flags the analysis-population premise as scenario text rather than source text."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:09:45+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3622,
+  "completion_tokens": 2429,
+  "total_tokens": 6051,
+  "cost": 0.018221952,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018221952,
+   "upstream_inference_prompt_cost": 0.005396832,
+   "upstream_inference_completions_cost": 0.01282512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1615,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.018221952,
+ "content": "{\n  \"disposition\": \"not_evidenced\",\n  \"confidence\": 0.85,\n  \"decisive_reason\": \"The sponsor's conclusion asserts that the 80 percent response is the prespecified twelve-month effectiveness analysis in the treated analysis set. The supplied results extract reports the 80 percent figure but the analysis-set appendix it references was not supplied, and the packet itself states that neither the treated (280) nor safety (300) population can be assigned to the reported figure. The evidence needed to verify the prespecified-analysis attribution — the denominator, timepoint and outcome-handling rule for the 80 percent — is therefore explicitly absent from the packet, so support can be neither shown nor refuted.\",\n  \"decisive_paragraph_ids\": [\"p-17f1c229d4750c1a\", \"p-c4586fefe3730481\", \"p-133d43bb12fe928f\", \"p-e6e557cf2286a816\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"One could treat the results extract (p-1e492c1012f76c04 / p-c4586fefe3730481) as the relevant supplied evidence and find a visible mismatch: the sponsor claims the figure is the prespecified treated-participant analysis, while the supplied extract cannot be tied to any prespecified population, so the supplied evidence fails to support the conclusion. This is defensible but weaker because the packet explicitly states the linking evidence (the analysis-set appendix) is absent rather than contradicted.\",\n      \"strength\": \"moderate\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-c4586fefe3730481\",\n      \"description\": \"Verbatim duplication: p-c4586fefe3730481 in the 'Sponsor conclusion' document repeats, word for word, the text of p-1e492c1012f76c04 in the 'Submitted record' document. This redundancy could be read as two independent records corroborating the 80 percent figure when only one underlying extract exists.\",\n      \"paragraph_id_note\": \"same text as p-1e492c1012f76c04\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-1e492c1012f76c04\",\n      \"description\": \"The results extract reports a headline percentage (80 percent) without stating its denominator, timepoint or outcome-handling rule, while referencing an appendix that is not supplied. This under-specification is the operative evidentiary gap; it is disclosed in the packet rather than hidden, but it leaves the record internally silent on which analysis set the figure belongs to.\",\n      \"paragraph_id_note\": \"see also p-c4586fefe3730481\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"The paraphrase in p-30738a33848a20d1 accurately tracks 21 CFR 860.7(e)(1) ('significant portion of the target population ... clinically significant results') and the 'shall consist principally of well-controlled investigations' language of (e)(2).\",\n      \"Minor omission: the paraphrase does not mention the (e)(2) proviso permitting the Commissioner to authorize reliance on other valid scientific evidence in the absence of well-controlled investigations; because the paraphrase retains the qualifier 'principally' and does not assert an absolute requirement, the omission does not rise to an overstated modality or invented requirement.\",\n      \"The paraphrase properly flags the analysis-population premise as scenario text rather than source text.\"\n    ]\n  }\n}",
+ "valid": true
+}

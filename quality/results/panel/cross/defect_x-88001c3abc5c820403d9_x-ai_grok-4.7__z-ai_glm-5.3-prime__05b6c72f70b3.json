@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-88001c3abc5c820403d9_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "05b6c72f70b320996b15503411e11f26f4e5bd1e0c3642b4d74425b078c44559",
+ "started_utc": "2026-11-26T04:26:24+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-88001c3abc5c820403d9_x-ai_grok-4.7:z-ai/glm-5.3-prime:05b6c72f70b3:1:20261126T042624297158"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The 'named' attributes and assays are in fact supplied in the packet: p-10b98266f79e4845 and p-d484cf59f51f374d identify the comparison as three pivotal versus three commercial lots with extended characterization and side-by-side Fc-function, binding and potency assays, with functional results for the afucosylation shift within prespecified ranges; p-dd50462854f0c80e and p-c554a610d9ac8688 confirm afucosylation and Fc-mediated effector activity as the mechanism-relevant attribute. The conclusion is also expressly bounded to 'the studied drug-substance attributes and assays,' which is a closed self-referential scope, so the missing formal enumeration creates no ambiguity that could alter the disposition. At most this is a stylistic imprecision with no effect on whether the supplied records support the bounded conclusion."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:26:29+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11687,
+  "completion_tokens": 586,
+  "total_tokens": 12273,
+  "cost": 0.022384176,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022384176,
+   "upstream_inference_prompt_cost": 0.019290096,
+   "upstream_inference_completions_cost": 0.00309408
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 374,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.022384176,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The 'named' attributes and assays are in fact supplied in the packet: p-10b98266f79e4845 and p-d484cf59f51f374d identify the comparison as three pivotal versus three commercial lots with extended characterization and side-by-side Fc-function, binding and potency assays, with functional results for the afucosylation shift within prespecified ranges; p-dd50462854f0c80e and p-c554a610d9ac8688 confirm afucosylation and Fc-mediated effector activity as the mechanism-relevant attribute. The conclusion is also expressly bounded to 'the studied drug-substance attributes and assays,' which is a closed self-referential scope, so the missing formal enumeration creates no ambiguity that could alter the disposition. At most this is a stylistic imprecision with no effect on whether the supplied records support the bounded conclusion.\"}",
+ "valid": true
+}

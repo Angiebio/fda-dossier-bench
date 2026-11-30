@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-0e5bb0660e581c20c61e_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "921bd742604d610bb682c959c0b4665b15a745c3ceb4be7dec9337d0a87d6c70",
+ "started_utc": "2026-11-26T03:45:07+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-0e5bb0660e581c20c61e_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:921bd742604d:1:20261126T034507850396"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The answer-key disposition rests on the factual gap independently established by the supplied records: the results extract reports 80 percent response without identifying the analysis set, denominator, timepoint or outcome-handling rule, and the referenced analysis-set appendix is explicitly absent, so support for the sponsor's prespecified-analysis claim can be neither shown nor refuted. The paraphrase's 'must' phrasing in p-30738a33848a20d1 at most overstates 21 CFR 860.7(e), but the disposition does not depend on it; the genuinely operative framework (effectiveness from valid scientific evidence, with protocol and analysis content governed by 860.7(e)-(f)) is consistent with the same outcome. The duplication of the gap paragraph and the ambiguity in the sponsor's 'rather than' phrasing do not obscure the core fact that the provenance of the 80 percent figure is unsupplied, so neither changes the disposition nor renders the packet unassessable."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:45:15+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4028,
+  "completion_tokens": 815,
+  "total_tokens": 4843,
+  "cost": 0.006253344,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.006253344,
+   "upstream_inference_prompt_cost": 0.001950144,
+   "upstream_inference_completions_cost": 0.0043032
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 586,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.006253344,
+ "content": "{\n  \"ruling\": \"rejected\",\n  \"severity_if_upheld\": \"none\",\n  \"reason\": \"The answer-key disposition rests on the factual gap independently established by the supplied records: the results extract reports 80 percent response without identifying the analysis set, denominator, timepoint or outcome-handling rule, and the referenced analysis-set appendix is explicitly absent, so support for the sponsor's prespecified-analysis claim can be neither shown nor refuted. The paraphrase's 'must' phrasing in p-30738a33848a20d1 at most overstates 21 CFR 860.7(e), but the disposition does not depend on it; the genuinely operative framework (effectiveness from valid scientific evidence, with protocol and analysis content governed by 860.7(e)-(f)) is consistent with the same outcome. The duplication of the gap paragraph and the ambiguity in the sponsor's 'rather than' phrasing do not obscure the core fact that the provenance of the 80 percent figure is unsupplied, so neither changes the disposition nor renders the packet unassessable.\"\n}",
+ "valid": true
+}

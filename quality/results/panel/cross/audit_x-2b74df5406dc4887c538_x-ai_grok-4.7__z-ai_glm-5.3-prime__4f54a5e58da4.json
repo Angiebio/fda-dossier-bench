@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "audit_x-2b74df5406dc4887c538_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "4f54a5e58da468b77ba191ea72b578e19ad6523355f20659843727fa4afa6969",
+ "started_utc": "2026-11-26T03:47:01+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:audit_x-2b74df5406dc4887c538_x-ai_grok-4.7:z-ai/glm-5.3-prime:4f54a5e58da4:1:20261126T034701399110"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection's reading of the packet is accurate: the sponsor's conclusion expressly limits the figures to the three hospitals and named scanners and disclaims generalization, so the resolution's target 'independent-generalization claim' names a claim the sponsor never made, while the actual defect is patient-level reuse. The disposition and interpretation are nonetheless correct, and the resolution's operative content (patient-disjoint sequestered evaluation, labeling the result development-associated, and the statement that narrower indications do not repair patient reuse) already conveys the right theory, so the flaw is a mislabel in the remedy wording rather than an error in the substantive ruling. The ambiguity is real for graders but does not change the disposition or the core interpretation, so it is a minor, fixable drafting defect."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:47:09+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10991,
+  "completion_tokens": 944,
+  "total_tokens": 11935,
+  "cost": 0.009342576,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10496,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.009342576,
+   "upstream_inference_prompt_cost": 0.004358256,
+   "upstream_inference_completions_cost": 0.00498432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 764,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.009342576,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection's reading of the packet is accurate: the sponsor's conclusion expressly limits the figures to the three hospitals and named scanners and disclaims generalization, so the resolution's target 'independent-generalization claim' names a claim the sponsor never made, while the actual defect is patient-level reuse. The disposition and interpretation are nonetheless correct, and the resolution's operative content (patient-disjoint sequestered evaluation, labeling the result development-associated, and the statement that narrower indications do not repair patient reuse) already conveys the right theory, so the flaw is a mislabel in the remedy wording rather than an error in the substantive ruling. The ambiguity is real for graders but does not change the disposition or the core interpretation, so it is a minor, fixable drafting defect.\"}",
+ "valid": true
+}

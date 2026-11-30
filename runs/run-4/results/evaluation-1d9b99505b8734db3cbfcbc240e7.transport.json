@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059965-Zw6ciIsuvOOLc9OCjcb6",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1747,
+    "completion_tokens": 342,
+    "total_tokens": 2089,
+    "cost": "0.0059924",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0059924",
+      "upstream_inference_prompt_cost": "0.0025724",
+      "upstream_inference_completions_cost": "0.00342"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 98,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-96021027f3f3f8e88077\",\"disposition\":\"supported\",\"summary\":\"The submitted preparation calculation supports the sponsor's bounded conclusion: 50 mg free base is converted to 62.5 mg salt and divided by the 12.5 mg salt/mL stock concentration to yield 5 mL. This delivers 50 mg free base, matching the protocol dose and remaining below the stated 55 mg free-base support ceiling. The conclusion is prospective and does not assert administration or harm.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

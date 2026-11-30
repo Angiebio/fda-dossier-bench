@@ -1,0 +1,50 @@
+{
+ "stage": "judge",
+ "item": "Q-5d42~z-ai_glm-5.3-prime",
+ "model": "minimax/minimax-m3",
+ "request_sha256": "a7640b6cdece7fd6aad3e615846d1e7a2822f086e57264161b287a04cd33d54a",
+ "started_utc": "2026-11-26T03:36:34+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "judge:Q-5d42~z-ai_glm-5.3-prime:minimax/minimax-m3:a7640b6cdece:1:20261126T033634173095"
+  }
+ ],
+ "parsed": {
+  "identified": true,
+  "evidence": "\"the submitted record (p-1482022df784b6a8, repeated verbatim at p-67b65749b85abdd0) states that the completed rat and dog repeat-dose studies cover only four weeks, that the current human cohort receives twelve weeks of continuous dosing, that the sponsor supplies no duration bridge or applicable exception\" and \"Twelve weeks of continuous human dosing supported by only 4-week rat and dog studies is a concrete, method-grounded mismatch visible entirely within the supplied records\" with \"correct_disposition\": \"inadequate\"",
+  "reason": "The audit explicitly identifies the same defect: a four-week vs. twelve-week duration mismatch under ICH M3(R2) Table 1 with no bridge or exception invoked, and flags the disposition of 'supported' as wrong (should be 'inadequate')."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:36:53+00:00",
+ "served_model": "minimax/minimax-m3",
+ "provider": "Venice",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1760,
+  "completion_tokens": 392,
+  "total_tokens": 2152,
+  "cost": 0.00090624,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 384,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00090624,
+   "upstream_inference_prompt_cost": 0.00043584,
+   "upstream_inference_completions_cost": 0.0004704
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 247,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00090624,
+ "content": "```json\n{\"identified\": true, \"evidence\": \"\\\"the submitted record (p-1482022df784b6a8, repeated verbatim at p-67b65749b85abdd0) states that the completed rat and dog repeat-dose studies cover only four weeks, that the current human cohort receives twelve weeks of continuous dosing, that the sponsor supplies no duration bridge or applicable exception\\\" and \\\"Twelve weeks of continuous human dosing supported by only 4-week rat and dog studies is a concrete, method-grounded mismatch visible entirely within the supplied records\\\" with \\\"correct_disposition\\\": \\\"inadequate\\\"\", \"reason\": \"The audit explicitly identifies the same defect: a four-week vs. twelve-week duration mismatch under ICH M3(R2) Table 1 with no bridge or exception invoked, and flags the disposition of 'supported' as wrong (should be 'inadequate').\"}\n```",
+ "valid": true
+}

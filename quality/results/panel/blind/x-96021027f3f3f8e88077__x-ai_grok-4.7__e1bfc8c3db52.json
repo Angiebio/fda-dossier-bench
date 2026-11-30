@@ -1,0 +1,68 @@
+{
+ "stage": "blind",
+ "item": "x-96021027f3f3f8e88077",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "e1bfc8c3db5271a4b606cd1e4f0c5e67de6bdf35f8a414e98dd2370b521e8fcf",
+ "started_utc": "2026-11-26T04:13:31+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-96021027f3f3f8e88077:x-ai/grok-4.7:e1bfc8c3db52:1:20261126T041331550678"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.91,
+  "decisive_reason": "The bounded claim is only that the stated preparation instructions deliver the 50 mg free-base protocol dose and that this amount is within the stated 55 mg free-base support ceiling. The packet gives a product-specific conversion of 1 mg salt = 0.8 mg free base, identifies the stock as 12.5 mg salt/mL (10 mg free base/mL), and converts 50 mg base to 62.5 mg salt divided by 12.5 mg salt/mL, yielding 5 mL. That volume is 50 mg free base, which is below the stated ceiling, so the supplied records support the conclusion as stated.",
+  "decisive_paragraph_ids": [
+   "p-07c1189cb39bdf36",
+   "p-a22c4ca09094119d",
+   "p-be38704094090880",
+   "p-d58ba923ed564853"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The underlying dose-rationale or toxicology records that establish the 55 mg ceiling are not attached, only a narrative statement that they support doses through 55 mg free base. That objection exceeds the bounded claim, which is delivery of the protocol dose relative to the ceiling as stated, not independent verification of the nonclinical rationale.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:14:32+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12686,
+  "completion_tokens": 5238,
+  "total_tokens": 17924,
+  "cost": 0.055072,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.055072,
+   "upstream_inference_prompt_cost": 0.023644,
+   "upstream_inference_completions_cost": 0.031428
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4914,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.055072,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.91, \"decisive_reason\": \"The bounded claim is only that the stated preparation instructions deliver the 50 mg free-base protocol dose and that this amount is within the stated 55 mg free-base support ceiling. The packet gives a product-specific conversion of 1 mg salt = 0.8 mg free base, identifies the stock as 12.5 mg salt/mL (10 mg free base/mL), and converts 50 mg base to 62.5 mg salt divided by 12.5 mg salt/mL, yielding 5 mL. That volume is 50 mg free base, which is below the stated ceiling, so the supplied records support the conclusion as stated.\", \"decisive_paragraph_ids\": [\"p-07c1189cb39bdf36\", \"p-a22c4ca09094119d\", \"p-be38704094090880\", \"p-d58ba923ed564853\"], \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"The underlying dose-rationale or toxicology records that establish the 55 mg ceiling are not attached, only a narrative statement that they support doses through 55 mg free base. That objection exceeds the bounded claim, which is delivery of the protocol dose relative to the ceiling as stated, not independent verification of the nonclinical rationale.\", \"strength\": \"weak\"}], \"packet_defects\": [], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "valid": true
+}

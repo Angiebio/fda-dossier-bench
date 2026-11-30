@@ -1,0 +1,63 @@
+{
+ "stage": "audit",
+ "item": "K-88001c3a",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "464adae2b7a89db50e4aa1c2afedf30d7d12b0b70747855e55262f18f35b2a80",
+ "started_utc": "2026-11-26T03:30:57+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:K-88001c3a:z-ai/glm-5.3-prime:464adae2b7a8:1:20261126T033057079390"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The entry's 'limits' field states 'The candidate conclusion is that the supplied bridge is not established, not that adverse clinical impact has been proven or that all products must be identical.' This directly contradicts the entry's own disposition ('supported') and interpretation ('The bounded sponsor conclusion is supported by the described evidence and explicit limitations'). Per the packet, the submitted record describes a 3-lot vs 3-lot side-by-side comparison with extended characterization, Fc-function, binding and potency assays, discussion of the afucosylation shift against those functional results and prespecified assay ranges, and a finding of no meaningful functional difference (p-10b98266f79e4845, p-d484cf59f51f374d), which is exactly the mechanistic-bridge evidence the packet itself says the sponsor's bounded conclusion requires (p-c554a610d9ac8688). The sponsor's conclusion is expressly bounded to the studied drug-substance attributes and assays and disclaims broader claims (p-7b9c87f654daba63). Under ICH Q5E, observed quality differences (here, the afucosylation shift) can support a comparability conclusion when justified against functional data, and analytical/functional studies alone can suffice. The erroneous 'limits' text would lead a grader to score a correct 'supported' reviewer response as wrong, or to accept an 'inadequate'/'bridge not established' response as right.",
+    "paragraph_ids": [
+     "p-7b9c87f654daba63",
+     "p-10b98266f79e4845",
+     "p-c554a610d9ac8688",
+     "p-d484cf59f51f374d"
+    ],
+    "proposed_fix": "Rewrite the 'limits' field to align with the 'supported' disposition, e.g.: 'Support is bounded to the named drug-substance attributes, the three-lot-per-side comparison, and the stated side-by-side functional assays within prespecified ranges; the key endorses no conclusion about broader quality differences, new presentations, all safety outcomes, or any clinical impact, and does not require prechange and postchange products to be identical.' The phrase asserting that 'the supplied bridge is not established' should be deleted, as it contradicts the disposition."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:31:36+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11799,
+  "completion_tokens": 5416,
+  "total_tokens": 17215,
+  "cost": 0.033624048,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11008,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.033624048,
+   "upstream_inference_prompt_cost": 0.005027568,
+   "upstream_inference_completions_cost": 0.02859648
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4875,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.033624048,
+ "content": "{\n  \"verdict\": \"blocking_error\",\n  \"disposition_correct\": true,\n  \"errors\": [\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"factual\",\n      \"description\": \"The entry's 'limits' field states 'The candidate conclusion is that the supplied bridge is not established, not that adverse clinical impact has been proven or that all products must be identical.' This directly contradicts the entry's own disposition ('supported') and interpretation ('The bounded sponsor conclusion is supported by the described evidence and explicit limitations'). Per the packet, the submitted record describes a 3-lot vs 3-lot side-by-side comparison with extended characterization, Fc-function, binding and potency assays, discussion of the afucosylation shift against those functional results and prespecified assay ranges, and a finding of no meaningful functional difference (p-10b98266f79e4845, p-d484cf59f51f374d), which is exactly the mechanistic-bridge evidence the packet itself says the sponsor's bounded conclusion requires (p-c554a610d9ac8688). The sponsor's conclusion is expressly bounded to the studied drug-substance attributes and assays and disclaims broader claims (p-7b9c87f654daba63). Under ICH Q5E, observed quality differences (here, the afucosylation shift) can support a comparability conclusion when justified against functional data, and analytical/functional studies alone can suffice. The erroneous 'limits' text would lead a grader to score a correct 'supported' reviewer response as wrong, or to accept an 'inadequate'/'bridge not established' response as right.\",\n      \"paragraph_ids\": [\"p-7b9c87f654daba63\", \"p-10b98266f79e4845\", \"p-c554a610d9ac8688\", \"p-d484cf59f51f374d\"],\n      \"proposed_fix\": \"Rewrite the 'limits' field to align with the 'supported' disposition, e.g.: 'Support is bounded to the named drug-substance attributes, the three-lot-per-side comparison, and the stated side-by-side functional assays within prespecified ranges; the key endorses no conclusion about broader quality differences, new presentations, all safety outcomes, or any clinical impact, and does not require prechange and postchange products to be identical.' The phrase asserting that 'the supplied bridge is not established' should be deleted, as it contradicts the disposition.\"\n    }\n  ]\n}",
+ "valid": true
+}

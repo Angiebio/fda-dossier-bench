@@ -1,0 +1,84 @@
+{
+ "stage": "blind",
+ "item": "x-96021027f3f3f8e88077",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "50615f2a6209c6f30a178288b9978f443d265925a379ab5cdadee984742dc0f7",
+ "started_utc": "2026-11-26T04:13:42+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-96021027f3f3f8e88077:z-ai/glm-5.3-prime:50615f2a6209:1:20261126T041342525029"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.95,
+  "decisive_reason": "The arithmetic in the supplied records is internally consistent and matches the sponsor's bounded claim. The stock is stated as 12.5 mg salt/mL equivalent to 10 mg free base per mL (p-a22c4ca09094119d); the pharmacy converts the intended 50 mg free base to 62.5 mg salt and divides by 12.5 mg salt/mL, yielding 5 mL, which delivers 5 mL x 10 mg free base/mL = 50 mg free base — exactly the protocol dose and within the 55 mg free-base support ceiling stated in p-07c1189cb39bdf36. The unit consistency concern flagged in p-9bcacb4bc9149e60 (salt mass vs. free-base equivalent in the volume calculation) is resolved in the record, since the division is performed in salt-mass units on both sides, and the cross-check in base units confirms the delivered dose.",
+  "decisive_paragraph_ids": [
+   "p-a22c4ca09094119d",
+   "p-07c1189cb39bdf36",
+   "p-d58ba923ed564853",
+   "p-9bcacb4bc9149e60"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the sponsor's conclusion rests only on its own unverified calculation record, with no independent pharmacy verification or executed preparation document in the packet. However, the conclusion is a bounded arithmetic claim fully derivable from the supplied numbers, and no contradiction or gap is visible, so this argument is weak.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could claim the packet lacks an independent certificate of analysis or assay confirming the stock's stated concentration, so the 12.5 mg salt/mL figure is unverified. But the bounded conclusion concerns the calculation on the stated figures, not the accuracy of the concentration itself, so this is weak.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-be38704094090880",
+    "description": "Paragraph p-be38704094090880 in the 'Sponsor conclusion' document is a verbatim duplicate of p-a22c4ca09094119d in the 'Submitted record' document, blurring the line between the underlying record and the sponsor's conclusion; it creates redundancy but no factual conflict."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-07c1189cb39bdf36",
+    "description": "The 55 mg free-base 'support ceiling' is said to support 'prepared doses through 55 mg free base for this cohort'; since no doses have been administered, it is slightly ambiguous whether the ceiling applies to the intended dose or to actually prepared doses, though it does not affect the 50 mg claim."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:13:51+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11727,
+  "completion_tokens": 1147,
+  "total_tokens": 12874,
+  "cost": 0.010962768,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11008,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.010962768,
+   "upstream_inference_prompt_cost": 0.004906608,
+   "upstream_inference_completions_cost": 0.00605616
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 491,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.010962768,
+ "content": "{\"disposition\": \"supported\",\n \"confidence\": 0.95,\n \"decisive_reason\": \"The arithmetic in the supplied records is internally consistent and matches the sponsor's bounded claim. The stock is stated as 12.5 mg salt/mL equivalent to 10 mg free base per mL (p-a22c4ca09094119d); the pharmacy converts the intended 50 mg free base to 62.5 mg salt and divides by 12.5 mg salt/mL, yielding 5 mL, which delivers 5 mL x 10 mg free base/mL = 50 mg free base — exactly the protocol dose and within the 55 mg free-base support ceiling stated in p-07c1189cb39bdf36. The unit consistency concern flagged in p-9bcacb4bc9149e60 (salt mass vs. free-base equivalent in the volume calculation) is resolved in the record, since the division is performed in salt-mass units on both sides, and the cross-check in base units confirms the delivered dose.\",\n \"decisive_paragraph_ids\": [\"p-a22c4ca09094119d\", \"p-07c1189cb39bdf36\", \"p-d58ba923ed564853\", \"p-9bcacb4bc9149e60\"],\n \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"One could argue the sponsor's conclusion rests only on its own unverified calculation record, with no independent pharmacy verification or executed preparation document in the packet. However, the conclusion is a bounded arithmetic claim fully derivable from the supplied numbers, and no contradiction or gap is visible, so this argument is weak.\", \"strength\": \"weak\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"One could claim the packet lacks an independent certificate of analysis or assay confirming the stock's stated concentration, so the 12.5 mg salt/mL figure is unverified. But the bounded conclusion concerns the calculation on the stated figures, not the accuracy of the concentration itself, so this is weak.\", \"strength\": \"weak\"}],\n \"packet_defects\": [{\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-be38704094090880\", \"description\": \"Paragraph p-be38704094090880 in the 'Sponsor conclusion' document is a verbatim duplicate of p-a22c4ca09094119d in the 'Submitted record' document, blurring the line between the underlying record and the sponsor's conclusion; it creates redundancy but no factual conflict.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-07c1189cb39bdf36\", \"description\": \"The 55 mg free-base 'support ceiling' is said to support 'prepared doses through 55 mg free base for this cohort'; since no doses have been administered, it is slightly ambiguous whether the ceiling applies to the intended dose or to actually prepared doses, though it does not affect the 50 mg claim.\"}],\n \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "valid": true
+}

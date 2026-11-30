@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-788372912ca5b1197227_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "76e44eba12bdf910d44de82537f98f86165748590270554b11784c4d0a0e438a",
+ "started_utc": "2026-11-26T03:54:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-788372912ca5b1197227_x-ai_grok-4.7:z-ai/glm-5.3-prime:76e44eba12bd:1:20261126T035416520508"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is factually correct: neither the supplied 21 CFR 312.23(a)(8) text nor the ICH M3(R2) section V excerpts contain any statement distinguishing follow-up from dosing exposure, so that clause in the packet's 'Paraphrase' paragraph is an unsupported gloss misattributed to the cited sources, while the remaining characterizations are faithful. However, the answer-key disposition of 'not_evidenced' rests on the absence of the annex containing completed repeat-dose study durations and results, and the packet independently and consistently states the cohort receives twelve weeks of dosing, so the stray clause is not load-bearing for the disposition. The defect therefore warrants correction of the packet's authority paragraph but does not change the benchmark entry's outcome."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:54:25+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8487,
+  "completion_tokens": 1090,
+  "total_tokens": 9577,
+  "cost": 0.009003312,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 8192,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.009003312,
+   "upstream_inference_prompt_cost": 0.003248112,
+   "upstream_inference_completions_cost": 0.0057552
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 909,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.009003312,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is factually correct: neither the supplied 21 CFR 312.23(a)(8) text nor the ICH M3(R2) section V excerpts contain any statement distinguishing follow-up from dosing exposure, so that clause in the packet's 'Paraphrase' paragraph is an unsupported gloss misattributed to the cited sources, while the remaining characterizations are faithful. However, the answer-key disposition of 'not_evidenced' rests on the absence of the annex containing completed repeat-dose study durations and results, and the packet independently and consistently states the cohort receives twelve weeks of dosing, so the stray clause is not load-bearing for the disposition. The defect therefore warrants correction of the packet's authority paragraph but does not change the benchmark entry's outcome.\"}",
+ "valid": true
+}

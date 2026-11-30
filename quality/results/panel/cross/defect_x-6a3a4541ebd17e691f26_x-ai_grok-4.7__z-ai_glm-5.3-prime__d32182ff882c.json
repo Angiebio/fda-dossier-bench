@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-6a3a4541ebd17e691f26_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "d32182ff882c0d580df3c063967d32f9217951122c6c8426f2da4360d01509fb",
+ "started_utc": "2026-11-26T04:25:50+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-6a3a4541ebd17e691f26_x-ai_grok-4.7:z-ai/glm-5.3-prime:d32182ff882c:1:20261126T042550356873"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The duplicated paragraph p-f2bb52f0d07dc7f7 is verbatim identical to the Submitted-record paragraph p-914da82b94068c8e and is transparently in packet-inventory voice ('were not supplied,' 'The packet describes'), so a careful reader can readily identify it as a duplicated record note rather than a sponsor concession; the sponsor's actual conclusion is separately and clearly stated in p-a927a0d1374d58a3. This duplication does not change the availability of evidence: the execution results and engineering rationale are absent from the packet regardless of whose voice the duplicate paragraph is in, so the not_evidenced disposition is unaffected. The defect is, at most, a minor editorial flaw that neither creates a genuine ambiguity nor could support a different disposition (e.g., it does not supply the missing results or reveal any contradiction)."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:25:55+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5939,
+  "completion_tokens": 467,
+  "total_tokens": 6406,
+  "cost": 0.005906064,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4864,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.005906064,
+   "upstream_inference_prompt_cost": 0.003440304,
+   "upstream_inference_completions_cost": 0.00246576
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 264,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.005906064,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The duplicated paragraph p-f2bb52f0d07dc7f7 is verbatim identical to the Submitted-record paragraph p-914da82b94068c8e and is transparently in packet-inventory voice ('were not supplied,' 'The packet describes'), so a careful reader can readily identify it as a duplicated record note rather than a sponsor concession; the sponsor's actual conclusion is separately and clearly stated in p-a927a0d1374d58a3. This duplication does not change the availability of evidence: the execution results and engineering rationale are absent from the packet regardless of whose voice the duplicate paragraph is in, so the not_evidenced disposition is unaffected. The defect is, at most, a minor editorial flaw that neither creates a genuine ambiguity nor could support a different disposition (e.g., it does not supply the missing results or reveal any contradiction).\"}",
+ "valid": true
+}

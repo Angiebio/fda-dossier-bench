@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-51eb34f4304af1dfebaf_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "2859ba0de96aca1347ae60d7b496306343f7a9c74d5abbf1e7087c665d859baf",
+ "started_utc": "2026-11-26T03:51:48+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-51eb34f4304af1dfebaf_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:2859ba0de96a:1:20261126T035148207551"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection demands primary artifacts (protocols, logs, raw datasets) that the packet by design does not contain, but under the bounded-review standard the supplied records themselves are the evidence to be judged. Document d-bfa13a9684c71cf0 contains direct record assertions of prespecified patient-level splitting, no shared patients, later-collected sequestered test data, single evaluation after model freeze, no test-driven tuning, and accompanying site/scanner subgroup results, and no other record contradicts or undercuts these statements. The sponsor's conclusion is expressly bounded to the three named hospitals and scanner types, so the site overlap (which the FDA draft guidance flags as a general concern for representativeness and external validation) does not create a mismatch with the stated claim. Because the record assertions are present, coherent, and match the bounded conclusion, the 'supported' disposition is assessable from the packet, and the absence of underlying source documents does not render it ambiguous."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:51:55+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10478,
+  "completion_tokens": 758,
+  "total_tokens": 11236,
+  "cost": 0.00784272,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10240,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00784272,
+   "upstream_inference_prompt_cost": 0.00384048,
+   "upstream_inference_completions_cost": 0.00400224
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 540,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00784272,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection demands primary artifacts (protocols, logs, raw datasets) that the packet by design does not contain, but under the bounded-review standard the supplied records themselves are the evidence to be judged. Document d-bfa13a9684c71cf0 contains direct record assertions of prespecified patient-level splitting, no shared patients, later-collected sequestered test data, single evaluation after model freeze, no test-driven tuning, and accompanying site/scanner subgroup results, and no other record contradicts or undercuts these statements. The sponsor's conclusion is expressly bounded to the three named hospitals and scanner types, so the site overlap (which the FDA draft guidance flags as a general concern for representativeness and external validation) does not create a mismatch with the stated claim. Because the record assertions are present, coherent, and match the bounded conclusion, the 'supported' disposition is assessable from the packet, and the absence of underlying source documents does not render it ambiguous.\"}",
+ "valid": true
+}

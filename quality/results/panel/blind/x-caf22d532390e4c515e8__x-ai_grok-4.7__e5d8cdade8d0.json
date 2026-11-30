@@ -1,0 +1,87 @@
+{
+ "stage": "blind",
+ "item": "x-caf22d532390e4c515e8",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "e5d8cdade8d00d91ff3fe8c3355762a1ba444190c5c790ccf38b683bf37f317d",
+ "started_utc": "2026-11-25T22:36:15+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-caf22d532390e4c515e8:x-ai/grok-4.7:e5d8cdade8d0:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:37:28+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11556,
+  "completion_tokens": 6443,
+  "total_tokens": 17999,
+  "cost": 0.060042,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.060042,
+   "upstream_inference_prompt_cost": 0.021384,
+   "upstream_inference_completions_cost": 0.038658
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5828,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.060042,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.84,\n  \"decisive_reason\": \"The sponsor's bounded conclusion presents the reported sensitivity and specificity as an independent standalone assessment limited to the three studied hospitals and named scanner types, without generalizing beyond those settings or treating shared sites as automatically fatal. The packet states that split unit, patient-identity overlap, sequestration, and model-freeze chronology sit in a data-lineage annex that was not supplied, and that a 'held out' label cannot establish independence from model development. Same-hospital sampling is expressly described as not decisive, so the supplied records neither confirm nor refute the independence element of the conclusion.\",\n  \"decisive_paragraph_ids\": [\"p-4b93d6cf90fc32f0\", \"p-a1dfcb7adee05834\", \"p-9d397fabbd23ce81\", \"p-d6a60aef5e942a23\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"The only independence evidence actually in the packet is a 'held out' partition label, and the packet itself says that label cannot establish independence from model development. That visible gap between the independence claim and the supplied record could be read as inadequate rather than mere absence.\", \"strength\": \"moderate\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"The limitation paragraph is duplicated verbatim inside the Sponsor conclusion document, so it is ambiguous whether the sponsor asserted an independent assessment or the packet narrator inserted a concession that independence cannot be shown.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-d6a60aef5e942a23\", \"description\": \"The Sponsor conclusion document repeats, word for word, the submitted-record statement that independence cannot be established because the data-lineage annex was not supplied, which undercuts the preceding statement that the sponsor presents an independent assessment.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-9d397fabbd23ce81\", \"description\": \"'The same three hospitals' can mean the hospitals named in the bounded claim or training-test site overlap; 'same-hospital sampling' in p-a1dfcb7adee05834 suggests the latter but does not state that development and test sites overlapped.\"}],\n  \"authority_check\": {\"faithful\": false, \"issues\": [\"IMDRF N88 principle 4 says the extent of external validation is 'proportionate to risk,' not 'proportionate to context and risk'; the paraphrase adds a factor the cited text does not state.\", \"The cited FDA GMLP page excerpt does not itself quote principle 4; it only points to the IMDRF document. The paraphrase correctly attributes the principle to IMDRF and does not upgrade guiding-principle language into a binding site-separation requirement.\"]}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.84,
+  "decisive_reason": "The sponsor's bounded conclusion presents the reported sensitivity and specificity as an independent standalone assessment limited to the three studied hospitals and named scanner types, without generalizing beyond those settings or treating shared sites as automatically fatal. The packet states that split unit, patient-identity overlap, sequestration, and model-freeze chronology sit in a data-lineage annex that was not supplied, and that a 'held out' label cannot establish independence from model development. Same-hospital sampling is expressly described as not decisive, so the supplied records neither confirm nor refute the independence element of the conclusion.",
+  "decisive_paragraph_ids": [
+   "p-4b93d6cf90fc32f0",
+   "p-a1dfcb7adee05834",
+   "p-9d397fabbd23ce81",
+   "p-d6a60aef5e942a23"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The only independence evidence actually in the packet is a 'held out' partition label, and the packet itself says that label cannot establish independence from model development. That visible gap between the independence claim and the supplied record could be read as inadequate rather than mere absence.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The limitation paragraph is duplicated verbatim inside the Sponsor conclusion document, so it is ambiguous whether the sponsor asserted an independent assessment or the packet narrator inserted a concession that independence cannot be shown.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-d6a60aef5e942a23",
+    "description": "The Sponsor conclusion document repeats, word for word, the submitted-record statement that independence cannot be established because the data-lineage annex was not supplied, which undercuts the preceding statement that the sponsor presents an independent assessment."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-9d397fabbd23ce81",
+    "description": "'The same three hospitals' can mean the hospitals named in the bounded claim or training-test site overlap; 'same-hospital sampling' in p-a1dfcb7adee05834 suggests the latter but does not state that development and test sites overlapped."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "IMDRF N88 principle 4 says the extent of external validation is 'proportionate to risk,' not 'proportionate to context and risk'; the paraphrase adds a factor the cited text does not state.",
+    "The cited FDA GMLP page excerpt does not itself quote principle 4; it only points to the IMDRF document. The paraphrase correctly attributes the principle to IMDRF and does not upgrade guiding-principle language into a binding site-separation requirement."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

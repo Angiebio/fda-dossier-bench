@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-485986b69e25b342d216_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "b9065c4b33a6325fb07cce4694261bb93afff3a27e3e43a40bff67a5496449da",
+ "started_utc": "2026-11-26T03:50:14+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-485986b69e25b342d216_mistralai_mistral-large-4-0:x-ai/grok-4.7:b9065c4b33a6:1:20261126T035014391132"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection correctly identifies a modality overstatement. FDA-87247 uses “should” for the equivalency statement (III.B.1.b–c) and defines “should” as suggested or recommended, not required; the “will appear” / “are provided” language in overview point 3 and Appendix 1 covers the salt’s name and strength (and both names and strengths), not the parenthetical equivalency statement. The packet paraphrase “need explicit equivalency information” conflates those points and upgrades a recommendation to a need. The conceded IND and different-bases clauses are accurate, and the defect does not disturb the not_evidenced disposition, which rests on the unsupplied stock-strength basis rather than on whether an equivalency statement is mandatory."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:51:30+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 13048,
+  "completion_tokens": 6212,
+  "total_tokens": 19260,
+  "cost": 0.06164,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.06164,
+   "upstream_inference_prompt_cost": 0.024368,
+   "upstream_inference_completions_cost": 0.037272
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6034,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.06164,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection correctly identifies a modality overstatement. FDA-87247 uses “should” for the equivalency statement (III.B.1.b–c) and defines “should” as suggested or recommended, not required; the “will appear” / “are provided” language in overview point 3 and Appendix 1 covers the salt’s name and strength (and both names and strengths), not the parenthetical equivalency statement. The packet paraphrase “need explicit equivalency information” conflates those points and upgrades a recommendation to a need. The conceded IND and different-bases clauses are accurate, and the defect does not disturb the not_evidenced disposition, which rests on the unsupplied stock-strength basis rather than on whether an equivalency statement is mandatory.\"}",
+ "valid": true
+}

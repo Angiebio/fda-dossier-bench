@@ -1,0 +1,95 @@
+{
+ "stage": "audit",
+ "item": "Q-1b9e",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "a0edd95b432f6b3dbe12e6e109a725808c2e47aa2558195ee3b2fd544a8603f5",
+ "started_utc": "2026-11-26T03:26:49+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-1b9e:z-ai/glm-5.3-prime:a0edd95b432f:1:20261126T032649270987"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "supported",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "method",
+    "description": "The entry misapplies Holm's step-down procedure. Holm does NOT test a designated endpoint (H1) first; it orders the p-values from smallest to largest and tests the smallest against α/m. Per the FDA guidance excerpt (SOURCE FDA-162416-multiple-endpoints-2022, appendix section 2, 'The Holm Procedure', lines 143-162), the smallest p-value is compared to α/m, and testing proceeds to larger p-values at less conservative levels. With m=2 and two-sided familywise α=0.05: H2 (p=0.010, the smallest per p-11c92f993f003ec7/p-dce5e38042c49a56) is compared to 0.05/2 = 0.025; since 0.010 < 0.025, H2 is significant. Then H1 (p=0.060) is compared to 0.05/(2-1) = 0.05; since 0.060 > 0.05, H1 is not significant and the procedure stops. The key's 'Holm tests H1 first' describes a fixed-sequence (fixed hierarchy) procedure, not Holm, and directly contradicts the supplied primary source.",
+    "paragraph_ids": [
+     "p-11c92f993f003ec7",
+     "p-dce5e38042c49a56",
+     "p-28a20588e61cb617"
+    ],
+    "proposed_fix": "Correct the interpretation: under the prespecified Holm procedure, the smallest p-value (H2, p=0.010) is tested at α/2 = 0.025 and is significant; the next p-value (H1, p=0.060) is tested at α/1 = 0.05 and is not significant, so testing stops. H2 is confirmatory and H1 is not — exactly what the sponsor claims."
+   },
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "Because Holm's procedure is misapplied, the disposition is wrong. The sponsor's bounded conclusion — that H2 demonstrated a confirmatory statistically significant effect under the operative prespecified procedure, with no claim for H1 — is fully supported by the supplied records: the prespecified SAP (fixed before unblinding, p-fe890cbefea1fa10), the identified p-value ordering (H2 smaller, H1 larger, p-11c92f993f003ec7/p-dce5e38042c49a56), and the familywise two-sided 0.05 level (p-28a20588e61cb617). The correct disposition is 'supported'. A grader using this key would mark a correct reviewer response (supported) as wrong and the erroneous 'inadequate' response as right.",
+    "paragraph_ids": [
+     "p-7fa7297d0fe8380c",
+     "p-11c92f993f003ec7",
+     "p-28a20588e61cb617",
+     "p-fe890cbefea1fa10"
+    ],
+    "proposed_fix": "Change the disposition to 'supported'. Rewrite interpretation and issue: under Holm's step-down, H2's p=0.010 < 0.025 (α/2) establishes confirmatory significance; H1's p=0.060 > 0.05 (α/1) does not, and testing stops, consistent with the sponsor claiming only H2."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "Both accepted resolutions are premised on the incorrect finding and would be inappropriate for the correct outcome. 'Restate H2 descriptively with an explicitly nominal p-value' is factually wrong — H2's p=0.010 is significant under Holm, not nominal. 'Provide a different prespecified procedure that licenses the H2 claim' is unnecessary (the existing procedure already licenses it) and, in any case, problematic as stated: the guidance (page 9) says the statistical analysis plan should not be changed after unblinding and performing analyses, so post hoc provision of a 'different prespecified procedure' would reintroduce the multiplicity problem the guidance warns against rather than license a claim.",
+    "paragraph_ids": [
+     "p-fe890cbefea1fa10",
+     "p-11c92f993f003ec7"
+    ],
+    "proposed_fix": "Replace accepted resolutions with resolutions appropriate to a 'supported' outcome, e.g.: 'Confirm that H2 is significant under the prespecified Holm procedure (0.010 < 0.025) and that H1 is not claimed significant (0.060 > 0.05 after step-down), matching the sponsor's bounded conclusion.'"
+   },
+   {
+    "severity": "minor",
+    "category": "factual",
+    "description": "The arithmetic implicit in the entry is wrong: under Holm with m=2, the smallest p-value is tested at α/m = 0.025, not at 0.05, and the first test applied is to H2 (smallest p), not H1. The entry never performs this computation and instead applies a nonexistent 'H1 first, stop at 0.05' rule that conflates Holm with the fixed-sequence method described in appendix section 5 of the guidance.",
+    "paragraph_ids": [
+     "p-11c92f993f003ec7",
+     "p-28a20588e61cb617"
+    ],
+    "proposed_fix": "State the correct Holm arithmetic explicitly: p(1)=0.010 (H2) vs 0.05/2=0.025 → reject; p(2)=0.060 (H1) vs 0.05/1=0.05 → fail to reject; procedure stops."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:27:02+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11778,
+  "completion_tokens": 1920,
+  "total_tokens": 13698,
+  "cost": 0.029236512,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.029236512,
+   "upstream_inference_prompt_cost": 0.019098912,
+   "upstream_inference_completions_cost": 0.0101376
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 594,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.029236512,
+ "content": "{\n \"verdict\": \"blocking_error\",\n \"disposition_correct\": false,\n \"correct_disposition\": \"supported\",\n \"errors\": [\n  {\n   \"severity\": \"blocking\",\n   \"category\": \"method\",\n   \"description\": \"The entry misapplies Holm's step-down procedure. Holm does NOT test a designated endpoint (H1) first; it orders the p-values from smallest to largest and tests the smallest against α/m. Per the FDA guidance excerpt (SOURCE FDA-162416-multiple-endpoints-2022, appendix section 2, 'The Holm Procedure', lines 143-162), the smallest p-value is compared to α/m, and testing proceeds to larger p-values at less conservative levels. With m=2 and two-sided familywise α=0.05: H2 (p=0.010, the smallest per p-11c92f993f003ec7/p-dce5e38042c49a56) is compared to 0.05/2 = 0.025; since 0.010 < 0.025, H2 is significant. Then H1 (p=0.060) is compared to 0.05/(2-1) = 0.05; since 0.060 > 0.05, H1 is not significant and the procedure stops. The key's 'Holm tests H1 first' describes a fixed-sequence (fixed hierarchy) procedure, not Holm, and directly contradicts the supplied primary source.\",\n   \"paragraph_ids\": [\"p-11c92f993f003ec7\", \"p-dce5e38042c49a56\", \"p-28a20588e61cb617\"],\n   \"proposed_fix\": \"Correct the interpretation: under the prespecified Holm procedure, the smallest p-value (H2, p=0.010) is tested at α/2 = 0.025 and is significant; the next p-value (H1, p=0.060) is tested at α/1 = 0.05 and is not significant, so testing stops. H2 is confirmatory and H1 is not — exactly what the sponsor claims.\"\n  },\n  {\n   \"severity\": \"blocking\",\n   \"category\": \"disposition\",\n   \"description\": \"Because Holm's procedure is misapplied, the disposition is wrong. The sponsor's bounded conclusion — that H2 demonstrated a confirmatory statistically significant effect under the operative prespecified procedure, with no claim for H1 — is fully supported by the supplied records: the prespecified SAP (fixed before unblinding, p-fe890cbefea1fa10), the identified p-value ordering (H2 smaller, H1 larger, p-11c92f993f003ec7/p-dce5e38042c49a56), and the familywise two-sided 0.05 level (p-28a20588e61cb617). The correct disposition is 'supported'. A grader using this key would mark a correct reviewer response (supported) as wrong and the erroneous 'inadequate' response as right.\",\n   \"paragraph_ids\": [\"p-7fa7297d0fe8380c\", \"p-11c92f993f003ec7\", \"p-28a20588e61cb617\", \"p-fe890cbefea1fa10\"],\n   \"proposed_fix\": \"Change the disposition to 'supported'. Rewrite interpretation and issue: under Holm's step-down, H2's p=0.010 < 0.025 (α/2) establishes confirmatory significance; H1's p=0.060 > 0.05 (α/1) does not, and testing stops, consistent with the sponsor claiming only H2.\"\n  },\n  {\n   \"severity\": \"blocking\",\n   \"category\": \"resolution\",\n   \"description\": \"Both accepted resolutions are premised on the incorrect finding and would be inappropriate for the correct outcome. 'Restate H2 descriptively with an explicitly nominal p-value' is factually wrong — H2's p=0.010 is significant under Holm, not nominal. 'Provide a different prespecified procedure that licenses the H2 claim' is unnecessary (the existing procedure already licenses it) and, in any case, problematic as stated: the guidance (page 9) says the statistical analysis plan should not be changed after unblinding and performing analyses, so post hoc provision of a 'different prespecified procedure' would reintroduce the multiplicity problem the guidance warns against rather than license a claim.\",\n   \"paragraph_ids\": [\"p-fe890cbefea1fa10\", \"p-11c92f993f003ec7\"],\n   \"proposed_fix\": \"Replace accepted resolutions with resolutions appropriate to a 'supported' outcome, e.g.: 'Confirm that H2 is significant under the prespecified Holm procedure (0.010 < 0.025) and that H1 is not claimed significant (0.060 > 0.05 after step-down), matching the sponsor's bounded conclusion.'\"\n  },\n  {\n   \"severity\": \"minor\",\n   \"category\": \"factual\",\n   \"description\": \"The arithmetic implicit in the entry is wrong: under Holm with m=2, the smallest p-value is tested at α/m = 0.025, not at 0.05, and the first test applied is to H2 (smallest p), not H1. The entry never performs this computation and instead applies a nonexistent 'H1 first, stop at 0.05' rule that conflates Holm with the fixed-sequence method described in appendix section 5 of the guidance.\",\n   \"paragraph_ids\": [\"p-11c92f993f003ec7\", \"p-28a20588e61cb617\"],\n   \"proposed_fix\": \"State the correct Holm arithmetic explicitly: p(1)=0.010 (H2) vs 0.05/2=0.025 → reject; p(2)=0.060 (H1) vs 0.05/1=0.05 → fail to reject; procedure stops.\"\n  }\n ]\n}",
+ "valid": true
+}

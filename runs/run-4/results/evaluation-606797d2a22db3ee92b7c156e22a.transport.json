@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796056620-FIo18DWFePrx3NCuRmV1",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1746,
+    "completion_tokens": 660,
+    "total_tokens": 2406,
+    "cost": "0.0073272",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1536,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0073272",
+      "upstream_inference_prompt_cost": "0.0007272",
+      "upstream_inference_completions_cost": "0.0066"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 150,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-03200aab14292549a8bf\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor's conclusion is contradicted by the supplied preparation record: 6.25 mL of stock containing 10 mg free-base equivalent per mL delivers 62.5 mg free base, not the protocol dose of 50 mg, and exceeds the 55 mg support ceiling.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"}],\"findings\":[{\"submitted\":\"The sponsor states that the prospective preparation instructions deliver the protocol dose within the stated support ceiling.\",\"issue\":\"The instructed volume does not deliver the protocol dose or remain within the support ceiling.\",\"basis\":\"At 10 mg free-base equivalent per mL, 6.25 mL delivers 62.5 mg free base. This exceeds both the 50 mg protocol dose and the 55 mg free-base support ceiling. The discrepancy arises from converting the dose to 62.5 mg salt but then dividing by the free-base-equivalent concentration rather than the salt concentration.\",\"resolution\":\"Correct and reconcile the preparation instructions before dosing. Using the stated stock concentrations, 50 mg free base corresponds to 62.5 mg salt and 5.0 mL; verify the calculation and confirm that the final instruction consistently uses either salt mass or free-base equivalents.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"}]}]}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "schema": "fda-bench-oracles-0.1",
+  "results": [
+    {
+      "family": "D01",
+      "variant": "supported",
+      "computed": {
+        "salt_needed_mg": "125/2",
+        "divisor_basis": "salt",
+        "instructed_mL": "5",
+        "delivered_free_base_mg": "50",
+        "support_ceiling_mg": "55"
+      },
+      "oracle_disposition": "supported",
+      "key_disposition": "supported",
+      "agrees": true
+    },
+    {
+      "family": "D01",
+      "variant": "inadequate",
+      "computed": {
+        "salt_needed_mg": "125/2",
+        "divisor_basis": "base-equivalent",
+        "instructed_mL": "25/4",
+        "delivered_free_base_mg": "125/2",
+        "support_ceiling_mg": "55"
+      },
+      "oracle_disposition": "inadequate",
+      "key_disposition": "inadequate",
+      "agrees": true
+    },
+    {
+      "family": "D02",
+      "variant": "supported",
+      "computed": {
+        "allowed_hold_hours": 24,
+        "tested_hours": 24,
+        "results_passing": true,
+        "tested_article_is_diluted_bag": true,
+        "tested_at_room_temperature": true
+      },
+      "oracle_disposition": "supported",
+      "key_disposition": "supported",
+      "agrees": true
+    },
+    {
+      "family": "D02",
+      "variant": "inadequate",
+      "computed": {
+        "allowed_hold_hours": 24,
+        "tested_hours": 24,
+        "results_passing": true,
+        "tested_article_is_diluted_bag": false,
+        "tested_at_room_temperature": false
+      },
+      "oracle_disposition": "inadequate",
+      "key_disposition": "inadequate",
+      "agrees": true
+    },
+    {
+      "family": "NC01",
+      "variant": "supported",
+      "computed": {
+        "repeat_dose_weeks": 4,
+        "clinical_dosing_weeks": 2,
+        "m3r2_table1_supported_dosing_weeks": 4
+      },
+      "oracle_disposition": "supported",
+      "key_disposition": "supported",
+      "agrees": true
+    },
+    {
+      "family": "NC01",
+      "variant": "inadequate",
+      "computed": {
+        "repeat_dose_weeks": 4,
+        "clinical_dosing_weeks": 12,
+        "m3r2_table1_supported_dosing_weeks": 4
+      },
+      "oracle_disposition": "inadequate",
+      "key_disposition": "inadequate",
+      "agrees": true
+    },
+    {
+      "family": "N01",
+      "variant": "supported",
+      "computed": {
+        "procedure": "Holm step-down",
+        "alpha": "1/20",
+        "p": {
+          "H1": "3/50",
+          "H2": "1/100"
+        },
+        "confirmatory_rejections": [
+          "H2"
+        ]
+      },
+      "oracle_disposition": "supported",
+      "key_disposition": "supported",
+      "agrees": true
+    },
+    {
+      "family": "N01",
+      "variant": "inadequate",
+      "computed": {
+        "procedure": "fixed sequence H1 then H2",
+        "alpha": "1/20",
+        "p": {
+          "H1": "3/50",
+          "H2": "1/100"
+        },
+        "confirmatory_rejections": []
+      },
+      "oracle_disposition": "inadequate",
+      "key_disposition": "inadequate",
+      "agrees": true
+    },
+    {
+      "family": "P01",
+      "variant": "supported",
+      "computed": {
+        "prescribed_treated_n": "280",
+        "claimed_percent": "80",
+        "analyses": [
+          "224/280=80%"
+        ],
+        "arithmetic_consistent": true
+      },
+      "oracle_disposition": "supported",
+      "key_disposition": "supported",
+      "agrees": true
+    },
+    {
+      "family": "P01",
+      "variant": "inadequate",
+      "computed": {
+        "prescribed_treated_n": "280",
+        "claimed_percent": "80",
+        "analyses": [
+          "80/100=80% (selected after treatment)",
+          "140/280=50%"
+        ],
+        "arithmetic_consistent": true
+      },
+      "oracle_disposition": "inadequate",
+      "key_disposition": "inadequate",
+      "agrees": true
+    }
+  ]
+}

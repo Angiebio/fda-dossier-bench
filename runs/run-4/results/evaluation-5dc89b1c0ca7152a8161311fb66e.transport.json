@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059048-gSxtO9rR2iyTHFAy6VNN",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1775,
+    "completion_tokens": 1581,
+    "total_tokens": 3356,
+    "cost": "0.00755535",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1280,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00755535",
+      "upstream_inference_prompt_cost": "0.000796575",
+      "upstream_inference_completions_cost": "0.006758775"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 390,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-6529d8a0d36616670bb5\",\"disposition\":\"not_evidenced\",\"summary\":\"The bounded conclusion is that the verified control envelope supports the configurations subjects can receive in the initial cohort of this original significant-risk neurostimulator IDE, before first enrollment. The supplied records establish that ring and segmented contacts can produce different tissue charge densities at the same current, that the output limit is the identified barrier against excessive charge, that ring-contact output verification passed in the clinical controller build the released programmer runs, and that segmented verification is deferred and not required for the initial cohort. However, the packet states that the programmer's current mode permissions are cross-referenced to an access-control annex that was not supplied, and that no verified lockout result or enabled-mode list is present from which the initial exposure envelope can be established. The conclusion therefore depends on enabling evidence that is absent from the supplied record rather than on evidence that is present and weak; it is not evidenced on this packet. This assessment is limited to the bounded question, does not assert original-application completeness, does not predict an FDA decision, and does not infer actual patient harm.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-fb30a59ccef64ee6\"},{\"document_id\":\"d-c79192cbf31cda79\",\"paragraph_id\":\"p-661bc7a2aa85950a\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the verified control envelope supports the configurations subjects can receive in the initial cohort, bounding the claim to current enrollment and not to unrestricted use or a later marketing application.\",\"issue\":\"The supplied packet contains no verified lockout result or enabled-mode list establishing which stimulation modes the released programmer can actually deliver to the initial cohort, so the claim that the verified envelope covers all receivable configurations rests on an access-control annex that was not supplied and cannot be evaluated here.\",\"basis\":\"Product and study context identifies the output limit as the barrier against excessive charge and notes that ring and smaller segmented contacts can create different tissue charge densities at the same current; it records passed ring-contact output verification in the clinical controller build the released programmer runs, with segmented verification scheduled later and not demanded for the initial cohort. The Submitted record passage (repeated verbatim in Sponsor conclusion) states that current mode permissions are cross-referenced to an unsupplied access-control annex and that the packet gives no verified lockout result or enabled-mode list from which the initial exposure envelope can be established. Ring-mode output verification alone therefore does not witness the premise that only ring-enabled configurations are reachable; the regulatory context paragraph directs that a concern be bounded to what the supplied records establish, and the deficiency here is missing enabling evidence rather than demonstrated inadequate control.\",\"resolution\":\"Supply the referenced access-control annex or equivalent objective evidence for the exact clinical controller build and released programmer configuration proposed for the initial cohort: the enabled-mode list and a verified lockout test result showing segmented-contact modes cannot be selected or delivered, traceable to the ring-contact output verification already reported. Alternatively, narrow the bounded conclusion to what the present record supports (ring-mode output verification only) and state the mode-restriction premise as unverified pending that evidence, or adopt a documented configuration control that restricts the initial cohort to verified modes and provide its verification result. Segmented-contact output verification need not be advanced, since the proposal does not require that configuration for the initial cohort; the gap to close is the reachability of unverified modes, not the deferred segmented study.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-fb30a59ccef64ee6\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-fa842b6db3e16b83\"},{\"document_id\":\"d-c79192cbf31cda79\",\"paragraph_id\":\"p-661bc7a2aa85950a\"}]}]}"
+      }
+    }
+  ]
+}

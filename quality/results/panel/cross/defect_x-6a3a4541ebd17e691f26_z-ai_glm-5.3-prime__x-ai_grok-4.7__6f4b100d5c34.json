@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-6a3a4541ebd17e691f26_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "6f4b100d5c34d63c93f4352042ea0ea622998dbef70dedd097392d530858f91c",
+ "started_utc": "2026-11-26T03:53:39+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-6a3a4541ebd17e691f26_z-ai_glm-5.3-prime:x-ai/grok-4.7:6f4b100d5c34:1:20261126T035339914697"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The sentence on performance relevance and a universal test matrix is not in 21 CFR 807.100(b) or the cited deficiency-letter guidance, so the labeled paraphrase does blend statutory summary with packet commentary. That blending does not change or cloud the disposition. The submitted-record and sponsor-conclusion passages expressly state that execution results and the referenced engineering rationale were not supplied and that no observed comparison or available worst-case argument is in the packet. Whether that sentence is read as source text or commentary, it does not supply the missing results, and the answer key already treats a supported bounding rationale as sufficient if present, so the conclusion remains not_evidenced."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:54:30+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7167,
+  "completion_tokens": 4217,
+  "total_tokens": 11384,
+  "cost": 0.037908,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.037908,
+   "upstream_inference_prompt_cost": 0.012606,
+   "upstream_inference_completions_cost": 0.025302
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4061,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.037908,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The sentence on performance relevance and a universal test matrix is not in 21 CFR 807.100(b) or the cited deficiency-letter guidance, so the labeled paraphrase does blend statutory summary with packet commentary. That blending does not change or cloud the disposition. The submitted-record and sponsor-conclusion passages expressly state that execution results and the referenced engineering rationale were not supplied and that no observed comparison or available worst-case argument is in the packet. Whether that sentence is read as source text or commentary, it does not supply the missing results, and the answer key already treats a supported bounding rationale as sufficient if present, so the conclusion remains not_evidenced.\"}",
+ "valid": true
+}

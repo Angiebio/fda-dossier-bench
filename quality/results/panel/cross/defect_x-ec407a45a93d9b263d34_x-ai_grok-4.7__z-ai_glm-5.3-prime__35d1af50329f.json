@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-ec407a45a93d9b263d34_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "35d1af50329fa6c287414f8c7359910566e231d7348444232f3845d2e40141bf",
+ "started_utc": "2026-11-26T04:27:29+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-ec407a45a93d9b263d34_x-ai_grok-4.7:z-ai/glm-5.3-prime:35d1af50329f:1:20261126T042729651886"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The alleged ambiguities do not affect the assessment. The packet as a whole does identify the relevant attributes and mechanism: the product-context paragraph names Fc-mediated effector activity as the stated mechanism and afucosylation as the shifted attribute, and the 'named' attributes in the conclusion are reasonably read as those same items; no alternative reading of the conclusion changes the evidentiary picture. The inventory paragraph expressly states that references do not import unavailable results and that the inventory describes only the packet, which clarifies rather than confuses scope. The disposition 'inadequate' rests on a gap visible on the face of the packet — release-specification passes substituted for side-by-side Fc-function characterization, contrary to ICH Q5E's statement that specifications alone are generally inadequate to assess process changes — and that gap is unaffected by either drafting quibble."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:27:34+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12019,
+  "completion_tokens": 510,
+  "total_tokens": 12529,
+  "cost": 0.008434032,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.008434032,
+   "upstream_inference_prompt_cost": 0.005741232,
+   "upstream_inference_completions_cost": 0.0026928
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 316,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.008434032,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The alleged ambiguities do not affect the assessment. The packet as a whole does identify the relevant attributes and mechanism: the product-context paragraph names Fc-mediated effector activity as the stated mechanism and afucosylation as the shifted attribute, and the 'named' attributes in the conclusion are reasonably read as those same items; no alternative reading of the conclusion changes the evidentiary picture. The inventory paragraph expressly states that references do not import unavailable results and that the inventory describes only the packet, which clarifies rather than confuses scope. The disposition 'inadequate' rests on a gap visible on the face of the packet — release-specification passes substituted for side-by-side Fc-function characterization, contrary to ICH Q5E's statement that specifications alone are generally inadequate to assess process changes — and that gap is unaffected by either drafting quibble.\"}",
+ "valid": true
+}

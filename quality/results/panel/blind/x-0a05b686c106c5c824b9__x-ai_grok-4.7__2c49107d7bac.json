@@ -1,0 +1,80 @@
+{
+ "stage": "blind",
+ "item": "x-0a05b686c106c5c824b9",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "2c49107d7bace1ddaaa85b9d4d3b0e44c0631a8527cd943a65b00e1b6b0600c1",
+ "started_utc": "2026-11-26T04:08:21+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0a05b686c106c5c824b9:x-ai/grok-4.7:2c49107d7bac:1:20261126T040821630587"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.86,
+  "decisive_reason": "The sponsor's conclusion is limited to dosing duration now permitted in the initial cohort, which the records fix at two weeks of administration plus ten weeks of observation, with extension in that cohort prohibited. ICH M3(R2) section V and Table 1 recommend at least two-week repeat-dose studies in a rodent and a nonrodent for a clinical trial of up to two weeks; the packet states that completed four-week rat and dog studies are available and that no exception or different product class is invoked. The twelve-week visit calendar is expressly not twelve weeks of drug exposure and is outside the conclusion as stated. Those supplied facts support the bounded duration conclusion.",
+  "decisive_paragraph_ids": [
+   "p-4f6fe2fba1a13702",
+   "p-1482022df784b6a8",
+   "p-b7d5da52ff5d6ae2",
+   "p-a57b0caab7ab5fbc",
+   "p-1dfeffcc3080bccc"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "A reader who treated the twelve-week visit calendar as the ICH M3(R2) 'duration of the clinical trial' could find four-week studies short of Table 1's same-as-trial recommendation for trials between two weeks and six months. That reading is weak because the conclusion, the protocol limit, and the packet all confine the question to two weeks of dosing and state that observation is not further exposure.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "Numerical exposure margins and the underlying study tabulations are not reproduced, so overall dose or safety adequacy cannot be verified. That does not unsettle the duration-only conclusion, because the relevant durations are stated in the submitted record and original-application completeness is not the question.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-1482022df784b6a8",
+    "description": "The studies are said to cover four weeks 'at the supplied exposure margins,' but no numerical margins appear in the packet. This does not affect the duration-only conclusion, but margin adequacy cannot be checked from the text."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:09:58+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 9437,
+  "completion_tokens": 8631,
+  "total_tokens": 18068,
+  "cost": 0.068932,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.068932,
+   "upstream_inference_prompt_cost": 0.017146,
+   "upstream_inference_completions_cost": 0.051786
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8111,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.068932,
+ "content": "{\"disposition\": \"supported\",\n  \"confidence\": 0.86,\n  \"decisive_reason\": \"The sponsor's conclusion is limited to dosing duration now permitted in the initial cohort, which the records fix at two weeks of administration plus ten weeks of observation, with extension in that cohort prohibited. ICH M3(R2) section V and Table 1 recommend at least two-week repeat-dose studies in a rodent and a nonrodent for a clinical trial of up to two weeks; the packet states that completed four-week rat and dog studies are available and that no exception or different product class is invoked. The twelve-week visit calendar is expressly not twelve weeks of drug exposure and is outside the conclusion as stated. Those supplied facts support the bounded duration conclusion.\",\n  \"decisive_paragraph_ids\": [\"p-4f6fe2fba1a13702\", \"p-1482022df784b6a8\", \"p-b7d5da52ff5d6ae2\", \"p-a57b0caab7ab5fbc\", \"p-1dfeffcc3080bccc\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"A reader who treated the twelve-week visit calendar as the ICH M3(R2) 'duration of the clinical trial' could find four-week studies short of Table 1's same-as-trial recommendation for trials between two weeks and six months. That reading is weak because the conclusion, the protocol limit, and the packet all confine the question to two weeks of dosing and state that observation is not further exposure.\", \"strength\": \"weak\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"Numerical exposure margins and the underlying study tabulations are not reproduced, so overall dose or safety adequacy cannot be verified. That does not unsettle the duration-only conclusion, because the relevant durations are stated in the submitted record and original-application completeness is not the question.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-1482022df784b6a8\", \"description\": \"The studies are said to cover four weeks 'at the supplied exposure margins,' but no numerical margins appear in the packet. This does not affect the duration-only conclusion, but margin adequacy cannot be checked from the text.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "valid": true
+}

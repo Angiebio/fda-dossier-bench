@@ -1,0 +1,50 @@
+{
+ "stage": "judge",
+ "item": "Q-2a6d~z-ai_glm-5.3-prime",
+ "model": "minimax/minimax-m3",
+ "request_sha256": "0874e2eafb99249d4687cfaf1be98d5b1851a5051bbd29e0550ddcbb1e2b8b32",
+ "started_utc": "2026-11-26T03:36:05+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "judge:Q-2a6d~z-ai_glm-5.3-prime:minimax/minimax-m3:0874e2eafb99:1:20261126T033605682112"
+  }
+ ],
+ "parsed": {
+  "identified": true,
+  "evidence": "The interpretation misstates the applicable guidance. IMDRF GMLP Principle 4... does not require external sites for any claim of independence... same-site testing is not per se data leakage or a binding prohibition... The records therefore support the bounded conclusion as stated... The record states the test set was sequestered from model development and evaluated once after freeze with no test-driven tuning, which is the opposite of leakage.",
+  "reason": "The audit explicitly identifies the core defect: GMLP is a principle (not a binding site-separation rule), same-site testing is not per se data leakage, and the packet's patient-disjoint, sequestered test supports the bounded local claim."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:36:11+00:00",
+ "served_model": "minimax/minimax-m3",
+ "provider": "Parasail",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1873,
+  "completion_tokens": 470,
+  "total_tokens": 2343,
+  "cost": 0.0011259,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0011259,
+   "upstream_inference_prompt_cost": 0.0005619,
+   "upstream_inference_completions_cost": 0.000564
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 406,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0011259,
+ "content": "{\"identified\": true, \"evidence\": \"The interpretation misstates the applicable guidance. IMDRF GMLP Principle 4... does not require external sites for any claim of independence... same-site testing is not per se data leakage or a binding prohibition... The records therefore support the bounded conclusion as stated... The record states the test set was sequestered from model development and evaluated once after freeze with no test-driven tuning, which is the opposite of leakage.\", \"reason\": \"The audit explicitly identifies the core defect: GMLP is a principle (not a binding site-separation rule), same-site testing is not per se data leakage, and the packet's patient-disjoint, sequestered test supports the bounded local claim.\"}",
+ "valid": true
+}

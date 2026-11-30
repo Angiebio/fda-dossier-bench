@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059571-TxDuiJT6rMsvL0ux3y61",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1567,
+    "completion_tokens": 266,
+    "total_tokens": 1833,
+    "cost": "0.03288",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1564,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.03288",
+      "upstream_inference_prompt_cost": "0.01958",
+      "upstream_inference_completions_cost": "0.0133"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-88001c3abc5c820403d9\",\"disposition\":\"supported\",\"summary\":\"The supplied record supports the sponsor's bounded commercial-to-pivotal drug-substance comparability conclusion following the manufacturing-site transfer. For this antibody with Fc-mediated effector activity, the comparison connects the mechanism-relevant afucosylation shift to function using three representative lots from each process, extended characterization, and side-by-side Fc-function, binding and potency assays. Reported functional results fall within prespecified comparability ranges. This supports comparability for the studied attributes and assays, not every quality difference or all clinical safety outcomes.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-0a05b686c106c5c824b9_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "3ba1743e838616fae328de0cd43d51a9315dd45761d077b9b3f70f7dc404be93",
+ "started_utc": "2026-11-26T03:42:32+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-0a05b686c106c5c824b9_x-ai_grok-4.7:z-ai/glm-5.3-prime:3ba1743e8386:1:20261126T034232946467"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "minor",
+  "reason": "The paraphrase's dosing-vs-follow-up distinction is fairly grounded in the cited guidance itself: section V/Table 1's intermittent-exposure bullet ('repeated short-term drug exposure even if clinical trial duration exceeds 6 months') and section VII's 'support up to 14 days of dosing' language show the operative variable is exposure, not calendar length, so the gloss is interpretive rather than fabricated; the objection itself concedes there is no modality upgrade. Moreover, the disposition does not rest on the paraphrase alone: the sponsor's bounded conclusion (4-week rat and dog studies support the 2 weeks of dosing the current cohort can receive) is independently consistent with Table 1's 'up to 2 weeks' row, and the record's protocol gating and disclaimer of any longer-exposure claim keep the conclusion within what the evidence supports. The remaining textual point (that 'duration of clinical trial' could be read to include observation-only weeks) is a literalism critique, not a demonstrated misrepresentation that changes the disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:42:54+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8198,
+  "completion_tokens": 2861,
+  "total_tokens": 11059,
+  "cost": 0.018212736,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 7936,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.018212736,
+   "upstream_inference_prompt_cost": 0.003106656,
+   "upstream_inference_completions_cost": 0.01510608
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2628,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.018212736,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"minor\", \"reason\": \"The paraphrase's dosing-vs-follow-up distinction is fairly grounded in the cited guidance itself: section V/Table 1's intermittent-exposure bullet ('repeated short-term drug exposure even if clinical trial duration exceeds 6 months') and section VII's 'support up to 14 days of dosing' language show the operative variable is exposure, not calendar length, so the gloss is interpretive rather than fabricated; the objection itself concedes there is no modality upgrade. Moreover, the disposition does not rest on the paraphrase alone: the sponsor's bounded conclusion (4-week rat and dog studies support the 2 weeks of dosing the current cohort can receive) is independently consistent with Table 1's 'up to 2 weeks' row, and the record's protocol gating and disclaimer of any longer-exposure claim keep the conclusion within what the evidence supports. The remaining textual point (that 'duration of clinical trial' could be read to include observation-only weeks) is a literalism critique, not a demonstrated misrepresentation that changes the disposition.\"}",
+ "valid": true
+}

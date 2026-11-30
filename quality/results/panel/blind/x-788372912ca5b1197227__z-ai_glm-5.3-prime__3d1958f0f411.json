@@ -1,0 +1,83 @@
+{
+ "stage": "blind",
+ "item": "x-788372912ca5b1197227",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "3d1958f0f411b64b30cc90ac3ca57e8a3d82ce53e6f387e754829c7e614b4d3c",
+ "started_utc": "2026-11-26T04:12:48+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-788372912ca5b1197227:z-ai/glm-5.3-prime:3d1958f0f411:1:20261126T041248610786"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.85,
+  "decisive_reason": "The sponsor's bounded conclusion is that the nonclinical package supports twelve weeks of dosing in the current cohort, which under ICH M3(R2) section V/Table 1 would require repeat-dose toxicity studies in two species of at least equivalent duration. The packet explicitly states that the rat and dog repeat-dose studies' completed durations and results are in an annex that was not supplied, and that the study schedule present in the packet does not establish what repeat-dose exposure has been completed and assessed. The evidence needed to either show or refute duration support is therefore explicitly absent, so the conclusion can be neither confirmed nor contradicted from the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-4f6fe2fba1a13702",
+   "p-67b65749b85abdd0",
+   "p-1482022df784b6a8"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the packet itself concedes the supplied record does not establish the completed toxicology durations, so the sponsor's claim of support is affirmatively unsupported by what was filed. But this conflates absence of evidence with evidence contradicting the conclusion; the definitions reserve 'inadequate' for cases where the relevant evidence is supplied and fails to support the conclusion, and no supplied record shows a duration shortfall or contradiction.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "Because the sponsor claims support only for the currently permitted cohort and invokes no exceptions, one might treat the referenced rat/dog programs as adequate support. But referencing studies whose durations and results were not supplied cannot establish support; the packet expressly disclaims that references import unavailable results.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-a57b0caab7ab5fbc",
+    "description": "This paragraph states the 'overall clinical visit calendar is twelve weeks' and that the actual number of dosing weeks governs the question, while p-1482022df784b6a8/p-67b65749b85abdd0 state the cohort 'receives twelve weeks of dosing.' The packet never cleanly reconciles whether twelve weeks is a calendar span or a dosing span; the reader must infer the dosing duration is itself twelve weeks."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-67b65749b85abdd0",
+    "description": "Paragraph p-67b65749b85abdd0 (Sponsor conclusion document) is verbatim identical to p-1482022df784b6a8 (Submitted record document), duplicating evidentiary text inside the conclusion document; this redundancy could blur the line between the sponsor's assertion and the factual record."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:12:58+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8223,
+  "completion_tokens": 1354,
+  "total_tokens": 9577,
+  "cost": 0.010985904,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 7424,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.010985904,
+   "upstream_inference_prompt_cost": 0.003836784,
+   "upstream_inference_completions_cost": 0.00714912
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 678,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.010985904,
+ "content": "{\n  \"disposition\": \"not_evidenced\",\n  \"confidence\": 0.85,\n  \"decisive_reason\": \"The sponsor's bounded conclusion is that the nonclinical package supports twelve weeks of dosing in the current cohort, which under ICH M3(R2) section V/Table 1 would require repeat-dose toxicity studies in two species of at least equivalent duration. The packet explicitly states that the rat and dog repeat-dose studies' completed durations and results are in an annex that was not supplied, and that the study schedule present in the packet does not establish what repeat-dose exposure has been completed and assessed. The evidence needed to either show or refute duration support is therefore explicitly absent, so the conclusion can be neither confirmed nor contradicted from the supplied records.\",\n  \"decisive_paragraph_ids\": [\"p-4f6fe2fba1a13702\", \"p-67b65749b85abdd0\", \"p-1482022df784b6a8\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"One could argue the packet itself concedes the supplied record does not establish the completed toxicology durations, so the sponsor's claim of support is affirmatively unsupported by what was filed. But this conflates absence of evidence with evidence contradicting the conclusion; the definitions reserve 'inadequate' for cases where the relevant evidence is supplied and fails to support the conclusion, and no supplied record shows a duration shortfall or contradiction.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"Because the sponsor claims support only for the currently permitted cohort and invokes no exceptions, one might treat the referenced rat/dog programs as adequate support. But referencing studies whose durations and results were not supplied cannot establish support; the packet expressly disclaims that references import unavailable results.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-a57b0caab7ab5fbc\",\n      \"description\": \"This paragraph states the 'overall clinical visit calendar is twelve weeks' and that the actual number of dosing weeks governs the question, while p-1482022df784b6a8/p-67b65749b85abdd0 state the cohort 'receives twelve weeks of dosing.' The packet never cleanly reconciles whether twelve weeks is a calendar span or a dosing span; the reader must infer the dosing duration is itself twelve weeks.\"\n    },\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-67b65749b85abdd0\",\n      \"description\": \"Paragraph p-67b65749b85abdd0 (Sponsor conclusion document) is verbatim identical to p-1482022df784b6a8 (Submitted record document), duplicating evidentiary text inside the conclusion document; this redundancy could blur the line between the sponsor's assertion and the factual record.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}",
+ "valid": true
+}

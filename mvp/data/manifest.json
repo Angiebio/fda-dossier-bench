@@ -1,0 +1,124 @@
+{
+  "aggregation_order": "Average variants within each family, then families within each route, then apply route weights. No inferential rank or independent-packet confidence interval.",
+  "authoring_lineage": {
+    "candidate_overlap": [
+      "anthropic/claude-fable-5.2",
+      "openai/gpt-6-astra"
+    ],
+    "pattern_author": "Anthropic Claude Fable 5.2",
+    "renderer": "OpenAI GPT-family; exact deployment identity not independently attested"
+  },
+  "cell_weights_for_descriptive_macro": {
+    "device_investigation": 0.25,
+    "device_marketing": 0.25,
+    "drug_investigation": 0.25,
+    "drug_marketing": 0.25
+  },
+  "dependence": "Thirty packets are ten dependent scenario triplets, not thirty independent families.",
+  "expert_correctness": null,
+  "expert_gold": false,
+  "families": 10,
+  "family_cells": {
+    "device_investigation": 2,
+    "device_marketing": 3,
+    "drug_investigation": 3,
+    "drug_marketing": 2
+  },
+  "files": {
+    "pattern-records.json": {
+      "bytes": 56438,
+      "sha256": "90bd8001b0f75cf8f2f10ddd0d89fff2e4819056358b561668b834f26c269338"
+    },
+    "private-gold.jsonl": {
+      "bytes": 133890,
+      "sha256": "f5f5980a1f4a907c5de4e182a034a3733f7dd8b3b6acb72479934a75e058a938"
+    },
+    "public-packets.jsonl": {
+      "bytes": 124221,
+      "sha256": "7cd3bfc4819912f13805186c6b80cd3bf7ba0c0094279f3c9be44912ea7acad4"
+    }
+  },
+  "human_gate_interaction": "Builder does not modify pattern intake, reviewer registry or release approvals.",
+  "human_validation": "pending",
+  "label": "agent-drafted patterns, expert adjudication pending",
+  "leakage_diagnostics": {
+    "balanced_chance_accuracy": 0.3333333333333333,
+    "interpretation": "Natural prose has residual length variation; report this diagnostic, not a claim of no leakage. These are dependent synthetic development triplets.",
+    "length_only_held_family_accuracy": 0.3,
+    "length_only_held_family_correct": 9,
+    "length_only_held_family_count": 30,
+    "length_profiles": {
+      "AI01": {
+        "packet_text_max_min_ratio": 1.0146831530139104,
+        "record_char_max_min_ratio": 1.0541310541310542,
+        "record_word_max_min_ratio": 1.0392156862745099
+      },
+      "B01": {
+        "packet_text_max_min_ratio": 1.0319148936170213,
+        "record_char_max_min_ratio": 1.1135135135135135,
+        "record_word_max_min_ratio": 1.0851063829787233
+      },
+      "D01": {
+        "packet_text_max_min_ratio": 1.0348376880443388,
+        "record_char_max_min_ratio": 1.1818181818181819,
+        "record_word_max_min_ratio": 1.0434782608695652
+      },
+      "D02": {
+        "packet_text_max_min_ratio": 1.0232558139534884,
+        "record_char_max_min_ratio": 1.0833333333333333,
+        "record_word_max_min_ratio": 1.08
+      },
+      "I01": {
+        "packet_text_max_min_ratio": 1.0131624523727052,
+        "record_char_max_min_ratio": 1.0601265822784811,
+        "record_word_max_min_ratio": 1.0227272727272727
+      },
+      "I02": {
+        "packet_text_max_min_ratio": 1.016108520559559,
+        "record_char_max_min_ratio": 1.0591900311526479,
+        "record_word_max_min_ratio": 1.0425531914893618
+      },
+      "K01": {
+        "packet_text_max_min_ratio": 1.0082908163265305,
+        "record_char_max_min_ratio": 1.0328282828282829,
+        "record_word_max_min_ratio": 1.0784313725490196
+      },
+      "N01": {
+        "packet_text_max_min_ratio": 1.0076952674105426,
+        "record_char_max_min_ratio": 1.0316455696202531,
+        "record_word_max_min_ratio": 1.0416666666666667
+      },
+      "NC01": {
+        "packet_text_max_min_ratio": 1.0360824742268042,
+        "record_char_max_min_ratio": 1.1424418604651163,
+        "record_word_max_min_ratio": 1.0555555555555556
+      },
+      "P01": {
+        "packet_text_max_min_ratio": 1.0195157209974701,
+        "record_char_max_min_ratio": 1.0791788856304985,
+        "record_word_max_min_ratio": 1.04
+      }
+    },
+    "lengths_exactly_matched": false,
+    "structural_triplets_matched": true
+  },
+  "mechanical_scoring": "Candidate disposition agreement and private required-witness coverage only; no entailment, scientific correctness or semantic F1.",
+  "model_calls": 0,
+  "packets": 30,
+  "route_weights_for_descriptive_macro": {
+    "510(k)": 0.125,
+    "BLA": 0.125,
+    "IDE": 0.25,
+    "IND": 0.25,
+    "NDA": 0.125,
+    "PMA": 0.125
+  },
+  "schema_version": "0.4-synthetic-mvp",
+  "seed": 20261118,
+  "semantic_score": null,
+  "source_snapshot": {
+    "path": "reviews/flame-synthetic-feedback-18NOV2026/synthetic-pattern-feedback-flame-r2-25NOV2026.json",
+    "sha256": "fe3cf7305f90e6e05dd1f5e6829c5cf2c822d687e69af9282b4e4d7717bf62d0"
+  },
+  "variants_per_family": 3
+}

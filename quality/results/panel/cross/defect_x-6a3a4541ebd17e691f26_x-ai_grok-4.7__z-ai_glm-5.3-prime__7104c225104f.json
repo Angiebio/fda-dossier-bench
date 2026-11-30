@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-6a3a4541ebd17e691f26_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "7104c225104f698e1169a63d5244ee05f466dce348074999d6c4c8f534c628f7",
+ "started_utc": "2026-11-26T03:53:08+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-6a3a4541ebd17e691f26_x-ai_grok-4.7:z-ai/glm-5.3-prime:7104c225104f:1:20261126T035308414373"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The paraphrased sentence is a loose interpretive gloss rather than a verbatim holding, but it is consistent with, and reasonably derived from, the cited sources: 21 CFR 807.100(b)(2)(ii)(B) requires data (including clinical data only 'if deemed necessary') demonstrating safety and effectiveness on a case-specific basis, and the deficiency-letter guidance's least-burdensome principle ('minimum amount of information necessary') and requirement that each deficiency state a specific scientific issue and its impact on the decision both embody determination-specific rather than universal relevance. More importantly, the answer key's disposition does not rest on this paragraph at all: it rests on the uncontested, explicit statement in d-6f9c4cbb70a39895 and the sponsor-conclusion record that execution results and the engineering rationale were not supplied, so no reading of the paraphrase could change the not_evidenced outcome or render it ambiguous."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:53:23+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5864,
+  "completion_tokens": 1879,
+  "total_tokens": 7743,
+  "cost": 0.013579488,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013579488,
+   "upstream_inference_prompt_cost": 0.003658368,
+   "upstream_inference_completions_cost": 0.00992112
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1664,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.013579488,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The paraphrased sentence is a loose interpretive gloss rather than a verbatim holding, but it is consistent with, and reasonably derived from, the cited sources: 21 CFR 807.100(b)(2)(ii)(B) requires data (including clinical data only 'if deemed necessary') demonstrating safety and effectiveness on a case-specific basis, and the deficiency-letter guidance's least-burdensome principle ('minimum amount of information necessary') and requirement that each deficiency state a specific scientific issue and its impact on the decision both embody determination-specific rather than universal relevance. More importantly, the answer key's disposition does not rest on this paragraph at all: it rests on the uncontested, explicit statement in d-6f9c4cbb70a39895 and the sponsor-conclusion record that execution results and the engineering rationale were not supplied, so no reading of the paraphrase could change the not_evidenced outcome or render it ambiguous.\"}",
+ "valid": true
+}

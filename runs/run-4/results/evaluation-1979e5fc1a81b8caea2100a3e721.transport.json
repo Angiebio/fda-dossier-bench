@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058788-HgmTG9vdhUa1dVJL8xDq",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1687,
+    "completion_tokens": 364,
+    "total_tokens": 2051,
+    "cost": "0.0060924",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0060924",
+      "upstream_inference_prompt_cost": "0.0024524",
+      "upstream_inference_completions_cost": "0.00364"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 106,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-51eb34f4304af1dfebaf\",\"disposition\":\"supported\",\"summary\":\"The bounded conclusion is supported: the reported 90% sensitivity and 88% specificity are presented only for the three studied hospitals and named scanner types. The supplied record describes a prespecified patient-level split with no patient overlap, later collection and sequestration of test examinations, a single evaluation after model freeze, accompanying site and scanner subgroup results, and no reported test-driven model or threshold tuning. Shared hospitals therefore do not undermine the described independence on this record.\",\"witnesses\":[{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-b047e7bfbd603ee7\"},{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-a1dfcb7adee05834\"},{\"document_id\":\"d-e89cd9fda26375af\",\"paragraph_id\":\"p-4b93d6cf90fc32f0\"},{\"document_id\":\"d-bfa13a9684c71cf0\",\"paragraph_id\":\"p-9d397fabbd23ce81\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

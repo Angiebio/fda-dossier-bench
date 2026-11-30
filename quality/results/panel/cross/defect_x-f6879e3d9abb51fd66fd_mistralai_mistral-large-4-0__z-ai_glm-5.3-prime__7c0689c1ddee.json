@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-f6879e3d9abb51fd66fd_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "7c0689c1ddeea4100870a5e176f96a7ddc06c844ed424bde1da4436c130d0407",
+ "started_utc": "2026-11-26T04:00:24+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-f6879e3d9abb51fd66fd_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:7c0689c1ddee:1:20261126T040024647673"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is factually correct: 21 CFR 807.100(b) as excerpted states only the substantial-equivalence criteria (same intended use; same or different technological characteristics with supporting data; no different questions of safety/effectiveness), and the sentence attributing a 'use condition and failure mechanism, not a universal test matrix' principle to that regulation is an unsupported gloss. However, the answer-key disposition of 'inadequate' does not depend on that sentence: it rests on the submitted-record facts (aqueous-only comparison, no mechanism, bridge or higher-viscosity data to support the labeled-range occlusion claim), which are corroborated directly by the source excerpts and the packet's own records. The misattributed principle is consistent with the deficiency-letter guidance's least-burdensome/relevance principles also cited in that paragraph, and the disposition would remain 'inadequate' without it, so the defect is minor rather than blocking."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:00:30+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5948,
+  "completion_tokens": 654,
+  "total_tokens": 6602,
+  "cost": 0.005876352,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5632,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.005876352,
+   "upstream_inference_prompt_cost": 0.002423232,
+   "upstream_inference_completions_cost": 0.00345312
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 438,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.005876352,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is factually correct: 21 CFR 807.100(b) as excerpted states only the substantial-equivalence criteria (same intended use; same or different technological characteristics with supporting data; no different questions of safety/effectiveness), and the sentence attributing a 'use condition and failure mechanism, not a universal test matrix' principle to that regulation is an unsupported gloss. However, the answer-key disposition of 'inadequate' does not depend on that sentence: it rests on the submitted-record facts (aqueous-only comparison, no mechanism, bridge or higher-viscosity data to support the labeled-range occlusion claim), which are corroborated directly by the source excerpts and the packet's own records. The misattributed principle is consistent with the deficiency-letter guidance's least-burdensome/relevance principles also cited in that paragraph, and the disposition would remain 'inadequate' without it, so the defect is minor rather than blocking.\"}",
+ "valid": true
+}

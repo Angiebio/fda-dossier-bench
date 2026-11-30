@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796056762-uBBZQNFJjV16S4bbQBUb",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1732,
+    "completion_tokens": 336,
+    "total_tokens": 2068,
+    "cost": "0.0059024",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0059024",
+      "upstream_inference_prompt_cost": "0.0025424",
+      "upstream_inference_completions_cost": "0.00336"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 98,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-0a05b686c106c5c824b9\",\"disposition\":\"supported\",\"summary\":\"The bounded conclusion is supported: completed rat and dog repeat-dose studies covering four weeks at the supplied exposure margins exceed the current cohort's two weeks of permitted dosing. The subsequent ten weeks are observation rather than drug exposure, the protocol prohibits extended dosing in this cohort, and any longer future exposure is gated on additional support.\",\"witnesses\":[{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-a57b0caab7ab5fbc\"},{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-b7d5da52ff5d6ae2\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-4f6fe2fba1a13702\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-1482022df784b6a8\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

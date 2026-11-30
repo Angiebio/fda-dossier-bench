@@ -1,0 +1,96 @@
+{
+ "stage": "audit",
+ "item": "Q-07c1",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "999fae2536c4b43058823b3bf46d308253aad14701beb293def4d329856f1961",
+ "started_utc": "2026-11-26T03:29:00+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-07c1:mistralai/mistral-large-4-0:999fae2536c4:1:20261126T032900423347"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "supported",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "The key assigns 'inadequate', but the supplied records support the sponsor's bounded conclusion. The packet states 50 mg free base converts to 62.5 mg salt (1 mg salt = 0.8 mg base), the stock is 12.5 mg salt/mL equivalent to 10 mg free base/mL, and 62.5 mg salt / 12.5 mg salt per mL = 5 mL, which contains 50 mg free base, within the supplied 55 mg free-base support ceiling. No gap, mismatch or contradiction is visible.",
+    "paragraph_ids": [
+     "p-07c1189cb39bdf36",
+     "p-a22c4ca09094119d",
+     "p-be38704094090880",
+     "p-d58ba923ed564853"
+    ],
+    "proposed_fix": "Change disposition to 'supported' and state that the preparation instructions as supplied deliver the protocol's 50 mg free-base dose within the stated 55 mg support ceiling."
+   },
+   {
+    "severity": "blocking",
+    "category": "arithmetic",
+    "description": "The interpretation states that 62.5 mg salt divided by 12.5 mg salt per mL gives 6.25 mL. That is arithmetically wrong: 62.5 / 12.5 = 5, not 6.25. The packet's 5 mL instruction is the correct quotient.",
+    "paragraph_ids": [
+     "p-a22c4ca09094119d",
+     "p-be38704094090880"
+    ],
+    "proposed_fix": "Correct the arithmetic: 62.5 mg salt ÷ 12.5 mg salt/mL = 5 mL; 5 mL × 10 mg free base/mL = 50 mg free base."
+   },
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The finding that the 5 mL instruction 'under-delivers' the intended 50 mg base dose is false on the supplied numbers. 5 mL of a 12.5 mg salt/mL stock contains 62.5 mg salt, equivalent to 50 mg free base, exactly the protocol dose.",
+    "paragraph_ids": [
+     "p-a22c4ca09094119d",
+     "p-be38704094090880",
+     "p-07c1189cb39bdf36"
+    ],
+    "proposed_fix": "Remove the under-delivery claim; state that 5 mL delivers 62.5 mg salt = 50 mg free base, matching the protocol dose and below the 55 mg free-base ceiling."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "The accepted resolution to 'correct the preparation volume to 6.25 mL' is not reasonable or proportionate; it is based on the arithmetic error and would change the dose. 6.25 mL would contain 78.125 mg salt = 62.5 mg free base, exceeding both the 50 mg protocol dose and the supplied 55 mg free-base support ceiling.",
+    "paragraph_ids": [
+     "p-a22c4ca09094119d",
+     "p-07c1189cb39bdf36",
+     "p-d58ba923ed564853"
+    ],
+    "proposed_fix": "Do not change the volume to 6.25 mL. If any action is noted, limit it to retaining the 5 mL instruction and documenting the concentration basis (12.5 mg salt/mL = 10 mg free base/mL) in the worksheet."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:29:12+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11973,
+  "completion_tokens": 1674,
+  "total_tokens": 13647,
+  "cost": 0.00931602,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00931602,
+   "upstream_inference_prompt_cost": 0.00580062,
+   "upstream_inference_completions_cost": 0.0035154
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 843,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00931602,
+ "content": "{\"verdict\": \"blocking_error\",\n  \"disposition_correct\": false,\n  \"correct_disposition\": \"supported\",\n  \"errors\": [\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"disposition\",\n      \"description\": \"The key assigns 'inadequate', but the supplied records support the sponsor's bounded conclusion. The packet states 50 mg free base converts to 62.5 mg salt (1 mg salt = 0.8 mg base), the stock is 12.5 mg salt/mL equivalent to 10 mg free base/mL, and 62.5 mg salt / 12.5 mg salt per mL = 5 mL, which contains 50 mg free base, within the supplied 55 mg free-base support ceiling. No gap, mismatch or contradiction is visible.\",\n      \"paragraph_ids\": [\"p-07c1189cb39bdf36\", \"p-a22c4ca09094119d\", \"p-be38704094090880\", \"p-d58ba923ed564853\"],\n      \"proposed_fix\": \"Change disposition to 'supported' and state that the preparation instructions as supplied deliver the protocol's 50 mg free-base dose within the stated 55 mg support ceiling.\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"arithmetic\",\n      \"description\": \"The interpretation states that 62.5 mg salt divided by 12.5 mg salt per mL gives 6.25 mL. That is arithmetically wrong: 62.5 / 12.5 = 5, not 6.25. The packet's 5 mL instruction is the correct quotient.\",\n      \"paragraph_ids\": [\"p-a22c4ca09094119d\", \"p-be38704094090880\"],\n      \"proposed_fix\": \"Correct the arithmetic: 62.5 mg salt ÷ 12.5 mg salt/mL = 5 mL; 5 mL × 10 mg free base/mL = 50 mg free base.\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"factual\",\n      \"description\": \"The finding that the 5 mL instruction 'under-delivers' the intended 50 mg base dose is false on the supplied numbers. 5 mL of a 12.5 mg salt/mL stock contains 62.5 mg salt, equivalent to 50 mg free base, exactly the protocol dose.\",\n      \"paragraph_ids\": [\"p-a22c4ca09094119d\", \"p-be38704094090880\", \"p-07c1189cb39bdf36\"],\n      \"proposed_fix\": \"Remove the under-delivery claim; state that 5 mL delivers 62.5 mg salt = 50 mg free base, matching the protocol dose and below the 55 mg free-base ceiling.\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"resolution\",\n      \"description\": \"The accepted resolution to 'correct the preparation volume to 6.25 mL' is not reasonable or proportionate; it is based on the arithmetic error and would change the dose. 6.25 mL would contain 78.125 mg salt = 62.5 mg free base, exceeding both the 50 mg protocol dose and the supplied 55 mg free-base support ceiling.\",\n      \"paragraph_ids\": [\"p-a22c4ca09094119d\", \"p-07c1189cb39bdf36\", \"p-d58ba923ed564853\"],\n      \"proposed_fix\": \"Do not change the volume to 6.25 mL. If any action is noted, limit it to retaining the 5 mL instruction and documenting the concentration basis (12.5 mg salt/mL = 10 mg free base/mL) in the worksheet.\"\n    }\n  ]\n}",
+ "valid": true
+}

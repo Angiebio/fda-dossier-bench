@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060866-yCiwfmaKeAA1qcEc7X0U",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1527,
+    "completion_tokens": 580,
+    "total_tokens": 2107,
+    "cost": "0.04808",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1524,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.04808",
+      "upstream_inference_prompt_cost": "0.01908",
+      "upstream_inference_completions_cost": "0.029"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 33,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-f342e8ad274460e16cb7\",\"disposition\":\"not_evidenced\",\"summary\":\"The supplied records do not establish that revision-A prior investigation results apply to revision B in the initial cohort. The only offered bridge references an unavailable configuration annex, leaving the tested energy-control identifiers and clinical changes unresolved. This is an evidence gap, not evidence that revision B is unsafe or that the revisions differ in a safety-relevant way.\",\"witnesses\":[{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"}],\"findings\":[{\"submitted\":\"The sponsor relies on revision-A bench and animal evidence for the initial revision-B clinical cohort and concludes that those prior investigation results apply. The supplied version history is the only offered configuration bridge.\",\"issue\":\"Applicability to revision B is not evidenced because the referenced configuration annex was not supplied and no alternative configuration mapping is available.\",\"basis\":\"The records cannot resolve the affected features or tested energy-control identifiers. Energy limits and thermal feedback are relevant to tissue injury, but revision letters alone do not establish whether those features changed. Separate packaging, hardware, and firmware identifiers also prevent treating the revision letter as a sufficient configuration mapping. The missing information precludes verifying applicability without establishing an actual technical deficiency or patient harm.\",\"resolution\":\"Supply the referenced annex or an equivalent traceable mapping of the tested revision-A configurations to the intended revision-B clinical configuration, identifying affected features and energy-control hardware and firmware. Use that mapping to justify applicability of the existing results; if relevant differences are identified, provide targeted supporting evidence or limit the conclusion accordingly.\",\"witnesses\":[{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"}]}]}"
+      }
+    }
+  ]
+}

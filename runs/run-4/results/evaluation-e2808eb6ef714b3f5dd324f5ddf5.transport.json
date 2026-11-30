@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796056666-k8xCRnZDnDFdcyBuR72H",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2704,
+    "completion_tokens": 602,
+    "total_tokens": 3306,
+    "cost": "0.045712",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.045712",
+      "upstream_inference_prompt_cost": "0.021632",
+      "upstream_inference_completions_cost": "0.02408"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-0a05b686c106c5c824b9\",\"disposition\":\"supported\",\"summary\":\"The sponsor's bounded conclusion is supported on the supplied records. The claim is limited to the dosing duration the currently authorized cohort can receive, which is two weeks of dosing followed by ten weeks of observation. Completed rat and dog repeat-dose studies cover four weeks at the supplied exposure margins, which equals or exceeds the two-week human dosing duration under the paraphrased ICH M3(R2) duration principle. The twelve-week visit calendar is not twelve weeks of drug exposure, the protocol prohibits extending dosing in this cohort, and any longer future cohort is gated on additional support. The product is a conventional small molecule in healthy adults, and no exception or alternative framework is invoked or needed. This assessment is confined to the duration question and does not evaluate the underlying study reports, findings or exposure margins, which are not in the packet.\",\"witnesses\":[{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-a57b0caab7ab5fbc\"},{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-b7d5da52ff5d6ae2\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-4f6fe2fba1a13702\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-1482022df784b6a8\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-67b65749b85abdd0\"},{\"document_id\":\"d-475ace12887b3c01\",\"paragraph_id\":\"p-1dfeffcc3080bccc\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

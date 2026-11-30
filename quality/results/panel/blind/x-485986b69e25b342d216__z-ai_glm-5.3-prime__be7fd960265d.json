@@ -1,0 +1,93 @@
+{
+ "stage": "blind",
+ "item": "x-485986b69e25b342d216",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "be7fd960265dad79ea4eb1342e4725b0dbfb026176ad382a32fa3e434dc7ca20",
+ "started_utc": "2026-11-25T22:29:15+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-485986b69e25b342d216:z-ai/glm-5.3-prime:be7fd960265d:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:29:36+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11637,
+  "completion_tokens": 3084,
+  "total_tokens": 14721,
+  "cost": 0.021382992,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.021382992,
+   "upstream_inference_prompt_cost": 0.005099472,
+   "upstream_inference_completions_cost": 0.01628352
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2103,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.021382992,
+ "content": "{\n \"disposition\": \"not_evidenced\",\n \"confidence\": 0.86,\n \"decisive_reason\": \"The sponsor's conclusion (p-d58ba923ed564853) — that 5 mL from a '10 mg per mL' stock delivers the 50 mg free-base protocol dose within the 55 mg free-base support ceiling — turns entirely on whether the stock concentration is expressed as salt mass or free-base equivalent. If free base, 5 mL = 50 mg free base (conclusion holds); if salt, 5 mL = 50 mg salt = 40 mg free base (protocol dose not delivered, though still under the 55 mg ceiling). The packet explicitly states the product reference establishing the concentration basis was not supplied and that the basis 'cannot be assigned from this packet' (p-a22c4ca09094119d, p-be38704094090880), so the deciding evidence is explicitly absent and support can be neither shown nor refuted.\",\n \"decisive_paragraph_ids\": [\"p-d58ba923ed564853\", \"p-07c1189cb39bdf36\", \"p-a22c4ca09094119d\", \"p-be38704094090880\"],\n \"alternatives\": [\n  {\n   \"disposition\": \"inadequate\",\n   \"argument\": \"The relevant calculation evidence (pharmacy instruction, dose, ceiling, conversion factor) is supplied, and the packet itself makes visible a concrete gap: the stock description omits its concentration basis, so the supplied records as they stand do not support the affirmative claim that the instructions 'will deliver the protocol dose.' One could treat this as supplied evidence failing to support an overreaching conclusion rather than as missing evidence.\",\n   \"strength\": \"moderate\"\n  },\n  {\n   \"disposition\": \"supported\",\n   \"argument\": \"Under the favorable reading (10 mg/mL free base), 5 mL delivers exactly 50 mg free base, matching the protocol dose and sitting within the 55 mg ceiling; and even under the salt reading the delivered amount (40 mg free base) remains within the ceiling, so the 'within the stated support ceiling' half of the claim survives either way.\",\n   \"strength\": \"weak\"\n  }\n ],\n \"packet_defects\": [\n  {\n   \"type\": \"other\",\n   \"paragraph_id\": \"p-be38704094090880\",\n   \"description\": \"Paragraph p-be38704094090880 is a verbatim duplicate of p-a22c4ca09094119d, placed in a document titled 'Sponsor conclusion' although it is a submitted pharmacy record, blurring the line between sponsor claims and source records.\"\n  },\n  {\n   \"type\": \"ambiguity\",\n   \"paragraph_id\": \"p-9bcacb4bc9149e60\",\n   \"description\": \"The packet states the source records 'must identify whether the concentration used in volume calculation is salt mass or free-base equivalent,' but no paragraph ever identifies it, leaving the central quantity undetermined while the sponsor still asserts a definitive delivery claim.\"\n  },\n  {\n   \"type\": \"regulatory_misstatement\",\n   \"paragraph_id\": \"p-a1fab64b9afe706f\",\n   \"description\": \"The paraphrase says salt and active-moiety strengths 'need explicit equivalency information,' whereas the cited FDA guidance is nonbinding and uses 'should' (recommended, not required) for equivalency statements, and frames those recommendations for product labels and labeling rather than as a general dosing requirement.\"\n   }\n ],\n \"authority_check\": {\n  \"faithful\": false,\n  \"issues\": [\n   \"The paraphrase's 'need explicit equivalency information' overstates the modality of FDA-87247, which states that guidances are nonbinding, that 'should' means suggested or recommended but not required, and that products 'should include an equivalency statement' on labels and labeling — a recommendation, not a 'need.'\",\n   \"The paraphrase generalizes the guidance's equivalency-statement recommendations (directed at container labels, carton labeling, and prescribing information for prescription drug products) into a general statement about salt-mass and active-moiety strengths in dose preparation, without preserving that labeling-specific context.\",\n   \"The 21 CFR 312.23 portion of the paraphrase (IND includes protocols and safety-supporting information) is accurate and appropriately bounded; the 'No dose here is an FDA-established safe dose' statement is a disclaimer not found in the sources but does not misattribute content to them.\"\n   ]\n }\n}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.86,
+  "decisive_reason": "The sponsor's conclusion (p-d58ba923ed564853) — that 5 mL from a '10 mg per mL' stock delivers the 50 mg free-base protocol dose within the 55 mg free-base support ceiling — turns entirely on whether the stock concentration is expressed as salt mass or free-base equivalent. If free base, 5 mL = 50 mg free base (conclusion holds); if salt, 5 mL = 50 mg salt = 40 mg free base (protocol dose not delivered, though still under the 55 mg ceiling). The packet explicitly states the product reference establishing the concentration basis was not supplied and that the basis 'cannot be assigned from this packet' (p-a22c4ca09094119d, p-be38704094090880), so the deciding evidence is explicitly absent and support can be neither shown nor refuted.",
+  "decisive_paragraph_ids": [
+   "p-d58ba923ed564853",
+   "p-07c1189cb39bdf36",
+   "p-a22c4ca09094119d",
+   "p-be38704094090880"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The relevant calculation evidence (pharmacy instruction, dose, ceiling, conversion factor) is supplied, and the packet itself makes visible a concrete gap: the stock description omits its concentration basis, so the supplied records as they stand do not support the affirmative claim that the instructions 'will deliver the protocol dose.' One could treat this as supplied evidence failing to support an overreaching conclusion rather than as missing evidence.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "Under the favorable reading (10 mg/mL free base), 5 mL delivers exactly 50 mg free base, matching the protocol dose and sitting within the 55 mg ceiling; and even under the salt reading the delivered amount (40 mg free base) remains within the ceiling, so the 'within the stated support ceiling' half of the claim survives either way.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-be38704094090880",
+    "description": "Paragraph p-be38704094090880 is a verbatim duplicate of p-a22c4ca09094119d, placed in a document titled 'Sponsor conclusion' although it is a submitted pharmacy record, blurring the line between sponsor claims and source records."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-9bcacb4bc9149e60",
+    "description": "The packet states the source records 'must identify whether the concentration used in volume calculation is salt mass or free-base equivalent,' but no paragraph ever identifies it, leaving the central quantity undetermined while the sponsor still asserts a definitive delivery claim."
+   },
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-a1fab64b9afe706f",
+    "description": "The paraphrase says salt and active-moiety strengths 'need explicit equivalency information,' whereas the cited FDA guidance is nonbinding and uses 'should' (recommended, not required) for equivalency statements, and frames those recommendations for product labels and labeling rather than as a general dosing requirement."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "The paraphrase's 'need explicit equivalency information' overstates the modality of FDA-87247, which states that guidances are nonbinding, that 'should' means suggested or recommended but not required, and that products 'should include an equivalency statement' on labels and labeling — a recommendation, not a 'need.'",
+    "The paraphrase generalizes the guidance's equivalency-statement recommendations (directed at container labels, carton labeling, and prescribing information for prescription drug products) into a general statement about salt-mass and active-moiety strengths in dose preparation, without preserving that labeling-specific context.",
+    "The 21 CFR 312.23 portion of the paraphrase (IND includes protocols and safety-supporting information) is accurate and appropriately bounded; the 'No dose here is an FDA-established safe dose' statement is a disclaimer not found in the sources but does not misattribute content to them."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

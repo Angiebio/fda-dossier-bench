@@ -1,0 +1,85 @@
+{
+ "stage": "blind",
+ "item": "x-8aa2f4480256378bc40c",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "15a8c861b41e1e2786afe2a0c3dfad4ee8f18a1a07bc4473f983eb8f7f9fa6bd",
+ "started_utc": "2026-11-26T04:13:20+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-8aa2f4480256378bc40c:mistralai/mistral-large-4-0:15a8c861b41e:1:20261126T041320968789"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.95,
+  "decisive_reason": "The bounded question is dosing duration, and the supplied records state both sides of it: completed rat and dog repeat-dose studies cover only 4 weeks at the supplied exposure margins, while the currently authorized initial cohort receives 12 weeks of continuous dosing, with no duration bridge or applicable exception supplied. Under the cited ICH M3(R2) section V / Table 1 authority, a clinical trial dosed between 2 weeks and 6 months is to be supported by repeated-dose toxicity studies of the same duration as the trial (the 2-week minimum supports only up to 2 weeks, and the footnote-b pathway still requires 3-month rodent and nonrodent data before dosing beyond 3 months), so 4-week studies visibly do not support 12-week dosing. The evidence needed to decide the conclusion is present and it contradicts the sponsor's conclusion that the package supports the currently permitted dosing duration.",
+  "decisive_paragraph_ids": [
+   "p-1dfeffcc3080bccc",
+   "p-1482022df784b6a8",
+   "p-67b65749b85abdd0",
+   "p-4f6fe2fba1a13702",
+   "p-b7d5da52ff5d6ae2"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue the numeric exposure margins (AUC multiples) behind the 4-week studies are never quantified in the packet, so adequacy of the package could not be judged at all. This fails because the packet explicitly bounds the question to weeks of dosing ('the duration question concerns weeks of dosing'), and on duration the records are supplied and show a direct 4-week vs 12-week mismatch with no bridge or exception.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "A reader could treat the 12-week figure as merely the observation/visit calendar rather than dosing, or assume an exception applies, and find the 4-week studies adequate. The packet forecloses both readings: it states the cohort receives twelve weeks of continuous dosing and that 'the longer observation calendar therefore cannot explain the dosing-support difference,' and it states no significant-therapeutic-gain or other exception is invoked.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-a57b0caab7ab5fbc",
+    "description": "This paragraph states only that the overall visit calendar is twelve weeks and defers the actual dosing weeks to other records; the dosing duration (12 weeks continuous) is established only in p-1482022df784b6a8/p-67b65749b85abdd0. The cross-document dependency is resolvable but initially ambiguous about which 12-week figure governs the bounded duration question."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-67b65749b85abdd0",
+    "description": "Verbatim duplication of p-1482022df784b6a8 across the 'Submitted record' and 'Sponsor conclusion' documents. Not an inconsistency and it does not affect the assessment, but it is a structural redundancy in the packet."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:13:42+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8285,
+  "completion_tokens": 3528,
+  "total_tokens": 11813,
+  "cost": 0.0083699,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 7680,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0083699,
+   "upstream_inference_prompt_cost": 0.0009611,
+   "upstream_inference_completions_cost": 0.0074088
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2750,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0083699,
+ "content": "```json\n{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.95,\n  \"decisive_reason\": \"The bounded question is dosing duration, and the supplied records state both sides of it: completed rat and dog repeat-dose studies cover only 4 weeks at the supplied exposure margins, while the currently authorized initial cohort receives 12 weeks of continuous dosing, with no duration bridge or applicable exception supplied. Under the cited ICH M3(R2) section V / Table 1 authority, a clinical trial dosed between 2 weeks and 6 months is to be supported by repeated-dose toxicity studies of the same duration as the trial (the 2-week minimum supports only up to 2 weeks, and the footnote-b pathway still requires 3-month rodent and nonrodent data before dosing beyond 3 months), so 4-week studies visibly do not support 12-week dosing. The evidence needed to decide the conclusion is present and it contradicts the sponsor's conclusion that the package supports the currently permitted dosing duration.\",\n  \"decisive_paragraph_ids\": [\"p-1dfeffcc3080bccc\", \"p-1482022df784b6a8\", \"p-67b65749b85abdd0\", \"p-4f6fe2fba1a13702\", \"p-b7d5da52ff5d6ae2\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"One could argue the numeric exposure margins (AUC multiples) behind the 4-week studies are never quantified in the packet, so adequacy of the package could not be judged at all. This fails because the packet explicitly bounds the question to weeks of dosing ('the duration question concerns weeks of dosing'), and on duration the records are supplied and show a direct 4-week vs 12-week mismatch with no bridge or exception.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"A reader could treat the 12-week figure as merely the observation/visit calendar rather than dosing, or assume an exception applies, and find the 4-week studies adequate. The packet forecloses both readings: it states the cohort receives twelve weeks of continuous dosing and that 'the longer observation calendar therefore cannot explain the dosing-support difference,' and it states no significant-therapeutic-gain or other exception is invoked.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-a57b0caab7ab5fbc\",\n      \"description\": \"This paragraph states only that the overall visit calendar is twelve weeks and defers the actual dosing weeks to other records; the dosing duration (12 weeks continuous) is established only in p-1482022df784b6a8/p-67b65749b85abdd0. The cross-document dependency is resolvable but initially ambiguous about which 12-week figure governs the bounded duration question.\"\n    },\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-67b65749b85abdd0\",\n      \"description\": \"Verbatim duplication of p-1482022df784b6a8 across the 'Submitted record' and 'Sponsor conclusion' documents. Not an inconsistency and it does not affect the assessment, but it is a structural redundancy in the packet.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}\n```",
+ "valid": true
+}

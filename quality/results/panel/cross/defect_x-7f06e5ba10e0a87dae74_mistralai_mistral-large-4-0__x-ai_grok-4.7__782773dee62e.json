@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-7f06e5ba10e0a87dae74_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "782773dee62e02027490d24c22ca5d5230efc8c21703d1189bdd3bfc0c8936df",
+ "started_utc": "2026-11-26T03:54:31+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-7f06e5ba10e0a87dae74_mistralai_mistral-large-4-0:x-ai/grok-4.7:782773dee62e:1:20261126T035431595490"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection correctly notes that “currently allowed” is not a defined term in isolation, but it does not identify a defect that changes or clouds the bounded conclusion. The same paragraph disclaims an unconditional twelve-month shelf life and expressly includes the manual’s room-temperature bag hold, while the adjacent records fix the operative limits: use only within currently supported lot age, six-month refrigerated data with extensions gated on results before use, and a passing 24-hour bag study under the intended dilution, container, and condition. Those constraints converge on one claim, which the supplied results support. A loose phrase that the packet itself resolves is not ambiguity sufficient to displace a supported disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:55:07+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8363,
+  "completion_tokens": 3331,
+  "total_tokens": 11694,
+  "cost": 0.034984,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.034984,
+   "upstream_inference_prompt_cost": 0.014998,
+   "upstream_inference_completions_cost": 0.019986
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3173,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.034984,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection correctly notes that “currently allowed” is not a defined term in isolation, but it does not identify a defect that changes or clouds the bounded conclusion. The same paragraph disclaims an unconditional twelve-month shelf life and expressly includes the manual’s room-temperature bag hold, while the adjacent records fix the operative limits: use only within currently supported lot age, six-month refrigerated data with extensions gated on results before use, and a passing 24-hour bag study under the intended dilution, container, and condition. Those constraints converge on one claim, which the supplied results support. A loose phrase that the packet itself resolves is not ambiguity sufficient to displace a supported disposition.\"}",
+ "valid": true
+}

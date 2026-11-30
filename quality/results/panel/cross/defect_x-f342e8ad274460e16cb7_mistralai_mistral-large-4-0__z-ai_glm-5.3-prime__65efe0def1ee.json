@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-f342e8ad274460e16cb7_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "65efe0def1eeb07208ac36dc61dbde048a39443be63117317853fbaa99d975b9",
+ "started_utc": "2026-11-26T03:59:44+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-f342e8ad274460e16cb7_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:65efe0def1ee:1:20261126T035944602746"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The duplication of p-cb45d36330ce587e/p-8debdc1be53730ce is verbatim redundancy, not an inconsistency: both copies assert the same fact (the configuration annex is absent and revision-to-feature mapping cannot be resolved), so no contradiction arises and the placement does not change what the packet establishes or fails to establish. The answer key's 'not_evidenced' disposition turns on the annex's absence, which is stated identically in both locations and is unaffected by which document houses the sentence. The traceability concern about revision A versus B identifiers is minor and does not alter the analysis, since the packet uniformly states the A/B split and the missing annex independently controls the outcome."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:59:49+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3486,
+  "completion_tokens": 500,
+  "total_tokens": 3986,
+  "cost": 0.004367712,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3072,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.004367712,
+   "upstream_inference_prompt_cost": 0.001727712,
+   "upstream_inference_completions_cost": 0.00264
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 330,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.004367712,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The duplication of p-cb45d36330ce587e/p-8debdc1be53730ce is verbatim redundancy, not an inconsistency: both copies assert the same fact (the configuration annex is absent and revision-to-feature mapping cannot be resolved), so no contradiction arises and the placement does not change what the packet establishes or fails to establish. The answer key's 'not_evidenced' disposition turns on the annex's absence, which is stated identically in both locations and is unaffected by which document houses the sentence. The traceability concern about revision A versus B identifiers is minor and does not alter the analysis, since the packet uniformly states the A/B split and the missing annex independently controls the outcome.\"}",
+ "valid": true
+}

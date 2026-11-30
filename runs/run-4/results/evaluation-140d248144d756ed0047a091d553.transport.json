@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060178-TLGx4FiK2vz1hbxwcUfa",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1563,
+    "completion_tokens": 739,
+    "total_tokens": 2302,
+    "cost": "0.05648",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1560,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.05648",
+      "upstream_inference_prompt_cost": "0.01953",
+      "upstream_inference_completions_cost": "0.03695"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 26,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-d820bde61dc02c43eab6\",\n  \"disposition\": \"not_evidenced\",\n  \"summary\": \"The supplied packet does not evidence the sponsor's bounded comparability conclusion. It reports a six-lot comparison meeting criteria, but the referenced characterization and functional-assay report is unavailable. Without attribute-specific results connecting the afucosylation shift to Fc-mediated function, the proposed mechanistic bridge cannot be verified. This is an evidence-availability concern, not a demonstration of noncomparability or patient harm.\",\n  \"witnesses\": [\n    {\"document_id\": \"d-854688629ac98e2c\", \"paragraph_id\": \"p-dd50462854f0c80e\"},\n    {\"document_id\": \"d-854688629ac98e2c\", \"paragraph_id\": \"p-c554a610d9ac8688\"},\n    {\"document_id\": \"d-c5e10383c8dbfc79\", \"paragraph_id\": \"p-7b9c87f654daba63\"},\n    {\"document_id\": \"d-2df9e56b75a8dcc5\", \"paragraph_id\": \"p-10b98266f79e4845\"}\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor concludes that commercial and pivotal drug substance are comparable for the named mechanistic attributes and functional assays. The submitted summary states that three lots from each process were compared and criteria were met, but the underlying report is referenced rather than supplied.\",\n      \"issue\": \"The evidence needed to verify the functional significance of the post-change afucosylation shift is absent from the supplied packet.\",\n      \"basis\": \"Fc-mediated effector activity is part of the stated mechanism, and the context identifies afucosylation as relevant to it. The bounded conclusion therefore requires a connection between the shift and function across representative lots. A general statement that criteria were met, without attribute-specific results or justification for the shift, does not establish that connection. The missing report does not establish that the sponsor failed to perform the work or that the products are noncomparable.\",\n      \"resolution\": \"Supply the referenced characterization and functional-assay report, or equivalent attribute-specific evidence, showing the afucosylation and relevant functional results across representative pivotal and commercial lots, the comparison criteria, and a scientific interpretation linking the observed shift to function. Alternatively, qualify the conclusion to reflect what the available evidence establishes.\",\n      \"witnesses\": [\n        {\"document_id\": \"d-854688629ac98e2c\", \"paragraph_id\": \"p-dd50462854f0c80e\"},\n        {\"document_id\": \"d-854688629ac98e2c\", \"paragraph_id\": \"p-c554a610d9ac8688\"},\n        {\"document_id\": \"d-c5e10383c8dbfc79\", \"paragraph_id\": \"p-7b9c87f654daba63\"},\n        {\"document_id\": \"d-2df9e56b75a8dcc5\", \"paragraph_id\": \"p-10b98266f79e4845\"},\n        {\"document_id\": \"d-2df9e56b75a8dcc5\", \"paragraph_id\": \"p-11829472d0bafd0f\"}\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

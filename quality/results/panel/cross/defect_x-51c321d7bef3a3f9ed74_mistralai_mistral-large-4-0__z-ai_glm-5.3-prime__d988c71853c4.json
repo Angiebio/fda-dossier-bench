@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-51c321d7bef3a3f9ed74_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "d988c71853c44d08f5b61dc90907c6f0b4c86e658f2fac76e145a4fcedb31b5e",
+ "started_utc": "2026-11-26T03:51:24+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-51c321d7bef3a3f9ed74_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:d988c71853c4:1:20261126T035124329141"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The duplication and provenance blur are real as a drafting matter, but they cannot change the disposition. If p-8debdc1be is read as the sponsor's own statement, it is an admission that the bridge is only an unsupported no-impact claim, which reinforces 'inadequate'; if read as packet commentary, the identical facts (firmware power-limit change, no affected-test mapping, no repeat energy-control results, no-impact-only bridge) appear with clear provenance in the 'Submitted record' document (p-cb45d36330ce587e), while the sponsor's conclusion document independently states reliance on revision-A evidence for the revision-B cohort. Either way, the relevant evidence is supplied and visibly fails to support the sponsor's conclusion that the prior results apply to revision B, so the entry is 'inadequate' rather than 'not_evidenced' under either reading of the ambiguous paragraph."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:51:30+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3487,
+  "completion_tokens": 751,
+  "total_tokens": 4238,
+  "cost": 0.005350608,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3328,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.005350608,
+   "upstream_inference_prompt_cost": 0.001385328,
+   "upstream_inference_completions_cost": 0.00396528
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 540,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.005350608,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The duplication and provenance blur are real as a drafting matter, but they cannot change the disposition. If p-8debdc1be is read as the sponsor's own statement, it is an admission that the bridge is only an unsupported no-impact claim, which reinforces 'inadequate'; if read as packet commentary, the identical facts (firmware power-limit change, no affected-test mapping, no repeat energy-control results, no-impact-only bridge) appear with clear provenance in the 'Submitted record' document (p-cb45d36330ce587e), while the sponsor's conclusion document independently states reliance on revision-A evidence for the revision-B cohort. Either way, the relevant evidence is supplied and visibly fails to support the sponsor's conclusion that the prior results apply to revision B, so the entry is 'inadequate' rather than 'not_evidenced' under either reading of the ambiguous paragraph.\"}",
+ "valid": true
+}

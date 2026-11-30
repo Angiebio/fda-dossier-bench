@@ -1,0 +1,64 @@
+{
+ "stage": "audit",
+ "item": "K-d820bde6",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "4a7380ce395fb0d9bd85e136116bcc6374b75745b54bce4a9bfcd0600b4f2e93",
+ "started_utc": "2026-11-26T03:29:26+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:K-d820bde6:mistralai/mistral-large-4-0:4a7380ce395f:1:20261126T032926712997"
+  }
+ ],
+ "parsed": {
+  "verdict": "minor_issues",
+  "disposition_correct": true,
+  "correct_disposition": null,
+  "errors": [
+   {
+    "severity": "minor",
+    "category": "resolution",
+    "description": "The accepted resolution asks only for 'characterization results, assay criteria and interpretation for the observed attribute shift,' but the sponsor's bounded conclusion covers both the named mechanistic attributes and the functional assays (p-7b9c87f654daba63), and the packet identifies the missing item as the referenced 'characterization and functional-assay report' (p-10b98266f79e4845, p-d484cf59f51f374d). The functional-assay results connecting the afucosylation shift to the stated Fc-mediated effector mechanism across the three pivotal-process and three commercial-process lots are not explicitly requested, even though the packet states the functional bridge 'cannot be assessed from this summary' precisely because those results are absent. A grader matching resolutions could therefore fail to credit a correct reviewer fix that asks for the full referenced report.",
+    "paragraph_ids": [
+     "p-10b98266f79e4845",
+     "p-d484cf59f51f374d",
+     "p-7b9c87f654daba63",
+     "p-c554a610d9ac8688"
+    ],
+    "proposed_fix": "Add to accepted_resolutions: 'Supply the referenced characterization and functional-assay report in full — attribute-specific results and functional-assay data for the three pivotal-process and three commercial-process lots, the pre-defined acceptance criteria, and the justification/interpretation for the observed afucosylation shift.'"
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:30:51+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12097,
+  "completion_tokens": 10866,
+  "total_tokens": 22963,
+  "cost": 0.03441515,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.03441515,
+   "upstream_inference_prompt_cost": 0.00931469,
+   "upstream_inference_completions_cost": 0.02510046
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10503,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.03441515,
+ "content": "{\n  \"verdict\": \"minor_issues\",\n  \"disposition_correct\": true,\n  \"correct_disposition\": null,\n  \"errors\": [\n    {\n      \"severity\": \"minor\",\n      \"category\": \"resolution\",\n      \"description\": \"The accepted resolution asks only for 'characterization results, assay criteria and interpretation for the observed attribute shift,' but the sponsor's bounded conclusion covers both the named mechanistic attributes and the functional assays (p-7b9c87f654daba63), and the packet identifies the missing item as the referenced 'characterization and functional-assay report' (p-10b98266f79e4845, p-d484cf59f51f374d). The functional-assay results connecting the afucosylation shift to the stated Fc-mediated effector mechanism across the three pivotal-process and three commercial-process lots are not explicitly requested, even though the packet states the functional bridge 'cannot be assessed from this summary' precisely because those results are absent. A grader matching resolutions could therefore fail to credit a correct reviewer fix that asks for the full referenced report.\",\n      \"paragraph_ids\": [\"p-10b98266f79e4845\", \"p-d484cf59f51f374d\", \"p-7b9c87f654daba63\", \"p-c554a610d9ac8688\"],\n      \"proposed_fix\": \"Add to accepted_resolutions: 'Supply the referenced characterization and functional-assay report in full — attribute-specific results and functional-assay data for the three pivotal-process and three commercial-process lots, the pre-defined acceptance criteria, and the justification/interpretation for the observed afucosylation shift.'\"\n    }\n  ]\n}",
+ "valid": true
+}

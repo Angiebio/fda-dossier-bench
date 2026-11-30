@@ -1,0 +1,89 @@
+{
+ "stage": "blind",
+ "item": "x-0c1d60bc57b7f77afdea",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "51654eb3b3000d28dc1571bac732623bbb42acaea0ee5cb456da679e598a6971",
+ "started_utc": "2026-11-25T22:24:30+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0c1d60bc57b7f77afdea:mistralai/mistral-large-4-0:51654eb3b300:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:26:16+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3901,
+  "completion_tokens": 9382,
+  "total_tokens": 13283,
+  "cost": 0.0224329,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0224329,
+   "upstream_inference_prompt_cost": 0.0027307,
+   "upstream_inference_completions_cost": 0.0197022
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8583,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0224329,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.9,\n  \"decisive_reason\": \"The sponsor's conclusion is expressly bounded to the initial cohort/current enrollment and disclaims unrestricted use or a later marketing application. The supplied records state that the released programmer blocks segmented mode, that a completed access-control challenge confirmed no clinician or subject bypass, and that ring-mode output verification covers every mode currently enabled. They also state that the later segmented study is not relied on for the initial exposure claim, so the records support the bounded conclusion that the verified control envelope covers the configurations subjects can receive in this cohort.\",\n  \"decisive_paragraph_ids\": [\"p-3519f31bb8483f12\", \"p-3cdb801c4b3a5e3c\", \"p-2cdccab26dd19d41\", \"p-fb30a59ccef64ee6\", \"p-1470575379909d1e\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"One could argue that 'verified control envelope' is broader than the specific ring-mode output verification and access block, and that no passage defines the envelope or verifies charge-density safety in tissue. But the conclusion is limited to the configurations subjects can receive, and the records state that ring-mode verification covers every enabled mode while segmented mode is blocked and cannot be bypassed.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"Because no subject has yet received the device, actual exposure or clinical performance is not evidenced. However, the bounded conclusion concerns permitted configurations in the initial cohort, not observed exposure or harm, and the supplied verification records address that limited question.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"regulatory_misstatement\",\n      \"paragraph_id\": \"p-af2d93aadc73d591\",\n      \"description\": \"The 'Paraphrase:' paragraph cites 21 CFR 812.27 in the text but the Sources line omits it; the final clause about a future marketing-evidence concern is not in the cited 812.25/812.30 excerpts and is instead grounded in the supplied 21 USC 360j(4)(C), which is also not listed. The wording 'not automatically' understates the statutory 'shall not disapprove' for the enumerated marketing-support grounds.\"\n    },\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-fb30a59ccef64ee6\",\n      \"description\": \"The same paragraph_id and identical text appear in both d-2f1dcde9c1eb6982 and d-c51b4785d86f0bbc, creating ambiguous provenance/role for the duplicated passage, though the identical wording does not create a substantive contradiction.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": false,\n    \"issues\": [\n      \"The 812.25/812.27/812.30 clauses are accurately summarized, but the Sources line omits 21 CFR 812.27 despite citing it in the text.\",\n      \"The final marketing-evidence clause is not found in the cited CFR excerpts; it is supported only by the supplied 21 USC 360j(4)(C), which is not listed as a source in the paragraph.\",\n      \"21 USC 360j(4)(C) says the Secretary 'shall not disapprove' for the listed marketing-support/data-adequacy reasons, so 'not automatically a reason to reject' understates the source modality.\"\n    ]\n  }\n}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.9,
+  "decisive_reason": "The sponsor's conclusion is expressly bounded to the initial cohort/current enrollment and disclaims unrestricted use or a later marketing application. The supplied records state that the released programmer blocks segmented mode, that a completed access-control challenge confirmed no clinician or subject bypass, and that ring-mode output verification covers every mode currently enabled. They also state that the later segmented study is not relied on for the initial exposure claim, so the records support the bounded conclusion that the verified control envelope covers the configurations subjects can receive in this cohort.",
+  "decisive_paragraph_ids": [
+   "p-3519f31bb8483f12",
+   "p-3cdb801c4b3a5e3c",
+   "p-2cdccab26dd19d41",
+   "p-fb30a59ccef64ee6",
+   "p-1470575379909d1e"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue that 'verified control envelope' is broader than the specific ring-mode output verification and access block, and that no passage defines the envelope or verifies charge-density safety in tissue. But the conclusion is limited to the configurations subjects can receive, and the records state that ring-mode verification covers every enabled mode while segmented mode is blocked and cannot be bypassed.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "Because no subject has yet received the device, actual exposure or clinical performance is not evidenced. However, the bounded conclusion concerns permitted configurations in the initial cohort, not observed exposure or harm, and the supplied verification records address that limited question.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-af2d93aadc73d591",
+    "description": "The 'Paraphrase:' paragraph cites 21 CFR 812.27 in the text but the Sources line omits it; the final clause about a future marketing-evidence concern is not in the cited 812.25/812.30 excerpts and is instead grounded in the supplied 21 USC 360j(4)(C), which is also not listed. The wording 'not automatically' understates the statutory 'shall not disapprove' for the enumerated marketing-support grounds."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-fb30a59ccef64ee6",
+    "description": "The same paragraph_id and identical text appear in both d-2f1dcde9c1eb6982 and d-c51b4785d86f0bbc, creating ambiguous provenance/role for the duplicated passage, though the identical wording does not create a substantive contradiction."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "The 812.25/812.27/812.30 clauses are accurately summarized, but the Sources line omits 21 CFR 812.27 despite citing it in the text.",
+    "The final marketing-evidence clause is not found in the cited CFR excerpts; it is supported only by the supplied 21 USC 360j(4)(C), which is not listed as a source in the paragraph.",
+    "21 USC 360j(4)(C) says the Secretary 'shall not disapprove' for the listed marketing-support/data-adequacy reasons, so 'not automatically a reason to reject' understates the source modality."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

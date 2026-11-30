@@ -1,0 +1,77 @@
+{
+ "stage": "blind",
+ "item": "x-6a3a4541ebd17e691f26",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "d386608923206aeb5d91d935c4575f00baccee0933be63252f1017b37647219e",
+ "started_utc": "2026-11-25T22:32:23+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-6a3a4541ebd17e691f26:x-ai/grok-4.7:d38660892320:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:33:48+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6899,
+  "completion_tokens": 7720,
+  "total_tokens": 14619,
+  "cost": 0.05839,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.05839,
+   "upstream_inference_prompt_cost": 0.01207,
+   "upstream_inference_completions_cost": 0.04632
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7261,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.05839,
+ "content": "{\"disposition\": \"not_evidenced\", \"confidence\": 0.84, \"decisive_reason\": \"The sponsor's bounded conclusion is that the submitted occlusion evidence supports the labeled fluid range versus the predicate. The packet states that execution results and the referenced engineering rationale were not supplied, and that it contains neither observed comparative performance nor a worst-case argument that could establish coverage of that range. Because the records needed to decide the conclusion are explicitly absent, and the inventory says references do not import unavailable results and do not describe all sponsor-held work, support can be neither shown nor refuted from what was supplied.\", \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-f2bb52f0d07dc7f7\", \"p-74fb1d847fdbe77f\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"A comparison protocol is supplied, and the packet expressly finds that this material contains neither comparative performance nor a worst-case argument capable of establishing labeled-range coverage, so a concrete gap is visible and the claim that the submitted evidence supports the range is not borne out by the records on hand.\", \"strength\": \"moderate\"}], \"packet_defects\": [{\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-d7e9428f02d6c99c\", \"description\": \"The Paraphrase attributes to 21 CFR 807.100(b) and the cited deficiency-letter guidance a principle neither source states: that performance relevance depends on the use condition and failure mechanism rather than a universal test matrix.\"}], \"authority_check\": {\"faithful\": false, \"issues\": [\"The sentence that performance relevance depends on use condition and failure mechanism, not a universal test matrix, is not in 21 CFR 807.100(b) or in the deficiency-letter guidance and is an invented principle.\", \"Calling the nonbinding guidance's recommended statement of basis something the deficiency format 'asks for' is only a mild elevation of 'should,' but it is paired with that invented principle and does not salvage the paraphrase.\"]}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.84,
+  "decisive_reason": "The sponsor's bounded conclusion is that the submitted occlusion evidence supports the labeled fluid range versus the predicate. The packet states that execution results and the referenced engineering rationale were not supplied, and that it contains neither observed comparative performance nor a worst-case argument that could establish coverage of that range. Because the records needed to decide the conclusion are explicitly absent, and the inventory says references do not import unavailable results and do not describe all sponsor-held work, support can be neither shown nor refuted from what was supplied.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-914da82b94068c8e",
+   "p-f2bb52f0d07dc7f7",
+   "p-74fb1d847fdbe77f"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "A comparison protocol is supplied, and the packet expressly finds that this material contains neither comparative performance nor a worst-case argument capable of establishing labeled-range coverage, so a concrete gap is visible and the claim that the submitted evidence supports the range is not borne out by the records on hand.",
+    "strength": "moderate"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-d7e9428f02d6c99c",
+    "description": "The Paraphrase attributes to 21 CFR 807.100(b) and the cited deficiency-letter guidance a principle neither source states: that performance relevance depends on the use condition and failure mechanism rather than a universal test matrix."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "The sentence that performance relevance depends on use condition and failure mechanism, not a universal test matrix, is not in 21 CFR 807.100(b) or in the deficiency-letter guidance and is an invented principle.",
+    "Calling the nonbinding guidance's recommended statement of basis something the deficiency format 'asks for' is only a mild elevation of 'should,' but it is paired with that invented principle and does not salvage the paraphrase."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

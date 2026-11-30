@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-ec407a45a93d9b263d34_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "15c1d2fd3b4b879ac16a3af9c4cf0e5fceaa08e4eae6feb869a4e2368b0938e3",
+ "started_utc": "2026-11-26T03:59:23+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-ec407a45a93d9b263d34_z-ai_glm-5.3-prime:x-ai/grok-4.7:15c1d2fd3b4b:1:20261126T035923785951"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The duplicated paragraph matches the submitted-record description and does not contradict it, so it is not an internal inconsistency of fact. The sponsor's bounded conclusion is independently stated in p-7b9c87f654daba63, and the Submitted record document separately shows that only release results were compared, that the afucosylation shift was dismissed because lots passed release, and that no Fc-function or accumulated-knowledge bridge was supplied. Under Q5E, release specifications alone are generally inadequate to assess a process change when a mechanistically relevant difference is acknowledged. Whether the duplicated sentence is read as a sponsor admission or a reviewer characterization, the disposition remains inadequate, so the duplication neither changes the answer nor makes it ambiguous."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:00:02+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 13147,
+  "completion_tokens": 3748,
+  "total_tokens": 16895,
+  "cost": 0.046478,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.046478,
+   "upstream_inference_prompt_cost": 0.02399,
+   "upstream_inference_completions_cost": 0.022488
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3580,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.046478,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The duplicated paragraph matches the submitted-record description and does not contradict it, so it is not an internal inconsistency of fact. The sponsor's bounded conclusion is independently stated in p-7b9c87f654daba63, and the Submitted record document separately shows that only release results were compared, that the afucosylation shift was dismissed because lots passed release, and that no Fc-function or accumulated-knowledge bridge was supplied. Under Q5E, release specifications alone are generally inadequate to assess a process change when a mechanistically relevant difference is acknowledged. Whether the duplicated sentence is read as a sponsor admission or a reviewer characterization, the disposition remains inadequate, so the duplication neither changes the answer nor makes it ambiguous.\"}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-0b6e05b202760d96a0e2_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "99695e13e0a74ae44e8b53a64ffb2777d54b844f099994415f51454d5978c2a1",
+ "started_utc": "2026-11-26T04:23:11+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-0b6e05b202760d96a0e2_z-ai_glm-5.3-prime:x-ai/grok-4.7:99695e13e0a7:1:20261126T042311312927"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The repeated paragraph is verbatim, not contradictory, and the sponsor’s conclusion is separately stated, so duplication neither inflates independent evidence nor changes the disposition. The summary that tests met stated occlusion criteria and that directional checks support a resistance-to-later-detection rationale is the supplied record, not an explicit absence of evidence. That narrative is the mechanism-based bounding the packet itself treats as sufficient for this narrow claim, which disclaims all failure modes and any substantial-equivalence decision. Neither point makes “supported” ambiguous or incorrect."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:24:18+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7019,
+  "completion_tokens": 4689,
+  "total_tokens": 11708,
+  "cost": 0.04006,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1408,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04006,
+   "upstream_inference_prompt_cost": 0.011926,
+   "upstream_inference_completions_cost": 0.028134
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4561,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.04006,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The repeated paragraph is verbatim, not contradictory, and the sponsor’s conclusion is separately stated, so duplication neither inflates independent evidence nor changes the disposition. The summary that tests met stated occlusion criteria and that directional checks support a resistance-to-later-detection rationale is the supplied record, not an explicit absence of evidence. That narrative is the mechanism-based bounding the packet itself treats as sufficient for this narrow claim, which disclaims all failure modes and any substantial-equivalence decision. Neither point makes “supported” ambiguous or incorrect.\"}",
+ "valid": true
+}

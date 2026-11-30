@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059528-JEAjBg1NVnrHuGUjyubw",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1673,
+    "completion_tokens": 927,
+    "total_tokens": 2600,
+    "cost": "0.00496071",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00496071",
+      "upstream_inference_prompt_cost": "0.000997785",
+      "upstream_inference_completions_cost": "0.003962925"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 218,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-7f06e5ba10e0a87dae74\",\"disposition\":\"supported\",\"summary\":\"The bounded conclusion is that the evidence and staged-use controls support only the storage and preparation currently allowed, expressly including the manual's 24-hour room-temperature infusion-bag hold, without claiming an unconditional twelve-month shelf life. The supplied records witness each element. Product and study context establishes a parenteral small molecule in clinical container CC-A with a twelve-month study calendar but lot use limited to currently supported age, six-month refrigerated real-time data, and extensions requiring passing results obtained before the affected supply is dispensed; it separately identifies the up-to-24-hour post-dilution room-temperature hold as a distinct exposure that ongoing stability work cannot substitute for. The submitted record (repeated verbatim in the sponsor conclusion) supplies the matching evidence: a bag study at the intended clinical dilution, in the bag, at room temperature through 24 hours with passing results, plus six months of refrigerated CC-A data with supportive accelerated observations, dispensing restricted to supported lot age, and gated extensions with no twelve-month claim today. The 24-hour hold is therefore directly covered by condition-matched passing data rather than bridged from long-term storage, and the refrigerated claim is bounded to the six months actually supported with use-time controls consistent with the stated extension gate. The regulatory context notes that Phase 1 permits preliminary summary stability information without making every short real-time series adequate for every handling condition, and that relevance depends on proposed use; here the proposed uses are each matched to available data or restricted by controls. The conclusion stays within what the packet establishes, so no finding is raised. This assessment is limited to the sponsor's bounded conclusion on the supplied records and neither predicts an FDA decision nor asserts original-application completeness.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-2a6246ae4a61b905\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-1523eb4b2b8fffa2\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-e21dcaff93422cc8\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

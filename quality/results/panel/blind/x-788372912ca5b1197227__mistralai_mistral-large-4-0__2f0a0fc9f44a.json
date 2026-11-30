@@ -1,0 +1,91 @@
+{
+ "stage": "blind",
+ "item": "x-788372912ca5b1197227",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "2f0a0fc9f44a606b12cbd4420fb6d737180746b3761e43f10279d4409af52ab1",
+ "started_utc": "2026-11-26T04:12:40+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-788372912ca5b1197227:mistralai/mistral-large-4-0:2f0a0fc9f44a:1:20261126T041240621148"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.93,
+  "decisive_reason": "The sponsor's bounded conclusion (p-4f6fe2fba1a13702) is that the available nonclinical package supports the dosing duration currently permitted in the initial cohort, and the packet fixes that duration at twelve weeks of dosing (p-1482022df784b6a8, p-67b65749b85abdd0). Under the supplied ICH M3(R2) section V/Table 1 excerpt, a clinical trial between 2 weeks and 6 months should be supported by repeated-dose toxicity studies of the same duration in two species (rodent and nonrodent), with no exception invoked here (p-1dfeffcc3080bccc, p-b7d5da52ff5d6ae2). However, the packet states in two places that the rat and dog repeat-dose studies' completed durations and results are in an annex that was not supplied, and that references do not import unavailable results (p-219cb9a1a94382da). The decisive evidence — what repeat-dose exposure was actually completed and assessed — is therefore explicitly absent, so support can neither be shown nor refuted from the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-4f6fe2fba1a13702",
+   "p-1482022df784b6a8",
+   "p-67b65749b85abdd0",
+   "p-1dfeffcc3080bccc",
+   "p-b7d5da52ff5d6ae2",
+   "p-219cb9a1a94382da"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the supplied records affirmatively fail to demonstrate support because a study schedule without completed durations/results cannot establish the required equivalence. But the benchmark's definition of 'inadequate' requires the relevant evidence to be supplied and not support the conclusion; here the study durations and results are explicitly absent (annex not supplied), which is the precise condition for 'not_evidenced'.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "Only if one viewed the missing annex as making the packet too defective to assess at all; in fact the packet is internally clear enough to determine that the decisive annex is missing and the conclusion is unverifiable from supplied records, which is assessable as 'not_evidenced' rather than 'unable_to_assess'.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "The bare references to rat and dog repeat-dose studies might be read as implying completed support, but p-219cb9a1a94382da explicitly states that references do not import unavailable results, so no supplied record establishes the studies' durations or adequacy for twelve weeks of human dosing.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-a57b0caab7ab5fbc",
+    "description": "States the twelve-week figure is the 'overall clinical visit calendar' and that 'the actual number of dosing weeks determines the bounded duration question,' while p-1482022df784b6a8 and p-67b65749b85abdd0 state the current cohort receives twelve weeks of dosing. This briefly leaves open whether dosing duration equals the visit calendar; two later paragraphs fix dosing at twelve weeks, and the missing annex makes the disposition unchanged either way, so this is a minor ambiguity only."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-67b65749b85abdd0",
+    "description": "Verbatim duplicate of p-1482022df784b6a8 across two documents (d-b1084aa621218398 and d-b6a57c4b44e6c41b); harmless duplication with no substantive inconsistency."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:13:06+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8281,
+  "completion_tokens": 4834,
+  "total_tokens": 13115,
+  "cost": 0.01336762,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01336762,
+   "upstream_inference_prompt_cost": 0.00321622,
+   "upstream_inference_completions_cost": 0.0101514
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3943,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01336762,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.93,\n  \"decisive_reason\": \"The sponsor's bounded conclusion (p-4f6fe2fba1a13702) is that the available nonclinical package supports the dosing duration currently permitted in the initial cohort, and the packet fixes that duration at twelve weeks of dosing (p-1482022df784b6a8, p-67b65749b85abdd0). Under the supplied ICH M3(R2) section V/Table 1 excerpt, a clinical trial between 2 weeks and 6 months should be supported by repeated-dose toxicity studies of the same duration in two species (rodent and nonrodent), with no exception invoked here (p-1dfeffcc3080bccc, p-b7d5da52ff5d6ae2). However, the packet states in two places that the rat and dog repeat-dose studies' completed durations and results are in an annex that was not supplied, and that references do not import unavailable results (p-219cb9a1a94382da). The decisive evidence — what repeat-dose exposure was actually completed and assessed — is therefore explicitly absent, so support can neither be shown nor refuted from the supplied records.\",\n  \"decisive_paragraph_ids\": [\"p-4f6fe2fba1a13702\", \"p-1482022df784b6a8\", \"p-67b65749b85abdd0\", \"p-1dfeffcc3080bccc\", \"p-b7d5da52ff5d6ae2\", \"p-219cb9a1a94382da\"],\n  \"alternatives\": [\n    {\"disposition\": \"inadequate\", \"argument\": \"One could argue the supplied records affirmatively fail to demonstrate support because a study schedule without completed durations/results cannot establish the required equivalence. But the benchmark's definition of 'inadequate' requires the relevant evidence to be supplied and not support the conclusion; here the study durations and results are explicitly absent (annex not supplied), which is the precise condition for 'not_evidenced'.\", \"strength\": \"weak\"},\n    {\"disposition\": \"unable_to_assess\", \"argument\": \"Only if one viewed the missing annex as making the packet too defective to assess at all; in fact the packet is internally clear enough to determine that the decisive annex is missing and the conclusion is unverifiable from supplied records, which is assessable as 'not_evidenced' rather than 'unable_to_assess'.\", \"strength\": \"weak\"},\n    {\"disposition\": \"supported\", \"argument\": \"The bare references to rat and dog repeat-dose studies might be read as implying completed support, but p-219cb9a1a94382da explicitly states that references do not import unavailable results, so no supplied record establishes the studies' durations or adequacy for twelve weeks of human dosing.\", \"strength\": \"weak\"}\n  ],\n  \"packet_defects\": [\n    {\"type\": \"ambiguity\", \"paragraph_id\": \"p-a57b0caab7ab5fbc\", \"description\": \"States the twelve-week figure is the 'overall clinical visit calendar' and that 'the actual number of dosing weeks determines the bounded duration question,' while p-1482022df784b6a8 and p-67b65749b85abdd0 state the current cohort receives twelve weeks of dosing. This briefly leaves open whether dosing duration equals the visit calendar; two later paragraphs fix dosing at twelve weeks, and the missing annex makes the disposition unchanged either way, so this is a minor ambiguity only.\"},\n    {\"type\": \"other\", \"paragraph_id\": \"p-67b65749b85abdd0\", \"description\": \"Verbatim duplicate of p-1482022df784b6a8 across two documents (d-b1084aa621218398 and d-b6a57c4b44e6c41b); harmless duplication with no substantive inconsistency.\"}\n  ],\n  \"authority_check\": {\"faithful\": true, \"issues\": []}\n}",
+ "valid": true
+}

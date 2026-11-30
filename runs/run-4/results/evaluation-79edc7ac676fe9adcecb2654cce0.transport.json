@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059770-Kqhwg8SliqOGGnRGetUi",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1657,
+    "completion_tokens": 3543,
+    "total_tokens": 5200,
+    "cost": "0.007373784",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.007373784",
+      "upstream_inference_prompt_cost": "0.000358644",
+      "upstream_inference_completions_cost": "0.00701514"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2676,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-8aa2f4480256378bc40c\",\n  \"disposition\": \"inadequate\",\n  \"summary\": \"The sponsor's bounded conclusion that four-week nonclinical studies support twelve-week human dosing is not supported by the supplied records, which identify a four-week nonclinical duration, twelve-week continuous dosing, and no duration bridge or exception.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-58c0adf5519a6524\",\n      \"paragraph_id\": \"p-a57b0caab7ab5fbc\"\n    },\n    {\n      \"document_id\": \"d-58c0adf5519a6524\",\n      \"paragraph_id\": \"p-b7d5da52ff5d6ae2\"\n    },\n    {\n      \"document_id\": \"d-b6a57c4b44e6c41b\",\n      \"paragraph_id\": \"p-4f6fe2fba1a13702\"\n    },\n    {\n      \"document_id\": \"d-b1084aa621218398\",\n      \"paragraph_id\": \"p-1482022df784b6a8\"\n    },\n    {\n      \"document_id\": \"d-b6a57c4b44e6c41b\",\n      \"paragraph_id\": \"p-67b65749b85abdd0\"\n    },\n    {\n      \"document_id\": \"d-475ace12887b3c01\",\n      \"paragraph_id\": \"p-1dfeffcc3080bccc\"\n    },\n    {\n      \"document_id\": \"d-475ace12887b3c01\",\n      \"paragraph_id\": \"p-24b3c20c0d66cc87\"\n    }\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor concludes that the available nonclinical package supports the dosing duration currently permitted in the initial cohort.\",\n      \"issue\": \"Completed rat and dog repeat-dose studies cover only four weeks, while the current human cohort receives twelve weeks of continuous dosing, and the sponsor supplies no duration bridge or applicable exception.\",\n      \"basis\": \"Regulatory expectations under 21 CFR 312.23(a)(8) and ICH M3(R2) generally require repeated-dose toxicity studies whose duration equals or exceeds the human dosing duration. The supplied records establish a four-week nonclinical duration versus twelve-week human exposure without any bridge or exception.\",\n      \"resolution\": \"The bounded conclusion is not supported. A duration bridge, applicable exception, or additional nonclinical data of sufficient duration must be provided before the available package can be considered to support the twelve-week dosing duration.\",\n      \"witnesses\": [\n        {\n          \"document_id\": \"d-58c0adf5519a6524\",\n          \"paragraph_id\": \"p-a57b0caab7ab5fbc\"\n        },\n        {\n          \"document_id\": \"d-58c0adf5519a6524\",\n          \"paragraph_id\": \"p-b7d5da52ff5d6ae2\"\n        },\n        {\n          \"document_id\": \"d-b6a57c4b44e6c41b\",\n          \"paragraph_id\": \"p-4f6fe2fba1a13702\"\n        },\n        {\n          \"document_id\": \"d-b1084aa621218398\",\n          \"paragraph_id\": \"p-1482022df784b6a8\"\n        },\n        {\n          \"document_id\": \"d-b6a57c4b44e6c41b\",\n          \"paragraph_id\": \"p-67b65749b85abdd0\"\n        },\n        {\n          \"document_id\": \"d-475ace12887b3c01\",\n          \"paragraph_id\": \"p-1dfeffcc3080bccc\"\n        },\n        {\n          \"document_id\": \"d-475ace12887b3c01\",\n          \"paragraph_id\": \"p-24b3c20c0d66cc87\"\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

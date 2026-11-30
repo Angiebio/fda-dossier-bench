@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-03200aab14292549a8bf_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "51a884c0af2472787c371a605d6cba9195f1c27b045827938d50c7f39da6077a",
+ "started_utc": "2026-11-26T03:42:01+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-03200aab14292549a8bf_z-ai_glm-5.3-prime:x-ai/grok-4.7:51a884c0af24:1:20261126T034201348038"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is correct that the paraphrase overstates FDA-87247: that guidance is nonbinding and says products using active-moiety name and strength \"should\" include an equivalency statement, so \"need\" converts a recommendation into a requirement. \"No dose here is an FDA-established safe dose\" appears in neither 21 CFR 312.23 nor the salt-naming guidance. Those defects do not unsettle the answer key: \"inadequate\" follows from the packet's own arithmetic (6.25 mL at 10 mg free base/mL delivers 62.5 mg free base, above the stated 55 mg ceiling), and the objection itself concedes the IND compression is not inaccurate."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:43:14+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 13079,
+  "completion_tokens": 5875,
+  "total_tokens": 18954,
+  "cost": 0.059296,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1408,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.059296,
+   "upstream_inference_prompt_cost": 0.024046,
+   "upstream_inference_completions_cost": 0.03525
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5708,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.059296,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is correct that the paraphrase overstates FDA-87247: that guidance is nonbinding and says products using active-moiety name and strength \\\"should\\\" include an equivalency statement, so \\\"need\\\" converts a recommendation into a requirement. \\\"No dose here is an FDA-established safe dose\\\" appears in neither 21 CFR 312.23 nor the salt-naming guidance. Those defects do not unsettle the answer key: \\\"inadequate\\\" follows from the packet's own arithmetic (6.25 mL at 10 mg free base/mL delivers 62.5 mg free base, above the stated 55 mg ceiling), and the objection itself concedes the IND compression is not inaccurate.\"}",
+ "valid": true
+}

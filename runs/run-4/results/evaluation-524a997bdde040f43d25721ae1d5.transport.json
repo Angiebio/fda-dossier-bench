@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058111-PVrO0OPfWPxN5QPVZr7x",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1747,
+    "completion_tokens": 1211,
+    "total_tokens": 2958,
+    "cost": "0.00628026",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00628026",
+      "upstream_inference_prompt_cost": "0.001103235",
+      "upstream_inference_completions_cost": "0.005177025"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 283,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-43ec864fd77ba1c36bf6\",\"disposition\":\"supported\",\"summary\":\"The bounded conclusion is that H2 demonstrated a confirmatory statistically significant effect under the operative prespecified procedure, with no positive claim for H1. The supplied records establish the design and the procedure needed to check that claim: a confirmatory Phase 3 trial with primary endpoints H1 and H2 where success on either can support an endpoint-specific claim, familywise two-sided alpha 0.05, final results H1 p=0.060 and H2 p=0.010 (d-ef13728a69e8f9a0, p-28a20588e61cb617); an SAP fixed before unblinding with no amendment, recycling graph or separate secondary family asserted (d-ef13728a69e8f9a0, p-fe890cbefea1fa10); and a prespecified Holm step-down procedure for H1 and H2 at familywise two-sided 0.05, with H2 identified as the smaller p-value and H1 as the larger (d-61bdeaa44022a904, p-11c92f993f003ec7, repeated at d-99573370b3e32b05, p-dce5e38042c49a56). Applying Holm as described, the smallest p-value (H2, 0.010) is compared with 0.05/2 = 0.025 and is below that threshold, so H2 is rejected at the familywise level; testing then proceeds to H1 (0.060) against 0.05, which is not rejected, consistent with the sponsor's decision not to claim H1. The claim is therefore an application of the prespecified multiplicity procedure rather than a nominal-p-value claim, and it is consistent with the authority context describing Holm among accepted multiplicity methods with prospective specification and no post-unmasking SAP change (d-96e64760a354ba36, p-c86d61988e35c443). The conclusion is appropriately bounded: it asserts significance for H2 only, does not assert an observed familywise error rate, and does not treat H1's nonsignificance as evidence of no effect. This assessment addresses only the stated statistical conclusion on the supplied passages; it does not evaluate overall submission completeness, clinical relevance of the H2 effect size, or any regulatory decision.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-dce5e38042c49a56\"},{\"document_id\":\"d-96e64760a354ba36\",\"paragraph_id\":\"p-c86d61988e35c443\"},{\"document_id\":\"d-96e64760a354ba36\",\"paragraph_id\":\"p-8380511a646e2c66\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-2525695431b089b4\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

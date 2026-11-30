@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-d820bde61dc02c43eab6_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "3dd59e449655b1f0d13fbfa4d741ca499cf80d5cb4d2ffe1addc1b1be3133b34",
+ "started_utc": "2026-11-26T03:57:26+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-d820bde61dc02c43eab6_x-ai_grok-4.7:mistralai/mistral-large-4-0:3dd59e449655:1:20261126T035726731257"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection is rejected. The paragraph is not internally contradictory: it reports the sponsor's assertion that the six-lot study met criteria while expressly stating that the underlying characterization/functional-assay report and attribute-specific results are not supplied. Under ICH Q5E, release/spec compliance alone generally does not establish comparability where a relevant difference such as an afucosylation shift tied to Fc-mediated effector function is observed; the needed assay results are absent, so the bounded conclusion can be neither shown nor refuted from the packet. The answer-key disposition not_evidenced therefore remains correct, and the objection identifies no packet defect that changes it."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:57:35+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11979,
+  "completion_tokens": 875,
+  "total_tokens": 12854,
+  "cost": 0.01124508,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01124508,
+   "upstream_inference_prompt_cost": 0.00922383,
+   "upstream_inference_completions_cost": 0.00202125
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 717,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01124508,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection is rejected. The paragraph is not internally contradictory: it reports the sponsor's assertion that the six-lot study met criteria while expressly stating that the underlying characterization/functional-assay report and attribute-specific results are not supplied. Under ICH Q5E, release/spec compliance alone generally does not establish comparability where a relevant difference such as an afucosylation shift tied to Fc-mediated effector function is observed; the needed assay results are absent, so the bounded conclusion can be neither shown nor refuted from the packet. The answer-key disposition not_evidenced therefore remains correct, and the objection identifies no packet defect that changes it.\"}",
+ "valid": true
+}

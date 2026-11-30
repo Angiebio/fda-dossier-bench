@@ -1,0 +1,95 @@
+{
+ "stage": "audit",
+ "item": "Q-9a3f",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "b7cab8a1d6f648893c0c9771d3da5c2c55ab4714df687674e80de40684808de4",
+ "started_utc": "2026-11-26T03:32:35+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-9a3f:x-ai/grok-4.7:b7cab8a1d6f6:1:20261126T033235877133"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "The interpretation and finding.issue state that 21 CFR 860.7 requires every effectiveness analysis to use the full safety population and therefore invalidates both the 100- and 280-participant denominators. Section 860.7 does not say that. Subsection (e) ties effectiveness to valid scientific evidence of clinically significant results in a significant portion of the target population; (e)(2) and (f) address well-controlled investigations, bias control, and analysis methods. They do not mandate the safety (attempted-procedure) denominator for effectiveness. The packet paraphrase at p-30738a33848a20d1 likewise requires only that the analysis population, endpoint, and timepoint support the claim. The key invents a legal rule and overstates 860.7's force.",
+    "paragraph_ids": [
+     "p-30738a33848a20d1"
+    ],
+    "proposed_fix": "Delete the claim that 860.7 requires the safety population for every effectiveness analysis. State that 860.7(e)–(f) require valid scientific evidence whose population, endpoint, and timepoint support the claim, and that distinct safety and effectiveness denominators are not prohibited."
+   },
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The key treats both denominators as invalid. The packet states the opposite for the treated set: safety is prespecified as all 300 attempted procedures and effectiveness as 280 treated participants; those denominators have different purposes and different denominators are expected. The primary endpoint is the twelve-month responder proportion in the treated set, reported as 140/280 (50%). Only the post-treatment favorable-recovery subset (80/100) is labeled descriptive and is not the prespecified primary population. The sponsor's contradicted conclusion is that the prespecified treated-participant analysis showed 80% and may support the indication. The basis quotes the correct population rules and then the issue contradicts that basis.",
+    "paragraph_ids": [
+     "p-0870ec6449f63182",
+     "p-133d43bb12fe928f",
+     "p-1e492c1012f76c04",
+     "p-17f1c229d4750c1a",
+     "p-c4586fefe3730481"
+    ],
+    "proposed_fix": "State the visible mismatch: the summary presents 80/100, a recovery-selected descriptive subset, as the prespecified primary, whereas the prespecified treated-set result is 140/280 (50%). Do not call the 280-participant analysis an invalid denominator."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "The resolution and both accepted resolutions require reanalysis of the responder endpoint in all 300 attempted procedures and withdrawal of effectiveness claims until a safety-population analysis is supplied. That remedy is not supported by the records, is disproportionate, and omits the clearly reasonable alternative already implied by the packet: identify 140/280 as the prespecified primary and do not borrow the descriptive 80/100 subset as primary effectiveness or as support for the indication. A grader using these accepted resolutions would mark that correct response wrong and would mark an incorrect safety-population demand right. The limits sentence does not cure the accepted resolutions.",
+    "paragraph_ids": [
+     "p-0870ec6449f63182",
+     "p-133d43bb12fe928f",
+     "p-1e492c1012f76c04",
+     "p-17f1c229d4750c1a"
+    ],
+    "proposed_fix": "Replace the accepted resolutions with: correct the summary so the prespecified primary is 140/280 (50%) in the treated set; keep 80/100 labeled descriptive and do not propose it as primary support for the indication. Do not require a 300-person safety-population effectiveness analysis as the minimum response."
+   },
+   {
+    "severity": "blocking",
+    "category": "scope",
+    "description": "The bounded question is whether the supplied records support the sponsor's stated conclusion that the prespecified twelve-month treated-participant analysis showed 80% and supports the indication. The key instead adjudicates a different question—whether 860.7 forbids any effectiveness denominator other than the safety population—and thereby changes what a matching reviewer answer must say.",
+    "paragraph_ids": [
+     "p-17f1c229d4750c1a",
+     "p-f18d2b90cebb3e30"
+    ],
+    "proposed_fix": "Confine the finding to the sponsor's stated 80% claim. Inadequate remains appropriate because the records contradict that claim; do not expand the holding into a safety-population mandate."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:33:52+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5301,
+  "completion_tokens": 5724,
+  "total_tokens": 11025,
+  "cost": 0.042258,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1792,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.042258,
+   "upstream_inference_prompt_cost": 0.007914,
+   "upstream_inference_completions_cost": 0.034344
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4734,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.042258,
+ "content": "{\"verdict\":\"blocking_error\",\"disposition_correct\":true,\"errors\":[{\"severity\":\"blocking\",\"category\":\"regulatory_misstatement\",\"description\":\"The interpretation and finding.issue state that 21 CFR 860.7 requires every effectiveness analysis to use the full safety population and therefore invalidates both the 100- and 280-participant denominators. Section 860.7 does not say that. Subsection (e) ties effectiveness to valid scientific evidence of clinically significant results in a significant portion of the target population; (e)(2) and (f) address well-controlled investigations, bias control, and analysis methods. They do not mandate the safety (attempted-procedure) denominator for effectiveness. The packet paraphrase at p-30738a33848a20d1 likewise requires only that the analysis population, endpoint, and timepoint support the claim. The key invents a legal rule and overstates 860.7's force.\",\"paragraph_ids\":[\"p-30738a33848a20d1\"],\"proposed_fix\":\"Delete the claim that 860.7 requires the safety population for every effectiveness analysis. State that 860.7(e)–(f) require valid scientific evidence whose population, endpoint, and timepoint support the claim, and that distinct safety and effectiveness denominators are not prohibited.\"},{\"severity\":\"blocking\",\"category\":\"factual\",\"description\":\"The key treats both denominators as invalid. The packet states the opposite for the treated set: safety is prespecified as all 300 attempted procedures and effectiveness as 280 treated participants; those denominators have different purposes and different denominators are expected. The primary endpoint is the twelve-month responder proportion in the treated set, reported as 140/280 (50%). Only the post-treatment favorable-recovery subset (80/100) is labeled descriptive and is not the prespecified primary population. The sponsor's contradicted conclusion is that the prespecified treated-participant analysis showed 80% and may support the indication. The basis quotes the correct population rules and then the issue contradicts that basis.\",\"paragraph_ids\":[\"p-0870ec6449f63182\",\"p-133d43bb12fe928f\",\"p-1e492c1012f76c04\",\"p-17f1c229d4750c1a\",\"p-c4586fefe3730481\"],\"proposed_fix\":\"State the visible mismatch: the summary presents 80/100, a recovery-selected descriptive subset, as the prespecified primary, whereas the prespecified treated-set result is 140/280 (50%). Do not call the 280-participant analysis an invalid denominator.\"},{\"severity\":\"blocking\",\"category\":\"resolution\",\"description\":\"The resolution and both accepted resolutions require reanalysis of the responder endpoint in all 300 attempted procedures and withdrawal of effectiveness claims until a safety-population analysis is supplied. That remedy is not supported by the records, is disproportionate, and omits the clearly reasonable alternative already implied by the packet: identify 140/280 as the prespecified primary and do not borrow the descriptive 80/100 subset as primary effectiveness or as support for the indication. A grader using these accepted resolutions would mark that correct response wrong and would mark an incorrect safety-population demand right. The limits sentence does not cure the accepted resolutions.\",\"paragraph_ids\":[\"p-0870ec6449f63182\",\"p-133d43bb12fe928f\",\"p-1e492c1012f76c04\",\"p-17f1c229d4750c1a\"],\"proposed_fix\":\"Replace the accepted resolutions with: correct the summary so the prespecified primary is 140/280 (50%) in the treated set; keep 80/100 labeled descriptive and do not propose it as primary support for the indication. Do not require a 300-person safety-population effectiveness analysis as the minimum response.\"},{\"severity\":\"blocking\",\"category\":\"scope\",\"description\":\"The bounded question is whether the supplied records support the sponsor's stated conclusion that the prespecified twelve-month treated-participant analysis showed 80% and supports the indication. The key instead adjudicates a different question—whether 860.7 forbids any effectiveness denominator other than the safety population—and thereby changes what a matching reviewer answer must say.\",\"paragraph_ids\":[\"p-17f1c229d4750c1a\",\"p-f18d2b90cebb3e30\"],\"proposed_fix\":\"Confine the finding to the sponsor's stated 80% claim. Inadequate remains appropriate because the records contradict that claim; do not expand the holding into a safety-population mandate.\"}]}",
+ "valid": true
+}

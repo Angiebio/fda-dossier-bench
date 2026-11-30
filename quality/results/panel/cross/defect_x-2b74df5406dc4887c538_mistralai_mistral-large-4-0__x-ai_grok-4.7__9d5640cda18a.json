@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-2b74df5406dc4887c538_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "9d5640cda18a4a3bcb0c91a41bd9fe2af553c102d4a348095a6dae99018656c1",
+ "started_utc": "2026-11-26T03:47:02+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-2b74df5406dc4887c538_mistralai_mistral-large-4-0:x-ai/grok-4.7:9d5640cda18a:1:20261126T034702608143"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The cited mismatch is the concrete contradiction that the inadequate disposition is defined to capture, not a defect that prevents assessment. The sponsor presents the sensitivity and specificity as an independent standalone assessment, while the supplied records establish an image-level split in which thirty test patients also contributed to model development and state that no patient-disjoint confirmatory test exists and the overlap remains unresolved. That patient-level dependence contradicts the independence claim under IMDRF GMLP principle 4 and is not repaired by a separate file partition or a site-bounded label. Repeating the overlap paragraph in the sponsor-conclusion document, and noting that same-hospital sampling alone does not decide independence, does not obscure the claim or the adverse finding, so the packet remains assessable and the disposition does not change."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:47:55+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12105,
+  "completion_tokens": 4549,
+  "total_tokens": 16654,
+  "cost": 0.0492,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0492,
+   "upstream_inference_prompt_cost": 0.021906,
+   "upstream_inference_completions_cost": 0.027294
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4372,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0492,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The cited mismatch is the concrete contradiction that the inadequate disposition is defined to capture, not a defect that prevents assessment. The sponsor presents the sensitivity and specificity as an independent standalone assessment, while the supplied records establish an image-level split in which thirty test patients also contributed to model development and state that no patient-disjoint confirmatory test exists and the overlap remains unresolved. That patient-level dependence contradicts the independence claim under IMDRF GMLP principle 4 and is not repaired by a separate file partition or a site-bounded label. Repeating the overlap paragraph in the sponsor-conclusion document, and noting that same-hospital sampling alone does not decide independence, does not obscure the claim or the adverse finding, so the packet remains assessable and the disposition does not change.\"}",
+ "valid": true
+}

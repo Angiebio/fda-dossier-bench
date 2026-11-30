@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-788372912ca5b1197227_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "263862640d6ff13aadbe02aed42d6cd0e0c550054a3998a6bbdc53944f70d6bc",
+ "started_utc": "2026-11-26T03:54:01+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-788372912ca5b1197227_x-ai_grok-4.7:mistralai/mistral-large-4-0:263862640d6f:1:20261126T035401545138"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection does not change the disposition. The packet explicitly states in the submitted record and sponsor conclusion that the current cohort receives twelve weeks of dosing, and even if the visit-calendar sentence is read as a separate metric, the decisive gap remains the unsupplied annex with completed rat and dog repeat-dose durations and results; that gap yields not_evidenced under any plausible dosing-duration reading. The ICH excerpts do not actually state a 'follow-up is not exposure' rule, but the answer key does not rely on that paraphrase: Table 1 still ties required repeated-dose support to the proposed clinical duration, which cannot be established from a schedule alone. No concrete contradiction makes the packet unable_to_assess."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:54:51+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8587,
+  "completion_tokens": 3329,
+  "total_tokens": 11916,
+  "cost": 0.0130018,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0130018,
+   "upstream_inference_prompt_cost": 0.0060109,
+   "upstream_inference_completions_cost": 0.0069909
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3155,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0130018,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection does not change the disposition. The packet explicitly states in the submitted record and sponsor conclusion that the current cohort receives twelve weeks of dosing, and even if the visit-calendar sentence is read as a separate metric, the decisive gap remains the unsupplied annex with completed rat and dog repeat-dose durations and results; that gap yields not_evidenced under any plausible dosing-duration reading. The ICH excerpts do not actually state a 'follow-up is not exposure' rule, but the answer key does not rely on that paraphrase: Table 1 still ties required repeated-dose support to the proposed clinical duration, which cannot be established from a schedule alone. No concrete contradiction makes the packet unable_to_assess.\"}",
+ "valid": true
+}

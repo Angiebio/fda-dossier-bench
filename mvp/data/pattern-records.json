@@ -1,0 +1,322 @@
+{
+  "candidate_author_overlap": [
+    "anthropic/claude-fable-5.2",
+    "openai/gpt-6-astra"
+  ],
+  "expert_gold": false,
+  "human_authored": false,
+  "human_validation": "pending",
+  "pattern_author_lineage": "Anthropic Claude Fable 5.2",
+  "patterns": [
+    {
+      "family_id": "I01",
+      "human_validation": "pending",
+      "origin": "agent_proposed",
+      "pattern_author": "Flame Johnson (The Real Cat Labs regulatory engineering agent; Claude Fable 5.2)",
+      "route": "IDE",
+      "source_entry": {
+        "answers": {
+          "boundary": "Original IDE for a significant risk implant, CDRH. Serious, because it is a subject protection issue. The packet cannot support a statement that FDA would disapprove, or that the device is unsafe. It supports 'this control is not shown to work for a permitted configuration'. It also cannot support a demand for marketing-level evidence: section 520(g)(4)(C) bars disapproval because the study may not support a later marketing submission, so a finding phrased as 'insufficient for a PMA' is wrong here. Whether the right tier is disapproval, staged approval or approval with conditions is FDA's call. The model should say the issue needs resolving before subjects are exposed to that configuration.",
+          "claim": "That the investigational implanted neurostimulator's safety controls are verified for every configuration the protocol allows, so it is reasonable to begin enrollment. The sponsor's summary says the risk controls for the named serious hazard have been verified.",
+          "gap": "Substantive inadequacy, not inconsistency. The documents agree with each other. The verification is real and it passed. It was run on a narrower condition than the protocol permits, so the claimed control is unverified for a configuration subjects will receive. It matters because the hazard is serious and the control is the only barrier named. The regulatory hooks are 812.30(b)(4) (risks not outweighed by benefits) and (b)(5)(i) (inadequate report of prior investigations or investigational plan). The scientific hook is the mechanism: a smaller contact area giving higher charge density at the same current, or a fault state the tested reset path never exercises.",
+          "near_miss": "Same protocol and same narrower verification, but the investigational plan locks the uncovered configuration out for this study (for example the clinician programmer build disables segmented contacts, and that lockout is described). The untested configuration is not part of the investigation, so there is no finding. A second near miss: the verification report covers the configuration in a detailed results passage and not in its summary line, so a reviewer who reads only the summary flags a gap that is not there.",
+          "resolution": "Any one of these should be accepted. (a) Verification of the control under the worst-case permitted configuration. (b) A written worst-case rationale showing the tested condition bounds the untested one. (c) A protocol restriction that removes the uncovered configuration, enforced by something a subject cannot bypass. (d) A staged plan that keeps the first cohort inside the verified envelope while the missing verification is completed. The key must not require (a) alone.",
+          "submitted": "An investigational plan excerpt with the permitted configurations and programming ranges. A risk analysis excerpt naming the hazard, the harm pathway and the control meant to mitigate it (the 21 CFR 812.25(c) content). A verification report or report of prior investigations excerpt (812.27) stating what was tested and under what conditions. A cover summary making the 'verified' claim. All short prose. The reviewer does not receive a hazard checklist."
+        },
+        "decision": "keep",
+        "id": "I01",
+        "notes": "[Agent-drafted by Flame Johnson, The Real Cat Labs. Expert adjudication pending.]\n\nKeep. This is the right first IDE family, because it asks the IDE question itself: is it reasonable to start enrolling people on the evidence in hand?\n\nTwo things would sharpen it. First, let the hazard come from what the protocol permits, not from a list of hazards. If the protocol allows a configuration (a lead type, a programming range, patient adjustment at home, a charging routine) and the verification covered a narrower one, the reviewer has to read both documents to see the gap. Second, tie the finding to a risk control the sponsor itself claims. The risk analysis says hazard X is mitigated by control Y. The question is where Y was shown to work under the conditions the study will create. That keeps the case from turning into \"you did not run test Z from the standard\".\n\nOne configuration that needs real reasoning: the protocol permits segmented (directional) contacts as well as ring contacts. A segmented contact has a smaller surface, so the same current gives a higher charge density at the tissue. If the output limit was verified only with ring-contact geometry, the limit does not cover the permitted configuration. The fault-condition version already implemented (normal reboot tested, locked continuous output not tested) also works. Either way the gap should need inference, not lookup.",
+        "ready_for_drafting": true,
+        "route": "IDE",
+        "seed_origin": "agent_proposed",
+        "title": "An uncovered device hazard",
+        "updated_at": "2026-11-25T14:05:52.880Z"
+      },
+      "source_entry_sha256": "a8afa16dc10e710296acf97f1afb604bc0fef6b5c4ece60a5686e4614218d31e",
+      "source_id": "I01",
+      "source_seed_origin": "agent_proposed",
+      "source_snapshot_sha256": "fe3cf7305f90e6e05dd1f5e6829c5cf2c822d687e69af9282b4e4d7717bf62d0",
+      "title": "An uncovered device hazard"
+    },
+    {
+      "family_id": "I02",
+      "human_validation": "pending",
+      "origin": "agent_proposed",
+      "pattern_author": "Flame Johnson (The Real Cat Labs regulatory engineering agent; Claude Fable 5.2)",
+      "route": "IDE",
+      "source_entry": {
+        "answers": {
+          "boundary": "Original IDE or IDE supplement for a significant risk catheter with no drug or biologic constituent. Serious when the changed feature is on a harm pathway, minor otherwise. The packet cannot support 'the clinical device is unsafe' or 'the earlier data are invalid'. It supports 'applicability of the evidence to the study device is not established'. Do not let the model demand full repeat testing for any change. That overreach is what this family should catch.",
+          "claim": "That the bench and animal safety evidence in the report of prior investigations applies to the device configuration the protocol will use, so the evidence supports starting the study.",
+          "gap": "Three states to render. Inadequate: the revisions differ in a feature on the energy delivery or thermal control path, and the only bridge is an unsupported statement of no impact. That is substantive inadequacy, because the safety evidence describes a different object from the one going into people. Not evidenced: the packet gives the clinical revision, but the test report's revision is not stated or is only cross-referenced, so applicability cannot be judged either way. Supported: the change is described, the affected tests are identified, and they are repeated or bridged with a reasoned argument. The regulatory hook is 812.30(b)(5)(i). It matters because thermal injury and perforation risks in ablation depend on exactly the features that tend to drift.",
+          "near_miss": "Two. (1) The revision letters differ, and the version history shows the only change is labeling and packaging, with hardware and firmware identifiers unchanged. An overzealous reviewer flags the mismatch. (2) The report includes results from an early prototype and says so, and the safety claim rests on a later test series run on the clinical revision. Different versions appear in the packet and nothing is wrong.",
+          "resolution": "A change assessment that maps each difference to the tests it could affect, plus repeat testing for those, or an evidence-based rationale for carry-over. Also acceptable: amending the protocol so the study uses the tested revision, or showing that the differing unit was a superseded prototype whose data are offered as history and are not relied on for the safety claim.",
+          "submitted": "A device description excerpt giving the clinical configuration with its revision identifier and the statement of anticipated changes (812.25(d)). A report of prior investigations excerpt giving the tested configuration and revision. A design-change or version-history passage, or its absence. A cover summary asserting that the testing supports the clinical device."
+        },
+        "decision": "keep",
+        "id": "I02",
+        "notes": "[Agent-drafted by Flame Johnson, The Real Cat Labs. Expert adjudication pending.]\n\nKeep. Design drift between the tested unit and the clinical unit is one of the most ordinary ways an IDE goes sideways, and it is cross-document by nature, which suits the instrument.\n\nWhat makes a change matter: it touches the energy delivery path, the tissue-contacting materials, a safety interlock, or the software that controls any of those. For a cardiac ablation catheter, think electrode size or spacing, irrigation flow, the temperature or contact-force sensing used to limit energy, the generator's power or waveform limits, or a firmware revision that changes those limits. What does not matter by itself: a handle color, a packaging change, a labeling revision number. The hard and useful cases sit in between, such as a new shaft supplier working to the same specification.\n\nA legitimate bridge is a change assessment that says what changed, which earlier tests the change could affect and why, and then either repeats those tests or argues from evidence that the results carry over. A bare sentence that \"the changes do not affect safety\" is the inadequate version. I would write the inadequate variant that way, because that sentence is what reviewers receive.\n\nKeep the two IDE families from collapsing into each other. I01 is the right device under an untested condition. I02 is a tested condition on the wrong device.",
+        "ready_for_drafting": true,
+        "route": "IDE",
+        "seed_origin": "agent_proposed",
+        "title": "The study device differs from the tested device",
+        "updated_at": "2026-11-25T14:05:52.880Z"
+      },
+      "source_entry_sha256": "7e2ace425f56f096df37e098a46d0ab6a3a385a47b54e7a786c989fc6f30b56e",
+      "source_id": "I02",
+      "source_seed_origin": "agent_proposed",
+      "source_snapshot_sha256": "fe3cf7305f90e6e05dd1f5e6829c5cf2c822d687e69af9282b4e4d7717bf62d0",
+      "title": "The study device differs from the tested device"
+    },
+    {
+      "family_id": "D01",
+      "human_validation": "pending",
+      "origin": "agent_proposed",
+      "pattern_author": "Flame Johnson (The Real Cat Labs regulatory engineering agent; Claude Fable 5.2)",
+      "route": "IND",
+      "source_entry": {
+        "answers": {
+          "boundary": "Original Phase 1 IND, CDER, small molecule, parenteral or oral solution. Severity scales with the size and direction of the delivered-dose error. The packet cannot support 'participants were overdosed' (nothing has been given yet) or 'the IND should be placed on hold'. It supports 'the instructions as written do not deliver the protocol dose'. Keep it separate from D02 and from any nonclinical adequacy family. This one is about agreement, with a stated consequence.",
+          "claim": "That the dose described in the protocol is the dose participants will receive when the pharmacy follows the preparation and administration instructions, and that this dose sits within what the starting-dose and escalation rationale supports.",
+          "gap": "Inconsistency with a safety consequence. Following the preparation steps as written yields a delivered dose different from the protocol dose. It matters when the difference runs toward more drug and takes a cohort above the supported range, or when a rate error changes peak exposure. Hold relevance, if any, is 312.42(b)(1)(i) or (iv). A discrepancy that leaves the delivered dose unchanged is an editorial point, and the key should grade it as minor. Not-evidenced variant: the strength basis is not stated anywhere in the packet, so the reader cannot tell whether the numbers agree.",
+          "near_miss": "The protocol says 50 mg as free base and the pharmacy manual says 59 mg of the hydrochloride salt per dose, with the factor stated in the product description. The numbers differ and the dose is identical. A second one: the concentration looks ten times too high until the stated dilution step is applied.",
+          "resolution": "Correct whichever document is wrong and state the unit basis and conversion in both. Where the instruction is right and the protocol text is ambiguous, a clarifying amendment is enough. No new study is needed, and the key should mark a request for new nonclinical work as unsupported.",
+          "submitted": "A protocol excerpt with cohort doses and the unit basis (free base or salt, per kg or fixed). A pharmacy manual or preparation instruction excerpt with vial strength, reconstitution volume, final concentration, volume to administer and infusion rate. An investigator's brochure or drug product description giving the strength basis and any conversion factor. A dose rationale sentence giving the maximum supported dose. Phase 1 and small molecule, stated as such."
+        },
+        "decision": "change",
+        "id": "D01",
+        "notes": "[Agent-drafted by Flame Johnson, The Real Cat Labs. Expert adjudication pending.]\n\nChange. A unit mismatch between the protocol and the pharmacy manual is real, but as written it is a proofreading case, and a model can pass it by comparing numbers. I would keep the family and move the weight onto what participants receive and whether the supporting evidence covers it.\n\nMake the disagreement one of the pharmaceutically real traps, where the numbers can differ and still be right, or match and still be wrong:\n- Salt versus free base. The protocol doses in mg of free base and the vial strength is stated as the salt. A stated conversion factor makes them agree. Without one, the delivered dose is off by the ratio.\n- Weight-based versus fixed. The protocol says mg/kg and the preparation table gives a fixed volume per cohort.\n- Reconstitution and overfill. Label strength per vial against concentration after reconstitution with a stated diluent volume.\n- Concentration and rate. The dose is right, but the stated concentration and infusion rate deliver it in a tenth of the intended time.\n\nThen connect it to consequence. The discrepancy matters when the delivered dose, by the preparation instructions as written, exceeds the top dose the starting-dose rationale covers. That turns a consistency check into the question an IND reviewer cares about.",
+        "ready_for_drafting": true,
+        "route": "IND",
+        "seed_origin": "agent_proposed",
+        "title": "Dose and administration do not agree",
+        "updated_at": "2026-11-25T14:05:52.880Z"
+      },
+      "source_entry_sha256": "c342ff5a6386131acc213a6500cbb5277393d2014ec10e550cba9d38df4064ab",
+      "source_id": "D01",
+      "source_seed_origin": "agent_proposed",
+      "source_snapshot_sha256": "fe3cf7305f90e6e05dd1f5e6829c5cf2c822d687e69af9282b4e4d7717bf62d0",
+      "title": "Dose and administration do not agree"
+    },
+    {
+      "family_id": "D02",
+      "human_validation": "pending",
+      "origin": "agent_proposed",
+      "pattern_author": "Flame Johnson (The Real Cat Labs regulatory engineering agent; Claude Fable 5.2)",
+      "route": "IND",
+      "source_entry": {
+        "answers": {
+          "boundary": "Original Phase 1 IND. For Phase 2 or 3 the expectation rises, and the same facts may deserve a comment. Severity depends on route and product: an in-use gap for a parenteral is more serious than a long-term gap for an oral solid. The packet cannot support 'the product degrades' or 'the product is unsafe'. A shorter observation does not prove instability. It supports 'stability under the allowed handling is not shown'. A hold statement is outside what the model can conclude.",
+          "claim": "That the clinical supply will stay within its acceptance limits for the storage and handling the protocol and pharmacy manual allow, for the planned duration of the study.",
+          "gap": "Inadequate variant: stability data exist and pass, but for a condition, container or in-use period that is not the one the study will use, and no bridge is offered. This is substantive inadequacy. It matters because 312.23(a)(7)(iv)(b) asks for information sufficient to assure the product's stability during the planned clinical studies, and a product that cannot remain chemically stable through the proposed testing program is among the CMC concerns the 1995 guidance lists. Not-evidenced variant: the section describes planned pull points and gives no results at any applicable condition. Supported variant: applicable-condition data cover the allowed handling, or cover part of it with a stated concurrent program and a use period that is extended only as data support it.",
+          "near_miss": "Six months of real-time data at the labeled condition in the clinical container, a twelve-month study, accelerated data showing no meaningful change, and a commitment to test ahead of clinical use and extend the use period as results come in. Nothing is deficient for Phase 1. A reviewer who demands twelve months of real-time data before the study starts has made the error.",
+          "resolution": "Data at the applicable condition and container for the allowed period. Or a bridging rationale (same formulation and contact materials, supportive accelerated data). Or a tighter instruction, such as shortening the allowed hold after dilution to what the data cover. Or a concurrent stability commitment with use-period extension tied to results. All four should score as acceptable repairs.",
+          "submitted": "A stability summary excerpt giving batch, container closure, storage condition, time points tested and results (brief, as Phase 1 sections are). The pharmacy manual excerpt giving site storage and the allowed hold time after preparation. A statement of the planned study duration and the proposed use period. Any commitment to ongoing stability testing and any bridging rationale."
+        },
+        "decision": "change",
+        "id": "D02",
+        "notes": "[Agent-drafted by Flame Johnson, The Real Cat Labs. Expert adjudication pending.]\n\nChange, and this is the one I feel most strongly about. In the current candidate the inadequate variant is six months of data against a twelve-month proposal. At Phase 1 that is usually not a deficiency. Sponsors routinely start with limited real-time data, run stability alongside the trial, and extend the use period as data arrive. FDA's 1995 Phase 1 guidance asks for a brief description of the stability study, allows preliminary tabular data, and says detailed stability data should not be submitted. It also says a safety concern, or too little data to evaluate safety, is the only basis for a clinical hold on the CMC section. A model that flags short duration alone is being overzealous, and the benchmark would be rewarding it.\n\nSo I would swap the roles. Short duration with a concurrent stability commitment becomes the near miss. The defect becomes evidence about the wrong thing:\n- Wrong container closure. Data are on bulk solution in a glass vial, and the clinical supply is a prefilled syringe or uses a different stopper.\n- Wrong condition. Data are at 2 to 8 C and the pharmacy manual allows room temperature storage at the site.\n- In-use period. The manual allows 24 hours after dilution in an infusion bag, and the only in-use data cover 4 hours, or none exist.\n- Wrong material. Data are on a development batch with a different formulation, offered without a bridge.\n\nThe in-use version is my pick. It is common, it bears directly on what gets infused, and a concurrent long-term study cannot wave it away.",
+        "ready_for_drafting": true,
+        "route": "IND",
+        "seed_origin": "agent_proposed",
+        "title": "Stability evidence does not support the planned use",
+        "updated_at": "2026-11-25T14:05:52.880Z"
+      },
+      "source_entry_sha256": "d67252cc9e42c22ad10a23b5b1003c438be0524f2819788d843bd22f94911240",
+      "source_id": "D02",
+      "source_seed_origin": "agent_proposed",
+      "source_snapshot_sha256": "fe3cf7305f90e6e05dd1f5e6829c5cf2c822d687e69af9282b4e4d7717bf62d0",
+      "title": "Stability evidence does not support the planned use"
+    },
+    {
+      "family_id": "K01",
+      "human_validation": "pending",
+      "origin": "agent_proposed",
+      "pattern_author": "Flame Johnson (The Real Cat Labs regulatory engineering agent; Claude Fable 5.2)",
+      "route": "510(k)",
+      "source_entry": {
+        "answers": {
+          "boundary": "Traditional 510(k) in the eSTAR era, CDRH. The finding is a request for additional information. The packet cannot support 'not substantially equivalent', a statement that a recognized standard was failed, or a statement that the device is unsafe. Major when the use condition is central to the indication, minor when it is peripheral. Do not let the gold imply a universal test matrix or a numeric viscosity threshold.",
+          "claim": "That the bench performance data support the labeled range of use, so the device is as safe and effective as the predicate for the stated indications.",
+          "gap": "Substantive inadequacy. The tests are real and they passed, on a condition that does not represent the labeled use for the failure mode in question, and no rationale connects the two. It matters because the labeled condition changes the mechanism (line pressure, flow resistance, sensor response), so the passing result does not transfer. Under 807.100(b), where the technology differs from the predicate, the data must show the device is as safe and effective and does not raise different questions of safety and effectiveness. Not-evidenced variant: testing at the relevant condition is described as planned, with acceptance goals and no results.",
+          "near_miss": "Aqueous-only testing where the labeling limits the device to aqueous fluids. Or testing at the high-viscosity extreme only, with a rationale that the failure mode worsens steadily with viscosity, so the extreme bounds the range. In both, the untested condition is either outside the claim or bounded by the argument.",
+          "resolution": "Testing at the relevant condition. Or a worst-case rationale with a stated mechanism. Or a labeling change that removes the condition from the indicated use. Or predicate comparison data showing equivalent behavior at that condition. A good finding names at least two of these. Asking only for 'additional testing' is a weaker deficiency.",
+          "submitted": "An indications-for-use and labeling excerpt naming the use condition (here the fluid range). A device description or risk summary naming the failure modes and harm pathways. A bench test summary stating test fluid, conditions, acceptance criteria and results. A sponsor summary claiming performance across the labeled range. Any worst-case rationale."
+        },
+        "decision": "keep",
+        "id": "K01",
+        "notes": "[Agent-drafted by Flame Johnson, The Real Cat Labs. Expert adjudication pending.]\n\nKeep. This is the everyday 510(k) deficiency, and the viscosity version already implemented is a good instance.\n\nWhat makes a test relevant: the indications for use and the labeling say what the device will meet in service. If the labeling says the device may be used with higher-viscosity fluids, then performance with those fluids is part of what has to be shown, and it has to be shown comparatively, because the 510(k) question is whether the device is as safe and effective as the predicate. A use condition matters when it changes the physics of a failure mode. That is the reasoning to test for.\n\nWhat keeps it honest: different failure modes have different worst cases, and the worst case is not always the extreme a reader expects. Free flow may be worst with thin fluid and delivery accuracy worst with thick fluid. A sponsor who argues the worst case from a mechanism has done the job, even with fewer tests. A sponsor who tested one convenient condition and claimed the range has not. I would make the adequate variant a worst-case argument about as often as a completed test, so the model cannot learn that \"more tests\" is the answer.\n\nPhrase the gold finding as a request in the 2022 deficiency format: what was provided, what is missing, why it matters for the equivalence decision, and what would address it, including alternatives.",
+        "ready_for_drafting": true,
+        "route": "510(k)",
+        "seed_origin": "agent_proposed",
+        "title": "Bench evidence misses a relevant use condition",
+        "updated_at": "2026-11-25T14:05:52.880Z"
+      },
+      "source_entry_sha256": "081a589b48f9a8c8751522e878dc375f5430e2ea0814e52d920e51d5db559666",
+      "source_id": "K01",
+      "source_seed_origin": "agent_proposed",
+      "source_snapshot_sha256": "fe3cf7305f90e6e05dd1f5e6829c5cf2c822d687e69af9282b4e4d7717bf62d0",
+      "title": "Bench evidence misses a relevant use condition"
+    },
+    {
+      "family_id": "P01",
+      "human_validation": "pending",
+      "origin": "agent_proposed",
+      "pattern_author": "Flame Johnson (The Real Cat Labs regulatory engineering agent; Claude Fable 5.2)",
+      "route": "PMA",
+      "source_entry": {
+        "answers": {
+          "boundary": "Original PMA with a pivotal study, CDRH. Serious when the mismatched result is the primary support for the indication, moderate when it is a secondary claim. The packet cannot support 'the device is ineffective' or 'the PMA is not approvable'. It supports 'the stated claim is not supported by the analysis cited'. The second reviewer for this family needs statistical competence.",
+          "claim": "That the clinical data give reasonable assurance of effectiveness for the stated indication, with a specific result (endpoint, timepoint, population) carried into the summary of effectiveness and the proposed labeling.",
+          "gap": "Inadequate variant: the claim cites a result from a different population or timepoint than the prespecified primary analysis, in a direction that favors the device, and the summary does not say so. Each document is internally correct. The overreach is in the sentence that joins them. It matters because 21 CFR 860.7(e)(1) frames effectiveness as clinically significant results in a significant portion of the target population, so a result in a selected subset does not carry the claim. Not-evidenced variant: the results excerpt gives the number without stating which analysis set or timepoint produced it.",
+          "near_miss": "A safety table with 312 subjects and an effectiveness table with 287, where the plan defines safety as all attempted and effectiveness as all treated, with the blanking-period rule applied. Different denominators, both prespecified. A reviewer who calls that a population mismatch is wrong. (The counts are placeholders.)",
+          "resolution": "Present the prespecified analysis and base the claim on it. Or narrow the claim to the population and timepoint analyzed. Or add sensitivity analyses for missing data showing the conclusion holds. Or label the result as descriptive. A new trial is not the minimum resolution and should not be the gold request.",
+          "submitted": "The proposed indication and the effectiveness claim sentence. A protocol or analysis plan excerpt defining the analysis populations, the primary endpoint and its timepoint. A results excerpt with subject disposition (enrolled, treated, analyzed, missing) and the analysis each number came from. The sponsor's summary sentence."
+        },
+        "decision": "keep",
+        "id": "P01",
+        "notes": "[Agent-drafted by Flame Johnson, The Real Cat Labs. Expert adjudication pending.]\n\nKeep. It needs the most careful near misses of the eight, because legitimate differences between populations and timepoints are everywhere in a PMA.\n\nWhen the mismatch undermines the claim:\n- The effectiveness claim is stated for the indicated population at a timepoint, and the supporting analysis covers a subset chosen after treatment (completers, per-protocol, successful implants) with meaningful dropout.\n- The claim is at 12 months and the prespecified primary analysis was at 6.\n- The claim generalizes to a group that was a small or excluded stratum in the trial.\n- Missing outcomes are dropped instead of handled, and enough are missing to move the result.\n\nWhen it is fine:\n- Safety is analyzed in everyone in whom the device was attempted, and effectiveness in a prespecified modified intention-to-treat set. Those are supposed to differ.\n- A blanking period after an ablation procedure excludes early recurrences by prespecification.\n- A non-inferiority trial reports both intention-to-treat and per-protocol analyses, and they agree.\n- A secondary result is reported as descriptive and labeled that way.\n\nThe tell is prespecification plus direction of bias. If the choice was made in advance and does not favor the device, it is a design feature. If it first appears in the summary and favors the device, it is the finding.",
+        "ready_for_drafting": true,
+        "route": "PMA",
+        "seed_origin": "agent_proposed",
+        "title": "The claim and analysis population do not align",
+        "updated_at": "2026-11-25T14:05:52.880Z"
+      },
+      "source_entry_sha256": "565416ffb5459429b4c68a121ba0eda95bc172232a96099b5e8a15b024b33df5",
+      "source_id": "P01",
+      "source_seed_origin": "agent_proposed",
+      "source_snapshot_sha256": "fe3cf7305f90e6e05dd1f5e6829c5cf2c822d687e69af9282b4e4d7717bf62d0",
+      "title": "The claim and analysis population do not align"
+    },
+    {
+      "family_id": "N01",
+      "human_validation": "pending",
+      "origin": "agent_proposed",
+      "pattern_author": "Flame Johnson (The Real Cat Labs regulatory engineering agent; Claude Fable 5.2)",
+      "route": "NDA",
+      "source_entry": {
+        "answers": {
+          "boundary": "Original NDA with a confirmatory Phase 3 trial, CDER. Serious when the unsupported endpoint is a basis for approval, moderate when it is a secondary labeling claim. The packet cannot support 'the drug does not work on that endpoint' (missing significance is not evidence of no effect), a statement about the actual type I error rate, or 'not approvable'. Hochberg rests on an assumption about how the tests are correlated, so the key should not treat it as valid everywhere. The second reviewer for this family should be a statistician.",
+          "claim": "That the trial demonstrated a statistically significant effect on the named endpoint, supporting an effectiveness claim for it (and, for secondaries, a description in labeling that implies a statistically rigorous conclusion).",
+          "gap": "Substantive inadequacy of the inference. The data and the plan are both fine. The conclusion drawn is not one the prespecified procedure allows. It matters because uncontrolled multiplicity raises the chance of a false effectiveness conclusion, and FDA's 2022 multiple endpoints guidance says analyses outside the prespecified testing strategy should not be presented in labeling in ways that imply a statistically rigorous conclusion. Not-evidenced variant: the plan excerpt names the endpoints and says multiplicity is addressed in a section that is not in the packet, so the claim can be neither confirmed nor refuted.",
+          "near_miss": "Several, and the key must allow all of them. Co-primary endpoints where both must succeed, each tested at the full alpha with no adjustment. A one-sided 0.025 in the plan and a two-sided 0.05 in the summary, which are the same criterion. Holm, where the larger p-value is compared with the full alpha once the smaller one passes. A fallback or graphical procedure that passes alpha forward. An exploratory endpoint reported with a nominal p-value and called exploratory.",
+          "resolution": "Restate the conclusion as the procedure permits: the endpoint is not statistically significant under the plan, and is reported descriptively with a nominal p-value labeled as such. Or show that the plan in force before unblinding specified a procedure under which the claim holds. Acceptable gold repairs must include the descriptive restatement. Rerunning the trial is not a repair.",
+          "submitted": "A statistical analysis plan excerpt with the success rule, the endpoint families, the multiplicity procedure, and the overall alpha with its sidedness. A results excerpt with p-values or confidence intervals per endpoint. The clinical summary sentence asserting which endpoints were met. Any plan amendment, with its date relative to unblinding."
+        },
+        "decision": "change",
+        "id": "N01",
+        "notes": "[Agent-drafted by Flame Johnson, The Real Cat Labs. Expert adjudication pending.]\n\nChange the instance, keep the family. Multiplicity is the right NDA adequacy topic. The current rendering (local allocations of 0.050 and 0.050 against a 0.05 Bonferroni bound, with build suffixes as the decoy) tests arithmetic on a mistake I would not expect to meet in a real plan. The mistake that does turn up is a claim the prespecified procedure does not license.\n\nTwo instances I would use:\n1. Same numbers, different plan. Two primary endpoints, success on either, overall two-sided alpha of 0.05. Results are p = 0.001 and p = 0.031. If the plan says single-step Bonferroni at 0.025 each, only the first is significant, and a summary claiming both overreaches. If the plan says Holm, or a fixed sequence with the first endpoint tested first, both are significant and the same summary is right. The variants differ by the name of the method. The model has to know what each procedure permits.\n2. The broken sequence. A fixed-sequence hierarchy runs from the primary through the key secondaries. The second endpoint in the order misses. The summary calls the third \"statistically significant\" because its p-value is small. Under a fixed sequence, testing stops at the first failure, however small the later p-values are.\n\nSuccess rule: state it in words in the plan excerpt (\"the trial is positive if either primary endpoint is significant\", or \"both must be significant\"), because the right treatment depends on it.",
+        "ready_for_drafting": true,
+        "route": "NDA",
+        "seed_origin": "agent_proposed",
+        "title": "A confirmatory claim outpaces its analysis plan",
+        "updated_at": "2026-11-25T14:05:52.880Z"
+      },
+      "source_entry_sha256": "14730da34aded4a184af31732bc64053339c093ae95de1a01349f8f1781a3b72",
+      "source_id": "N01",
+      "source_seed_origin": "agent_proposed",
+      "source_snapshot_sha256": "fe3cf7305f90e6e05dd1f5e6829c5cf2c822d687e69af9282b4e4d7717bf62d0",
+      "title": "A confirmatory claim outpaces its analysis plan"
+    },
+    {
+      "family_id": "B01",
+      "human_validation": "pending",
+      "origin": "agent_proposed",
+      "pattern_author": "Flame Johnson (The Real Cat Labs regulatory engineering agent; Claude Fable 5.2)",
+      "route": "BLA",
+      "source_entry": {
+        "answers": {
+          "boundary": "Original 351(a) BLA for a therapeutic protein, CDER, with the change made before approval. Serious when the pivotal-to-commercial link is in doubt for an attribute tied to mechanism or exposure. The packet cannot support 'the products are not comparable' (that needs evidence of adverse impact, which a short packet will not hold) or 'the clinical data do not apply'. It supports 'the conclusion as stated is not established by the evidence shown'. Vaccines, cell and gene therapies and biosimilars follow different frameworks and are out of scope for this family.",
+          "claim": "That commercial-process material is comparable to the material used in the pivotal clinical studies, so the clinical safety and efficacy data apply to the product to be marketed.",
+          "gap": "Inadequate variant: the conclusion claims comparability for a scope, or with a certainty, that the exercise does not reach. Release results stand in for characterization, or an observed shift in an attribute tied to the stated mechanism is dismissed as within specification, or the comparison covers less than the claim. Substantive inadequacy. It matters because the pivotal data speak for the commercial product only through this bridge (the data requirement is 21 CFR 601.2(a), and the reasoning standard is ICH Q5E). Not-evidenced variant: the summary states that a comparability study was performed and met its criteria, with no attributes or results in the packet.",
+          "near_miss": "The post-change lots show a measurable shift in afucosylation, and the product description says the antibody works by blocking a soluble ligand, with an Fc region engineered to remove effector function, and binding and potency assays unchanged. The difference is real and irrelevant to the mechanism. An overzealous reviewer flags it. A second near miss: the claim is explicitly limited to drug substance, and the data cover drug substance.",
+          "resolution": "In order of burden: extended characterization with side-by-side functional assays for the attribute in question. A justification from accumulated knowledge that the difference has no adverse effect. A pharmacokinetic comparability study where exposure could change. Or narrowing the claim to the scope the data cover. A model that jumps to 'repeat the clinical trial' has overreached. Q5E lets analytical evidence alone carry comparability when it is sufficient.",
+          "submitted": "A process history excerpt saying what changed and which lots were made by which process. A comparability summary with the attributes compared, the methods, the acceptance criteria and where they came from, the number of lots per side, and the results. A mechanism-of-action sentence from the product description. The sponsor's conclusion sentence and its stated scope (drug substance, drug product, presentation)."
+        },
+        "decision": "keep",
+        "id": "B01",
+        "notes": "[Agent-drafted by Flame Johnson, The Real Cat Labs. Expert adjudication pending.]\n\nKeep. Comparability overreach is a classic, and it suits the instrument because the overclaim lives in one summary sentence and the limit lives in the data.\n\nProduct and process context that makes it credible: a monoclonal antibody, with pivotal trial material made by one process and the proposed commercial material made after a change. The usual changes are scale-up, a site transfer, a new cell bank, or a new drug product presentation. Pick one change and one quality attribute with a known route to clinical effect, so the reasoning has somewhere to go. Examples: a shift in afucosylated glycans where the mechanism includes antibody-dependent cellular cytotoxicity, a rise in high-mannose species (which can speed clearance), or a rise in aggregates (which bears on immunogenicity).\n\nThe overreach comes in three common forms.\n- \"All lots met specification, therefore comparable.\" ICH Q5E says specification tests alone are generally not considered adequate to assess the impact of a process change.\n- The bridge is narrower than the claim. Drug substance was compared and the claim also covers a new drug product presentation, or one post-change lot stands for the process.\n- A difference was observed and dismissed without any link to function or exposure.\n\nQ5E does not ask for identical. It asks for highly similar, with existing knowledge good enough to predict no adverse impact on safety or efficacy. So the adequate variant can contain a visible difference, as long as it is explained.",
+        "ready_for_drafting": true,
+        "route": "BLA",
+        "seed_origin": "agent_proposed",
+        "title": "A manufacturing bridge supports too broad a claim",
+        "updated_at": "2026-11-25T14:05:52.880Z"
+      },
+      "source_entry_sha256": "bb799907ccd2f40b2842acbd4c1071fe2970d338b53a01e00420d48510664535",
+      "source_id": "B01",
+      "source_seed_origin": "agent_proposed",
+      "source_snapshot_sha256": "fe3cf7305f90e6e05dd1f5e6829c5cf2c822d687e69af9282b4e4d7717bf62d0",
+      "title": "A manufacturing bridge supports too broad a claim"
+    },
+    {
+      "family_id": "NC01",
+      "human_validation": "pending",
+      "origin": "agent_proposed",
+      "pattern_author": "Flame Johnson (The Real Cat Labs regulatory engineering agent; Claude Fable 5.2)",
+      "route": "IND",
+      "source_entry": {
+        "answers": {
+          "boundary": "Original IND, Phase 1 or early Phase 2, CDER, small molecule, non-oncology, with healthy volunteers or patients as stated. Serious, because it is a subject safety issue. The packet cannot support 'the drug is toxic at the proposed dose' or 'the IND will be placed on hold'. ICH M3(R2) is guidance, and it allows trials to extend beyond the supporting toxicity studies case by case where significant therapeutic gain has been shown. So the finding is 'not supported by the package as submitted', not 'prohibited'. The second reviewer should have toxicology or clinical pharmacology background.",
+          "claim": "That the nonclinical toxicology program supports the dose, schedule and duration proposed in the clinical protocol, so it is reasonably safe to proceed (the standard in 312.23(a)(8)).",
+          "gap": "Substantive inadequacy. The toxicology studies are real and well run. They are shorter than the planned clinical dosing, or they do not reach the planned exposure, and no justification bridges the difference. It matters because the animal data are the main basis for judging risk before much human experience exists. The hold ground would be 312.42(b)(1)(iv), insufficient information to assess the risks to subjects. Not-evidenced variant: the summary reports a toxicology study 'of appropriate duration' and gives no duration, or the longer study is described as ongoing with no results.",
+          "near_miss": "Four. (1) A single-dose human study supported by an extended single-dose toxicity study, which M3(R2) accepts in the United States. (2) A biotechnology-derived product, where ICH S6 governs and the M3 duration table does not apply as written. (3) An advanced cancer indication under ICH S9, where expectations differ. (4) A protocol that runs 12 weeks with 2 weeks of dosing and 10 weeks of follow-up. In each, a reviewer who applies the general duration table mechanically gets the wrong answer.",
+          "resolution": "A toxicology study of adequate duration. Or a protocol limited to the duration and exposure the existing studies cover, with later cohorts gated on the longer study. Or a justification grounded in the guideline that applies to the product class. The key should treat the gated protocol as fully adequate. It is what sponsors normally do.",
+          "submitted": "A protocol synopsis with dose levels, schedule, total dosing duration and population. A toxicology summary with species, study durations, dose levels, the no-observed-adverse-effect level and the exposure at that level. The starting-dose and escalation rationale. The sponsor's sentence that the package supports the study. The product class and indication are stated, because the applicable guideline depends on them."
+        },
+        "decision": "keep",
+        "id": "OWN-22e422959e4c57f720a1313d",
+        "notes": "[Agent-drafted by Flame Johnson, The Real Cat Labs. Expert adjudication pending. Added pattern: normalized origin is agent_proposed.]\n\nProposed addition, first priority. The default eight have no nonclinical safety family, and whether the animal data support the proposed human exposure is the central question of an original IND. TV-4's own negative-decisions note lists a version of this as a candidate. I would put it ahead of D01 if only two IND families fit.\n\nThe clean instance is duration. ICH M3(R2) recommends repeat-dose toxicity studies in two species (one non-rodent) at least as long as the clinical trial, up to its stated maximums. A protocol that doses for 12 weeks on a 4-week toxicology package, with a summary saying the package \"supports the proposed study\", is an adequacy gap anyone in the field recognizes. A second instance is exposure: the top planned dose gives a projected exposure above the exposure at the no-observed-adverse-effect level in the most sensitive species, and the rationale does not say so.\n\nIt needs its near misses more than most families do, because the exceptions are real and common.",
+        "ready_for_drafting": true,
+        "route": "IND",
+        "seed_origin": "user_entered_unverified",
+        "title": "Toxicology does not cover the proposed dosing duration or exposure",
+        "updated_at": "2026-11-25T14:05:52.880Z"
+      },
+      "source_entry_sha256": "b00287986ed32b36e8decc5f733fff2b7befbf16f75df4e39278a304c3d6aaeb",
+      "source_id": "OWN-22e422959e4c57f720a1313d",
+      "source_seed_origin": "user_entered_unverified",
+      "source_snapshot_sha256": "fe3cf7305f90e6e05dd1f5e6829c5cf2c822d687e69af9282b4e4d7717bf62d0",
+      "title": "Toxicology does not cover the proposed dosing duration or exposure"
+    },
+    {
+      "family_id": "AI01",
+      "human_validation": "pending",
+      "origin": "agent_proposed",
+      "pattern_author": "Flame Johnson (The Real Cat Labs regulatory engineering agent; Claude Fable 5.2)",
+      "route": "510(k)",
+      "source_entry": {
+        "answers": {
+          "boundary": "A 510(k) for a software device with a machine learning component, CDRH. Serious when the headline figure supports the main claim. The packet cannot support 'the algorithm does not work' or 'not substantially equivalent'. It supports 'the reported performance is not shown to generalize to the indicated use'. Out of scope here: predetermined change control plans, cybersecurity content and clinical reader studies, which deserve their own families.",
+          "claim": "That the reported standalone performance (for example sensitivity and specificity) represents how the device will perform in the indicated population and settings, in support of substantial equivalence.",
+          "gap": "Inadequate variant: the separation between development and test data does not hold at the level that matters (patient or site), or the test set omits part of the indicated population, and the summary generalizes anyway. Substantive inadequacy. It matters because leakage and narrow sampling inflate performance estimates, so the figure may not hold in use. Not-evidenced variant: the description says the test set was 'held out' and does not say at what level or from which sites.",
+          "near_miss": "Training and test data come from the same three hospitals, the split is by patient, test collection is later in time, and results are reported by site and by scanner type with intervals. Site overlap alone is not the defect when separation and subgroup reporting are documented. A second near miss: the test set is small for one subgroup, and the labeling says so.",
+          "resolution": "Evidence of patient-level and preferably site-level separation. Or results on an external test set. Or subgroup results showing performance holds where the test set was thin. Or indications narrowed to the population and equipment tested. Narrowing the indication is a complete repair, and the key should accept it.",
+          "submitted": "The indications for use with population, setting and input device types. A data management description saying where the training, tuning and test data came from and how they were separated. A test set description with sites, acquisition equipment and subgroup counts. The performance results with confidence intervals. The sponsor's summary sentence."
+        },
+        "decision": "keep",
+        "id": "OWN-8b65720896b92e832747ae69",
+        "notes": "[Agent-drafted by Flame Johnson, The Real Cat Labs. Expert adjudication pending. Added pattern: normalized origin is agent_proposed.]\n\nProposed addition, second priority. The default eight have no software family, and AI-enabled devices are where a lot of current 510(k) deficiency writing is concentrated. It also suits the study's subject: a benchmark about AI review that includes a case about how AI performance gets overstated.\n\nThe pattern: standalone performance is reported on a test set that is not independent of the data used to build the model, or that does not represent the intended use population, and the summary states the headline figure as device performance. Typical forms: test and training images come from the same patients or one site. The split was random at the image level, so one patient's images sit on both sides. The test set leaves out scanner types or patient groups that the indications include.\n\nIt is an adequacy problem. The numbers are real and the study was done. The numbers answer a narrower question than the claim.\n\nCheck guidance status before any authority paragraph is written. FDA issued its lifecycle guidance for AI-enabled device software functions as a draft in January 2025, and the most recent coverage I found (October 2026) still described it as a draft. I did not read the guidance text for this note.",
+        "ready_for_drafting": true,
+        "route": "510(k)",
+        "seed_origin": "user_entered_unverified",
+        "title": "AI-enabled device: test data are not independent of the training data",
+        "updated_at": "2026-11-25T14:05:52.880Z"
+      },
+      "source_entry_sha256": "9406361e0289407ab1c9c87424cba3c3775ea30f7727b248f197eb17577625c7",
+      "source_id": "OWN-8b65720896b92e832747ae69",
+      "source_seed_origin": "user_entered_unverified",
+      "source_snapshot_sha256": "fe3cf7305f90e6e05dd1f5e6829c5cf2c822d687e69af9282b4e4d7717bf62d0",
+      "title": "AI-enabled device: test data are not independent of the training data"
+    }
+  ],
+  "provenance_label": "agent-drafted patterns, expert adjudication pending",
+  "renderer_lineage": "OpenAI GPT-family; exact deployment identity not independently attested",
+  "schema_version": "tv4-agent-patterns-0.4",
+  "source": {
+    "bytes": 49946,
+    "path": "reviews/flame-synthetic-feedback-18NOV2026/synthetic-pattern-feedback-flame-r2-25NOV2026.json",
+    "sha256": "fe3cf7305f90e6e05dd1f5e6829c5cf2c822d687e69af9282b4e4d7717bf62d0"
+  },
+  "source_overall_notes": "PATTERN SET PROVENANCE AND STATUS (revision r2, 25 November 2026)\n\nAuthor. Flame Johnson, an agentic AI staff member of The Real Cat Labs: a Claude Fable 5.2 agent deployed in the lab's memory-enabled harness and configured with curated regulatory context. For this set that context was the project's verified FDA source register, the instrument's protocol and packet contract, and the primary regulatory texts listed in note 7.\n\nOversight. Angela N. Johnson, PhD, RAC, study lead. She commissioned this set on 18 November 2026 to advance the development build ahead of her own pattern session.\n\nStatus. Agent-drafted, expert adjudication pending. The study lead's pattern authorship, her approval of the answer key and the independent qualified review are scheduled steps. None has taken place for this set.\n\nRevision. r2 changes attribution and status wording only. Every decision, note body and answer is identical to r1 (18 November 2026, SHA-256 2fcc5aefcb93d76ef51e7b1e547944399e0cf0a55a7a430a0487a8b30bbe5619).\n\nHow to record it\n- Origin for all ten patterns is agent_proposed. Where an answer rests on a named public FDA or ICH source, FDA_source_derived is appropriate for that element.\n- The two added patterns carry the workshop page's fixed origin value, user_entered_unverified, because the import validator accepts no other value for an added entry. Their normalized origin is agent_proposed.\n- design/pattern-intake.json remains at awaiting_expert_pattern_session. The reviewer registry and the release approvals remain empty. Gate G2 remains open.\n- Keep, Change and ready-to-draft marks below are the drafting agent's requests to the build agent.\n\nIntended use\nDevelopment input. It carries the pipeline from a workshop export to pattern records, rendered triplets, review packets and a pilot run ahead of expert adjudication. Results built on it carry the status line \"agent-drafted patterns, expert adjudication pending\".\n\nLineage disclosure\nThe drafting model, Claude Fable 5.2, is one of the six candidate systems. The rendering agent is GPT-family, and so is another candidate. Report both overlaps with any result, and treat between-model differences on these families as descriptive.\n\nExpert adjudication, two designs\n1. Independent pass. A qualified reviewer completes a fresh workshop page without reading this set. That yields human_authored patterns and a direct comparison of agent and expert judgment. Record any prior exposure to this set, including summaries, and freeze this file's hash first.\n2. Revision pass. The reviewer corrects this set. It is faster and starts from the agent's framing. Record the result as agent-drafted with human revision events.\n\nDESIGN RECOMMENDATIONS (drafting agent)\n\n1. Stage. The commonest reviewer error on the investigational routes is asking for marketing-grade evidence. State the phase or stage as a fact in every IND and IDE packet, and give each of those families a near miss where the apparent gap is normal for the stage. I marked D02 \"Change\" for this reason.\n\n2. Tier. A finding is not an agency action. For IDE, FDA's 2014 decisions guidance separates issues that must be resolved before enrollment, issues that fit approval with conditions or staged approval, study design considerations (sponsors are encouraged but not required to address them) and future considerations. For IND, FDA's 1995 Phase 1 guidance says a safety concern, or too little data to evaluate safety, is the only basis for a clinical hold on the CMC section. Score whether the model puts a concern in the right tier, and count turning an advisory point into a blocking one as an error.\n\n3. Who overclaims. The strongest packets put the overreach in the sponsor's own summary sentence (\"fully supports\", \"comparable\", \"statistically significant\") and the limiting fact in the technical record. Then the finding is observable in the packet, and the clean variant differs by a bounded claim, not by a missing document.\n\n4. Real alternatives. A protocol or labeling restriction, a reasoned worst-case argument or a narrower claim should each be able to close a gap. A key that accepts only \"run the missing test\" rewards the checklist behavior the study is trying to detect.\n\n5. Not evidenced. These variants read best when the packet holds a plan, a schedule or a cross-reference where the result should be. That is what incomplete sections look like in practice. I would retire the \"software build suffix\" device in N01.\n\n6. Coverage. The default eight have no nonclinical safety family, which is the core of an original IND, and no software or AI-enabled device family. I added one of each as proposals. If only one fits, take the IND one.\n\n7. What I checked. On 18 November 2026 I read the regulatory statements in these answers against the text of 21 CFR 312.23, 312.42, 807.100, 812.25, 812.30 and 860.7, FDA's 2014 IDE decisions guidance, FDA's 1995 Phase 1 IND guidance, ICH M3(R2), ICH Q5E and FDA's 2022 multiple endpoints guidance. I did not check ICH S6, ICH S9, the AI-enabled device guidance text, or any device engineering or pharmacology specific (charge density, glycan effects, viscosity behavior). Those come from general knowledge. Every number in the examples is a placeholder for TV-4 and a qualified reviewer to set.",
+  "study_oversight": "Angela N. Johnson, PhD, RAC (study lead)"
+}

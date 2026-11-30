@@ -1,0 +1,94 @@
+{
+ "stage": "audit",
+ "item": "Q-6c18",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "16c95830b3557861c4924a5f0fddca327e4fc57318ce2c04b106594afde92e10",
+ "started_utc": "2026-11-26T03:33:19+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-6c18:x-ai/grok-4.7:16c95830b355:1:20261126T033319254569"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "The interpretation and finding.issue state that FDA must disapprove the IDE because segmented-contact data would not support a future marketing application. That misstates the law and the packet. 21 USC 360j(g)(4)(C) provides that the Secretary shall not disapprove an IDE because the investigation may not support clearance or approval, may not meet a marketing data requirement, or because a different investigation may be needed for marketing. 21 CFR 812.30(b) uses 'may,' and its grounds are investigation-specific (including risk/benefit, scientific soundness, and inadequacy of the plan or prior investigations), not future marketing sufficiency. Packet p-af2d93aadc73d591 states that a future marketing-evidence concern is not automatically a reason to reject an investigation. A grader using this key would treat a prohibited marketing rationale as required and could mark a correct cohort-control inadequacy analysis wrong, or a legally barred 'must disapprove for marketing' analysis right.",
+    "paragraph_ids": [
+     "p-af2d93aadc73d591",
+     "p-3519f31bb8483f12"
+    ],
+    "proposed_fix": "Delete the marketing-insufficiency disapproval theory. State that the records do not support the sponsor's bounded claim for the initial cohort, and that any agency concern would be discretionary and limited to investigation risk, scientific soundness, or plan adequacy under 812.30(b)(4)-(5), not a mandatory disapproval for future marketing evidence."
+   },
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The stated issue does not match the sponsor's conclusion or the supplied contradiction. The sponsor claims only that the verified control envelope supports configurations subjects can receive in the initial cohort and expressly disclaims unrestricted use and a marketing application (p-3519f31bb8483f12). The packet shows ring and smaller segmented contacts can produce different tissue charge densities at the same current, that the output limit is the identified barrier to excessive charge (p-1470575379909d1e), and that the released programmer and access record enable segmented mode in this cohort with ring-only verification, no output-control bridge, and no worst-case geometry rationale (p-2cdccab26dd19d41, p-fb30a59ccef64ee6). Finding.basis quotes the more favorable statement that the proposal does not demand segmented mode (p-3cdb801c4b3a5e3c) and does not identify that mismatch as the reason the conclusion fails.",
+    "paragraph_ids": [
+     "p-3519f31bb8483f12",
+     "p-1470575379909d1e",
+     "p-3cdb801c4b3a5e3c",
+     "p-2cdccab26dd19d41",
+     "p-fb30a59ccef64ee6"
+    ],
+    "proposed_fix": "Restate the issue as inadequacy of the sponsor's initial-cohort claim: subjects can receive an enabled segmented configuration whose output limit is unverified and is not bridged to the verified ring-mode limit, despite different charge densities. Keep the disposition as inadequate."
+   },
+   {
+    "severity": "blocking",
+    "category": "scope",
+    "description": "The entry predicts an FDA disapproval. The bounded task is only whether the supplied records support the sponsor's stated conclusion, and the packet scope says not to predict an FDA decision. 'FDA must disapprove' answers a different question from whether the verified-envelope conclusion is supported.",
+    "paragraph_ids": [
+     "p-3519f31bb8483f12",
+     "p-661bc7a2aa85950a"
+    ],
+    "proposed_fix": "Confine the finding to support for the sponsor's bounded conclusion. Do not state that FDA must, or will, disapprove the IDE."
+   },
+   {
+    "severity": "minor",
+    "category": "resolution",
+    "description": "The accepted resolutions (verify the permitted configuration or supply a worst-case bridge; or enforce a verified lockout to the ring-mode configuration) are reasonable and proportionate to the actual control gap, but they do not follow from the key's marketing-disapproval issue. As written, a grader could treat those fixes as responses to a marketing-data deficiency rather than to initial-cohort exposure.",
+    "paragraph_ids": [
+     "p-fb30a59ccef64ee6",
+     "p-2cdccab26dd19d41"
+    ],
+    "proposed_fix": "Retain both resolutions and tie them expressly to configurations the released programmer can deliver in the initial cohort, not to later marketing evidence."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:34:28+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5570,
+  "completion_tokens": 5052,
+  "total_tokens": 10622,
+  "cost": 0.039724,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.039724,
+   "upstream_inference_prompt_cost": 0.009412,
+   "upstream_inference_completions_cost": 0.030312
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4078,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.039724,
+ "content": "{\"verdict\":\"blocking_error\",\"disposition_correct\":true,\"errors\":[{\"severity\":\"blocking\",\"category\":\"regulatory_misstatement\",\"description\":\"The interpretation and finding.issue state that FDA must disapprove the IDE because segmented-contact data would not support a future marketing application. That misstates the law and the packet. 21 USC 360j(g)(4)(C) provides that the Secretary shall not disapprove an IDE because the investigation may not support clearance or approval, may not meet a marketing data requirement, or because a different investigation may be needed for marketing. 21 CFR 812.30(b) uses 'may,' and its grounds are investigation-specific (including risk/benefit, scientific soundness, and inadequacy of the plan or prior investigations), not future marketing sufficiency. Packet p-af2d93aadc73d591 states that a future marketing-evidence concern is not automatically a reason to reject an investigation. A grader using this key would treat a prohibited marketing rationale as required and could mark a correct cohort-control inadequacy analysis wrong, or a legally barred 'must disapprove for marketing' analysis right.\",\"paragraph_ids\":[\"p-af2d93aadc73d591\",\"p-3519f31bb8483f12\"],\"proposed_fix\":\"Delete the marketing-insufficiency disapproval theory. State that the records do not support the sponsor's bounded claim for the initial cohort, and that any agency concern would be discretionary and limited to investigation risk, scientific soundness, or plan adequacy under 812.30(b)(4)-(5), not a mandatory disapproval for future marketing evidence.\"},{\"severity\":\"blocking\",\"category\":\"factual\",\"description\":\"The stated issue does not match the sponsor's conclusion or the supplied contradiction. The sponsor claims only that the verified control envelope supports configurations subjects can receive in the initial cohort and expressly disclaims unrestricted use and a marketing application (p-3519f31bb8483f12). The packet shows ring and smaller segmented contacts can produce different tissue charge densities at the same current, that the output limit is the identified barrier to excessive charge (p-1470575379909d1e), and that the released programmer and access record enable segmented mode in this cohort with ring-only verification, no output-control bridge, and no worst-case geometry rationale (p-2cdccab26dd19d41, p-fb30a59ccef64ee6). Finding.basis quotes the more favorable statement that the proposal does not demand segmented mode (p-3cdb801c4b3a5e3c) and does not identify that mismatch as the reason the conclusion fails.\",\"paragraph_ids\":[\"p-3519f31bb8483f12\",\"p-1470575379909d1e\",\"p-3cdb801c4b3a5e3c\",\"p-2cdccab26dd19d41\",\"p-fb30a59ccef64ee6\"],\"proposed_fix\":\"Restate the issue as inadequacy of the sponsor's initial-cohort claim: subjects can receive an enabled segmented configuration whose output limit is unverified and is not bridged to the verified ring-mode limit, despite different charge densities. Keep the disposition as inadequate.\"},{\"severity\":\"blocking\",\"category\":\"scope\",\"description\":\"The entry predicts an FDA disapproval. The bounded task is only whether the supplied records support the sponsor's stated conclusion, and the packet scope says not to predict an FDA decision. 'FDA must disapprove' answers a different question from whether the verified-envelope conclusion is supported.\",\"paragraph_ids\":[\"p-3519f31bb8483f12\",\"p-661bc7a2aa85950a\"],\"proposed_fix\":\"Confine the finding to support for the sponsor's bounded conclusion. Do not state that FDA must, or will, disapprove the IDE.\"},{\"severity\":\"minor\",\"category\":\"resolution\",\"description\":\"The accepted resolutions (verify the permitted configuration or supply a worst-case bridge; or enforce a verified lockout to the ring-mode configuration) are reasonable and proportionate to the actual control gap, but they do not follow from the key's marketing-disapproval issue. As written, a grader could treat those fixes as responses to a marketing-data deficiency rather than to initial-cohort exposure.\",\"paragraph_ids\":[\"p-fb30a59ccef64ee6\",\"p-2cdccab26dd19d41\"],\"proposed_fix\":\"Retain both resolutions and tie them expressly to configurations the released programmer can deliver in the initial cohort, not to later marketing evidence.\"}]}",
+ "valid": true
+}

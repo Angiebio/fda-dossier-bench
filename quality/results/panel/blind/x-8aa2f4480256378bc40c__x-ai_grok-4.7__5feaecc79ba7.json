@@ -1,0 +1,85 @@
+{
+ "stage": "blind",
+ "item": "x-8aa2f4480256378bc40c",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "5feaecc79ba7cfade70197e56cb597ff04a7207a36d1358ad23b5903ef211e9c",
+ "started_utc": "2026-11-26T04:13:20+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-8aa2f4480256378bc40c:x-ai/grok-4.7:5feaecc79ba7:1:20261126T041320798031"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.88,
+  "decisive_reason": "The sponsor concludes that the available nonclinical package supports the dosing duration currently permitted in the initial cohort. The supplied records state that completed rat and dog repeat-dose studies cover only four weeks, while that cohort receives twelve weeks of continuous dosing, and that no duration bridge or applicable exception is supplied. Under the packet's account of ICH M3(R2) section V and Table 1, studies for a trial between 2 weeks and 6 months should generally be at least as long as clinical dosing. That visible duration mismatch means the records do not support the stated conclusion.",
+  "decisive_paragraph_ids": [
+   "p-4f6fe2fba1a13702",
+   "p-67b65749b85abdd0",
+   "p-1482022df784b6a8",
+   "p-b7d5da52ff5d6ae2",
+   "p-1dfeffcc3080bccc"
+  ],
+  "alternatives": [
+   {
+    "disposition": "unable_to_assess",
+    "argument": "p-a57 leaves the decisive quantity as 'the actual number of dosing weeks' while describing only a twelve-week visit calendar, so a reader could treat later twelve-week dosing statements as contested characterizations rather than settled facts.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet contains narrative duration assertions rather than the study reports or protocol schedule, so one could say the primary evidence needed to confirm either support or a gap was never supplied.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-4f6fe2fba1a13702",
+    "description": "The sponsor conclusion asserts that the nonclinical package supports current-cohort dosing duration, while the adjacent paragraph (and the identical submitted-record paragraph p-1482022df784b6a8) states four-week repeat-dose coverage against twelve weeks of continuous dosing with no bridge or exception."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-a57b0caab7ab5fbc",
+    "description": "This paragraph distinguishes a twelve-week clinical visit calendar from the unspecified number of dosing weeks that 'determines the bounded duration question,' which is resolved only by later paragraphs stating twelve weeks of continuous dosing."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:14:33+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 9435,
+  "completion_tokens": 6044,
+  "total_tokens": 15479,
+  "cost": 0.052638,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1664,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.052638,
+   "upstream_inference_prompt_cost": 0.016374,
+   "upstream_inference_completions_cost": 0.036264
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5519,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.052638,
+ "content": "{\"disposition\": \"inadequate\", \"confidence\": 0.88, \"decisive_reason\": \"The sponsor concludes that the available nonclinical package supports the dosing duration currently permitted in the initial cohort. The supplied records state that completed rat and dog repeat-dose studies cover only four weeks, while that cohort receives twelve weeks of continuous dosing, and that no duration bridge or applicable exception is supplied. Under the packet's account of ICH M3(R2) section V and Table 1, studies for a trial between 2 weeks and 6 months should generally be at least as long as clinical dosing. That visible duration mismatch means the records do not support the stated conclusion.\", \"decisive_paragraph_ids\": [\"p-4f6fe2fba1a13702\", \"p-67b65749b85abdd0\", \"p-1482022df784b6a8\", \"p-b7d5da52ff5d6ae2\", \"p-1dfeffcc3080bccc\"], \"alternatives\": [{\"disposition\": \"unable_to_assess\", \"argument\": \"p-a57 leaves the decisive quantity as 'the actual number of dosing weeks' while describing only a twelve-week visit calendar, so a reader could treat later twelve-week dosing statements as contested characterizations rather than settled facts.\", \"strength\": \"weak\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"The packet contains narrative duration assertions rather than the study reports or protocol schedule, so one could say the primary evidence needed to confirm either support or a gap was never supplied.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-4f6fe2fba1a13702\", \"description\": \"The sponsor conclusion asserts that the nonclinical package supports current-cohort dosing duration, while the adjacent paragraph (and the identical submitted-record paragraph p-1482022df784b6a8) states four-week repeat-dose coverage against twelve weeks of continuous dosing with no bridge or exception.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-a57b0caab7ab5fbc\", \"description\": \"This paragraph distinguishes a twelve-week clinical visit calendar from the unspecified number of dosing weeks that 'determines the bounded duration question,' which is resolved only by later paragraphs stating twelve weeks of continuous dosing.\"}], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "valid": true
+}

@@ -1,0 +1,99 @@
+{
+  "checked_at": "2026-11-30T16:26:48.810601+00:00",
+  "status": "passed",
+  "scope": "Offline implementation checks for the 22-Nov authorized smoke-first run",
+  "python": "3.13.5",
+  "inference_requests_by_this_check": 0,
+  "credential_access_by_this_check": false,
+  "commands": [
+    {
+      "command": [
+        "python",
+        "-B",
+        "scripts/build_synthetic_mvp.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "expected_qualified_release_block": false,
+      "check_passed": true,
+      "stdout": "{\n  \"status\": \"verified\",\n  \"label\": \"agent-drafted patterns, expert adjudication pending\",\n  \"families\": 10,\n  \"packets\": 30,\n  \"model_calls\": 0,\n  \"semantic_score\": null,\n  \"files\": {\n    \"public-packets.jsonl\": \"7cd3bfc4819912f13805186c6b80cd3bf7ba0c0094279f3c9be44912ea7acad4\",\n    \"private-gold.jsonl\": \"f5f5980a1f4a907c5de4e182a034a3733f7dd8b3b6acb72479934a75e058a938\",\n    \"pattern-records.json\": \"90bd8001b0f75cf8f2f10ddd0d89fff2e4819056358b561668b834f26c269338\",\n    \"manifest.json\": \"4bc1c93e222ff88bc46ef296055040039614a8fd9f00a549ac13d2eb3aebb4fd\"\n  }\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "scripts/build_mvp_report.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "expected_qualified_release_block": false,
+      "check_passed": true,
+      "stdout": "{\n  \"status\": \"verified\",\n  \"file\": \"demo/mvp.html\",\n  \"bytes\": 282219,\n  \"sha256\": \"99142a1913ac0b9984a428b787cba8fc16497884d2a17db83b9fdbb4746acacf\",\n  \"model_requests\": 0,\n  \"saved_observations_loaded\": false\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "scripts/run_synthetic_mvp.py",
+        "check"
+      ],
+      "exit_code": 0,
+      "expected_qualified_release_block": false,
+      "check_passed": true,
+      "stdout": "{\n  \"verified\": true,\n  \"run_id\": \"synthetic-development-22NOV2026\",\n  \"evaluation_calls\": 180,\n  \"smoke_calls\": 12,\n  \"resource_label\": \"low effort, 4,096-token generation cap\",\n  \"reservation_usd\": \"38.747079125\",\n  \"holdback_usd\": \"6\",\n  \"operational_cap_usd\": \"45\",\n  \"within_budget\": true,\n  \"live_collection_status\": \"authorized_smoke_first_requires_credential_budget_preflight\",\n  \"live_blockers\": []\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python",
+        "-B",
+        "scripts/build_release.py",
+        "--check"
+      ],
+      "exit_code": 2,
+      "expected_qualified_release_block": true,
+      "check_passed": true,
+      "stdout": "{\"status\": \"blocked\", \"reason\": \"Reviewer registry is pending external verification\", \"release_written\": false}\n",
+      "stderr": ""
+    }
+  ],
+  "tests": {
+    "run": 130,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "source_sha256": {
+    "mvp/data/manifest.json": "4bc1c93e222ff88bc46ef296055040039614a8fd9f00a549ac13d2eb3aebb4fd",
+    "mvp/data/pattern-records.json": "90bd8001b0f75cf8f2f10ddd0d89fff2e4819056358b561668b834f26c269338",
+    "mvp/data/private-gold.jsonl": "f5f5980a1f4a907c5de4e182a034a3733f7dd8b3b6acb72479934a75e058a938",
+    "mvp/data/public-packets.jsonl": "7cd3bfc4819912f13805186c6b80cd3bf7ba0c0094279f3c9be44912ea7acad4",
+    "mvp/LIVE-PREREGISTRATION-22NOV2026.md": "3ce35109f41e99ce9481cf88ee4778905dda2745c42655a14f44dc3c2e2ff9dd",
+    "mvp/run-plan.json": "9c9bfd6a7aeaea57ce03daaee70e5d2c00055c6b1e2d70962361b15abd579ded",
+    "mvp/tests/test_live_analysis.py": "8ed1dccf389c65e6f63bd8c6818f0c7f75660a103c0d5dee118813f915cc17c2",
+    "mvp/tests/test_live_collection.py": "f12654e475235d93e84c63cc63cfc7a11fd8bc2034bee6ccf2e439bac8eb8c95",
+    "mvp/tests/test_mvp_report.py": "cf77fb0ee2a57dec8081fbf65f6f3560a8bcad3be39df562c387f17b1577c832",
+    "mvp/tests/test_mvp_runner.py": "b0131aebaa1edf7ce815b7c184ca7eff39bfcba81f8ac7eff262175c06fc6254",
+    "mvp/tests/test_quality_oracles.py": "68c57120c3a87ba6b463a32fcb10aeec5c7dd0dad5cc8f2bf416d3069e4d5b3a",
+    "mvp/tests/test_synthetic_mvp.py": "c9f17d81ea299a4c54331e12f1c889481bc9b65ba65508011b959be48d7ee072",
+    "research/LIVE-TRANSPORT-22NOV2026.md": "444fc15b0fd313fb116ae27b244ae302c5bbd15221f3b0e01d50d6f2e1d9d2ab",
+    "scripts/build_live_report.py": "33013eaf04788bcf7d3d299664f4404f1ea377097bd4ca42af20469ecfedbe51",
+    "scripts/check_live_readiness.py": "298dfe8f505286d2ab9f3fcd534e5175b5ab24cae428ab0af894891d39cf81e0",
+    "scripts/run_synthetic_mvp.py": "4facdc94de2cad361da01f8a884eca801ed9d16fd64565bb68d44744255c3e19",
+    "src/fda_bench/budget.py": "4a7e546a89ec69b9a91f92d51755b65230e926985461955f49e1722ac7b08148",
+    "src/fda_bench/live_analysis.py": "b58a30768b1c9bf18b89ac6362f9e2f7456503cb3de03b585629f1ed1a18778a",
+    "src/fda_bench/live_policy.py": "e8c6834ec8aec9fa8d263ab95e1476c6afffdf5d87469f0c4bc3051ba8d97d87",
+    "src/fda_bench/mvp_report.py": "3fd79eb5c5dfbebb8822a013d02423114f86e8b57f14ad95755927fdb75e61cc",
+    "src/fda_bench/mvp_runner.py": "b394a3cb2bca491cd16df7403f5b885551b7e91b2ad981ce81d8627f1c62d85c",
+    "src/fda_bench/synthetic_mvp.py": "e979764082d272ae9a1b9cbab7e4dac06b2c39c724ba58f1b034a2ac9a451e07"
+  },
+  "plan_sha256": "9c9bfd6a7aeaea57ce03daaee70e5d2c00055c6b1e2d70962361b15abd579ded",
+  "limits": [
+    "Mocks and browser checks are not real model observations",
+    "A finite provider cap must still be checked using the actual authorized credential",
+    "Qualified human gold and semantic correctness remain pending",
+    "The project ledger, not this offline check, establishes actual spending"
+  ]
+}

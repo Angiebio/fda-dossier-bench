@@ -1,0 +1,5 @@
+# FDA Dossier Bench · .gitattributes
+# Store every file byte for byte. The run plan binds the corpus, the collector and the
+# preregistration by SHA-256, and the quality gate freezes its inputs the same way; a
+# checkout that rewrote line endings would make those records disagree with the files.
+* -text

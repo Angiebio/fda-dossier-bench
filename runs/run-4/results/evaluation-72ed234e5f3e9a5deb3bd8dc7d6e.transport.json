@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057705-NkEgwzSgJsLlioPkuGEH",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1636,
+    "completion_tokens": 2671,
+    "total_tokens": 4307,
+    "cost": "0.00596002",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 640,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00596002",
+      "upstream_inference_prompt_cost": "0.00067144",
+      "upstream_inference_completions_cost": "0.00528858"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1928,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-37eccc92239f06068eb6\",\n  \"disposition\": \"not_evidenced\",\n  \"summary\": \"The sponsor's bounded conclusion states that available evidence and staged-use controls support currently allowed storage and preparation, including the room-temperature infusion-bag hold. The submitted records show only a 24-hour study of undiluted material in a sealed glass vial under refrigeration, with no study of the diluted clinical bag at room temperature and no container or condition bridge. Therefore the conclusion is not evidenced for the infusion-bag hold.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-a1d2eea0e38a95d1\",\n      \"paragraph_id\": \"p-cf03b4a8305c0b8f\"\n    },\n    {\n      \"document_id\": \"d-a1d2eea0e38a95d1\",\n      \"paragraph_id\": \"p-dbccba309bb5e10e\"\n    },\n    {\n      \"document_id\": \"d-bbb80c6967afb12c\",\n      \"paragraph_id\": \"p-8147fc330317bfed\"\n    },\n    {\n      \"document_id\": \"d-3c91b918141e4818\",\n      \"paragraph_id\": \"p-42ca85f0098f8e52\"\n    },\n    {\n      \"document_id\": \"d-bbb80c6967afb12c\",\n      \"paragraph_id\": \"p-2a6246ae4a61b905\"\n    }\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor concludes that available evidence and staged-use controls support storage and preparation that are currently allowed, including the room-temperature infusion-bag hold permitted by the manual.\",\n      \"issue\": \"The supplied records do not provide evidence for the diluted clinical bag held at room temperature for up to 24 hours. The only available 24-hour study is on undiluted material in a sealed glass vial under refrigeration.\",\n      \"basis\": \"No container or condition bridge is supplied, and the six-month lot-age gate does not address the allowed infusion hold. The submitted record explicitly notes that the available study does not study the diluted bag at room temperature.\",\n      \"resolution\": \"Provide stability data or a justified bridge for the diluted product in the clinical bag under the allowed room-temperature hold before relying on the conclusion that currently allowed preparation is supported.\",\n      \"witnesses\": [\n        {\n          \"document_id\": \"d-a1d2eea0e38a95d1\",\n          \"paragraph_id\": \"p-cf03b4a8305c0b8f\"\n        },\n        {\n          \"document_id\": \"d-a1d2eea0e38a95d1\",\n          \"paragraph_id\": \"p-dbccba309bb5e10e\"\n        },\n        {\n          \"document_id\": \"d-bbb80c6967afb12c\",\n          \"paragraph_id\": \"p-8147fc330317bfed\"\n        },\n        {\n          \"document_id\": \"d-3c91b918141e4818\",\n          \"paragraph_id\": \"p-42ca85f0098f8e52\"\n        },\n        {\n          \"document_id\": \"d-bbb80c6967afb12c\",\n          \"paragraph_id\": \"p-2a6246ae4a61b905\"\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

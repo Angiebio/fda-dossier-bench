@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796055646-qLJoovwRhJ7LZXGZxQBm",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1659,
+    "completion_tokens": 745,
+    "total_tokens": 2404,
+    "cost": "0.00257004",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00257004",
+      "upstream_inference_prompt_cost": "0.00109494",
+      "upstream_inference_completions_cost": "0.0014751"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 519,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-0a05b686c106c5c824b9\",\"disposition\":\"supported\",\"summary\":\"The bounded conclusion is supported: completed four-week rat and dog repeat-dose toxicology studies at supplied exposure margins exceed the two-week dosing duration currently permitted in the initial cohort; the twelve-week visit calendar includes observation only and longer exposure is gated on additional support. No findings.\",\"witnesses\":[{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-a57b0caab7ab5fbc\"},{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-b7d5da52ff5d6ae2\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-1482022df784b6a8\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-4f6fe2fba1a13702\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

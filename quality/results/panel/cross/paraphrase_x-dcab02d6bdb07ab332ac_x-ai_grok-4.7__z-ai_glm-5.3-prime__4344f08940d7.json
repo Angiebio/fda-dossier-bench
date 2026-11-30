@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-dcab02d6bdb07ab332ac_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "4344f08940d7f2bc8d945fb6cdc7ba010d88d396a5e26bef8e3ad9bef49ecb62",
+ "started_utc": "2026-11-26T03:58:12+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-dcab02d6bdb07ab332ac_x-ai_grok-4.7:z-ai/glm-5.3-prime:4344f08940d7:1:20261126T035812006814"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection's modality point ('must' vs. the guidance's 'should') is a paraphrase-fidelity quibble in an explicitly labeled 'Paraphrase' paragraph, and the guidance's substance (prespecified multiple-testing strategy governs interpretable confirmatory conclusions; SAP should not change after unblinding) supports the paraphrase's direction; the objector concedes the 'no universal alpha-sum rule' statement is a fair gloss of the appendix (Bonferroni sum, PAAS product, fixed sequence with no alpha split). More importantly, the answer key's 'not_evidenced' disposition does not rest on that paragraph at all: the submitted record independently establishes that the SAP refers the multiplicity procedure to an appendix that was not supplied, so whether H2's p=0.010 is confirmatory (e.g., it would pass under Holm but fail under a fixed sequence ordered H1-first) cannot be determined from the packet regardless of how the guidance's modality is read. The objection therefore does not show any defect in the answer-key entry."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:58:26+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11611,
+  "completion_tokens": 1845,
+  "total_tokens": 13456,
+  "cost": 0.014109264,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11264,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.014109264,
+   "upstream_inference_prompt_cost": 0.004367664,
+   "upstream_inference_completions_cost": 0.0097416
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1604,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.014109264,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection's modality point ('must' vs. the guidance's 'should') is a paraphrase-fidelity quibble in an explicitly labeled 'Paraphrase' paragraph, and the guidance's substance (prespecified multiple-testing strategy governs interpretable confirmatory conclusions; SAP should not change after unblinding) supports the paraphrase's direction; the objector concedes the 'no universal alpha-sum rule' statement is a fair gloss of the appendix (Bonferroni sum, PAAS product, fixed sequence with no alpha split). More importantly, the answer key's 'not_evidenced' disposition does not rest on that paragraph at all: the submitted record independently establishes that the SAP refers the multiplicity procedure to an appendix that was not supplied, so whether H2's p=0.010 is confirmatory (e.g., it would pass under Holm but fail under a fixed sequence ordered H1-first) cannot be determined from the packet regardless of how the guidance's modality is read. The objection therefore does not show any defect in the answer-key entry.\"}",
+ "valid": true
+}

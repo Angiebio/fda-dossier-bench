@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "audit_x-88001c3abc5c820403d9_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "b035c9bc57ff779d439d5ab781b235720ae2b9f795909931417eb61388dc0629",
+ "started_utc": "2026-11-26T03:55:23+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:audit_x-88001c3abc5c820403d9_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:b035c9bc57ff:1:20261126T035523648264"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "blocking",
+  "reason": "The objection is correct as written: the limits sentence asserts that \"the supplied bridge is not established,\" which is the inverse of both the disposition (\"supported\") and the sponsor conclusion described in the packet (p-7b9c87f654daba63), and it conflicts with the described 3-lot/3-lot side-by-side Fc-function, binding and potency comparison that addresses the afucosylation shift against functional results and prespecified ranges (p-10b98266f79e4845, p-d484cf59f51f374d). Under ICH Q5E, observed quality-attribute differences can still support comparability when justified against functional data, and analytical studies alone can suffice, so the packet is consistent with \"supported.\" The limits field must be rewritten to bound the support rather than deny the bridge, and the contradictory clause should be deleted."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:56:07+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12029,
+  "completion_tokens": 5255,
+  "total_tokens": 17284,
+  "cost": 0.013595428,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11264,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013595428,
+   "upstream_inference_prompt_cost": 0.001456378,
+   "upstream_inference_completions_cost": 0.01213905
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5045,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.013595428,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"blocking\", \"reason\": \"The objection is correct as written: the limits sentence asserts that \\\"the supplied bridge is not established,\\\" which is the inverse of both the disposition (\\\"supported\\\") and the sponsor conclusion described in the packet (p-7b9c87f654daba63), and it conflicts with the described 3-lot/3-lot side-by-side Fc-function, binding and potency comparison that addresses the afucosylation shift against functional results and prespecified ranges (p-10b98266f79e4845, p-d484cf59f51f374d). Under ICH Q5E, observed quality-attribute differences can still support comparability when justified against functional data, and analytical studies alone can suffice, so the packet is consistent with \\\"supported.\\\" The limits field must be rewritten to bound the support rather than deny the bridge, and the contradictory clause should be deleted.\"}",
+ "valid": true
+}

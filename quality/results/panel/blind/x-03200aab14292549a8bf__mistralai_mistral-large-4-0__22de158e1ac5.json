@@ -1,0 +1,73 @@
+{
+ "stage": "blind",
+ "item": "x-03200aab14292549a8bf",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "22de158e1ac5af1909fc454be31a1807376e4729c72e8e85bd89247e05d15085",
+ "carried_from": "smoke-v0.1/x-03200aab14292549a8bf__mistralai_mistral-large-4-0.json",
+ "started_utc": "2026-11-25T22:06:37+00:00",
+ "finished_utc": "2026-11-25T22:08:36+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11505,
+  "completion_tokens": 9135,
+  "total_tokens": 20640,
+  "cost": 0.0299607,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0299607,
+   "upstream_inference_prompt_cost": 0.00885885,
+   "upstream_inference_completions_cost": 0.02110185
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8681,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0299607,
+ "content": "{\"disposition\": \"inadequate\",\n  \"confidence\": 0.98,\n  \"decisive_reason\": \"The bounded claim is that the written preparation instruction will deliver the protocol dose within the stated support ceiling. The packet fixes the protocol dose at 50 mg free base and the support ceiling at 55 mg free base, with stock at 12.5 mg salt/mL equivalent to 10 mg free base/mL; the instructed 6.25 mL therefore delivers 62.5 mg free base. Because 62.5 mg free base exceeds both the 50 mg protocol dose and the 55 mg support ceiling, the supplied records affirmatively contradict the sponsor's conclusion.\",\n  \"decisive_paragraph_ids\": [\"p-07c1189cb39bdf36\", \"p-a22c4ca09094119d\", \"p-d58ba923ed564853\", \"p-be38704094090880\"],\n  \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"One could argue the conclusion is prospective and no dose has been administered, but the packet expressly limits the claim to the instructions and supplies the arithmetic needed to test it, so this is weak.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-d58ba923ed564853\", \"description\": \"The sponsor conclusion asserts delivery within the support ceiling, while p-07c1189cb39bdf36 sets the ceiling at 55 mg free base and p-a22c4ca09094119d/p-be38704094090880 state that 6.25 mL delivers 62.5 mg free base.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-be38704094090880\", \"description\": \"The stock/conversion/calculation paragraph is duplicated verbatim from p-a22c4ca09094119d in the sponsor-conclusion document; content is consistent, but the duplication blurs document roles.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": []}\n}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.98,
+  "decisive_reason": "The bounded claim is that the written preparation instruction will deliver the protocol dose within the stated support ceiling. The packet fixes the protocol dose at 50 mg free base and the support ceiling at 55 mg free base, with stock at 12.5 mg salt/mL equivalent to 10 mg free base/mL; the instructed 6.25 mL therefore delivers 62.5 mg free base. Because 62.5 mg free base exceeds both the 50 mg protocol dose and the 55 mg support ceiling, the supplied records affirmatively contradict the sponsor's conclusion.",
+  "decisive_paragraph_ids": [
+   "p-07c1189cb39bdf36",
+   "p-a22c4ca09094119d",
+   "p-d58ba923ed564853",
+   "p-be38704094090880"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue the conclusion is prospective and no dose has been administered, but the packet expressly limits the claim to the instructions and supplies the arithmetic needed to test it, so this is weak.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-d58ba923ed564853",
+    "description": "The sponsor conclusion asserts delivery within the support ceiling, while p-07c1189cb39bdf36 sets the ceiling at 55 mg free base and p-a22c4ca09094119d/p-be38704094090880 state that 6.25 mL delivers 62.5 mg free base."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-be38704094090880",
+    "description": "The stock/conversion/calculation paragraph is duplicated verbatim from p-a22c4ca09094119d in the sponsor-conclusion document; content is consistent, but the duplication blurs document roles."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

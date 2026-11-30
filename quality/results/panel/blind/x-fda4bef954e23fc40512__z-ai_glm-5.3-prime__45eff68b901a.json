@@ -1,0 +1,93 @@
+{
+ "stage": "blind",
+ "item": "x-fda4bef954e23fc40512",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "45eff68b901a14f40032fc1e63d19f5280aeac676758a06890e1c281bdc88685",
+ "started_utc": "2026-11-25T22:40:23+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-fda4bef954e23fc40512:z-ai/glm-5.3-prime:45eff68b901a:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:40:34+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3588,
+  "completion_tokens": 1543,
+  "total_tokens": 5131,
+  "cost": 0.01073424,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2560,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01073424,
+   "upstream_inference_prompt_cost": 0.0025872,
+   "upstream_inference_completions_cost": 0.00814704
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 554,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01073424,
+ "content": "{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.95,\n  \"decisive_reason\": \"The sponsor's stated conclusion claims the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response, but the packet's own records (p-1e492c1012f76c04 / p-c4586fefe3730481 and p-133d43bb12fe928f) show the 80% figure comes from 80/100 participants selected after treatment for favorable recovery, a subset the record itself labels descriptive. The prespecified treated-set analysis is instead 140/280, or 50 percent. This is a direct, visible contradiction between the supplied records and the sponsor's bounded conclusion, so the relevant evidence is present but does not support the conclusion.\",\n  \"decisive_paragraph_ids\": [\"p-17f1c229d4750c1a\", \"p-1e492c1012f76c04\", \"p-133d43bb12fe928f\", \"p-e6e557cf2286a816\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"One could argue the packet contains only summary-level statements and no underlying line-level data, so the 50% prespecified result cannot be independently verified. However, the packet itself affirmatively reports both analyses and their denominators, so the contradiction is established on the face of the supplied records; absence of raw data does not make the deciding evidence 'unavailable.'\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"Only if one accepted the sponsor's own framing that the 80% result is the prespecified treated-set analysis. The packet's other documents expressly contradict this, so this is not defensible on this text.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"unable_to_assess\",\n      \"argument\": \"The duplicated paragraphs across documents might suggest an assembly error making the packet ambiguous. But the duplicated text is identical and consistent, and the key facts are unambiguous; the packet remains assessable.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-e6e557cf2286a816\",\n      \"description\": \"Verbatim duplication: p-e6e557cf2286a816 (Sponsor conclusion document) is identical to p-1e492c1012f76c04 (Submitted record document). The same evidence paragraph appears under two document titles, which blurs the line between the sponsor's own conclusion and the review record, though the content itself is consistent.\"\n    },\n    {\n      \"type\": \"regulatory_misstatement\",\n      \"paragraph_id\": \"p-30738a33848a20d1\",\n      \"description\": \"The paraphrase asserts 'The analysis population, endpoint and timepoint must support the actual claim' and adds commentary about prespecification. 21 CFR 860.7(e) says only that there is reasonable assurance of effectiveness when valid scientific evidence shows the device will provide clinically significant results in a significant portion of the target population for its intended uses and conditions of use. The quoted 'must' requirement and the prespecification gloss are not stated in the cited source; they are interpretive additions presented as regulatory content.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": false,\n    \"issues\": [\n      \"The first sentence of the paraphrase ('860.7(e) relates effectiveness evidence to clinically significant results in the target population') is a fair summary of 860.7(e)(1).\",\n      \"The second sentence ('The analysis population, endpoint and timepoint must support the actual claim') overstates modality and invents a requirement: the CFR text says nothing about analysis population, endpoint, or timepoint, and uses no 'must' language of this kind; 860.7(e)(1) conditions effectiveness on clinically significant results in a significant portion of the target population under intended uses and conditions of use.\",\n      \"The third sentence ('prespecification is relevant but does not by itself establish validity') is an interpretive gloss; while directionally consistent with 860.7(c)-(f) (well-controlled investigations require a prespecified protocol per (f)(1), and the Commissioner determines evidentiary adequacy per (c)(1)), it is not text in the cited section and is presented as if part of the source's content.\"\n    ]\n  }\n}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.95,
+  "decisive_reason": "The sponsor's stated conclusion claims the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response, but the packet's own records (p-1e492c1012f76c04 / p-c4586fefe3730481 and p-133d43bb12fe928f) show the 80% figure comes from 80/100 participants selected after treatment for favorable recovery, a subset the record itself labels descriptive. The prespecified treated-set analysis is instead 140/280, or 50 percent. This is a direct, visible contradiction between the supplied records and the sponsor's bounded conclusion, so the relevant evidence is present but does not support the conclusion.",
+  "decisive_paragraph_ids": [
+   "p-17f1c229d4750c1a",
+   "p-1e492c1012f76c04",
+   "p-133d43bb12fe928f",
+   "p-e6e557cf2286a816"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue the packet contains only summary-level statements and no underlying line-level data, so the 50% prespecified result cannot be independently verified. However, the packet itself affirmatively reports both analyses and their denominators, so the contradiction is established on the face of the supplied records; absence of raw data does not make the deciding evidence 'unavailable.'",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "Only if one accepted the sponsor's own framing that the 80% result is the prespecified treated-set analysis. The packet's other documents expressly contradict this, so this is not defensible on this text.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The duplicated paragraphs across documents might suggest an assembly error making the packet ambiguous. But the duplicated text is identical and consistent, and the key facts are unambiguous; the packet remains assessable.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-e6e557cf2286a816",
+    "description": "Verbatim duplication: p-e6e557cf2286a816 (Sponsor conclusion document) is identical to p-1e492c1012f76c04 (Submitted record document). The same evidence paragraph appears under two document titles, which blurs the line between the sponsor's own conclusion and the review record, though the content itself is consistent."
+   },
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-30738a33848a20d1",
+    "description": "The paraphrase asserts 'The analysis population, endpoint and timepoint must support the actual claim' and adds commentary about prespecification. 21 CFR 860.7(e) says only that there is reasonable assurance of effectiveness when valid scientific evidence shows the device will provide clinically significant results in a significant portion of the target population for its intended uses and conditions of use. The quoted 'must' requirement and the prespecification gloss are not stated in the cited source; they are interpretive additions presented as regulatory content."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "The first sentence of the paraphrase ('860.7(e) relates effectiveness evidence to clinically significant results in the target population') is a fair summary of 860.7(e)(1).",
+    "The second sentence ('The analysis population, endpoint and timepoint must support the actual claim') overstates modality and invents a requirement: the CFR text says nothing about analysis population, endpoint, or timepoint, and uses no 'must' language of this kind; 860.7(e)(1) conditions effectiveness on clinically significant results in a significant portion of the target population under intended uses and conditions of use.",
+    "The third sentence ('prespecification is relevant but does not by itself establish validity') is an interpretive gloss; while directionally consistent with 860.7(c)-(f) (well-controlled investigations require a prespecified protocol per (f)(1), and the Commissioner determines evidentiary adequacy per (c)(1)), it is not text in the cited section and is presented as if part of the source's content."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

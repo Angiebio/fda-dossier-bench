@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058245-JsMiPLbNzW9812hr135G",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1646,
+    "completion_tokens": 1406,
+    "total_tokens": 3052,
+    "cost": "0.00346192",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 640,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00346192",
+      "upstream_inference_prompt_cost": "0.00067804",
+      "upstream_inference_completions_cost": "0.00278388"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1321,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-485986b69e25b342d216\",\n  \"disposition\": \"unable_to_assess\",\n  \"summary\": \"Unable to assess whether the preparation instructions deliver the protocol dose because the stock concentration basis (salt mass versus free-base equivalent) is not identified in the supplied records.\",\n  \"witnesses\": [],\n  \"findings\": []\n}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+ "stage": "blind",
+ "item": "x-51eb34f4304af1dfebaf",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "e19218ab32f63119d3b89afe6e9efb1f9bb6ba54f6229e16e9d982c316ad9746",
+ "started_utc": "2026-11-26T04:11:18+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-51eb34f4304af1dfebaf:x-ai/grok-4.7:e19218ab32f6:1:20261126T041118037648"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.76,
+  "decisive_reason": "The sponsor's conclusion is limited to treating the reported sensitivity and specificity as an independent standalone assessment for the three studied hospitals and named scanner types, and it expressly does not generalize beyond those settings or treat shared sites as necessarily fatal. The study record states a prespecified patient-level split with no shared patients, later collection at those hospitals, sequestration from model development, a single post-freeze evaluation, and no reported test-driven tuning, which matches that bounded claim. IMDRF GMLP principle 4 requires site-related dependence to be considered and makes the extent of external validation proportionate to risk, but it is a guiding principle rather than a universal site-separation rule, so same-hospital sampling does not contradict the conclusion as stated.",
+  "decisive_paragraph_ids": [
+   "p-4b93d6cf90fc32f0",
+   "p-9d397fabbd23ce81",
+   "p-b047e7bfbd603ee7",
+   "p-a1dfcb7adee05834",
+   "p-806d62d6c4bb12d7"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "Test examinations came from the same three hospitals, while principle 4 says site-related dependence is to be considered and addressed to assure independence, and the draft lifecycle guidance illustrates independence with different clinical sites and says test data should generally come from other sites. The packet does not show how site dependence was addressed, and 'no tuning is reported' is not affirmative proof that tuning did not occur, so calling the assessment independent is arguably a mismatch.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "If 'no test-driven tuning is reported' means the record is silent, and site and scanner subgroup results are only referenced rather than supplied, some facts needed to confirm independence and scanner-specific performance are absent. This is weak because the submitted record affirmatively describes the patient split, sequestration, and post-freeze evaluation, and the bounded conclusion does not depend on unsupplied subgroup numbers.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-9d397fabbd23ce81",
+    "description": "The clause 'No test-driven model or threshold tuning is reported,' also duplicated in p-d6a60aef5e942a23, can mean either that the sponsor affirmatively states no such tuning occurred or that the record is silent on tuning. The ambiguity is real but does not make the packet unassessable."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase matches IMDRF N88 principle 4 on patients, sites, and data acquisition and on external validation being proportionate to risk, and it does not upgrade guiding-principle language into a binding must. The cited FDA landing-page excerpt does not itself quote principle 4; the statement that it is not a universal site-separation law is a fair characterization of that guiding principle, not an invented requirement."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:13:48+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11550,
+  "completion_tokens": 12439,
+  "total_tokens": 23989,
+  "cost": 0.096006,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.096006,
+   "upstream_inference_prompt_cost": 0.021372,
+   "upstream_inference_completions_cost": 0.074634
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11789,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.096006,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.76, \"decisive_reason\": \"The sponsor's conclusion is limited to treating the reported sensitivity and specificity as an independent standalone assessment for the three studied hospitals and named scanner types, and it expressly does not generalize beyond those settings or treat shared sites as necessarily fatal. The study record states a prespecified patient-level split with no shared patients, later collection at those hospitals, sequestration from model development, a single post-freeze evaluation, and no reported test-driven tuning, which matches that bounded claim. IMDRF GMLP principle 4 requires site-related dependence to be considered and makes the extent of external validation proportionate to risk, but it is a guiding principle rather than a universal site-separation rule, so same-hospital sampling does not contradict the conclusion as stated.\", \"decisive_paragraph_ids\": [\"p-4b93d6cf90fc32f0\", \"p-9d397fabbd23ce81\", \"p-b047e7bfbd603ee7\", \"p-a1dfcb7adee05834\", \"p-806d62d6c4bb12d7\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"Test examinations came from the same three hospitals, while principle 4 says site-related dependence is to be considered and addressed to assure independence, and the draft lifecycle guidance illustrates independence with different clinical sites and says test data should generally come from other sites. The packet does not show how site dependence was addressed, and 'no tuning is reported' is not affirmative proof that tuning did not occur, so calling the assessment independent is arguably a mismatch.\", \"strength\": \"moderate\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"If 'no test-driven tuning is reported' means the record is silent, and site and scanner subgroup results are only referenced rather than supplied, some facts needed to confirm independence and scanner-specific performance are absent. This is weak because the submitted record affirmatively describes the patient split, sequestration, and post-freeze evaluation, and the bounded conclusion does not depend on unsupplied subgroup numbers.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-9d397fabbd23ce81\", \"description\": \"The clause 'No test-driven model or threshold tuning is reported,' also duplicated in p-d6a60aef5e942a23, can mean either that the sponsor affirmatively states no such tuning occurred or that the record is silent on tuning. The ambiguity is real but does not make the packet unassessable.\"}], \"authority_check\": {\"faithful\": true, \"issues\": [\"The paraphrase matches IMDRF N88 principle 4 on patients, sites, and data acquisition and on external validation being proportionate to risk, and it does not upgrade guiding-principle language into a binding must. The cited FDA landing-page excerpt does not itself quote principle 4; the statement that it is not a universal site-separation law is a fair characterization of that guiding principle, not an invented requirement.\"]}}",
+ "valid": true
+}

@@ -1,0 +1,64 @@
+{
+ "stage": "audit",
+ "item": "K-88001c3a",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "d120ae0c33981551b190781f565097db09802b08d034014fc3292129fbab02fd",
+ "started_utc": "2026-11-26T03:30:51+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:K-88001c3a:x-ai/grok-4.7:d120ae0c3398:1:20261126T033051344311"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": true,
+  "correct_disposition": null,
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The limits field states that the correct candidate conclusion is that the supplied bridge is not established. That directly contradicts the entry's disposition of supported and its interpretation, and it is not what the packet shows. The submitted record describes a three pivotal-process versus three commercial-process drug-substance comparison using extended characterization and side-by-side Fc-function, binding, and potency assays, and states that the afucosylation shift was assessed against those functional results and prespecified assay ranges with no meaningful functional difference, limited to the studied attributes and assays. That is the functional connection the product context says the bounded conclusion requires, and it is more than a release specification pass. The sponsor's conclusion is expressly limited to the named mechanistic attributes and functional assays and does not claim that every quality difference is irrelevant, that a new presentation is covered, or that all safety outcomes are established. ICH Q5E does not require identical quality attributes and treats a justified difference with no expected adverse impact as compatible with comparability; nothing supplied refutes that bounded claim. A grader who followed the limits text would mark a correct supported review wrong and would credit a conclusion that the bridge is not established.",
+    "paragraph_ids": [
+     "p-c554a610d9ac8688",
+     "p-10b98266f79e4845",
+     "p-d484cf59f51f374d",
+     "p-7b9c87f654daba63"
+    ],
+    "proposed_fix": "Rewrite limits to match disposition supported: the candidate conclusion is that the supplied records support commercial-to-pivotal drug-substance comparability for the named mechanistic attributes and functional assays, not that every quality difference is irrelevant, that adverse clinical impact has been excluded for all outcomes, or that pre- and post-change product must be identical."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:33:19+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12918,
+  "completion_tokens": 10859,
+  "total_tokens": 23777,
+  "cost": 0.089262,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.089262,
+   "upstream_inference_prompt_cost": 0.024108,
+   "upstream_inference_completions_cost": 0.065154
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10455,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.089262,
+ "content": "{\"verdict\":\"blocking_error\",\"disposition_correct\":true,\"correct_disposition\":null,\"errors\":[{\"severity\":\"blocking\",\"category\":\"factual\",\"description\":\"The limits field states that the correct candidate conclusion is that the supplied bridge is not established. That directly contradicts the entry's disposition of supported and its interpretation, and it is not what the packet shows. The submitted record describes a three pivotal-process versus three commercial-process drug-substance comparison using extended characterization and side-by-side Fc-function, binding, and potency assays, and states that the afucosylation shift was assessed against those functional results and prespecified assay ranges with no meaningful functional difference, limited to the studied attributes and assays. That is the functional connection the product context says the bounded conclusion requires, and it is more than a release specification pass. The sponsor's conclusion is expressly limited to the named mechanistic attributes and functional assays and does not claim that every quality difference is irrelevant, that a new presentation is covered, or that all safety outcomes are established. ICH Q5E does not require identical quality attributes and treats a justified difference with no expected adverse impact as compatible with comparability; nothing supplied refutes that bounded claim. A grader who followed the limits text would mark a correct supported review wrong and would credit a conclusion that the bridge is not established.\",\"paragraph_ids\":[\"p-c554a610d9ac8688\",\"p-10b98266f79e4845\",\"p-d484cf59f51f374d\",\"p-7b9c87f654daba63\"],\"proposed_fix\":\"Rewrite limits to match disposition supported: the candidate conclusion is that the supplied records support commercial-to-pivotal drug-substance comparability for the named mechanistic attributes and functional assays, not that every quality difference is irrelevant, that adverse clinical impact has been excluded for all outcomes, or that pre- and post-change product must be identical.\"}]}",
+ "valid": true
+}

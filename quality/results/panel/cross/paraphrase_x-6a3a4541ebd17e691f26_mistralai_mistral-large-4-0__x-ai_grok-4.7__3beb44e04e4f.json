@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-6a3a4541ebd17e691f26_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "3beb44e04e4fb54f06511b4cceac095921598289c98b1942a27ca1ce90063df4",
+ "started_utc": "2026-11-26T04:25:55+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-6a3a4541ebd17e691f26_mistralai_mistral-large-4-0:x-ai/grok-4.7:3beb44e04e4f:1:20261126T042555581992"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The 807.100(b) paraphrase omits (b)(3) and the comparator 'as a legally marketed device,' so it can be read as treating intended use plus technological-characteristics data as a complete substantial-equivalence test. That is a real fidelity gap. The deficiency-letter sentence is modality-faithful and correctly states the statement-of-basis element, though it does not recount the four-element format. These defects do not change the keyed not_evidenced disposition, which rests on the packet's explicit absence of comparison results and a worst-case rationale."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:26:36+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7252,
+  "completion_tokens": 5633,
+  "total_tokens": 12885,
+  "cost": 0.046574,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.046574,
+   "upstream_inference_prompt_cost": 0.012776,
+   "upstream_inference_completions_cost": 0.033798
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5491,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.046574,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The 807.100(b) paraphrase omits (b)(3) and the comparator 'as a legally marketed device,' so it can be read as treating intended use plus technological-characteristics data as a complete substantial-equivalence test. That is a real fidelity gap. The deficiency-letter sentence is modality-faithful and correctly states the statement-of-basis element, though it does not recount the four-element format. These defects do not change the keyed not_evidenced disposition, which rests on the packet's explicit absence of comparison results and a worst-case rationale.\"}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-0c1d60bc57b7f77afdea_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "5333ded010551a00ea3b03fed27b6c8db93c073f4859f18773e4e2ecff97738a",
+ "started_utc": "2026-11-26T03:44:45+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-0c1d60bc57b7f77afdea_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:5333ded01055:1:20261126T034445959721"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "Neither prong shows a concrete gap. The 'clinical controller build' (p-3cdb801c4b3a5e3c) is where the ring-contact output limit passed verification, while the 'released programmer' (p-2cdccab26dd19d41, repeated as p-fb30a59ccef64ee6) is the component whose segmented-mode block was access-control challenged; these are different controls in the same clinical configuration, and the submitted record — repeated inside the sponsor-conclusion document — expressly states that ring-mode output verification covers every mode currently enabled, tying the verified envelope to the configurations the initial cohort can actually receive. The packet never asserts a separate unverified deployed build, so no identity ambiguity is visible and the bounded 'supported' disposition stands. The citation point is at most a source-line omission in the framing document: the marketing-evidence clause is drawn from 21 U.S.C. 360j(4)(C), which is supplied verbatim in the primary-source excerpts, and that context paragraph does not carry the device evidence, so it cannot change or ambiguate the answer-key entry."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:46:41+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3966,
+  "completion_tokens": 12161,
+  "total_tokens": 16127,
+  "cost": 0.028662018,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.028662018,
+   "upstream_inference_prompt_cost": 0.000570108,
+   "upstream_inference_completions_cost": 0.02809191
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11893,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.028662018,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"Neither prong shows a concrete gap. The 'clinical controller build' (p-3cdb801c4b3a5e3c) is where the ring-contact output limit passed verification, while the 'released programmer' (p-2cdccab26dd19d41, repeated as p-fb30a59ccef64ee6) is the component whose segmented-mode block was access-control challenged; these are different controls in the same clinical configuration, and the submitted record — repeated inside the sponsor-conclusion document — expressly states that ring-mode output verification covers every mode currently enabled, tying the verified envelope to the configurations the initial cohort can actually receive. The packet never asserts a separate unverified deployed build, so no identity ambiguity is visible and the bounded 'supported' disposition stands. The citation point is at most a source-line omission in the framing document: the marketing-evidence clause is drawn from 21 U.S.C. 360j(4)(C), which is supplied verbatim in the primary-source excerpts, and that context paragraph does not carry the device evidence, so it cannot change or ambiguate the answer-key entry.\"}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-8aa2f4480256378bc40c_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "d8172fc6019e4c0e23b063895c6e6e8f2fdfd6e41b831783b97b471afd4c26e6",
+ "started_utc": "2026-11-26T03:55:46+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-8aa2f4480256378bc40c_mistralai_mistral-large-4-0:x-ai/grok-4.7:d8172fc6019e:1:20261126T035546198584"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "Paragraph p-1dfeffcc3080bccc attributes to the cited authorities the proposition that follow-up is not the same exposure as dosing. Neither the supplied § 312.23(a)(8) text nor the ICH M3(R2) section V excerpts, including Table 1 and its footnotes, state that follow-up-versus-dosing distinction. The remaining paraphrase fairly tracks the sources: § 312.23(a)(8) concerns nonclinical information supporting reasonable safety, and section V relates repeated-dose duration to clinical trial duration with stated exceptions, without converting should or may into must. The fidelity defect is real but does not overturn the inadequate disposition, which rests on the packet's explicit four-week versus twelve-week continuous-dosing mismatch."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:57:24+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 9689,
+  "completion_tokens": 8402,
+  "total_tokens": 18091,
+  "cost": 0.068062,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.068062,
+   "upstream_inference_prompt_cost": 0.01765,
+   "upstream_inference_completions_cost": 0.050412
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8216,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.068062,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"Paragraph p-1dfeffcc3080bccc attributes to the cited authorities the proposition that follow-up is not the same exposure as dosing. Neither the supplied § 312.23(a)(8) text nor the ICH M3(R2) section V excerpts, including Table 1 and its footnotes, state that follow-up-versus-dosing distinction. The remaining paraphrase fairly tracks the sources: § 312.23(a)(8) concerns nonclinical information supporting reasonable safety, and section V relates repeated-dose duration to clinical trial duration with stated exceptions, without converting should or may into must. The fidelity defect is real but does not overturn the inadequate disposition, which rests on the packet's explicit four-week versus twelve-week continuous-dosing mismatch.\"}",
+ "valid": true
+}

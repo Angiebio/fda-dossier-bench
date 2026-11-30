@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-dcab02d6bdb07ab332ac_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "91a67e4e2b207e30cd7b8d50a5479dbcd4d8c6c1f06497e69302ce37f0fe6eaf",
+ "started_utc": "2026-11-26T03:58:12+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-dcab02d6bdb07ab332ac_mistralai_mistral-large-4-0:x-ai/grok-4.7:91a67e4e2b20:1:20261126T035812422377"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection is not correct. The paraphrase’s 'must' is stronger than the nonbinding guidance’s 'should,' but that note is background the packet says does not decide the submission and it does not change the bounded question. The sponsor claims confirmatory significance for H2 under the operative prespecified procedure, which the SAP places in an unsupplied multiplicity appendix; with familywise 0.05 and success on either, H2 p=0.010 can confirm or refute that claim depending on the missing procedure. That explicit absence is correctly classified as not_evidenced, not as packet ambiguity requiring a different disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:59:15+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12750,
+  "completion_tokens": 5780,
+  "total_tokens": 18530,
+  "cost": 0.057876,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.057876,
+   "upstream_inference_prompt_cost": 0.023196,
+   "upstream_inference_completions_cost": 0.03468
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5633,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.057876,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection is not correct. The paraphrase’s 'must' is stronger than the nonbinding guidance’s 'should,' but that note is background the packet says does not decide the submission and it does not change the bounded question. The sponsor claims confirmatory significance for H2 under the operative prespecified procedure, which the SAP places in an unsupplied multiplicity appendix; with familywise 0.05 and success on either, H2 p=0.010 can confirm or refute that claim depending on the missing procedure. That explicit absence is correctly classified as not_evidenced, not as packet ambiguity requiring a different disposition.\"}",
+ "valid": true
+}

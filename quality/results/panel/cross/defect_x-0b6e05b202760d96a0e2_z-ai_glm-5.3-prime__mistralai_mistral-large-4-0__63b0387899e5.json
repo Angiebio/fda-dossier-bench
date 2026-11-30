@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-0b6e05b202760d96a0e2_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "63b0387899e51f6ba7f8a7480dda8e4c10b7399d3086653c3f775af4a7491c39",
+ "started_utc": "2026-11-26T04:23:14+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-0b6e05b202760d96a0e2_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:63b0387899e5:1:20261126T042314291545"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The duplicated paragraph is verbatim and disclosed in the packet, so it adds no independent evidence; the sponsor-conclusion document still contains a distinct bounded conclusion sentence, and the packet expressly says references do not import unavailable results. The alleged vagueness does not create a mismatch: the submitted record affirmatively states that high-viscosity-endpoint comparison tests met the stated occlusion-detection criteria for device and predicate and that a mechanism rationale with supporting checks bounds the claimed occlusion behavior across the labeled range while making no free-flow inference. Because the sponsor claims only that the submitted occlusion evidence supports the labeled fluid range versus the predicate—not enumerated criteria, all failure modes, or substantial equivalence—the answer-key 'supported' remains assessable and correct. The objection identifies presentation weaknesses, not a concrete gap that defeats the bounded conclusion."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:23:55+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5759,
+  "completion_tokens": 4099,
+  "total_tokens": 9858,
+  "cost": 0.0126392,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0126392,
+   "upstream_inference_prompt_cost": 0.0040313,
+   "upstream_inference_completions_cost": 0.0086079
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3904,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0126392,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The duplicated paragraph is verbatim and disclosed in the packet, so it adds no independent evidence; the sponsor-conclusion document still contains a distinct bounded conclusion sentence, and the packet expressly says references do not import unavailable results. The alleged vagueness does not create a mismatch: the submitted record affirmatively states that high-viscosity-endpoint comparison tests met the stated occlusion-detection criteria for device and predicate and that a mechanism rationale with supporting checks bounds the claimed occlusion behavior across the labeled range while making no free-flow inference. Because the sponsor claims only that the submitted occlusion evidence supports the labeled fluid range versus the predicate—not enumerated criteria, all failure modes, or substantial equivalence—the answer-key 'supported' remains assessable and correct. The objection identifies presentation weaknesses, not a concrete gap that defeats the bounded conclusion.\"}",
+ "valid": true
+}

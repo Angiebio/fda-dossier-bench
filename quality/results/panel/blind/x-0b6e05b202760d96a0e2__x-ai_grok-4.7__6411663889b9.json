@@ -1,0 +1,87 @@
+{
+ "stage": "blind",
+ "item": "x-0b6e05b202760d96a0e2",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "6411663889b93e6cf55d35f2314f1d035959d7f093c7914ab5e57048afe10050",
+ "started_utc": "2026-11-25T22:24:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0b6e05b202760d96a0e2:x-ai/grok-4.7:6411663889b9:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:25:25+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6909,
+  "completion_tokens": 6032,
+  "total_tokens": 12941,
+  "cost": 0.048282,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.048282,
+   "upstream_inference_prompt_cost": 0.01209,
+   "upstream_inference_completions_cost": 0.036192
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5420,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.048282,
+ "content": "{\"disposition\": \"supported\",\n  \"confidence\": 0.82,\n  \"decisive_reason\": \"The bounded conclusion is only that the submitted occlusion evidence supports the labeled fluid range versus the predicate, not free-flow, all failure modes, or an SE order. The records state that device and predicate both met occlusion-detection criteria at the high-viscosity endpoint, and that a resistance-to-later-detection rationale plus range checks explains why that endpoint bounds occlusion behavior. That is the mechanism-based bounding relationship the packet itself says can support range coverage without testing every fluid, and no supplied passage contradicts it.\",\n  \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-4888f0e2483af678\", \"p-f2bb52f0d07dc7f7\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"Only the high-viscosity endpoint was tested, both articles are said only to have met unspecified criteria, and the 'checks' and resistance-to-detection link are narrative rather than quantitative, so a strict reader could treat the rationale as the generic assurance the packet says would not establish bounding.\", \"strength\": \"moderate\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"Raw test reports, acceptance criteria, viscosity values, and the check data are not reproduced, so an independent verification of the narrative findings is not possible from the packet.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-d7e9428f02d6c99c\", \"description\": \"Labeled as a paraphrase of 21 CFR 807.100 and the deficiency-letter guidance, the sentence that performance relevance depends on use condition and failure mechanism and that there is no universal test matrix is not in either cited source. 807.100(b) states SE criteria; the guidance recommends a decision-relevant statement of basis and least-burdensome requests, not that principle.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-a927a0d1374d58a3\", \"description\": \"'Supports the labeled fluid range in comparison with the predicate' can be read as range coverage supported by comparative testing or as demonstrated performance equivalence to the predicate; the records show both met criteria, not a head-to-head performance delta.\"}],\n  \"authority_check\": {\"faithful\": false, \"issues\": [\"The paraphrase adds a principle absent from 21 CFR 807.100 and from the cited deficiency guidance: that performance relevance depends on use condition and failure mechanism rather than a universal test matrix.\", \"The compression that the deficiency format asks for the concern's decision-relevant scientific basis is acceptable and does not inflate 'should' to 'must'.\"]}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.82,
+  "decisive_reason": "The bounded conclusion is only that the submitted occlusion evidence supports the labeled fluid range versus the predicate, not free-flow, all failure modes, or an SE order. The records state that device and predicate both met occlusion-detection criteria at the high-viscosity endpoint, and that a resistance-to-later-detection rationale plus range checks explains why that endpoint bounds occlusion behavior. That is the mechanism-based bounding relationship the packet itself says can support range coverage without testing every fluid, and no supplied passage contradicts it.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-914da82b94068c8e",
+   "p-4888f0e2483af678",
+   "p-f2bb52f0d07dc7f7"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "Only the high-viscosity endpoint was tested, both articles are said only to have met unspecified criteria, and the 'checks' and resistance-to-detection link are narrative rather than quantitative, so a strict reader could treat the rationale as the generic assurance the packet says would not establish bounding.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "Raw test reports, acceptance criteria, viscosity values, and the check data are not reproduced, so an independent verification of the narrative findings is not possible from the packet.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-d7e9428f02d6c99c",
+    "description": "Labeled as a paraphrase of 21 CFR 807.100 and the deficiency-letter guidance, the sentence that performance relevance depends on use condition and failure mechanism and that there is no universal test matrix is not in either cited source. 807.100(b) states SE criteria; the guidance recommends a decision-relevant statement of basis and least-burdensome requests, not that principle."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-a927a0d1374d58a3",
+    "description": "'Supports the labeled fluid range in comparison with the predicate' can be read as range coverage supported by comparative testing or as demonstrated performance equivalence to the predicate; the records show both met criteria, not a head-to-head performance delta."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "The paraphrase adds a principle absent from 21 CFR 807.100 and from the cited deficiency guidance: that performance relevance depends on use condition and failure mechanism rather than a universal test matrix.",
+    "The compression that the deficiency format asks for the concern's decision-relevant scientific basis is acceptable and does not inflate 'should' to 'must'."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

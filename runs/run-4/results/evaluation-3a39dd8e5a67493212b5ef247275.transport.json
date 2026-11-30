@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060451-agnX7CW3ytLtu5YJBtcc",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1659,
+    "completion_tokens": 2262,
+    "total_tokens": 3921,
+    "cost": "0.004838724",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.004838724",
+      "upstream_inference_prompt_cost": "0.000359964",
+      "upstream_inference_completions_cost": "0.00447876"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2170,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-dcab02d6bdb07ab332ac\",\n  \"disposition\": \"unable_to_assess\",\n  \"summary\": \"The operative prespecified multiplicity procedure is referred to a missing appendix in the supplied SAP; without it, the confirmatory significance of H2 under familywise control cannot be evaluated from the records provided.\",\n  \"witnesses\": [],\n  \"findings\": []\n}"
+      }
+    }
+  ]
+}

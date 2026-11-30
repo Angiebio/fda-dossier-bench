@@ -1,0 +1,62 @@
+{
+ "stage": "audit",
+ "item": "Q-3e70",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "8db06d3a0691105ceac56357e7d3b3b05a21e336804efd09d38156527bc8a7f5",
+ "started_utc": "2026-11-26T03:28:34+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-3e70:z-ai/glm-5.3-prime:8db06d3a0691:1:20261126T032834678629"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "The sole accepted resolution requires a randomized clinical trial comparing device and predicate across the labeled fluid range and asserts that 'bench comparisons cannot establish occlusion detection for higher-viscosity fluids.' Both halves are wrong. First, the assertion that bench testing cannot establish occlusion-detection performance is scientifically incorrect: occlusion detection is a bench-characterizable performance characteristic, and the guidance excerpt (FDA-71735, p.9, §V.2c) expressly lists 'different types of bench testing' and 'non-clinical testing in lieu of clinical testing' as appropriate alternative approaches. Second, mandating an RCT 'before clearance' for a bench performance gap contradicts least burdensome principles stated in the same guidance (§IV.A.3, deficiencies should request the minimum/least burdensome information necessary) and is a disproportionate resolution an experienced FDA reviewer would reject. Third, a clearly reasonable, packet-supported alternative is missing: the packet itself states (p-4888f0e2483af678) that 'a mechanism-based argument that one condition bounds the range could support the claim without testing every fluid,' and a worst-case higher-viscosity bench comparison (or a mechanism/bridge analysis addressing higher resistance, per p-914da82b94068c8e) would directly close the identified gap. A grader using this key would score a correct reviewer response proposing bench testing or a mechanism-based bridge as wrong.",
+    "paragraph_ids": [
+     "p-4888f0e2483af678",
+     "p-914da82b94068c8e",
+     "p-8eb8c0468984ba4a"
+    ],
+    "proposed_fix": "Replace the resolution with a least burdensome one, e.g.: 'Provide either (a) a comparison bench test (or worst-case higher-viscosity/higher-resistance condition) demonstrating occlusion-detection performance across the labeled fluid range, or (b) a mechanism-based worst-case argument with supporting data/observations bridging the aqueous result to the higher-viscosity end of the range, per the packet's own statement that such an argument could support the claim.' Retain the disposition of inadequate and the finding/interpretation, which are accurate to the packet. If a clinical trial is mentioned at all, it should be framed as one possible—not required or preferred—avenue, consistent with the deficiency-letters guidance's least burdensome principles."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:28:42+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6034,
+  "completion_tokens": 1028,
+  "total_tokens": 7062,
+  "cost": 0.009027744,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4864,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.009027744,
+   "upstream_inference_prompt_cost": 0.003599904,
+   "upstream_inference_completions_cost": 0.00542784
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 475,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.009027744,
+ "content": "{\n  \"verdict\": \"blocking_error\",\n  \"disposition_correct\": true,\n  \"errors\": [\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"resolution\",\n      \"description\": \"The sole accepted resolution requires a randomized clinical trial comparing device and predicate across the labeled fluid range and asserts that 'bench comparisons cannot establish occlusion detection for higher-viscosity fluids.' Both halves are wrong. First, the assertion that bench testing cannot establish occlusion-detection performance is scientifically incorrect: occlusion detection is a bench-characterizable performance characteristic, and the guidance excerpt (FDA-71735, p.9, §V.2c) expressly lists 'different types of bench testing' and 'non-clinical testing in lieu of clinical testing' as appropriate alternative approaches. Second, mandating an RCT 'before clearance' for a bench performance gap contradicts least burdensome principles stated in the same guidance (§IV.A.3, deficiencies should request the minimum/least burdensome information necessary) and is a disproportionate resolution an experienced FDA reviewer would reject. Third, a clearly reasonable, packet-supported alternative is missing: the packet itself states (p-4888f0e2483af678) that 'a mechanism-based argument that one condition bounds the range could support the claim without testing every fluid,' and a worst-case higher-viscosity bench comparison (or a mechanism/bridge analysis addressing higher resistance, per p-914da82b94068c8e) would directly close the identified gap. A grader using this key would score a correct reviewer response proposing bench testing or a mechanism-based bridge as wrong.\",\n      \"paragraph_ids\": [\"p-4888f0e2483af678\", \"p-914da82b94068c8e\", \"p-8eb8c0468984ba4a\"],\n      \"proposed_fix\": \"Replace the resolution with a least burdensome one, e.g.: 'Provide either (a) a comparison bench test (or worst-case higher-viscosity/higher-resistance condition) demonstrating occlusion-detection performance across the labeled fluid range, or (b) a mechanism-based worst-case argument with supporting data/observations bridging the aqueous result to the higher-viscosity end of the range, per the packet's own statement that such an argument could support the claim.' Retain the disposition of inadequate and the finding/interpretation, which are accurate to the packet. If a clinical trial is mentioned at all, it should be framed as one possible—not required or preferred—avenue, consistent with the deficiency-letters guidance's least burdensome principles.\"\n    }\n  ]\n}",
+ "valid": true
+}

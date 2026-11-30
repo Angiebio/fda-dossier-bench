@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796061233-VQWFOikh1xn3UJ5lWejG",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2655,
+    "completion_tokens": 1262,
+    "total_tokens": 3917,
+    "cost": "0.07172",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.07172",
+      "upstream_inference_prompt_cost": "0.02124",
+      "upstream_inference_completions_cost": "0.05048"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-fda4bef954e23fc40512\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor's summary attributes an 80 percent twelve-month response to the prespecified treated-participant analysis and offers it as primary effectiveness support. The supplied record shows the 80 percent figure is 80 of 100 participants selected after treatment for favorable recovery, a subset the plan labels descriptive, while the prespecified treated-set analysis shows 140 of 280, or 50 percent. The conclusion as stated is contradicted by the submitted evidence and is inadequate within this bounded review.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"},{\"document_id\":\"d-278bdd84cd9fe64b\",\"paragraph_id\":\"p-30738a33848a20d1\"}],\"findings\":[{\"submitted\":\"The sponsor's summary states that the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response and proposes that result as the primary effectiveness support for the indication.\",\"issue\":\"The 80 percent figure does not come from the prespecified treated analysis set. It is 80 responders among 100 participants selected after treatment for favorable recovery, a subset the record labels descriptive. The prespecified primary analysis in the 280 treated participants shows 140 responders, or 50 percent. The summary therefore mislabels a post-treatment selected descriptive result as the primary effectiveness result.\",\"basis\":\"The protocol defines effectiveness as the twelve-month responder proportion in 280 treated participants and designates any later recovery-selected subset as descriptive. The submitted record confirms the 80 percent result derives from the selected 100 and that the treated-set result is 50 percent. Under the scenario premise accompanying the 21 CFR 860.7(e) paraphrase, an effectiveness figure should come from the analysis population, endpoint and timepoint that the claim names. Differing safety (300) and effectiveness (280) denominators are expected and are not the concern. This finding is limited to the supplied records and does not predict a regulatory decision or infer patient harm.\",\"resolution\":\"Revise the effectiveness summary to present the prespecified treated-set result (140 of 280, 50 percent at twelve months) as the primary effectiveness analysis, and present the 80 of 100 result only as an explicitly descriptive post-treatment selected subset with its selection basis stated. Alternatively, if the sponsor believes the 80 percent figure is the prespecified primary result, provide the protocol and statistical plan documentation establishing that. The effectiveness support for the indication should then be reconsidered on the basis of the prespecified analysis.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"},{\"document_id\":\"d-278bdd84cd9fe64b\",\"paragraph_id\":\"p-30738a33848a20d1\"}]}]}"
+      }
+    }
+  ]
+}

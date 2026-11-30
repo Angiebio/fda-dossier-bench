@@ -1,0 +1,82 @@
+{
+ "stage": "blind",
+ "item": "x-282668b16c8949af2348",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "b01d9cfc5be618b4cdad741eb6e115b98db4ec5d10b38f92f718672b9726b420",
+ "started_utc": "2026-11-25T22:26:14+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-282668b16c8949af2348:x-ai/grok-4.7:b01d9cfc5be6:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:27:51+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12375,
+  "completion_tokens": 8238,
+  "total_tokens": 20613,
+  "cost": 0.07245,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.07245,
+   "upstream_inference_prompt_cost": 0.023022,
+   "upstream_inference_completions_cost": 0.049428
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7645,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.07245,
+ "content": "{\"disposition\": \"inadequate\",\n  \"confidence\": 0.92,\n  \"decisive_reason\": \"The sponsor's bounded conclusion is that H2 showed a confirmatory statistically significant effect under the operative prespecified procedure. The supplied SAP is a fixed sequence at two-sided 0.05 that tests H1 first and allows confirmatory testing of H2 only after H1 succeeds. H1's p-value is 0.060, so the sequence stops, and H2's nominal p-value of 0.010 cannot be treated as confirmatory. The records therefore contradict the conclusion rather than support it.\",\n  \"decisive_paragraph_ids\": [\"p-7fa7297d0fe8380c\", \"p-dce5e38042c49a56\", \"p-11c92f993f003ec7\", \"p-28a20588e61cb617\"],\n  \"alternatives\": [{\"disposition\": \"unable_to_assess\", \"argument\": \"One sentence says success on either primary endpoint can support an endpoint-specific claim, which could be read as conflicting with a fixed-sequence gate that blocks H2 unless H1 succeeds. That tension is resolvable: claim architecture is not the testing procedure, and the operative procedure and gate failure are stated twice.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-28a20588e61cb617\", \"description\": \"Success on either can support the endpoint-specific claim can be misread as authorizing an H2-only confirmatory win under an unspecified multiplicity method, whereas later paragraphs identify a fixed-sequence gate that H1 did not pass.\"}, {\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-c86d61988e35c443\", \"description\": \"The paraphrase states confirmatory conclusions must follow the prespecified procedure. The cited guidance generally uses should for prespecification and for not changing the SAP after unmasking; requires is limited to the definition of the fixed-sequence method.\"}],\n  \"authority_check\": {\"faithful\": false, \"issues\": [\"Modality is overstated: Confirmatory conclusions must follow the prespecified procedure upgrades the guidance's should (analyses should be prespecified; the SAP should not be changed after unmasking; the method should be chosen prospectively). The appendix says a fixed-sequence procedure requires prospective order and stopping at the first failure, and that ignoring that failure means the later result is not statistically significant, but that is not a universal must for every design.\", \"The remainder is faithful: the guidance does distinguish win-on-any primary endpoints from co-primary endpoints that all must succeed, and it describes multiple multiplicity methods rather than a single alpha-sum rule.\"]}}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.92,
+  "decisive_reason": "The sponsor's bounded conclusion is that H2 showed a confirmatory statistically significant effect under the operative prespecified procedure. The supplied SAP is a fixed sequence at two-sided 0.05 that tests H1 first and allows confirmatory testing of H2 only after H1 succeeds. H1's p-value is 0.060, so the sequence stops, and H2's nominal p-value of 0.010 cannot be treated as confirmatory. The records therefore contradict the conclusion rather than support it.",
+  "decisive_paragraph_ids": [
+   "p-7fa7297d0fe8380c",
+   "p-dce5e38042c49a56",
+   "p-11c92f993f003ec7",
+   "p-28a20588e61cb617"
+  ],
+  "alternatives": [
+   {
+    "disposition": "unable_to_assess",
+    "argument": "One sentence says success on either primary endpoint can support an endpoint-specific claim, which could be read as conflicting with a fixed-sequence gate that blocks H2 unless H1 succeeds. That tension is resolvable: claim architecture is not the testing procedure, and the operative procedure and gate failure are stated twice.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-28a20588e61cb617",
+    "description": "Success on either can support the endpoint-specific claim can be misread as authorizing an H2-only confirmatory win under an unspecified multiplicity method, whereas later paragraphs identify a fixed-sequence gate that H1 did not pass."
+   },
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-c86d61988e35c443",
+    "description": "The paraphrase states confirmatory conclusions must follow the prespecified procedure. The cited guidance generally uses should for prespecification and for not changing the SAP after unmasking; requires is limited to the definition of the fixed-sequence method."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "Modality is overstated: Confirmatory conclusions must follow the prespecified procedure upgrades the guidance's should (analyses should be prespecified; the SAP should not be changed after unmasking; the method should be chosen prospectively). The appendix says a fixed-sequence procedure requires prospective order and stopping at the first failure, and that ignoring that failure means the later result is not statistically significant, but that is not a universal must for every design.",
+    "The remainder is faithful: the guidance does distinguish win-on-any primary endpoints from co-primary endpoints that all must succeed, and it describes multiple multiplicity methods rather than a single alpha-sum rule."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

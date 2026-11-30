@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-6529d8a0d36616670bb5_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "7b4589557b4c683031dcfc568fb5412d23ca2fb085c800c7fc3fb9d973bbfb77",
+ "started_utc": "2026-11-26T03:52:40+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-6529d8a0d36616670bb5_x-ai_grok-4.7:z-ai/glm-5.3-prime:7b4589557b4c:1:20261126T035240262925"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "Both cited defects are factually present but neither changes or ambiguates the disposition. The regulatory paraphrase does misattribute the marketing-evidence limitation (812.25/812.30 do not state it; 21 USC 360j(g)(4)(C) does, and 'not automatically' softens 'shall not'), but neither the sponsor's bounded conclusion nor the answer key rests on that point, so it is immaterial. The duplicated paragraph p-fb30a59ccef64ee6 is genuinely ambiguous as to whether it is a sponsor admission or a misplaced inventory note, but under either reading the outcome is the same: the enabled-mode list and verified lockout/access restriction are explicitly absent from the packet, so support for the sponsor's conclusion can be neither shown nor refuted, which is exactly the 'not_evidenced' disposition. The answer-key entry is therefore unaffected by the objection."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:52:55+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4270,
+  "completion_tokens": 2013,
+  "total_tokens": 6283,
+  "cost": 0.013673472,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3072,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013673472,
+   "upstream_inference_prompt_cost": 0.003044832,
+   "upstream_inference_completions_cost": 0.01062864
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1805,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.013673472,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"Both cited defects are factually present but neither changes or ambiguates the disposition. The regulatory paraphrase does misattribute the marketing-evidence limitation (812.25/812.30 do not state it; 21 USC 360j(g)(4)(C) does, and 'not automatically' softens 'shall not'), but neither the sponsor's bounded conclusion nor the answer key rests on that point, so it is immaterial. The duplicated paragraph p-fb30a59ccef64ee6 is genuinely ambiguous as to whether it is a sponsor admission or a misplaced inventory note, but under either reading the outcome is the same: the enabled-mode list and verified lockout/access restriction are explicitly absent from the packet, so support for the sponsor's conclusion can be neither shown nor refuted, which is exactly the 'not_evidenced' disposition. The answer-key entry is therefore unaffected by the objection.\"}",
+ "valid": true
+}

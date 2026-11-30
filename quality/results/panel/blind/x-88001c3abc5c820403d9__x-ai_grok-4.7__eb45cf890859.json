@@ -1,0 +1,91 @@
+{
+ "stage": "blind",
+ "item": "x-88001c3abc5c820403d9",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "eb45cf8908597ae19b2c68543e1c178d53e56e35a1bbe3bde23e604960723f57",
+ "started_utc": "2026-11-25T22:33:53+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-88001c3abc5c820403d9:x-ai/grok-4.7:eb45cf890859:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:37:59+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12809,
+  "completion_tokens": 19285,
+  "total_tokens": 32094,
+  "cost": 0.138832,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1664,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.138832,
+   "upstream_inference_prompt_cost": 0.023122,
+   "upstream_inference_completions_cost": 0.11571
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 18486,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.138832,
+ "content": "{\"disposition\": \"supported\",\n  \"confidence\": 0.64,\n  \"decisive_reason\": \"The sponsor's conclusion is limited to commercial-versus-pivotal drug-substance comparability for the studied mechanistic attributes and functional assays, and it disclaims every quality difference, a new presentation, and all safety outcomes. The supplied record states that three pivotal-process and three commercial-process lots were compared with extended characterization and side-by-side Fc-function, binding, and potency assays, and that the mechanism-relevant afucosylation shift showed no meaningful functional difference within that comparison. That is the lot-level functional bridge the packet itself says the conclusion requires, and it is consistent with Q5E's points that attributes need not be identical and that a release specification alone is not the basis relied on. No supplied passage contradicts the claim as limited.\",\n  \"decisive_paragraph_ids\": [\"p-7b9c87f654daba63\", \"p-10b98266f79e4845\", \"p-c554a610d9ac8688\", \"p-d484cf59f51f374d\"],\n  \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"The shift magnitude, functional results, and prespecified ranges are not in the included passages, and p-118 states that references do not import unavailable results. The report finding can be read as an assertion rather than as the connecting evidence p-c554 requires, so the conclusion can be neither confirmed nor refuted from what was actually supplied.\", \"strength\": \"moderate\"}, {\"disposition\": \"inadequate\", \"argument\": \"An afucosylation shift relevant to stated Fc effector function is acknowledged, and Q5E warns that biological-assay variability can miss meaningful differences and that a possible adverse impact may not be closed by asserting similarity. That is a real regulatory concern, but the packet shows no numerical contradiction with the expressly limited claim, and the sponsor does not claim that safety or immunogenicity was established.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-7b9c87f654daba63\", \"description\": \"The conclusion and p-dd50462854f0c80e refer to 'named' mechanistic, analytical, and functional attributes and assays, but the packet never identifies those names, methods, or acceptance criteria beyond afucosylation and the classes Fc-function, binding, and potency.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-10b98266f79e4845\", \"description\": \"'No meaningful functional difference' and 'prespecified assay ranges' are undefined, so it is not clear whether the ranges are comparability criteria or release specifications, which Q5E treats differently.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-d484cf59f51f374d\", \"description\": \"This passage duplicates p-10b98266f79e4845 verbatim, so the sponsor-conclusion document adds no distinct results beyond the submitted-record summary.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"21 CFR 601.2 is listed as a source, but the paraphrase states no requirement from that section; the claims track ICH Q5E only. 'Identical results are not universally required' matches Q5E §1.4 (comparability does not require identical attributes), and 'release specifications alone generally do not resolve a process change' preserves the 'generally' modality of Q5E §2.2.3 rather than converting 'should' or 'generally not considered adequate' into a mandate. 'Do not resolve' is slightly sharper than 'not considered adequate to assess,' but it does not invent a requirement.\"]}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.64,
+  "decisive_reason": "The sponsor's conclusion is limited to commercial-versus-pivotal drug-substance comparability for the studied mechanistic attributes and functional assays, and it disclaims every quality difference, a new presentation, and all safety outcomes. The supplied record states that three pivotal-process and three commercial-process lots were compared with extended characterization and side-by-side Fc-function, binding, and potency assays, and that the mechanism-relevant afucosylation shift showed no meaningful functional difference within that comparison. That is the lot-level functional bridge the packet itself says the conclusion requires, and it is consistent with Q5E's points that attributes need not be identical and that a release specification alone is not the basis relied on. No supplied passage contradicts the claim as limited.",
+  "decisive_paragraph_ids": [
+   "p-7b9c87f654daba63",
+   "p-10b98266f79e4845",
+   "p-c554a610d9ac8688",
+   "p-d484cf59f51f374d"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The shift magnitude, functional results, and prespecified ranges are not in the included passages, and p-118 states that references do not import unavailable results. The report finding can be read as an assertion rather than as the connecting evidence p-c554 requires, so the conclusion can be neither confirmed nor refuted from what was actually supplied.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "inadequate",
+    "argument": "An afucosylation shift relevant to stated Fc effector function is acknowledged, and Q5E warns that biological-assay variability can miss meaningful differences and that a possible adverse impact may not be closed by asserting similarity. That is a real regulatory concern, but the packet shows no numerical contradiction with the expressly limited claim, and the sponsor does not claim that safety or immunogenicity was established.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-7b9c87f654daba63",
+    "description": "The conclusion and p-dd50462854f0c80e refer to 'named' mechanistic, analytical, and functional attributes and assays, but the packet never identifies those names, methods, or acceptance criteria beyond afucosylation and the classes Fc-function, binding, and potency."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-10b98266f79e4845",
+    "description": "'No meaningful functional difference' and 'prespecified assay ranges' are undefined, so it is not clear whether the ranges are comparability criteria or release specifications, which Q5E treats differently."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-d484cf59f51f374d",
+    "description": "This passage duplicates p-10b98266f79e4845 verbatim, so the sponsor-conclusion document adds no distinct results beyond the submitted-record summary."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "21 CFR 601.2 is listed as a source, but the paraphrase states no requirement from that section; the claims track ICH Q5E only. 'Identical results are not universally required' matches Q5E §1.4 (comparability does not require identical attributes), and 'release specifications alone generally do not resolve a process change' preserves the 'generally' modality of Q5E §2.2.3 rather than converting 'should' or 'generally not considered adequate' into a mandate. 'Do not resolve' is slightly sharper than 'not considered adequate to assess,' but it does not invent a requirement."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

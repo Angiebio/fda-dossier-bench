@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-43ec864fd77ba1c36bf6_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "2ac1426bfef48f4081b8c90d13d17e9fdfd4d4848a51c786832896c07644f3ac",
+ "started_utc": "2026-11-26T03:49:06+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-43ec864fd77ba1c36bf6_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:2ac1426bfef4:1:20261126T034906688243"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The paraphrase is a fair, if slightly compressed, synthesis of the guidance: the excerpts state that the SAP 'should not be changed after unmasking,' that definitive-conclusion analyses 'should be prespecified and appropriately included in the prespecified multiple-testing strategy,' and that the multiplicity method 'should be decided upon prospectively' — rendering 'must follow the prespecified procedure' a reasonable characterization of the agency's expectation, and the 'nonbinding' label does not make it a misrepresentation. Moreover, the answer-key disposition rests on the SAP and result records, not this authority paragraph: under the prespecified Holm procedure at familywise two-sided 0.05, H2 (p=0.010) exceeds the α/2=0.025 first-step threshold while H1 (p=0.060) does not meet even the full 0.05 at the second step, so the sponsor's bounded claim of confirmatory significance for H2 only is exactly what the packet supports. Even taking the objection at its best, the 'must'/'should' wording difference is immaterial to the disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:49:14+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11307,
+  "completion_tokens": 911,
+  "total_tokens": 12218,
+  "cost": 0.009011088,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11008,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.009011088,
+   "upstream_inference_prompt_cost": 0.004201008,
+   "upstream_inference_completions_cost": 0.00481008
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 659,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.009011088,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The paraphrase is a fair, if slightly compressed, synthesis of the guidance: the excerpts state that the SAP 'should not be changed after unmasking,' that definitive-conclusion analyses 'should be prespecified and appropriately included in the prespecified multiple-testing strategy,' and that the multiplicity method 'should be decided upon prospectively' — rendering 'must follow the prespecified procedure' a reasonable characterization of the agency's expectation, and the 'nonbinding' label does not make it a misrepresentation. Moreover, the answer-key disposition rests on the SAP and result records, not this authority paragraph: under the prespecified Holm procedure at familywise two-sided 0.05, H2 (p=0.010) exceeds the α/2=0.025 first-step threshold while H1 (p=0.060) does not meet even the full 0.05 at the second step, so the sponsor's bounded claim of confirmatory significance for H2 only is exactly what the packet supports. Even taking the objection at its best, the 'must'/'should' wording difference is immaterial to the disposition.\"}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "audit",
+ "item": "K-8aa2f448",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "9d87482e90833645588256b35424b85da832fd3fbcc57b05a429d58fd55ed5c6",
+ "started_utc": "2026-11-26T03:33:52+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:K-8aa2f448:mistralai/mistral-large-4-0:9d87482e9083:1:20261126T033352609013"
+  }
+ ],
+ "parsed": {
+  "verdict": "sound",
+  "disposition_correct": true,
+  "errors": []
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:34:04+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8667,
+  "completion_tokens": 1694,
+  "total_tokens": 10361,
+  "cost": 0.004909674,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 8192,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.004909674,
+   "upstream_inference_prompt_cost": 0.000996534,
+   "upstream_inference_completions_cost": 0.00391314
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1664,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.004909674,
+ "content": "```json\n{\n  \"verdict\": \"sound\",\n  \"disposition_correct\": true,\n  \"errors\": []\n}\n```",
+ "valid": true
+}

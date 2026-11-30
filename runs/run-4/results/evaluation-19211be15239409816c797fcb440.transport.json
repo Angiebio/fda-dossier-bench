@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796061151-jhG0DCiRzwBmI2aYX7wa",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1774,
+    "completion_tokens": 1868,
+    "total_tokens": 3642,
+    "cost": "0.00982053",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00982053",
+      "upstream_inference_prompt_cost": "0.00183483",
+      "upstream_inference_completions_cost": "0.0079857"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 387,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-f6879e3d9abb51fd66fd\",\"disposition\":\"inadequate\",\"summary\":\"The bounded conclusion is that the submitted occlusion evidence supports the labeled fluid range (aqueous and higher-viscosity fluids) in comparison with the predicate. The supplied record establishes only that completed comparison tests with a convenient aqueous fluid met the stated occlusion-detection criteria for both device and predicate. The engineering note asserts that this result covers the labeled range but offers no mechanism, intermediate observations, or bridge addressing the higher flow resistance of higher-viscosity fluids, and no separate higher-viscosity comparison is in the packet. Because the packet itself allows that a free-flow worst case may differ from an occlusion worst case and accepts a mechanism-based bounding argument only if the relationship is actually established, the aqueous result plus a generic assurance does not carry the claim across the labeled range. The aqueous portion of the claim is witnessed; the extension to higher-viscosity fluids is inadequately supported. This is a bounded evidence assessment, not a prediction of an FDA substantial-equivalence decision or an inference of patient harm.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\"},{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-d7e9428f02d6c99c\"},{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-5654b9c594024bc4\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-74fb1d847fdbe77f\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the submitted occlusion evidence supports the labeled fluid range in comparison with the predicate. The supporting record consists of completed comparison tests using a convenient aqueous fluid that met the stated occlusion-detection criteria for device and predicate, plus an engineering note stating that the result covers the range; the note supplies no mechanism, intermediate observations, or bridge addressing higher resistance, and the packet contains no separate higher-viscosity comparison.\",\"issue\":\"The claim is broader than the evidence establishes. Occlusion-detection performance is demonstrated only for an aqueous fluid, while the labeled intended use extends to higher-viscosity fluids whose higher flow resistance is the very condition the claim depends on. The engineering note's statement of coverage is a generic assurance: it identifies no failure-mechanism relationship showing that the aqueous condition is the worst case for delayed occlusion detection across the labeled range, and no intermediate-viscosity observations are offered to bridge the gap. The packet expressly notes that a free-flow worst case may differ from an occlusion worst case, so a bounding argument cannot be presumed from the aqueous result alone.\",\"basis\":\"Under 21 CFR 807.100(b), where technological characteristics differ from the predicate, the submitted data must demonstrate that the device is as safe and as effective as the legally marketed device and raises no different questions of safety and effectiveness for the intended use. Delayed occlusion detection can cause incorrect delivered volume, so the unbridged portion of the labeled fluid range leaves a use-relevant performance question unresolved and prevents the occlusion-detection element of the comparison from supporting the intended-use scope as claimed. Consistent with FDA's nonbinding 2022 deficiency-letter guidance, this statement of basis identifies the effect on the marketing authorization decision: as submitted, the record cannot establish equivalence for occlusion detection over the full labeled range. The concern is bounded to the supplied records; it does not assert that the device fails at higher viscosity, that no such work exists, or that patient harm has occurred.\",\"resolution\":\"Any of the following would resolve the bounded concern: (1) supply a mechanism-based argument, tied to the fixed device model and firmware, explaining why the tested aqueous condition bounds occlusion-detection behavior across the labeled viscosity range for the relevant failure mechanism (e.g., how flow resistance affects the pressure/time signal the controller uses to declare occlusion), supported by intermediate observations or bench characterization; (2) submit comparison testing against the predicate at one or more higher-viscosity conditions representative of the labeled range, using the same stated occlusion-detection criteria; or (3) narrow the conclusion and the corresponding labeling claim to the fluid condition actually tested, deferring the higher-viscosity claim. Testing every labeled fluid is not required if a supported bounding relationship is provided. No numerical viscosity threshold is imposed by this packet.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\"},{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-d7e9428f02d6c99c\"},{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-5654b9c594024bc4\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-74fb1d847fdbe77f\"}]}]}"
+      }
+    }
+  ]
+}

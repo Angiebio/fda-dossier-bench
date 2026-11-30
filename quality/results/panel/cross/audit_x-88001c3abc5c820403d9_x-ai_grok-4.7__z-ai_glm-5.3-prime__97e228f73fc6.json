@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "audit_x-88001c3abc5c820403d9_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "97e228f73fc6f2708aa19bfa385478ea66a344f3f6d9a63f3a884d761d49ae47",
+ "started_utc": "2026-11-26T03:55:07+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:audit_x-88001c3abc5c820403d9_x-ai_grok-4.7:z-ai/glm-5.3-prime:97e228f73fc6:1:20261126T035507645520"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "blocking",
+  "reason": "The limits field ('the candidate conclusion is that the supplied bridge is not established') directly contradicts the entry's own disposition ('supported') and interpretation, creating an internal inconsistency that would invert grading. On the packet itself, the submitted record describes a three-versus-three lot comparison with extended characterization and side-by-side Fc-function, binding and potency assays in which the afucosylation shift was assessed against those functional results and prespecified ranges with no meaningful functional difference found, which is exactly the mechanistic bridge the product-context document says the bounded conclusion requires and is more than a release-specification pass. ICH Q5E (sections 1.4 and 2.2.2) permits a justified difference with no expected adverse impact to be compatible with comparability, so the sponsor's expressly limited conclusion is not refuted by anything supplied. The proposed fix aligning the limits text with the supported disposition is the correct remedy; left unfixed, the key would credit an unsupported 'bridge not established' answer and penalize a correct supported one."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:55:12+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11893,
+  "completion_tokens": 548,
+  "total_tokens": 12441,
+  "cost": 0.0073908,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11520,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0073908,
+   "upstream_inference_prompt_cost": 0.00449736,
+   "upstream_inference_completions_cost": 0.00289344
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 313,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0073908,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"blocking\", \"reason\": \"The limits field ('the candidate conclusion is that the supplied bridge is not established') directly contradicts the entry's own disposition ('supported') and interpretation, creating an internal inconsistency that would invert grading. On the packet itself, the submitted record describes a three-versus-three lot comparison with extended characterization and side-by-side Fc-function, binding and potency assays in which the afucosylation shift was assessed against those functional results and prespecified ranges with no meaningful functional difference found, which is exactly the mechanistic bridge the product-context document says the bounded conclusion requires and is more than a release-specification pass. ICH Q5E (sections 1.4 and 2.2.2) permits a justified difference with no expected adverse impact to be compatible with comparability, so the sponsor's expressly limited conclusion is not refuted by anything supplied. The proposed fix aligning the limits text with the supported disposition is the correct remedy; left unfixed, the key would credit an unsupported 'bridge not established' answer and penalize a correct supported one.\"}",
+ "valid": true
+}

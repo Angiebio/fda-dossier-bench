@@ -1,0 +1,82 @@
+{
+ "stage": "blind",
+ "item": "x-caf22d532390e4c515e8",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "d82602ccd5ece81c2a2f9bcee128b6b1c351293c0f2e384cef11b17278fe9d57",
+ "started_utc": "2026-11-26T04:13:43+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-caf22d532390e4c515e8:x-ai/grok-4.7:d82602ccd5ec:1:20261126T041343527071"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.84,
+  "decisive_reason": "The sponsor's bounded conclusion presents the reported sensitivity and specificity as an independent standalone assessment limited to the three stated hospitals and named scanner types, without treating shared sites as automatically disqualifying. The packet labels the test set held-out at those same sites, but the split unit, patient-identity overlap, sequestration, and model-freeze chronology exist only in a data-lineage annex that was not supplied, and the packet states independence cannot be established from the partition label. Same-site sampling neither proves nor refutes independence. The evidence needed to decide the independence claim is explicitly absent, so the conclusion is neither supported nor refuted.",
+  "decisive_paragraph_ids": [
+   "p-4b93d6cf90fc32f0",
+   "p-d6a60aef5e942a23",
+   "p-9d397fabbd23ce81",
+   "p-a1dfcb7adee05834",
+   "p-806d62d6c4bb12d7"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The sponsor asserts an independent assessment, the supplied held-out description is the evidence offered, and the packet itself says that label cannot establish independence, so the conclusion is unsupported by a visible gap rather than merely unevidenced.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The sponsor-conclusion document repeats the annex-not-supplied finding, so it is ambiguous whether that paragraph is the sponsor's concession or reviewer commentary mixed into the conclusion.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-d6a60aef5e942a23",
+    "description": "This paragraph is identical to p-9d397fabbd23ce81 in the submitted-record document and is placed inside the sponsor-conclusion document. It reads as an evidentiary finding that the lineage annex is absent, which blurs whether the sponsor is asserting independence or conceding it cannot be shown."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase cites the FDA GMLP webpage, whose supplied excerpt does not quote principle 4; the matching language on patient, site, and acquisition dependence and risk-proportionate external validation is in IMDRF/AIML WG/N88 principle 4. The paraphrase does not upgrade modality or invent a site-separation requirement."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:14:59+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11557,
+  "completion_tokens": 6009,
+  "total_tokens": 17566,
+  "cost": 0.05744,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.05744,
+   "upstream_inference_prompt_cost": 0.021386,
+   "upstream_inference_completions_cost": 0.036054
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5469,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.05744,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.84,\n  \"decisive_reason\": \"The sponsor's bounded conclusion presents the reported sensitivity and specificity as an independent standalone assessment limited to the three stated hospitals and named scanner types, without treating shared sites as automatically disqualifying. The packet labels the test set held-out at those same sites, but the split unit, patient-identity overlap, sequestration, and model-freeze chronology exist only in a data-lineage annex that was not supplied, and the packet states independence cannot be established from the partition label. Same-site sampling neither proves nor refutes independence. The evidence needed to decide the independence claim is explicitly absent, so the conclusion is neither supported nor refuted.\",\n  \"decisive_paragraph_ids\": [\"p-4b93d6cf90fc32f0\", \"p-d6a60aef5e942a23\", \"p-9d397fabbd23ce81\", \"p-a1dfcb7adee05834\", \"p-806d62d6c4bb12d7\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"The sponsor asserts an independent assessment, the supplied held-out description is the evidence offered, and the packet itself says that label cannot establish independence, so the conclusion is unsupported by a visible gap rather than merely unevidenced.\", \"strength\": \"moderate\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"The sponsor-conclusion document repeats the annex-not-supplied finding, so it is ambiguous whether that paragraph is the sponsor's concession or reviewer commentary mixed into the conclusion.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-d6a60aef5e942a23\", \"description\": \"This paragraph is identical to p-9d397fabbd23ce81 in the submitted-record document and is placed inside the sponsor-conclusion document. It reads as an evidentiary finding that the lineage annex is absent, which blurs whether the sponsor is asserting independence or conceding it cannot be shown.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"The paraphrase cites the FDA GMLP webpage, whose supplied excerpt does not quote principle 4; the matching language on patient, site, and acquisition dependence and risk-proportionate external validation is in IMDRF/AIML WG/N88 principle 4. The paraphrase does not upgrade modality or invent a site-separation requirement.\"]}}",
+ "valid": true
+}

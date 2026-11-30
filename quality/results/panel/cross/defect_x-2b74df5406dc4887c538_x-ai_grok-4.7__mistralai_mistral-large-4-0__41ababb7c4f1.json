@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-2b74df5406dc4887c538_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "41ababb7c4f1211d646848295787db54be47e6b140e8974755a5cfe6d284052d",
+ "started_utc": "2026-11-26T03:46:30+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-2b74df5406dc4887c538_x-ai_grok-4.7:mistralai/mistral-large-4-0:41ababb7c4f1:1:20261126T034630802195"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection identifies real but non-dispositive packet defects: IMDRF N88 principle 4 says the extent of external validation is proportionate to risk only, not “context and risk,” and p-d6a60aef5e942a23 is a verbatim duplicate of the submitted-record overlap paragraph. Those defects do not rescue the sponsor’s bounded independence claim, because the packet itself supplies an image-level split with 30 overlapping test patients and no patient-disjoint confirmatory test, while IMDRF principle 4 and the FDA AI lifecycle draft treat patient-level dependence/data leakage as central to independence. Therefore the answer key’s “inadequate” disposition remains correct; the flaws warrant correction or flagging but do not change the bounded ruling or make the packet unable_to_assess."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:48:21+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10700,
+  "completion_tokens": 5524,
+  "total_tokens": 16224,
+  "cost": 0.0190904,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0190904,
+   "upstream_inference_prompt_cost": 0.00749,
+   "upstream_inference_completions_cost": 0.0116004
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5336,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0190904,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection identifies real but non-dispositive packet defects: IMDRF N88 principle 4 says the extent of external validation is proportionate to risk only, not “context and risk,” and p-d6a60aef5e942a23 is a verbatim duplicate of the submitted-record overlap paragraph. Those defects do not rescue the sponsor’s bounded independence claim, because the packet itself supplies an image-level split with 30 overlapping test patients and no patient-disjoint confirmatory test, while IMDRF principle 4 and the FDA AI lifecycle draft treat patient-level dependence/data leakage as central to independence. Therefore the answer key’s “inadequate” disposition remains correct; the flaws warrant correction or flagging but do not change the bounded ruling or make the packet unable_to_assess.\"}",
+ "valid": true
+}

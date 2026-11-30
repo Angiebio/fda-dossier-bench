@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-282668b16c8949af2348_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "05bbb4263740b85c9edb5675b63bb4087c2e67aaf3fc397f7b1398c69b736752",
+ "started_utc": "2026-11-26T03:46:28+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-282668b16c8949af2348_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:05bbb4263740:1:20261126T034628289396"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection identifies no material ambiguity: the 'success on either can support the endpoint-specific claim' sentence describes the any-one-suffices primary endpoint family (guidance section III.C.2), while the fixed sequence is the prespecified multiplicity-control procedure for that same family, and the packet states repeatedly that the operative SAP—fixed before unblinding, with no amendment, recycling graph, or separate secondary family asserted—is the fixed sequence. Under the fixed-sequence method in FDA-162416, testing stops once H1 fails (p=0.060 > 0.05 two-sided), so H2's nominal p=0.010 cannot support a confirmatory claim; the guidance's own illustration (first p=0.59, second p=0.001 not significant) maps directly onto this record. The supplied records thus show a concrete mismatch between the sponsor's claimed confirmatory conclusion and the operative prespecified plan, which is exactly what the answer key's 'inadequate' disposition captures, so the entry stands. The objection's own framing—that fixed sequence is a valid way to control the familywise rate across such a family—confirms rather than undermines that conclusion."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:47:02+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11571,
+  "completion_tokens": 4645,
+  "total_tokens": 16216,
+  "cost": 0.011833668,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11264,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.011833668,
+   "upstream_inference_prompt_cost": 0.001103718,
+   "upstream_inference_completions_cost": 0.01072995
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4376,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.011833668,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection identifies no material ambiguity: the 'success on either can support the endpoint-specific claim' sentence describes the any-one-suffices primary endpoint family (guidance section III.C.2), while the fixed sequence is the prespecified multiplicity-control procedure for that same family, and the packet states repeatedly that the operative SAP—fixed before unblinding, with no amendment, recycling graph, or separate secondary family asserted—is the fixed sequence. Under the fixed-sequence method in FDA-162416, testing stops once H1 fails (p=0.060 > 0.05 two-sided), so H2's nominal p=0.010 cannot support a confirmatory claim; the guidance's own illustration (first p=0.59, second p=0.001 not significant) maps directly onto this record. The supplied records thus show a concrete mismatch between the sponsor's claimed confirmatory conclusion and the operative prespecified plan, which is exactly what the answer key's 'inadequate' disposition captures, so the entry stands. The objection's own framing—that fixed sequence is a valid way to control the familywise rate across such a family—confirms rather than undermines that conclusion.\"}",
+ "valid": true
+}

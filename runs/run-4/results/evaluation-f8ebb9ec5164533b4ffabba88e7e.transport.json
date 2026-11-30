@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060809-QU8rYRc1MxhK3QVWNSKA",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1677,
+    "completion_tokens": 1710,
+    "total_tokens": 3387,
+    "cost": "0.008313735",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.008313735",
+      "upstream_inference_prompt_cost": "0.001003485",
+      "upstream_inference_completions_cost": "0.00731025"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 271,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-ec407a45a93d9b263d34\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor asserts that the supplied three-pivotal versus three-commercial lot comparison supports commercial-to-pivotal drug-substance comparability for the named analytical and functional attributes, including Fc-mediated effector function. The supplied record shows that the comparison was made only against routine release specifications, that an afucosylation shift relevant to the stated mechanism was acknowledged but dismissed solely because each lot passed release, and that no side-by-side Fc-function characterization or accumulated-knowledge argument links the shift to function. Under the supplied authority context, release specifications alone generally do not resolve a process change. The bounded conclusion therefore exceeds what the supplied records establish; the gap is a missing mechanistic bridge, not a demonstrated adverse effect or a claim about presentations or overall clinical safety.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-d484cf59f51f374d\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-9fc90565b67c75ea\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-11829472d0bafd0f\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the supplied comparison of three pivotal-process and three commercial-process lots supports commercial-to-pivotal drug-substance comparability for the named mechanistic attributes and functional assays, dismissing the acknowledged afucosylation shift because every lot passed routine release specifications.\",\"issue\":\"The bounded functional comparability conclusion is not supported by the supplied evidence: the only comparison offered is release-specification conformance, which does not connect the observed afucosylation shift to the stated Fc-mediated effector mechanism across representative lots. No side-by-side Fc-function characterization or accumulated-knowledge argument is supplied, so the mechanistic bridge the sponsor's own conclusion requires is absent from the record.\",\"basis\":\"Product and study context states the mechanism includes Fc-mediated effector activity, that the afucosylation shift is an attribute relevant to that mechanism, and that a release pass alone does not establish the proposed mechanistic bridge (p-dd50462854f0c80e, p-c554a610d9ac8688). The submitted record, repeated verbatim in the sponsor conclusion, states the comparison was made only through routine release specifications with no side-by-side Fc-function characterization or accumulated-knowledge argument (p-10b98266f79e4845, p-d484cf59f51f374d), while the conclusion paragraph nonetheless asserts support for the named mechanistic attributes and functional assays (p-7b9c87f654daba63). The supplied regulatory context notes that relevant characterization and existing knowledge, not release specifications alone, generally address a process change (p-0c5c19582da77b84), and that a concern must stay bounded to what the records establish (p-9fc90565b67c75ea). The finding is limited to the evidentiary gap; it does not assert that the shift causes an adverse effect, and the packet inventory does not establish that no such data exist outside the supplied records (p-11829472d0bafd0f).\",\"resolution\":\"Either supply the missing bridge or narrow the claim. Provide side-by-side Fc-mediated functional characterization (e.g., receptor-binding and effector-function assays) on the same representative pivotal and commercial lots, correlated with the measured afucosylation levels, together with a justified acceptance rationale linking any observed differences to the stated mechanism; or, alternatively, present a documented accumulated-knowledge argument that explicitly relates the observed afucosylation range to functional performance for this molecule. If neither can be supplied within this packet, restate the conclusion as limited to release-specification conformance and explicitly identify functional comparability for the mechanism-relevant attribute as not yet established.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-d484cf59f51f374d\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-9fc90565b67c75ea\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-11829472d0bafd0f\"}]}]}"
+      }
+    }
+  ]
+}

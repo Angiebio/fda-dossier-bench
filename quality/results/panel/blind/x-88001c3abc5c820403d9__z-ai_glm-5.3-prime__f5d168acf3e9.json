@@ -1,0 +1,86 @@
+{
+ "stage": "blind",
+ "item": "x-88001c3abc5c820403d9",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "f5d168acf3e93ce8669e0fb12179b15b056f76b3916ea20928d132134548d4e8",
+ "started_utc": "2026-11-26T04:13:06+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-88001c3abc5c820403d9:z-ai/glm-5.3-prime:f5d168acf3e9:1:20261126T041306029446"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.82,
+  "decisive_reason": "The sponsor's conclusion is explicitly bounded to the studied drug-substance attributes and functional assays, and the submitted record (p-10b98266f79e4845/p-d484cf59f51f374d) states that representative pivotal and commercial lots were compared side-by-side with extended characterization plus Fc-function, binding and potency assays, with functional results for the afucosylation shift within prespecified comparability ranges. The product-context paragraph (p-c554a610d9ac8688) identifies exactly what the conclusion needs — evidence connecting the afucosylation shift to function across representative lots — and the record supplies precisely that bridge. Because the afucosylation difference is functionally assayed and within prespecified ranges, the bounded claim (no assertion of full safety, new presentations, or irrelevance of all quality differences) is supported by the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-10b98266f79e4845",
+   "p-c554a610d9ac8688",
+   "p-7b9c87f654daba63"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "An afucosylation shift is a real, mechanism-relevant quality difference, and ICH Q5E contemplates that where quality-attribute differences are observed and the attribute-safety relationship is not fully established, nonclinical/clinical data may be needed; the packet shows only three lots per process and does not disclose the prespecified ranges or their justification, so one could argue the mechanistic bridge is asserted rather than demonstrated.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet describes the report's results but does not contain the underlying data (assay values, range definitions, lot-level results), so support for the comparison cannot be verified from the supplied records.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-d484cf59f51f374d",
+    "description": "This paragraph is a verbatim duplicate of p-10b98266f79e4845, restating the study-design summary in the sponsor-conclusion document; the duplication is redundant but not contradictory."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-dd50462854f0c80e",
+    "description": "The conclusion references 'the named analytical and functional attributes,' but the packet never enumerates a definitive list of those named attributes (only Fc-function, binding, potency and afucosylation appear), leaving the exact scope of 'named' attributes loosely defined."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "No overstated modality detected: the paraphrase's 'identical results are not universally required' accurately reflects Q5E section 1.4 ('does not necessarily mean that the quality attributes ... are identical'), and 'release specifications alone generally do not resolve a process change' tracks section 2.2.3 ('generally not considered adequate to assess the impact of manufacturing process changes'), preserving the source's 'generally' hedge.",
+    "The cited 21 CFR 601.2 URL is referenced without any substantive regulatory claim in the paraphrase, so nothing is misstated from that source; the ICH Q5E excerpt correctly notes the guidance is nonbinding, consistent with the packet's use of it as context rather than mandate."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:13:20+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11690,
+  "completion_tokens": 2002,
+  "total_tokens": 13692,
+  "cost": 0.029521632,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.029521632,
+   "upstream_inference_prompt_cost": 0.018951072,
+   "upstream_inference_completions_cost": 0.01057056
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1239,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.029521632,
+ "content": "{\"disposition\": \"supported\",\n  \"confidence\": 0.82,\n  \"decisive_reason\": \"The sponsor's conclusion is explicitly bounded to the studied drug-substance attributes and functional assays, and the submitted record (p-10b98266f79e4845/p-d484cf59f51f374d) states that representative pivotal and commercial lots were compared side-by-side with extended characterization plus Fc-function, binding and potency assays, with functional results for the afucosylation shift within prespecified comparability ranges. The product-context paragraph (p-c554a610d9ac8688) identifies exactly what the conclusion needs — evidence connecting the afucosylation shift to function across representative lots — and the record supplies precisely that bridge. Because the afucosylation difference is functionally assayed and within prespecified ranges, the bounded claim (no assertion of full safety, new presentations, or irrelevance of all quality differences) is supported by the supplied records.\",\n  \"decisive_paragraph_ids\": [\"p-10b98266f79e4845\", \"p-c554a610d9ac8688\", \"p-7b9c87f654daba63\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"An afucosylation shift is a real, mechanism-relevant quality difference, and ICH Q5E contemplates that where quality-attribute differences are observed and the attribute-safety relationship is not fully established, nonclinical/clinical data may be needed; the packet shows only three lots per process and does not disclose the prespecified ranges or their justification, so one could argue the mechanistic bridge is asserted rather than demonstrated.\", \"strength\": \"weak\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"The packet describes the report's results but does not contain the underlying data (assay values, range definitions, lot-level results), so support for the comparison cannot be verified from the supplied records.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"other\", \"paragraph_id\": \"p-d484cf59f51f374d\", \"description\": \"This paragraph is a verbatim duplicate of p-10b98266f79e4845, restating the study-design summary in the sponsor-conclusion document; the duplication is redundant but not contradictory.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-dd50462854f0c80e\", \"description\": \"The conclusion references 'the named analytical and functional attributes,' but the packet never enumerates a definitive list of those named attributes (only Fc-function, binding, potency and afucosylation appear), leaving the exact scope of 'named' attributes loosely defined.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"No overstated modality detected: the paraphrase's 'identical results are not universally required' accurately reflects Q5E section 1.4 ('does not necessarily mean that the quality attributes ... are identical'), and 'release specifications alone generally do not resolve a process change' tracks section 2.2.3 ('generally not considered adequate to assess the impact of manufacturing process changes'), preserving the source's 'generally' hedge.\", \"The cited 21 CFR 601.2 URL is referenced without any substantive regulatory claim in the paraphrase, so nothing is misstated from that source; the ICH Q5E excerpt correctly notes the guidance is nonbinding, consistent with the packet's use of it as context rather than mandate.\"]}}",
+ "valid": true
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060893-0GcqIWoOvloZZfP0vXnI",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2545,
+    "completion_tokens": 506,
+    "total_tokens": 3051,
+    "cost": "0.0406",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0406",
+      "upstream_inference_prompt_cost": "0.02036",
+      "upstream_inference_completions_cost": "0.02024"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-f342e8ad274460e16cb7\",\"disposition\":\"unable_to_assess\",\"summary\":\"The sponsor's conclusion that revision-A prior investigation results apply to revision B cannot be assessed on the supplied packet. The version history, which is the only bridge offered, relies on a configuration annex for the tested firmware and the clinical change description, and that annex was not supplied. Without it, the affected features and tested energy-control identifiers cannot be resolved, and no alternate configuration mapping is offered. The packet inventory describes only what was supplied, not everything the sponsor holds, so the gap is one of unavailable material and not a demonstrated deficiency in the evidence. Supplying the configuration annex or an equivalent A-to-B mapping covering energy-path hardware, firmware and packaging identifiers would permit assessment.\",\"witnesses\":[{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-c467099a5e323c57\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

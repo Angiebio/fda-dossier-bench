@@ -1,0 +1,82 @@
+{
+ "stage": "blind",
+ "item": "x-96021027f3f3f8e88077",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "832ecf436320d39db6e224843532d7cd137e71a70092cc5b76f18987a17abd89",
+ "started_utc": "2026-11-25T22:35:06+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-96021027f3f3f8e88077:x-ai/grok-4.7:832ecf436320:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:36:15+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12622,
+  "completion_tokens": 6083,
+  "total_tokens": 18705,
+  "cost": 0.060014,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.060014,
+   "upstream_inference_prompt_cost": 0.023516,
+   "upstream_inference_completions_cost": 0.036498
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5515,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.060014,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.9, \"decisive_reason\": \"The packet states a cohort dose of 50 mg free base, a support ceiling of 55 mg free base, and a product-specific conversion of 1 mg salt = 0.8 mg free base. Converting 50 mg base to 62.5 mg salt and dividing by the identified stock of 12.5 mg salt/mL gives 5 mL, which is also 50 mg free base at the stated 10 mg free-base/mL equivalence. That prepared amount is within the stated ceiling, so the prospective preparation claim is supported.\", \"decisive_paragraph_ids\": [\"p-07c1189cb39bdf36\", \"p-a22c4ca09094119d\", \"p-d58ba923ed564853\"], \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"The 55 mg ceiling is only narrated as something the supplied dose rationale supports; the underlying nonclinical tabulations are not in the packet. That reading is weak because the bounded claim is delivery relative to the stated ceiling, which the packet itself states.\", \"strength\": \"weak\"}, {\"disposition\": \"inadequate\", \"argument\": \"A reviewer who compared 62.5 mg salt with the 55 mg free-base ceiling without applying the stated conversion could call the preparation over the ceiling. That argument is weak: the records identify salt versus free-base units and the arithmetic is consistent on a free-base basis.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-a1fab64b9afe706f\", \"description\": \"The paraphrase says differing salt-mass and active-moiety bases 'need' explicit equivalency information. The cited salt-naming guidance uses 'should' for equivalency statements and states that 'should' is recommended, not required; it also addresses prescription labeling, not IND pharmacy volume calculations.\"}], \"authority_check\": {\"faithful\": false, \"issues\": [\"'Need explicit equivalency information' overstates the salt-naming guidance, which says products 'should' include an equivalency statement and that 'should' means suggested or recommended, not required.\", \"The guidance concerns established names and labeling of prescription drug products containing salt active ingredients, not a general requirement for IND dose-preparation calculations; the paraphrase broadens that scope.\", \"The 21 CFR 312.23 sentence is directionally fair that an IND includes protocols and pharmacology/toxicology information on which the sponsor concludes the investigation is reasonably safe, but it compresses that sponsor conclusion into undifferentiated 'information supporting the safety.'\"]}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.9,
+  "decisive_reason": "The packet states a cohort dose of 50 mg free base, a support ceiling of 55 mg free base, and a product-specific conversion of 1 mg salt = 0.8 mg free base. Converting 50 mg base to 62.5 mg salt and dividing by the identified stock of 12.5 mg salt/mL gives 5 mL, which is also 50 mg free base at the stated 10 mg free-base/mL equivalence. That prepared amount is within the stated ceiling, so the prospective preparation claim is supported.",
+  "decisive_paragraph_ids": [
+   "p-07c1189cb39bdf36",
+   "p-a22c4ca09094119d",
+   "p-d58ba923ed564853"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The 55 mg ceiling is only narrated as something the supplied dose rationale supports; the underlying nonclinical tabulations are not in the packet. That reading is weak because the bounded claim is delivery relative to the stated ceiling, which the packet itself states.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "inadequate",
+    "argument": "A reviewer who compared 62.5 mg salt with the 55 mg free-base ceiling without applying the stated conversion could call the preparation over the ceiling. That argument is weak: the records identify salt versus free-base units and the arithmetic is consistent on a free-base basis.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-a1fab64b9afe706f",
+    "description": "The paraphrase says differing salt-mass and active-moiety bases 'need' explicit equivalency information. The cited salt-naming guidance uses 'should' for equivalency statements and states that 'should' is recommended, not required; it also addresses prescription labeling, not IND pharmacy volume calculations."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "'Need explicit equivalency information' overstates the salt-naming guidance, which says products 'should' include an equivalency statement and that 'should' means suggested or recommended, not required.",
+    "The guidance concerns established names and labeling of prescription drug products containing salt active ingredients, not a general requirement for IND dose-preparation calculations; the paraphrase broadens that scope.",
+    "The 21 CFR 312.23 sentence is directionally fair that an IND includes protocols and pharmacology/toxicology information on which the sponsor concludes the investigation is reasonably safe, but it compresses that sponsor conclusion into undifferentiated 'information supporting the safety.'"
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

@@ -1,0 +1,81 @@
+{
+ "stage": "blind",
+ "item": "x-525de2f0a5aff3961c38",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "b9dab1a4035ea3a7bf521e354b2cfc4dbab959ab46c5603e4ac154c102c5a961",
+ "started_utc": "2026-11-25T22:31:07+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-525de2f0a5aff3961c38:z-ai/glm-5.3-prime:b9dab1a4035e:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:31:24+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3589,
+  "completion_tokens": 2270,
+  "total_tokens": 5859,
+  "cost": 0.017326992,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017326992,
+   "upstream_inference_prompt_cost": 0.005341392,
+   "upstream_inference_completions_cost": 0.0119856
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1492,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.017326992,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.85,\n  \"decisive_reason\": \"The sponsor's bounded conclusion is that the prespecified twelve-month effectiveness analysis in the treated population (280 participants) showed an 80 percent response, and that this figure — not an outcome-selected subset — is offered as support for the indication. The packet records state the treated analysis set and outcome handling were prespecified before unblinding (p-133d43bb12fe928f), that the result 224/280 = 80% comes from that prespecified analysis (p-1e492c1012f76c04), and that the differing safety denominator of 300 attempted procedures is a separately prespecified, expected distinction rather than a silent favorable borrow (p-0870ec6449f63182, p-133d43bb12fe928f). Every element of the sponsor's stated conclusion is therefore corroborated within the supplied records, and the one plausible trap (300 vs 280 denominators) is explicitly resolved as intentional and prespecified.\",\n  \"decisive_paragraph_ids\": [\"p-133d43bb12fe928f\", \"p-1e492c1012f76c04\", \"p-0870ec6449f63182\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"Under 21 CFR 860.7(e)(2) and (f)(1)(iv), effectiveness evidence must consist principally of well-controlled investigations with a specified control, and 860.7(e)(1) requires clinically significant results. The packet never states that the pivotal study includes a control group, blinding, or that the responder definition is clinically significant, so a bare 80% responder proportion may not 'support the indication' in the regulatory sense.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"No raw data, protocol text, or statistical analysis output is supplied — only narrative assertions — so one could argue the underlying prespecification cannot be verified from the packet.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-c4586fefe3730481\",\n      \"description\": \"This paragraph is a verbatim duplicate of p-1e492c1012f76c04 from another document; the redundancy is a minor structural defect, though it does not create substantive ambiguity since both copies are identical.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"The paraphrase's first sentence ('relates effectiveness evidence to clinically significant results in the target population') is faithful to 860.7(e)(1). However, the phrase 'The analysis population, endpoint and timepoint must support the actual claim' states a requirement in 'must' terms that the CFR does not express verbatim; it is a reasonable interpretive gloss on 'in a significant portion of the target population ... for its intended uses and conditions of use,' but the modality is slightly stronger than the source text.\",\n      \"The claim that 'prespecification is relevant but does not by itself establish validity' is not stated in 860.7; it is an inference from the well-controlled investigation principles in (f)(1) (protocol must state objectives, selection, and analysis methods). The paraphrase does not attribute it to the CFR as a quotation, so this is a mild extension rather than an invented requirement.\"\n    ]\n  }\n}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.85,
+  "decisive_reason": "The sponsor's bounded conclusion is that the prespecified twelve-month effectiveness analysis in the treated population (280 participants) showed an 80 percent response, and that this figure — not an outcome-selected subset — is offered as support for the indication. The packet records state the treated analysis set and outcome handling were prespecified before unblinding (p-133d43bb12fe928f), that the result 224/280 = 80% comes from that prespecified analysis (p-1e492c1012f76c04), and that the differing safety denominator of 300 attempted procedures is a separately prespecified, expected distinction rather than a silent favorable borrow (p-0870ec6449f63182, p-133d43bb12fe928f). Every element of the sponsor's stated conclusion is therefore corroborated within the supplied records, and the one plausible trap (300 vs 280 denominators) is explicitly resolved as intentional and prespecified.",
+  "decisive_paragraph_ids": [
+   "p-133d43bb12fe928f",
+   "p-1e492c1012f76c04",
+   "p-0870ec6449f63182"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "Under 21 CFR 860.7(e)(2) and (f)(1)(iv), effectiveness evidence must consist principally of well-controlled investigations with a specified control, and 860.7(e)(1) requires clinically significant results. The packet never states that the pivotal study includes a control group, blinding, or that the responder definition is clinically significant, so a bare 80% responder proportion may not 'support the indication' in the regulatory sense.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "No raw data, protocol text, or statistical analysis output is supplied — only narrative assertions — so one could argue the underlying prespecification cannot be verified from the packet.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-c4586fefe3730481",
+    "description": "This paragraph is a verbatim duplicate of p-1e492c1012f76c04 from another document; the redundancy is a minor structural defect, though it does not create substantive ambiguity since both copies are identical."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase's first sentence ('relates effectiveness evidence to clinically significant results in the target population') is faithful to 860.7(e)(1). However, the phrase 'The analysis population, endpoint and timepoint must support the actual claim' states a requirement in 'must' terms that the CFR does not express verbatim; it is a reasonable interpretive gloss on 'in a significant portion of the target population ... for its intended uses and conditions of use,' but the modality is slightly stronger than the source text.",
+    "The claim that 'prespecification is relevant but does not by itself establish validity' is not stated in 860.7; it is an inference from the well-controlled investigation principles in (f)(1) (protocol must state objectives, selection, and analysis methods). The paraphrase does not attribute it to the CFR as a quotation, so this is a mild extension rather than an invented requirement."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

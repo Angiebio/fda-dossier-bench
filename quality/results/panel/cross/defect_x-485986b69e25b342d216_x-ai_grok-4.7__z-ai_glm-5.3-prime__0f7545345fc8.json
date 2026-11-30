@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-485986b69e25b342d216_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "0f7545345fc87dcec28509ea3197bce231e6eeb72fb88b69ec9c019e8ef46e31",
+ "started_utc": "2026-11-26T04:24:53+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-485986b69e25b342d216_x-ai_grok-4.7:z-ai/glm-5.3-prime:0f7545345fc8:1:20261126T042453435374"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The 55 mg support ceiling is explicitly disclosed in the packet as a synthetic scenario premise (the regulatory-context paraphrase states the doses are fictional premises, and the answer key's 'limits' field flags it as such), so it is not a hidden defect creating ambiguity. The objector concedes the preparation claim fails for lack of the concentration basis even if the ceiling is taken as given, and the packet expressly states the product reference identifying the stock's strength basis 'was not supplied.' That is a textbook explicitly-absent evidentiary item, so the sponsor's conclusion can be neither shown nor refuted from the packet, which is exactly what 'not_evidenced' captures. The absence of underlying toxicology for the ceiling does not alter the disposition, since the disposition turns on the unavailable stock-basis, not on the ceiling's provenance."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:24:59+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11972,
+  "completion_tokens": 689,
+  "total_tokens": 12661,
+  "cost": 0.009300192,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.009300192,
+   "upstream_inference_prompt_cost": 0.005662272,
+   "upstream_inference_completions_cost": 0.00363792
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 496,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.009300192,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The 55 mg support ceiling is explicitly disclosed in the packet as a synthetic scenario premise (the regulatory-context paraphrase states the doses are fictional premises, and the answer key's 'limits' field flags it as such), so it is not a hidden defect creating ambiguity. The objector concedes the preparation claim fails for lack of the concentration basis even if the ceiling is taken as given, and the packet expressly states the product reference identifying the stock's strength basis 'was not supplied.' That is a textbook explicitly-absent evidentiary item, so the sponsor's conclusion can be neither shown nor refuted from the packet, which is exactly what 'not_evidenced' captures. The absence of underlying toxicology for the ceiling does not alter the disposition, since the disposition turns on the unavailable stock-basis, not on the ceiling's provenance.\"}",
+ "valid": true
+}

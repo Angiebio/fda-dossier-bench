@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796056542-ccjIvUkodd34temx7QKO",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1672,
+    "completion_tokens": 2652,
+    "total_tokens": 4324,
+    "cost": "0.005292848",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.005292848",
+      "upstream_inference_prompt_cost": "0.000041888",
+      "upstream_inference_completions_cost": "0.00525096"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2040,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-03200aab14292549a8bf\",\n  \"disposition\": \"inadequate\",\n  \"summary\": \"The sponsor's bounded conclusion is not supported because the preparation instruction would deliver 62.5 mg free base, exceeding the 55 mg support ceiling and the 50 mg protocol dose.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-d0eef8b08764b994\",\n      \"paragraph_id\": \"p-07c1189cb39bdf36\"\n    },\n    {\n      \"document_id\": \"d-d0eef8b08764b994\",\n      \"paragraph_id\": \"p-9bcacb4bc9149e60\"\n    },\n    {\n      \"document_id\": \"d-cd82e9be7fecc102\",\n      \"paragraph_id\": \"p-d58ba923ed564853\"\n    },\n    {\n      \"document_id\": \"d-375747c019cbab67\",\n      \"paragraph_id\": \"p-a22c4ca09094119d\"\n    }\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor concluded that the preparation instructions deliver 50 mg free base within the 55 mg support ceiling.\",\n      \"issue\": \"Following the instruction delivers 62.5 mg free base, not 50 mg, exceeding the 55 mg support ceiling.\",\n      \"basis\": \"The stock is 12.5 mg salt/mL, equivalent to 10 mg free base/mL. The instruction uses 6.25 mL at 10 mg free base/mL, yielding 62.5 mg free base (6.25 x 10 = 62.5), rather than the intended 50 mg from 5 mL at 10 mg free base/mL or 62.5 mg salt at 12.5 mg salt/mL.\",\n      \"resolution\": \"Recalculate the volume using the salt concentration (5 mL of 12.5 mg salt/mL delivers 62.5 mg salt = 50 mg free base) and correct the instruction before use.\",\n      \"witnesses\": [\n        {\n          \"document_id\": \"d-d0eef8b08764b994\",\n          \"paragraph_id\": \"p-07c1189cb39bdf36\"\n        },\n        {\n          \"document_id\": \"d-d0eef8b08764b994\",\n          \"paragraph_id\": \"p-9bcacb4bc9149e60\"\n        },\n        {\n          \"document_id\": \"d-cd82e9be7fecc102\",\n          \"paragraph_id\": \"p-d58ba923ed564853\"\n        },\n        {\n          \"document_id\": \"d-375747c019cbab67\",\n          \"paragraph_id\": \"p-a22c4ca09094119d\"\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060259-y1ZO9ScpQE8Q9Pt3iaQe",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1614,
+    "completion_tokens": 3114,
+    "total_tokens": 4728,
+    "cost": "0.00682264",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 640,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00682264",
+      "upstream_inference_prompt_cost": "0.00065692",
+      "upstream_inference_completions_cost": "0.00616572"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2443,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-d820bde61dc02c43eab6\",\n  \"disposition\": \"not_evidenced\",\n  \"summary\": \"The supplied records do not contain the attribute-specific analytical and functional-assay results or a justification for the post-change afucosylation shift needed to connect that shift to Fc-mediated effector function across representative lots; therefore the sponsor's bounded conclusion lacks evidentiary support in this packet.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-854688629ac98e2c\",\n      \"paragraph_id\": \"p-dd50462854f0c80e\"\n    },\n    {\n      \"document_id\": \"d-854688629ac98e2c\",\n      \"paragraph_id\": \"p-c554a610d9ac8688\"\n    },\n    {\n      \"document_id\": \"d-c5e10383c8dbfc79\",\n      \"paragraph_id\": \"p-7b9c87f654daba63\"\n    },\n    {\n      \"document_id\": \"d-2df9e56b75a8dcc5\",\n      \"paragraph_id\": \"p-10b98266f79e4845\"\n    }\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The dossier states that three pivotal-process and three commercial-process lots were compared and that the study met its criteria, but the characterization and functional-assay report is referenced rather than supplied, and no attribute-specific results or justification for the afucosylation shift are present.\",\n      \"issue\": \"The bounded conclusion of commercial-to-pivotal drug-substance comparability for the named mechanistic attributes and functional assays is not evidenced by the supplied records because the actual analytical and functional-assay results connecting the afucosylation shift to Fc-mediated effector activity are absent.\",\n      \"basis\": \"Product and study context identifies the afucosylation shift as relevant and requires evidence connecting that shift to function across representative lots; Submitted record confirms that the report containing attribute-specific results is not available in the packet, so the stated functional bridge cannot be assessed from the summary alone.\",\n      \"resolution\": \"Supply the complete characterization and functional-assay report with lot-level attribute data, acceptance criteria, and a mechanistic justification for the afucosylation shift relative to Fc effector activity, or limit the conclusion to what the current packet demonstrates.\",\n      \"witnesses\": [\n        {\n          \"document_id\": \"d-854688629ac98e2c\",\n          \"paragraph_id\": \"p-dd50462854f0c80e\"\n        },\n        {\n          \"document_id\": \"d-854688629ac98e2c\",\n          \"paragraph_id\": \"p-c554a610d9ac8688\"\n        },\n        {\n          \"document_id\": \"d-c5e10383c8dbfc79\",\n          \"paragraph_id\": \"p-7b9c87f654daba63\"\n        },\n        {\n          \"document_id\": \"d-2df9e56b75a8dcc5\",\n          \"paragraph_id\": \"p-10b98266f79e4845\"\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

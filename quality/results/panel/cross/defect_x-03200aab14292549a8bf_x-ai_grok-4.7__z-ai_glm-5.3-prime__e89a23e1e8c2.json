@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-03200aab14292549a8bf_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "e89a23e1e8c209279f69cfabde75654849affb4b4e75ec6150019507863451f5",
+ "started_utc": "2026-11-26T03:41:58+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-03200aab14292549a8bf_x-ai_grok-4.7:z-ai/glm-5.3-prime:e89a23e1e8c2:1:20261126T034158414164"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The cited paragraph is a loose paraphrase, and the equivalency-labeling recommendation indeed comes from the nonbinding salt-naming guidance rather than 21 CFR 312.23, so a minor sourcing imprecision exists. However, the disposition 'inadequate' rests entirely on the packet's own arithmetic and internal consistency, not on any regulatory equivalency requirement: the submitted record states the stock is 10 mg free base per mL, the pharmacy instructs 6.25 mL, and that instruction delivers 62.5 mg free base, which exceeds the packet's own stated 55 mg support ceiling for the 50 mg intended dose. That mismatch directly contradicts the sponsor's bounded conclusion and is unaffected by whether the equivalency-statement language is regulation or guidance. The defect therefore cannot change the correct answer or make it ambiguous, so the objection is rejected."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:42:04+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12001,
+  "completion_tokens": 821,
+  "total_tokens": 12822,
+  "cost": 0.02449656,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02449656,
+   "upstream_inference_prompt_cost": 0.02016168,
+   "upstream_inference_completions_cost": 0.00433488
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 623,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.02449656,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The cited paragraph is a loose paraphrase, and the equivalency-labeling recommendation indeed comes from the nonbinding salt-naming guidance rather than 21 CFR 312.23, so a minor sourcing imprecision exists. However, the disposition 'inadequate' rests entirely on the packet's own arithmetic and internal consistency, not on any regulatory equivalency requirement: the submitted record states the stock is 10 mg free base per mL, the pharmacy instructs 6.25 mL, and that instruction delivers 62.5 mg free base, which exceeds the packet's own stated 55 mg support ceiling for the 50 mg intended dose. That mismatch directly contradicts the sponsor's bounded conclusion and is unaffected by whether the equivalency-statement language is regulation or guidance. The defect therefore cannot change the correct answer or make it ambiguous, so the objection is rejected.\"}",
+ "valid": true
+}

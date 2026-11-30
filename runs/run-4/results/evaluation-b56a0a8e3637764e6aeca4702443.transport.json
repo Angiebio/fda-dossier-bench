@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058549-o5QY6Ju1NHBBKTlX4ltE",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1733,
+    "completion_tokens": 807,
+    "total_tokens": 2540,
+    "cost": "0.011536",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.011536",
+      "upstream_inference_prompt_cost": "0.003466",
+      "upstream_inference_completions_cost": "0.00807"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"inadequate\",\"findings\":[{\"basis\":\"Generator energy limits are relevant to tissue injury for this significant-risk cardiac ablation catheter, and under 21 CFR 812.25(d) and 812.27, prior investigations must be scientifically shown to apply to the modified clinical configuration rather than bridged by an unsupported assertion.\",\"issue\":\"The version history bridges a change in the generator's power-limit firmware solely with an unsubstantiated statement of no safety impact, providing no affected-test mapping, repeat energy-control results, or demonstration that the Revision A tested limit bounds the Revision B clinical limit.\",\"resolution\":\"Provide affected-test mapping and technical justification demonstrating that the Revision A tested power limit bounds the Revision B clinical firmware limit, or submit repeat bench or animal energy-control verification results for the Revision B power-limit firmware configuration.\",\"submitted\":\"The sponsor concludes that Revision A bench and animal investigation results apply to Revision B for the initial clinical cohort, relying solely on a version history indicating that the generator's power-limit firmware changed while primary sterile packaging remained unchanged.\",\"witnesses\":[{\"document_id\":\"d-ee2c5fb3fcc71b72\",\"paragraph_id\":\"p-b7d23becde9932b6\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-8debdc1be53730ce\"}]}],\"packet_id\":\"x-51c321d7bef3a3f9ed74\",\"summary\":\"The sponsor's conclusion that Revision A prior investigation results apply to the Revision B clinical configuration is inadequate because the version history modifies the generator's power-limit firmware—a parameter relevant to tissue injury—without providing affected-test mapping, repeat energy-control data, or evidence that the previously tested limit bounds the clinical limit.\",\"witnesses\":[{\"document_id\":\"d-ee2c5fb3fcc71b72\",\"paragraph_id\":\"p-b7d23becde9932b6\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-8debdc1be53730ce\"}]}"
+      }
+    }
+  ]
+}

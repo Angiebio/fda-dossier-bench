@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-8aa2f4480256378bc40c_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "32076db0a6f67a8ce8beedcc78e28c8abd76da4221c57c612a0dfb2504ae8c64",
+ "started_utc": "2026-11-26T03:55:45+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-8aa2f4480256378bc40c_x-ai_grok-4.7:z-ai/glm-5.3-prime:32076db0a6f6:1:20261126T035545545378"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection's own text concedes that the ambiguity in p-a57b0caab7ab5fbc does not prevent assessment, and paragraphs p-1482022df784b6a8 and p-67b65749b85abdd0 both state the current cohort receives twelve weeks of continuous dosing, so the dosing-week number is supplied and unambiguous. The claimed internal inconsistency in p-4f6fe2fba1a13702 is not a packet defect that blocks assessment; it is the substantive gap the answer key already identifies — a sponsor conclusion of present duration support contradicted by a stated four-week versus twelve-week mismatch with no bridge, exception, or restrictive gate. That contradiction is precisely what supports the 'inadequate' disposition, so the answer-key entry stands and the objection fails."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:55:50+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8540,
+  "completion_tokens": 452,
+  "total_tokens": 8992,
+  "cost": 0.007099968,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 7168,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.007099968,
+   "upstream_inference_prompt_cost": 0.004713408,
+   "upstream_inference_completions_cost": 0.00238656
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 259,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.007099968,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection's own text concedes that the ambiguity in p-a57b0caab7ab5fbc does not prevent assessment, and paragraphs p-1482022df784b6a8 and p-67b65749b85abdd0 both state the current cohort receives twelve weeks of continuous dosing, so the dosing-week number is supplied and unambiguous. The claimed internal inconsistency in p-4f6fe2fba1a13702 is not a packet defect that blocks assessment; it is the substantive gap the answer key already identifies — a sponsor conclusion of present duration support contradicted by a stated four-week versus twelve-week mismatch with no bridge, exception, or restrictive gate. That contradiction is precisely what supports the 'inadequate' disposition, so the answer-key entry stands and the objection fails.\"}",
+ "valid": true
+}

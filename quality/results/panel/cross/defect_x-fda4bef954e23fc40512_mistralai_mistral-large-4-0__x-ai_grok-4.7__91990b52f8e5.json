@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-fda4bef954e23fc40512_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "91990b52f8e593f18dab05dead28a8044cbb268d50c70b8a1c520e43e8494a3f",
+ "started_utc": "2026-11-26T04:01:31+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-fda4bef954e23fc40512_mistralai_mistral-large-4-0:x-ai/grok-4.7:91990b52f8e5:1:20261126T040131811591"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The cited texts are reconcilable, not outcome-changing defects. p-17f1c229d4750c1a reports the sponsor's summary claim that the prespecified treated analysis showed 80%, while p-c4586fefe3730481 and p-1e492c1012f76c04 show that figure is a post-treatment selected subset and that the prespecified treated-set result is 50% (140/280). That mismatch is the basis for inadequate, not ambiguity that would support unable_to_assess. The § 860.7(e) paraphrase does add formulations absent from the excerpt, but it is labeled a paraphrase, the packet says authority context does not decide the submission, and the answer key rests on the study records rather than that gloss."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:02:37+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5279,
+  "completion_tokens": 5656,
+  "total_tokens": 10935,
+  "cost": 0.042766,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.042766,
+   "upstream_inference_prompt_cost": 0.00883,
+   "upstream_inference_completions_cost": 0.033936
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5468,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.042766,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The cited texts are reconcilable, not outcome-changing defects. p-17f1c229d4750c1a reports the sponsor's summary claim that the prespecified treated analysis showed 80%, while p-c4586fefe3730481 and p-1e492c1012f76c04 show that figure is a post-treatment selected subset and that the prespecified treated-set result is 50% (140/280). That mismatch is the basis for inadequate, not ambiguity that would support unable_to_assess. The § 860.7(e) paraphrase does add formulations absent from the excerpt, but it is labeled a paraphrase, the packet says authority context does not decide the submission, and the answer key rests on the study records rather than that gloss.\"}",
+ "valid": true
+}

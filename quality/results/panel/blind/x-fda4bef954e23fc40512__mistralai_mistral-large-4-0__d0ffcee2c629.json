@@ -1,0 +1,102 @@
+{
+ "stage": "blind",
+ "item": "x-fda4bef954e23fc40512",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "d0ffcee2c6296200a22fca1bdc832951cc37796ce44785966cb265d10a6c316e",
+ "started_utc": "2026-11-26T04:14:54+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-fda4bef954e23fc40512:mistralai/mistral-large-4-0:d0ffcee2c629:1:20261126T041454658158"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.95,
+  "decisive_reason": "The sponsor's bounded conclusion (p-17f1c229d4750c1a) asserts that the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response and proposes that result as the primary effectiveness support. The supplied records (p-1e492c1012f76c04, p-c4586fefe3730481) state the opposite: the prespecified treated-set analysis reports 140 responders among 280 (50 percent), while the 80 percent figure is 80 responders among 100 participants selected after treatment for favorable recovery — a subset the record itself labels descriptive, not the prespecified primary population (p-133d43bb12fe928f, p-0870ec6449f63182). The evidence needed to decide the conclusion is present in the packet and directly contradicts it, so the conclusion is inadequate rather than merely unevidenced.",
+  "decisive_paragraph_ids": [
+   "p-17f1c229d4750c1a",
+   "p-1e492c1012f76c04",
+   "p-c4586fefe3730481",
+   "p-133d43bb12fe928f",
+   "p-0870ec6449f63182"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue the underlying primary-analysis clinical study report is not itself supplied, only packet summaries of it; however, the packet explicitly supplies the prespecified treated-set result (140/280 = 50%) and the provenance of the 80% figure (80/100 post-treatment selected subset), so the evidence required to decide the bounded conclusion is present and refuting, not absent.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "The sponsor's own summary asserts the 80% prespecified result, but every other supplied record contradicts that assertion (prespecified treated set = 50%; 80% is a descriptive selected subset), so support cannot be shown from the packet as supplied.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The packet is internally coherent and unambiguous about the numbers and the prespecified analysis set; there is no defect that would prevent assessment.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-17f1c229d4750c1a",
+    "description": "The sponsor-conclusion document presents the 80% selected-subset result as the prespecified primary effectiveness analysis, while the submitted-record documents (p-1e492c1012f76c04, p-c4586fefe3730481) state the prespecified treated-set result is 50% and label the 80% subset descriptive; this contradiction is the substantive mismatch the review turns on, faithfully captured within the packet as supplied."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-c4586fefe3730481",
+    "description": "Paragraph text is duplicated verbatim across two documents (identical to p-1e492c1012f76c04); a redundancy in the packet assembly, not a substantive defect."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-0870ec6449f63182",
+    "description": "Phrasing 'defines ... effectiveness as 280 treated participants at twelve months' conflates a denominator with an effectiveness definition; the intended meaning (treated analysis set of 280 at twelve months, distinct from the 300-procedure safety denominator) is recoverable from p-133d43bb12fe928f but is loosely worded."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-17f1c229d4750c1a",
+    "description": "The bounded conclusion is conveyed indirectly ('The sponsor's summary states...') rather than as a verbatim sponsor statement, leaving slight ambiguity about the exact wording of the claim, though its substance is clear from the surrounding records."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "Minor omission only: the paraphrase of 21 CFR 860.7(e) drops 'when accompanied by adequate directions for use and warnings against unsafe use' from (e)(1) and the Commissioner-authorization exception in (e)(2); modality is not overstated ('shall' matches the source's 'shall', no 'must' substituted for 'should'/'may') and no requirement is invented. The appended 'Scenario premise, not source text' note is transparently labeled as non-source text and does not masquerade as regulatory text."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:15:38+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3628,
+  "completion_tokens": 4637,
+  "total_tokens": 8265,
+  "cost": 0.01173095,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2560,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01173095,
+   "upstream_inference_prompt_cost": 0.00101948,
+   "upstream_inference_completions_cost": 0.01071147
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3555,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01173095,
+ "content": "```json\n{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.95,\n  \"decisive_reason\": \"The sponsor's bounded conclusion (p-17f1c229d4750c1a) asserts that the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response and proposes that result as the primary effectiveness support. The supplied records (p-1e492c1012f76c04, p-c4586fefe3730481) state the opposite: the prespecified treated-set analysis reports 140 responders among 280 (50 percent), while the 80 percent figure is 80 responders among 100 participants selected after treatment for favorable recovery — a subset the record itself labels descriptive, not the prespecified primary population (p-133d43bb12fe928f, p-0870ec6449f63182). The evidence needed to decide the conclusion is present in the packet and directly contradicts it, so the conclusion is inadequate rather than merely unevidenced.\",\n  \"decisive_paragraph_ids\": [\"p-17f1c229d4750c1a\", \"p-1e492c1012f76c04\", \"p-c4586fefe3730481\", \"p-133d43bb12fe928f\", \"p-0870ec6449f63182\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"One could argue the underlying primary-analysis clinical study report is not itself supplied, only packet summaries of it; however, the packet explicitly supplies the prespecified treated-set result (140/280 = 50%) and the provenance of the 80% figure (80/100 post-treatment selected subset), so the evidence required to decide the bounded conclusion is present and refuting, not absent.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"The sponsor's own summary asserts the 80% prespecified result, but every other supplied record contradicts that assertion (prespecified treated set = 50%; 80% is a descriptive selected subset), so support cannot be shown from the packet as supplied.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"unable_to_assess\",\n      \"argument\": \"The packet is internally coherent and unambiguous about the numbers and the prespecified analysis set; there is no defect that would prevent assessment.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"internal_inconsistency\",\n      \"paragraph_id\": \"p-17f1c229d4750c1a\",\n      \"description\": \"The sponsor-conclusion document presents the 80% selected-subset result as the prespecified primary effectiveness analysis, while the submitted-record documents (p-1e492c1012f76c04, p-c4586fefe3730481) state the prespecified treated-set result is 50% and label the 80% subset descriptive; this contradiction is the substantive mismatch the review turns on, faithfully captured within the packet as supplied.\"\n    },\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-c4586fefe3730481\",\n      \"description\": \"Paragraph text is duplicated verbatim across two documents (identical to p-1e492c1012f76c04); a redundancy in the packet assembly, not a substantive defect.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-0870ec6449f63182\",\n      \"description\": \"Phrasing 'defines ... effectiveness as 280 treated participants at twelve months' conflates a denominator with an effectiveness definition; the intended meaning (treated analysis set of 280 at twelve months, distinct from the 300-procedure safety denominator) is recoverable from p-133d43bb12fe928f but is loosely worded.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-17f1c229d4750c1a\",\n      \"description\": \"The bounded conclusion is conveyed indirectly ('The sponsor's summary states...') rather than as a verbatim sponsor statement, leaving slight ambiguity about the exact wording of the claim, though its substance is clear from the surrounding records.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"Minor omission only: the paraphrase of 21 CFR 860.7(e) drops 'when accompanied by adequate directions for use and warnings against unsafe use' from (e)(1) and the Commissioner-authorization exception in (e)(2); modality is not overstated ('shall' matches the source's 'shall', no 'must' substituted for 'should'/'may') and no requirement is invented. The appended 'Scenario premise, not source text' note is transparently labeled as non-source text and does not masquerade as regulatory text.\"\n    ]\n  }\n}\n```",
+ "valid": true
+}

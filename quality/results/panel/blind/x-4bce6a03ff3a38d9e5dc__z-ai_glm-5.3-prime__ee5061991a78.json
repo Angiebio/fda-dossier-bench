@@ -1,0 +1,95 @@
+{
+ "stage": "blind",
+ "item": "x-4bce6a03ff3a38d9e5dc",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "ee5061991a785a7d32ebfb48204e8a555268d4afc180ab783b3a71c3798fc482",
+ "started_utc": "2026-11-25T22:29:28+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-4bce6a03ff3a38d9e5dc:z-ai/glm-5.3-prime:ee5061991a78:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:30:00+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3154,
+  "completion_tokens": 4617,
+  "total_tokens": 7771,
+  "cost": 0.026923968,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2048,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.026923968,
+   "upstream_inference_prompt_cost": 0.002546208,
+   "upstream_inference_completions_cost": 0.02437776
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3693,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.026923968,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.7,\n  \"decisive_reason\": \"The packet's own supplied record (stated in d-57fab2f4d9bac61d and repeated in the sponsor-conclusion document) limits the revision-A to revision-B change to superficial outer artwork, with primary sterile packaging and all energy-control hardware and firmware identifiers unchanged, and a signed comparison mapping the revision-A bench/animal tests to those unchanged components. The packet itself identifies generator energy limits and thermal feedback as the elements relevant to tissue injury (p-2186affb16658753), and those are exactly the components the version history shows to be unchanged. On this bounded record, the sponsor's narrow conclusion that the prior (revision-A) investigation results apply to revision B as used in the initial cohort is supported by the supplied bridge, and the sponsor expressly does not overclaim (p-690d21df903eb2cd).\",\n  \"decisive_paragraph_ids\": [\"p-cb45d36330ce587e\", \"p-8debdc1be53730ce\", \"p-2186affb16658753\", \"p-d760bb5877b10c46\", \"p-690d21df903eb2cd\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"p-d760bb5877b10c46 concedes that the version history is 'the only bridge offered' for the clinical configuration, i.e., a sponsor-authored change letter with no independent revision-B test data; a strict reviewer could hold that a self-attested change description cannot carry the section 812.27 standard that prior investigations be 'comprehensive and adequate to justify the proposed investigation,' making the reliance on revision-A evidence a visible gap rather than support.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"The underlying artifacts (the bench/animal reports, the version-history document, the signed comparison) are only described in summary paragraphs, never supplied with content; on a literal reading, the packet asserts that these documents exist and what they say, but the evidence itself is absent, so support can be neither shown nor refuted. This is defensible only if the packet's own paragraphs are not treated as records, which contradicts p-c467099a5e323c57.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-cb45d36330ce587e\",\n      \"description\": \"'Superficial outer artwork' is not specified as artwork on the device surface versus outer/secondary packaging. If any marking or ink is on the device itself, biocompatibility of the marking materials relative to the revision-A bench/animal evidence is not addressed anywhere in the packet.\"\n    },\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-8debdc1be53730ce\",\n      \"description\": \"p-8debdc1be53730ce (sponsor-conclusion document) duplicates p-cb45d36330ce587e (submitted-record document) verbatim, blurring the line between the evidentiary record and the sponsor's conclusion drawn from it.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-d760bb5877b10c46\",\n      \"description\": \"'The supplied version history is the only bridge offered for the clinical configuration' is ambiguous between a neutral scope statement and a flag of evidentiary insufficiency; the same sentence fuels the 'inadequate' reading.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-cb45d36330ce587e\",\n      \"description\": \"The statement that the sponsor 'does not use packaging revision alone as evidence about sterility or thermal control' sits awkwardly beside the assertion that primary sterile packaging identifiers are unchanged, leaving unclear what evidentiary role the unchanged packaging identifiers actually play in the sponsor's justification.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.7,
+  "decisive_reason": "The packet's own supplied record (stated in d-57fab2f4d9bac61d and repeated in the sponsor-conclusion document) limits the revision-A to revision-B change to superficial outer artwork, with primary sterile packaging and all energy-control hardware and firmware identifiers unchanged, and a signed comparison mapping the revision-A bench/animal tests to those unchanged components. The packet itself identifies generator energy limits and thermal feedback as the elements relevant to tissue injury (p-2186affb16658753), and those are exactly the components the version history shows to be unchanged. On this bounded record, the sponsor's narrow conclusion that the prior (revision-A) investigation results apply to revision B as used in the initial cohort is supported by the supplied bridge, and the sponsor expressly does not overclaim (p-690d21df903eb2cd).",
+  "decisive_paragraph_ids": [
+   "p-cb45d36330ce587e",
+   "p-8debdc1be53730ce",
+   "p-2186affb16658753",
+   "p-d760bb5877b10c46",
+   "p-690d21df903eb2cd"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "p-d760bb5877b10c46 concedes that the version history is 'the only bridge offered' for the clinical configuration, i.e., a sponsor-authored change letter with no independent revision-B test data; a strict reviewer could hold that a self-attested change description cannot carry the section 812.27 standard that prior investigations be 'comprehensive and adequate to justify the proposed investigation,' making the reliance on revision-A evidence a visible gap rather than support.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The underlying artifacts (the bench/animal reports, the version-history document, the signed comparison) are only described in summary paragraphs, never supplied with content; on a literal reading, the packet asserts that these documents exist and what they say, but the evidence itself is absent, so support can be neither shown nor refuted. This is defensible only if the packet's own paragraphs are not treated as records, which contradicts p-c467099a5e323c57.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-cb45d36330ce587e",
+    "description": "'Superficial outer artwork' is not specified as artwork on the device surface versus outer/secondary packaging. If any marking or ink is on the device itself, biocompatibility of the marking materials relative to the revision-A bench/animal evidence is not addressed anywhere in the packet."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-8debdc1be53730ce",
+    "description": "p-8debdc1be53730ce (sponsor-conclusion document) duplicates p-cb45d36330ce587e (submitted-record document) verbatim, blurring the line between the evidentiary record and the sponsor's conclusion drawn from it."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-d760bb5877b10c46",
+    "description": "'The supplied version history is the only bridge offered for the clinical configuration' is ambiguous between a neutral scope statement and a flag of evidentiary insufficiency; the same sentence fuels the 'inadequate' reading."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-cb45d36330ce587e",
+    "description": "The statement that the sponsor 'does not use packaging revision alone as evidence about sterility or thermal control' sits awkwardly beside the assertion that primary sterile packaging identifiers are unchanged, leaving unclear what evidentiary role the unchanged packaging identifiers actually play in the sponsor's justification."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

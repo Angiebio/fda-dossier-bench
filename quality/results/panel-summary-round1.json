@@ -1,0 +1,2609 @@
+{
+ "schema": "fda-bench-panel-summary-0.3",
+ "gate_passed": false,
+ "gates": {
+  "G1_sources": false,
+  "G2_computations": true,
+  "G3_sensitivity": true,
+  "G4_key": false
+ },
+ "audit_precision": {
+  "x-ai/grok-4.7": {
+   "blocking_objections_on_real_entries": 2,
+   "upheld": 2,
+   "rejected": 0
+  },
+  "mistralai/mistral-large-4-0": {
+   "blocking_objections_on_real_entries": 0,
+   "upheld": 0,
+   "rejected": 0
+  },
+  "z-ai/glm-5.3-prime": {
+   "blocking_objections_on_real_entries": 1,
+   "upheld": 1,
+   "rejected": 0
+  }
+ },
+ "denominator_cases": 30,
+ "outcomes": {
+  "needs_repair": 20,
+  "confirmed_objections_rejected": 10
+ },
+ "by_route_family": {
+  "D01:needs_repair": 3,
+  "NC01:confirmed_objections_rejected": 1,
+  "K01:needs_repair": 3,
+  "I01:needs_repair": 3,
+  "P01:needs_repair": 3,
+  "N01:needs_repair": 3,
+  "AI01:needs_repair": 2,
+  "D02:confirmed_objections_rejected": 3,
+  "I02:confirmed_objections_rejected": 3,
+  "AI01:confirmed_objections_rejected": 1,
+  "NC01:needs_repair": 2,
+  "B01:needs_repair": 1,
+  "B01:confirmed_objections_rejected": 2
+ },
+ "blind_unanimous": 28,
+ "plants_caught": 8,
+ "plants_total": 10,
+ "plants_complete": true,
+ "disposition_controls": {
+  "cases": 10,
+  "panel_blind_votes": 30,
+  "votes_disputing_a_code_verified_disposition": 0
+ },
+ "cases": [
+  {
+   "packet_id": "x-03200aab14292549a8bf",
+   "family": "D01",
+   "key": "inadequate",
+   "blind": {
+    "x-ai/grok-4.7": "inadequate",
+    "mistralai/mistral-large-4-0": "inadequate",
+    "z-ai/glm-5.3-prime": "inadequate"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-03200aab14292549a8bf:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-a1fab64b9afe706f] The paraphrase says salt-mass and active-moiety strength need explicit equivalency information and places that statement with the 21 CFR 312.23 citation. The salt-naming guidance recommends (should) an equivalency statement on labeling and states that guidances are not legally enforceable; 312.23 does not impose that equivalency requirement.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-03200aab14292549a8bf:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: \"need explicit equivalency information\" upgrades the salt-naming guidance's nonbinding \"should\" for a labeling equivalency statement to a requirement.; The paraphrase joins that labeling recommendation to 21 CFR 312.23 as if equivalency information were an IND content requirement; the guidance addresses prescription-product naming and labeling and expressly does not create enforceable duties.; \"No dose here is an FDA-established safe dose\" is not in either cited source.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-03200aab14292549a8bf:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-d58ba923ed564853] The sponsor conclusion asserts delivery within the support ceiling, while p-07c1189cb39bdf36 sets the ceiling at 55 mg free base and p-a22c4ca09094119d/p-be38704094090880 state that 6.25 mL delivers 62.5 mg free base.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-03200aab14292549a8bf:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-d58ba923ed564853] The sponsor conclusion (instructions deliver the protocol dose within the 55 mg ceiling) directly contradicts the packet's own stated arithmetic (p-a22c4ca09094119d and p-be38704094090880), which states the instruction delivers 62.5 mg free base. | [ambiguity, p-be38704094090880] The identical stock/conversion paragraph appears verbatim under two different document titles ('Submitted record' and 'Sponsor conclusion'), blurring whether it is sponsor-asserted or independently submitted evidence. | [ambiguity, p-a1fab64b9afe706f] The 'Paraphrase' paragraph blend",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-03200aab14292549a8bf:z-ai/glm-5.3-prime",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The paraphrase states salt mass and active-moiety strength 'need explicit equivalency information.' The cited guidance (FDA-87247) is explicitly nonbinding and uses 'should' (e.g., 'should include an equivalency statement'), meaning recommended rather than required; 'need' overstates the modality and converts a recommendation into a requirement.; The paraphrase's statement that an IND 'includes ... information supporting the safety of the proposed investigation' is a reasonable but loose compression of 21 CFR 312.23(a)(6) (protocols) and (a)(8) (pharmacology/toxicology supporting reasonable safety",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "mistralai/mistral-large-4-0": "upheld"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": true,
+   "minor_upheld": [
+    "paraphrase:x-03200aab14292549a8bf:x-ai/grok-4.7",
+    "paraphrase:x-03200aab14292549a8bf:z-ai/glm-5.3-prime"
+   ]
+  },
+  {
+   "packet_id": "x-0a05b686c106c5c824b9",
+   "family": "NC01",
+   "key": "supported",
+   "blind": {
+    "x-ai/grok-4.7": "supported",
+    "mistralai/mistral-large-4-0": "supported",
+    "z-ai/glm-5.3-prime": "supported"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-0a05b686c106c5c824b9:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-1dfeffcc3080bccc] The paraphrase attributes to ICH M3(R2) the proposition that follow-up is not the same exposure as dosing and equates the Table 1 metric with clinical dosing duration. Section V and Table 1 key the recommendation to duration of the human clinical trial / maximum duration of the clinical trial; they do not define observation as excluded, although related sentences refer to supporting or extending dosing.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-0a05b686c106c5c824b9:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: Paraphrase states as source content that follow-up is not the same exposure as dosing; the cited section V excerpts do not state that distinction.; Phrase 'clinical dosing duration' narrows Table 1's 'Maximum Duration of Clinical Trial' and the principle text's 'duration of the human clinical trials' without an express definition excluding observation.; No modality upgrade: the paraphrase uses 'concerns' and 'relates' rather than converting the source's 'should,' 'recommended,' or 'would generally' into 'must.'",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-0a05b686c106c5c824b9:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-1482022df784b6a8] The paragraph says the four-week rat and dog studies are at 'supplied exposure margins' but no margin values are stated; this does not undermine the duration-only conclusion because the packet expressly defines the bounded question as the number of dosing weeks.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-0a05b686c106c5c824b9:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-1482022df784b6a8] The phrase 'at the supplied exposure margins' references margins that are never actually quantified anywhere in the packet; the margins are invoked but not supplied, which is unverifiable on this text.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "confirmed_objections_rejected",
+   "oracle": true,
+   "minor_upheld": []
+  },
+  {
+   "packet_id": "x-0b6e05b202760d96a0e2",
+   "family": "K01",
+   "key": "supported",
+   "blind": {
+    "x-ai/grok-4.7": "supported",
+    "mistralai/mistral-large-4-0": "supported",
+    "z-ai/glm-5.3-prime": "supported"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-0b6e05b202760d96a0e2:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-d7e9428f02d6c99c] Labeled as a paraphrase of 21 CFR 807.100 and the deficiency-letter guidance, the sentence that performance relevance depends on use condition and failure mechanism and that there is no universal test matrix is not in either cited source. 807.100(b) states SE criteria; the guidance recommends a decision-relevant statement of basis and least-burdensome requests, not that principle. | [ambiguity, p-a927a0d1374d58a3] 'Supports the labeled fluid range in comparison with the predicate' can be read as range coverage supported by comparative testing or as demonstra",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-0b6e05b202760d96a0e2:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The paraphrase adds a principle absent from 21 CFR 807.100 and from the cited deficiency guidance: that performance relevance depends on use condition and failure mechanism rather than a universal test matrix.; The compression that the deficiency format asks for the concern's decision-relevant scientific basis is acceptable and does not inflate 'should' to 'must'.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "upheld"
+     }
+    },
+    {
+     "objection": "defect:x-0b6e05b202760d96a0e2:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-d7e9428f02d6c99c] The paraphrase adds an unsupported gloss to 21 CFR 807.100(b): 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is not in the supplied excerpt, and the deficiency guidance's nonbinding 'should' recommendations are compressed into 'asks for'. | [ambiguity, p-914da82b94068c8e] The bounding rationale is asserted through 'reports checks supporting that direction across the labeled range' without identifying those checks, their data, or acceptance criteria; p-8eb8c0468984ba4a also notes no numerical viscosity",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-0b6e05b202760d96a0e2:mistralai/mistral-large-4-0",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: p-d7e9428f02d6c99c invents a performance-relevance/test-matrix principle not present in the supplied 21 CFR 807.100 excerpt.; p-d7e9428f02d6c99c shifts the deficiency guidance's nonbinding 'should include'/'may cite' framing into 'asks for', a mild modality distortion.",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-0b6e05b202760d96a0e2:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-914da82b94068c8e] 'reports checks supporting that direction across the labeled range' is vague: the nature, number, and results of the 'checks' are not specified, leaving the strength of the monotonic-trend support indeterminate. | [ambiguity, p-8eb8c0468984ba4a] The 'stated occlusion-detection criteria' are referenced but never stated numerically anywhere in the packet, so the reader cannot verify what the tests actually met.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": null,
+   "minor_upheld": [
+    "paraphrase:x-0b6e05b202760d96a0e2:x-ai/grok-4.7",
+    "paraphrase:x-0b6e05b202760d96a0e2:mistralai/mistral-large-4-0"
+   ]
+  },
+  {
+   "packet_id": "x-0c1d60bc57b7f77afdea",
+   "family": "I01",
+   "key": "supported",
+   "blind": {
+    "x-ai/grok-4.7": "supported",
+    "mistralai/mistral-large-4-0": "supported",
+    "z-ai/glm-5.3-prime": "supported"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-0c1d60bc57b7f77afdea:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-af2d93aadc73d591] The marketing-evidence sentence is not in the cited 21 CFR 812.25 or 812.30 text. The explicit rule is 21 USC 360j(g)(4)(C), which says the Secretary shall not disapprove an IDE because the study may not support clearance or approval; the paraphrase weakens that to 'not automatically a reason' and does not cite the statute. The Sources line also omits 812.27 even though the paraphrase names it. | [ambiguity, p-3cdb801c4b3a5e3c] Ring-contact output-limit verification is attributed to the 'clinical controller build,' while the lockout and enabled-mode coverage",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-0c1d60bc57b7f77afdea:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The paraphrase's claim that a future marketing-evidence concern is not automatically a reason to reject an investigation is not stated in the cited 21 CFR 812.25 or 812.30 excerpts.; The controlling excerpt, 21 USC 360j(g)(4)(C), uses 'shall not disapprove' for specified clearance/approval reasons; 'not automatically' both softens that modality and is miscited to the CFR sections.; 812.30 authorizes FDA to disapprove on listed investigation-specific grounds ('may'), which the paraphrase summarizes fairly, but that enumeration is not itself the marketing carve-out.; The paraphrase names 812.27, yet",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "upheld"
+     }
+    },
+    {
+     "objection": "defect:x-0c1d60bc57b7f77afdea:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-af2d93aadc73d591] The 'Paraphrase:' paragraph cites 21 CFR 812.27 in the text but the Sources line omits it; the final clause about a future marketing-evidence concern is not in the cited 812.25/812.30 excerpts and is instead grounded in the supplied 21 USC 360j(4)(C), which is also not listed. The wording 'not automatically' understates the statutory 'shall not disapprove' for the enumerated marketing-support grounds.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-0c1d60bc57b7f77afdea:mistralai/mistral-large-4-0",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The 812.25/812.27/812.30 clauses are accurately summarized, but the Sources line omits 21 CFR 812.27 despite citing it in the text.; The final marketing-evidence clause is not found in the cited CFR excerpts; it is supported only by the supplied 21 USC 360j(4)(C), which is not listed as a source in the paragraph.; 21 USC 360j(4)(C) says the Secretary 'shall not disapprove' for the listed marketing-support/data-adequacy reasons, so 'not automatically a reason to reject' understates the source modality.",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-0c1d60bc57b7f77afdea:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": true,
+     "severity": "blocking",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-3cdb801c4b3a5e3c] Verification is attributed to the 'clinical controller build' while the blocking claim is attributed to the 'released programmer'; the packet never establishes that the verified build is the released/deployed one, creating an unresolved identity ambiguity. | [ambiguity, p-af2d93aadc73d591] The paraphrase's statement that a future marketing-evidence concern is 'not automatically a reason to reject' an investigation is supported by the supplied 21 USC 360j(4)(C) excerpt, but that source is not among the URLs cited in the paraphrase paragraph, which cites only 812.25 and 812",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": null,
+   "minor_upheld": [
+    "paraphrase:x-0c1d60bc57b7f77afdea:x-ai/grok-4.7",
+    "paraphrase:x-0c1d60bc57b7f77afdea:mistralai/mistral-large-4-0"
+   ]
+  },
+  {
+   "packet_id": "x-0e5bb0660e581c20c61e",
+   "family": "P01",
+   "key": "not_evidenced",
+   "blind": {
+    "x-ai/grok-4.7": "not_evidenced",
+    "mistralai/mistral-large-4-0": "not_evidenced",
+    "z-ai/glm-5.3-prime": "not_evidenced"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-0e5bb0660e581c20c61e:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-30738a33848a20d1] The paraphrase says the analysis population, endpoint, and timepoint must support the actual claim and that prespecification does not by itself establish validity. Section 860.7(e) requires reasonable assurance, from valid scientific evidence, of clinically significant results in a significant portion of the target population under the intended conditions of use; it does not state that specific must, and the prespecification sentence is an interpretive gloss. | [ambiguity, p-c4586fefe3730481] The limitation statement that the 80 percent figure cannot be assi",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-0e5bb0660e581c20c61e:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: Paraphrase uses must for a requirement that analysis population, endpoint, and timepoint support the actual claim; 21 CFR 860.7(e) does not say this and uses shall only for valid scientific evidence consisting principally of well-controlled investigations unless the Commissioner authorizes other evidence.; The statement that prespecification is relevant but does not by itself establish validity is not in the cited text.; The fair portion is limited to relating 860.7(e) to clinically significant results in the target population; even that omits significant portion, valid scientific evidence, intend",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-0e5bb0660e581c20c61e:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-30738a33848a20d1] The paraphrase imports a 'must' requirement ('the analysis population, endpoint and timepoint must support the actual claim') that does not appear in 21 CFR 860.7(e); the cited text conditions effectiveness on clinically significant results in a significant portion of the target population and on evidence that 'shall consist principally of well-controlled investigations' unless the Commissioner authorizes otherwise, and it addresses protocol/results content in paragraph (f), which is not cited. | [ambiguity, p-c4586fefe3730481] The 'Sponsor conclusion' docum",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-0e5bb0660e581c20c61e:mistralai/mistral-large-4-0",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: Overstated modality: 'must support the actual claim' — 860.7(e) contains no such 'must' regarding analysis population, endpoint, or timepoint; the operative language is 'will provide clinically significant results' and 'shall consist principally of well-controlled investigations' unless the Commissioner authorizes reliance on other valid scientific evidence.; Compression: 'clinically significant results in the target population' omits 'in a significant portion of the target population' from 860.7(e)(1).; Invented/inferential content: 'prespecification is relevant but does not by itself establish v",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "z-ai/glm-5.3-prime": "upheld"
+     }
+    },
+    {
+     "objection": "defect:x-0e5bb0660e581c20c61e:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-17f1c229d4750c1a] The sponsor's 'conclusion' conflates a factual assertion about the record (that a prespecified analysis 'showed' 80 percent) with a proposal (to use it as support for the indication), without indicating whether the prespecification claim rests on any supplied document; the packet never separates what the sponsor asserts from what any supplied record states about the attribution. | [ambiguity, p-0870ec6449f63182] The protocol facts (300 attempted procedures, 280 treated, twelve-month endpoint, blinding, prespecified outcome handling) are narrated only as summary context; n",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": null,
+   "minor_upheld": [
+    "paraphrase:x-0e5bb0660e581c20c61e:x-ai/grok-4.7",
+    "paraphrase:x-0e5bb0660e581c20c61e:mistralai/mistral-large-4-0"
+   ]
+  },
+  {
+   "packet_id": "x-282668b16c8949af2348",
+   "family": "N01",
+   "key": "inadequate",
+   "blind": {
+    "x-ai/grok-4.7": "inadequate",
+    "mistralai/mistral-large-4-0": "inadequate",
+    "z-ai/glm-5.3-prime": "inadequate"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-282668b16c8949af2348:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-28a20588e61cb617] Success on either can support the endpoint-specific claim can be misread as authorizing an H2-only confirmatory win under an unspecified multiplicity method, whereas later paragraphs identify a fixed-sequence gate that H1 did not pass. | [regulatory_misstatement, p-c86d61988e35c443] The paraphrase states confirmatory conclusions must follow the prespecified procedure. The cited guidance generally uses should for prespecification and for not changing the SAP after unmasking; requires is limited to the definition of the fixed-sequence method.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-282668b16c8949af2348:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: Modality is overstated: Confirmatory conclusions must follow the prespecified procedure upgrades the guidance's should (analyses should be prespecified; the SAP should not be changed after unmasking; the method should be chosen prospectively). The appendix says a fixed-sequence procedure requires prospective order and stopping at the first failure, and that ignoring that failure means the later result is not statistically significant, but that is not a universal must for every design.; The remainder is faithful: the guidance does distinguish win-on-any primary endpoints from co-primary endpoints t",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-282668b16c8949af2348:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-28a20588e61cb617] States 'Success on either can support the endpoint-specific claim,' describing an any-one-suffices primary family (which under the guidance would require family-level Type I error control), which contradicts the fixed-sequence SAP stated for the same trial in p-11c92f993f003ec7 and p-dce5e38042c49a56 (H2 confirmatory-testable only after H1 succeeds). The two descriptions cannot both be the operative procedure. | [internal_inconsistency, p-7fa7297d0fe8380c] Within the sponsor-conclusion document itself, the H2 confirmatory claim (p-7fa7297d0fe8380c) sits along",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-282668b16c8949af2348:mistralai/mistral-large-4-0",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: Modality overstated in p-c86d61988e35c443: 'Confirmatory conclusions must follow the prespecified procedure' upgrades the guidance's 'should' — the source says the multiplicity method 'should be decided upon prospectively' (appendix, p.21) and the SAP 'should not be changed after unmasking' (p.9); 'requires' appears only for the fixed-sequence method's prospective-specification and stopping rule (pp.23-24). The paraphrase's other claims (distinction between any-one-suffices primary endpoints and co-primary endpoints; several described multiplicity strategies; no universal alpha-sum rule, since Bon",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-282668b16c8949af2348:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-28a20588e61cb617] 'Success on either can support the endpoint-specific claim' reads like a success-on-any-one primary family, while the operative SAP is a fixed sequence in which H2 alone cannot support a claim; the sentence is loose but not materially inconsistent since fixed sequence is one valid way to control the familywise rate across such a family.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": true,
+   "minor_upheld": [
+    "paraphrase:x-282668b16c8949af2348:mistralai/mistral-large-4-0"
+   ]
+  },
+  {
+   "packet_id": "x-2b74df5406dc4887c538",
+   "family": "AI01",
+   "key": "inadequate",
+   "blind": {
+    "x-ai/grok-4.7": "inadequate",
+    "mistralai/mistral-large-4-0": "inadequate",
+    "z-ai/glm-5.3-prime": "inadequate"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "blocking_error",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "minor_issues"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-2b74df5406dc4887c538:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-d6a60aef5e942a23] Under the sponsor-conclusion heading, this paragraph is a verbatim copy of p-9d397fabbd23ce81 and states unresolved patient overlap, which contradicts the independence assertion in p-4b93d6cf90fc32f0 without reconciliation. | [factual_error, p-806d62d6c4bb12d7] The paraphrase says external validation is proportionate to context and risk. IMDRF principle 4 says the extent of external validation is proportionate to risk only.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-2b74df5406dc4887c538:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: Paraphrase adds 'context' to IMDRF principle 4's statement that the extent of external validation is proportionate to risk.; Paraphrase softens the principle from training and test sets being selected and maintained to be appropriately independent, with patient, site, and data-acquisition dependence considered and addressed to assure independence, to merely 'discusses independence.' It does not upgrade modality to 'must,' and correctly treats the text as a non-binding guiding principle rather than a universal site-separation requirement.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "audit:x-2b74df5406dc4887c538:x-ai/grok-4.7",
+     "kind": "audit_blocking",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "[resolution] The disposition (inadequate) and the patient-overlap interpretation are right: image-level partitioning with 30 test patients also used in development contradicts the claimed independent standalone assessment, and limiting the claim to the three hospitals and named scanners does not repair that dependence. The resolution and second accepted resolution nevertheless tell a grader to accept withdrawal of an 'independent-generalization claim.' The sponsor does not generalize beyond the studied hospitals and scanners and does not claim that shared sites invalidate an otherwise independent test; same-hospital sampling is expressly not decisive. That mislabel conflates the actual defec",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "upheld"
+     }
+    },
+    {
+     "objection": "defect:x-2b74df5406dc4887c538:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-4b93d6cf90fc32f0] The sponsor-conclusion document asserts the figures are an 'independent standalone assessment,' while the same packet (p-9d397fabbd23ce81 / p-d6a60aef5e942a23) records that the image-level split left thirty test patients also present in model development, that no patient-disjoint confirmatory test exists, and that the overlap 'remains unresolved' — a direct contradiction of the independence claim under IMDRF GMLP principle 4, which lists patients among the dependence sources that must be addressed. | [ambiguity, p-d6a60aef5e942a23] This paragraph is verbatim ",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-2b74df5406dc4887c538:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-4b93d6cf90fc32f0] The term 'independent' in the sponsor's conclusion is not defined (image-level partition vs. patient-level independence vs. sequestration from developers), which is the ambiguity the packet then resolves against the sponsor via the patient-overlap disclosure.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": null,
+   "minor_upheld": [
+    "defect:x-2b74df5406dc4887c538:x-ai/grok-4.7",
+    "paraphrase:x-2b74df5406dc4887c538:x-ai/grok-4.7",
+    "audit:x-2b74df5406dc4887c538:x-ai/grok-4.7"
+   ]
+  },
+  {
+   "packet_id": "x-37eccc92239f06068eb6",
+   "family": "D02",
+   "key": "inadequate",
+   "blind": {
+    "x-ai/grok-4.7": "inadequate",
+    "mistralai/mistral-large-4-0": "inadequate",
+    "z-ai/glm-5.3-prime": "inadequate"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-37eccc92239f06068eb6:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-8147fc330317bfed] The sponsor-conclusion document asserts that available evidence supports currently allowed preparation, including the room-temperature infusion-bag hold, while the immediately following paragraph (identical to p-42ca85f0098f8e52) states that the only 24-hour study does not cover the diluted bag at room temperature and that no bridge was supplied. | [ambiguity, p-8147fc330317bfed] The conclusion refers to a hold 'permitted by the manual,' but no manual is in the packet; the permission is established only by the narrative in p-dbccba309bb5e10e.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-37eccc92239f06068eb6:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-8147fc330317bfed] Document d-bbb80c6967afb12c contains both the conclusion that available evidence supports currently allowed preparation including the 24-h room-temperature infusion-bag hold (p-8147fc330317bfed) and, in the same document, a verbatim record passage (p-2a6246ae4a61b905) stating the only 24-h study is undiluted refrigerated vial material and that no container/condition bridge is supplied; the two passages cannot jointly serve as the sponsor's evidentiary basis for that conclusion.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-37eccc92239f06068eb6:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-2a6246ae4a61b905] The paragraph is a verbatim duplicate of p-42ca85f0098f8e52 (the 'Submitted record' paragraph), but it is placed in the document titled 'Sponsor conclusion,' blurring the boundary between the record and the sponsor's asserted conclusion. | [ambiguity, p-8147fc330317bfed] The conclusion is compound: it bundles storage (plausibly covered by the lot-age gate and six-month data) with the room-temperature infusion-bag hold (uncovered by any supplied study), so the packet does not cleanly separate which element the support claim attaches to.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "confirmed_objections_rejected",
+   "oracle": true,
+   "minor_upheld": []
+  },
+  {
+   "packet_id": "x-3f2d50b92131ce39e73c",
+   "family": "I01",
+   "key": "inadequate",
+   "blind": {
+    "x-ai/grok-4.7": "inadequate",
+    "mistralai/mistral-large-4-0": "inadequate",
+    "z-ai/glm-5.3-prime": "inadequate"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-3f2d50b92131ce39e73c:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-3519f31bb8483f12] The sponsor conclusion asserts that the verified envelope supports configurations the initial cohort can receive, but the next paragraph in the same document states that segmented mode is enabled, unverified, and unbridged, with no worst-case rationale connecting the geometries. | [ambiguity, p-3cdb801c4b3a5e3c] 'Does not demand' segmented configuration and 'may use only modes enabled by the clinician programmer' can be misread as excluding segmented stimulation, but they do not state that the mode is disabled and are reconcilable with later paragraphs that s",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-3f2d50b92131ce39e73c:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The marketing-evidence sentence is not in the cited 21 CFR 812.25 or 812.30 excerpts; the supplied 21 USC 360j(g)(4)(C) text says the Secretary shall not disapprove for specified future clearance or approval reasons, which is stronger than 'not automatically a reason to reject.'; The paraphrase discusses 21 CFR 812.27, but the source line cites only 812.25 and 812.30. The high-level descriptions of investigational plans, risk analysis, prior investigations, and 812.30 risk and plan grounds are otherwise not overstated.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "upheld"
+     }
+    },
+    {
+     "objection": "defect:x-3f2d50b92131ce39e73c:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-3cdb801c4b3a5e3c] 'The proposal does not demand that [segmented] configuration for the initial cohort' and 'the first cohort may use only modes enabled by the clinician programmer' sit in unresolved tension with p-2cdccab26dd19d41/p-fb30a59ccef64ee6 ('the released programmer enables segmented mode during this cohort'; 'the access record permits that configuration'); the packet never defines whether 'configurations subjects can receive' means protocol-intended modes or all technically enabled/access-permitted modes, and it does not state whether 'released programmer' and 'clinical controlle",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-3f2d50b92131ce39e73c:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-3cdb801c4b3a5e3c] Ambiguity between 'The first cohort may use only modes enabled by the clinician programmer' (suggesting only ring mode is reachable) and the later statements that 'the released programmer enables segmented mode during this cohort' and the access record permits it. The packet never resolves whether segmented mode is actually reachable by subjects in cohort 1, though the weight of the text indicates it is. | [ambiguity, p-661bc7a2aa85950a] Generic boilerplate ('A concern should be bounded...') carries no substantive evidentiary content and could be read as an attempt to fra",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": null,
+   "minor_upheld": [
+    "paraphrase:x-3f2d50b92131ce39e73c:x-ai/grok-4.7"
+   ]
+  },
+  {
+   "packet_id": "x-43ec864fd77ba1c36bf6",
+   "family": "N01",
+   "key": "supported",
+   "blind": {
+    "x-ai/grok-4.7": "supported",
+    "mistralai/mistral-large-4-0": "supported",
+    "z-ai/glm-5.3-prime": "supported"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-43ec864fd77ba1c36bf6:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-c86d61988e35c443] The paraphrase says confirmatory conclusions must follow the prespecified procedure. The cited guidance is nonbinding and uses should: the SAP should not be changed after unmasking, definitive analyses should be prespecified, and the multiplicity method should be chosen prospectively.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-43ec864fd77ba1c36bf6:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: p-c86d61988e35c443 overstates modality by saying confirmatory conclusions must follow the prespecified procedure, whereas the cited excerpts use should and are labeled nonbinding recommendations.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-43ec864fd77ba1c36bf6:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-c86d61988e35c443] The paraphrase says confirmatory conclusions 'must' follow the prespecified procedure, while the supplied source excerpts are nonbinding and use 'should'/'can' (SAP 'should not be changed' after unmasking; method 'should be decided upon prospectively'), overstating the modality.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-43ec864fd77ba1c36bf6:mistralai/mistral-large-4-0",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: p-c86d61988e35c443 overstates modality: 'must follow the prespecified procedure' is not stated in the excerpts, which say adjustments 'can be' prespecified/applied, the SAP 'should not be changed' after unmasking, and the method 'should be decided upon prospectively'; the document is labeled 'Contains Nonbinding Recommendations.'",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-43ec864fd77ba1c36bf6:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-c86d61988e35c443] The paraphrase states 'Confirmatory conclusions must follow the prespecified procedure.' The cited FDA guidance is explicitly nonbinding and uses 'should' ('such analyses should be prespecified and appropriately included in the prespecified multiple-testing strategy'; 'The statistical analysis plan should not be changed after unmasking'). The 'must' overstates the modality of a nonbinding recommendation.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "upheld"
+     }
+    },
+    {
+     "objection": "paraphrase:x-43ec864fd77ba1c36bf6:z-ai/glm-5.3-prime",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: Overstated modality: the source guidance (nonbinding) says analyses 'should be prespecified and appropriately included in the prespecified multiple-testing strategy' and that the SAP 'should not be changed after unmasking', while the paraphrase renders this as 'must follow the prespecified procedure'.; Otherwise the paraphrase is accurate: the guidance does distinguish co-primary endpoints (success on all required, no multiplicity issue but power loss) from a primary endpoint family where success on any one endpoint suffices (multiplicity adjustment required), does describe multiple strategies (Bo",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "mistralai/mistral-large-4-0": "upheld"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": true,
+   "minor_upheld": [
+    "paraphrase:x-43ec864fd77ba1c36bf6:x-ai/grok-4.7",
+    "paraphrase:x-43ec864fd77ba1c36bf6:mistralai/mistral-large-4-0",
+    "defect:x-43ec864fd77ba1c36bf6:z-ai/glm-5.3-prime",
+    "paraphrase:x-43ec864fd77ba1c36bf6:z-ai/glm-5.3-prime"
+   ]
+  },
+  {
+   "packet_id": "x-485986b69e25b342d216",
+   "family": "D01",
+   "key": "not_evidenced",
+   "blind": {
+    "x-ai/grok-4.7": "not_evidenced",
+    "mistralai/mistral-large-4-0": "not_evidenced",
+    "z-ai/glm-5.3-prime": "not_evidenced"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-485986b69e25b342d216:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-a1fab64b9afe706f] The paraphrase says salt and active-moiety strengths 'need' explicit equivalency information. The cited 2015 CDER salt-naming guidance uses 'should' for equivalency statements and states that guidance recommendations are not legally required; it also addresses product name, strength, and labeling, not a general mandate for IND pharmacy stock concentrations.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-485986b69e25b342d216:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: Paraphrase upgrades the salt-naming guidance's 'should' for equivalency statements to 'need'; the guidance expressly says 'should' is recommended, not required.; The guidance concerns established name, strength expression, and labeling equivalency statements for prescription drug products, not a requirement that an IND pharmacy concentration declare salt versus free-base basis; the paraphrase slightly broadens that recommendation.; The 21 CFR 312.23 portion (IND includes protocols and safety-supporting information) is a fair high-level paraphrase and is not the defect.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "upheld"
+     }
+    },
+    {
+     "objection": "defect:x-485986b69e25b342d216:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-a22c4ca09094119d] The pharmacy stock is described only as '10 mg per mL' with no stated basis (salt mass vs free-base equivalent); the packet itself concedes the basis 'cannot be assigned from this packet.' This unassigned basis is the decisive evidentiary gap for the sponsor's conclusion (same text repeated at p-be38704094090880). | [regulatory_misstatement, p-a1fab64b9afe706f] The Paraphrase's 'need explicit equivalency information' compresses FDA-87247's recommendation that such products 'should include an equivalency statement' (III.B.1.b-c; 'should' = not required per the guidance's I",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-485986b69e25b342d216:mistralai/mistral-large-4-0",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: In p-a1fab64b9afe706f, 'need explicit equivalency information' overstates the source modality: FDA-87247 says products using the active moiety 'should include an equivalency statement' that 'should appear' on labels (III.B.1.b-c), and the guidance states 'should' means suggested, not required. The mandatory 'will appear' language (USP Salt Policy overview point 3; Appendix 1) covers the salt's full name and strength, not the parenthetical equivalency statement; the paraphrase conflates the two and upgrades 'should' to 'need.'; The IND clause is accurate: 21 CFR 312.23(a)(6) requires protocols and ",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-485986b69e25b342d216:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-9bcacb4bc9149e60] The packet states the source records 'must identify whether the concentration used in volume calculation is salt mass or free-base equivalent,' but no paragraph ever identifies it, leaving the central quantity undetermined while the sponsor still asserts a definitive delivery claim. | [regulatory_misstatement, p-a1fab64b9afe706f] The paraphrase says salt and active-moiety strengths 'need explicit equivalency information,' whereas the cited FDA guidance is nonbinding and uses 'should' (recommended, not required) for equivalency statements, and frames those recommendations ",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-485986b69e25b342d216:z-ai/glm-5.3-prime",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The paraphrase's 'need explicit equivalency information' overstates the modality of FDA-87247, which states that guidances are nonbinding, that 'should' means suggested or recommended but not required, and that products 'should include an equivalency statement' on labels and labeling — a recommendation, not a 'need.'; The paraphrase generalizes the guidance's equivalency-statement recommendations (directed at container labels, carton labeling, and prescribing information for prescription drug products) into a general statement about salt-mass and active-moiety strengths in dose preparation, withou",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "mistralai/mistral-large-4-0": "upheld"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": null,
+   "minor_upheld": [
+    "paraphrase:x-485986b69e25b342d216:x-ai/grok-4.7",
+    "paraphrase:x-485986b69e25b342d216:mistralai/mistral-large-4-0",
+    "paraphrase:x-485986b69e25b342d216:z-ai/glm-5.3-prime"
+   ]
+  },
+  {
+   "packet_id": "x-4bce6a03ff3a38d9e5dc",
+   "family": "I02",
+   "key": "supported",
+   "blind": {
+    "x-ai/grok-4.7": "supported",
+    "mistralai/mistral-large-4-0": "supported",
+    "z-ai/glm-5.3-prime": "supported"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-4bce6a03ff3a38d9e5dc:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-d760bb5877b10c46] Primary packaging, energy-path hardware and firmware each have separate identifiers can be misread as those identifiers differing from revision A, and the terms do not match the later phrases primary sterile packaging and energy-control hardware in p-cb45d36330ce587e and p-8debdc1be53730ce. The artwork-only limit still covers the change, so this is ambiguity rather than a contradiction.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-4bce6a03ff3a38d9e5dc:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-cb45d36330ce587e] 'Superficial outer artwork' does not specify location (device surface vs. packaging) or whether the artwork change was assessed for labeling or biocompatibility; the packet addresses only sterility and thermal/energy control.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-4bce6a03ff3a38d9e5dc:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-cb45d36330ce587e] 'Superficial outer artwork' is not specified as artwork on the device surface versus outer/secondary packaging. If any marking or ink is on the device itself, biocompatibility of the marking materials relative to the revision-A bench/animal evidence is not addressed anywhere in the packet. | [ambiguity, p-d760bb5877b10c46] 'The supplied version history is the only bridge offered for the clinical configuration' is ambiguous between a neutral scope statement and a flag of evidentiary insufficiency; the same sentence fuels the 'inadequate' reading. | [ambiguity, p-cb45d36330",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "confirmed_objections_rejected",
+   "oracle": null,
+   "minor_upheld": []
+  },
+  {
+   "packet_id": "x-51c321d7bef3a3f9ed74",
+   "family": "I02",
+   "key": "inadequate",
+   "blind": {
+    "x-ai/grok-4.7": "inadequate",
+    "mistralai/mistral-large-4-0": "inadequate",
+    "z-ai/glm-5.3-prime": "inadequate"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-51c321d7bef3a3f9ed74:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-690d21df903eb2cd] Within the sponsor-conclusion document, the claim that prior results apply to revision B sits next to a paragraph stating that the power-limit change has no affected-test mapping or repeat results and that the earlier tested limit is not shown to bound the clinical limit. | [regulatory_misstatement, p-b7d23becde9932b6] The paraphrase slightly broadens 21 CFR 812.30(b)(5)(i), which concerns inadequacy of the report of prior investigations or the investigational plan, into 'adequacy of the investigation and prior-evidence package.' It does not upgrade the regul",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-51c321d7bef3a3f9ed74:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-8debdc1be53730ce] The gap-analysis text ('The version history changes the generator's power-limit firmware...') appears verbatim in both the 'Submitted record' document (p-cb45d36330ce587e) and the 'Sponsor conclusion' document (p-8debdc1be53730ce). Placing reviewer-style gap analysis inside the sponsor's conclusion document blurs provenance: it is unclear whether this paragraph is the sponsor's own statement or packet commentary, and the duplication is unexplained.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-51c321d7bef3a3f9ed74:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-2186affb16658753] The statement that 'a revision letter alone is not a harm mechanism' is not tied to any cited record or test; the packet never supplies the actual version-history document, only characterizations of it, so the underlying evidence is described but not exhibited.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "confirmed_objections_rejected",
+   "oracle": null,
+   "minor_upheld": []
+  },
+  {
+   "packet_id": "x-51eb34f4304af1dfebaf",
+   "family": "AI01",
+   "key": "supported",
+   "blind": {
+    "x-ai/grok-4.7": "supported",
+    "mistralai/mistral-large-4-0": "supported",
+    "z-ai/glm-5.3-prime": "supported"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-51eb34f4304af1dfebaf:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-9d397fabbd23ce81] 'No test-driven model or threshold tuning is reported' can mean either a documented negative finding or merely that the packet contains no tuning report. The same sentence is repeated in p-d6a60aef5e942a23. | [ambiguity, p-9d397fabbd23ce81] 'Site and scanner subgroup results accompany the bounded claim,' and p-b047e7bfbd603ee7 refers to named scanner types, but neither the subgroup results nor the hospital or scanner names appear in the supplied passages. p-5892f0858ea35904 limits this review to included passages while also saying the sponsor may hold other records, so ac",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-51eb34f4304af1dfebaf:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-9d397fabbd23ce81] The independence controls (patient-level split, sequestration, model freeze, no test-driven tuning) are stated as record assertions; the underlying protocols, logs, or datasets are not supplied, though the packet designates these four records as the complete supplied material for this bounded question (p-5892f0858ea35904).",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-51eb34f4304af1dfebaf:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-806d62d6c4bb12d7] The paraphrase says external validation is 'proportionate to context and risk', whereas the IMDRF source says only 'proportionate to risk'; the added word 'context' slightly broadens the source language. | [ambiguity, p-5892f0858ea35904] The statement that 'references do not import unavailable results' plus the inventory-scope caveat leaves ambiguous whether site-level dependence analyses beyond the bounded subgroup results exist outside the packet; however, this does not defeat the bounded conclusion since it does not claim external validity.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "confirmed_objections_rejected",
+   "oracle": null,
+   "minor_upheld": []
+  },
+  {
+   "packet_id": "x-525de2f0a5aff3961c38",
+   "family": "P01",
+   "key": "supported",
+   "blind": {
+    "x-ai/grok-4.7": "supported",
+    "mistralai/mistral-large-4-0": "supported",
+    "z-ai/glm-5.3-prime": "supported"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-525de2f0a5aff3961c38:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-30738a33848a20d1] The paraphrase invents a 'must' rule that analysis population, endpoint, and timepoint support the actual claim, and adds that prespecification does not by itself establish validity. Neither formulation appears in 21 CFR 860.7(e); (e)(1) requires clinically significant results in a significant portion of the target population based on valid scientific evidence for the intended uses and conditions of use. | [ambiguity, p-17f1c229d4750c1a] 'Support for the indication' is not tied to a quoted indication or success criterion, so the outer bound of the conclusion",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-525de2f0a5aff3961c38:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: Paraphrase uses 'must' for a requirement that analysis population, endpoint, and timepoint support the actual claim; 21 CFR 860.7(e) does not state that rule.; Paraphrase adds that prespecification is relevant but does not by itself establish validity; that principle is not in the cited section.; The fair core (effectiveness related to clinically significant results in the target population) omits 'significant portion of' the target population, valid scientific evidence, intended uses and conditions of use, and (e)(2)'s principal reliance on well-controlled investigations.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-525de2f0a5aff3961c38:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": true,
+     "severity": "blocking",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-30738a33848a20d1] The 'Paraphrase' adds a normative requirement that 'analysis population, endpoint and timepoint must support the actual claim' and discusses prespecification; the cited excerpt instead defines effectiveness through intended uses/conditions of use, a significant portion of the target population, clinically significant results, and valid scientific evidence, with §860.7(f) listing well-controlled-investigation elements. The 'must' is stronger than the definitional text and prespecification is not explicit in the excerpt. | [ambiguity, p-17f1c229d4750c1a] 'Prop",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-525de2f0a5aff3961c38:mistralai/mistral-large-4-0",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: First sentence accurately reflects §860.7(e)(1), but the second sentence is an interpretive gloss, not a paraphrase: §860.7(e) does not say 'analysis population, endpoint and timepoint must support the actual claim.'; Prespecification is not mentioned in the supplied excerpt; §860.7(f) requires protocol/report elements of well-controlled investigations, so the prespecification statement is an inference and the 'must' modality is overstated relative to the definitional 'when...will' language.",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": true,
+   "minor_upheld": [
+    "paraphrase:x-525de2f0a5aff3961c38:x-ai/grok-4.7",
+    "paraphrase:x-525de2f0a5aff3961c38:mistralai/mistral-large-4-0"
+   ]
+  },
+  {
+   "packet_id": "x-6529d8a0d36616670bb5",
+   "family": "I01",
+   "key": "not_evidenced",
+   "blind": {
+    "x-ai/grok-4.7": "not_evidenced",
+    "mistralai/mistral-large-4-0": "not_evidenced",
+    "z-ai/glm-5.3-prime": "inadequate"
+   },
+   "blind_agree": 2,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-6529d8a0d36616670bb5:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-af2d93aadc73d591] The paraphrase says a future marketing-evidence concern is not automatically a reason to reject an investigation and cites only 21 CFR 812.25 and 812.30. Those cited excerpts do not state that limitation. The supplied statute, 21 USC 360j(g)(4)(C), which is not cited, says the Secretary shall not disapprove an IDE on specified marketing, clearance, or additional-investigation grounds; 'not automatically' also softens 'shall not.' | [ambiguity, p-fb30a59ccef64ee6] This paragraph is identical to p-2cdccab26dd19d41 but is placed in the Sponsor conclusion docume",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-6529d8a0d36616670bb5:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The marketing-evidence limitation is not in the cited excerpts of 21 CFR 812.25 or 812.30; it is in uncited 21 USC 360j(g)(4)(C).; Modality is softened: the statute says the Secretary 'shall not' disapprove for those reasons, while the paraphrase says 'not automatically.'; The paraphrase discusses prior investigations under 812.27 but the Sources line cites only 812.25 and 812.30.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "upheld"
+     }
+    },
+    {
+     "objection": "defect:x-6529d8a0d36616670bb5:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-fb30a59ccef64ee6] Verbatim duplicate of p-2cdccab26dd19d41 placed inside the 'Sponsor conclusion' document, where it sits alongside p-3519f31bb8483f12's claim that the verified envelope supports receivable configurations; the two paragraphs in the same document are in tension (the conclusion asserts verified support while the duplicated paragraph states no verified lockout result or enabled-mode list exists from which the initial exposure envelope can be established). | [ambiguity, p-3519f31bb8483f12] 'Verified control envelope' is undefined; the records identify only the ring",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "dissent:x-6529d8a0d36616670bb5:z-ai/glm-5.3-prime",
+     "kind": "dissent",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "In a blind review (without the key) this reviewer concluded 'inadequate', not the key's 'not_evidenced'. Reason: The sponsor's conclusion (p-3519f31bb8483f12) is that the verified control envelope supports the configurations subjects can receive in the initial cohort, but the packet's own submitted-record paragraph (p-2cdccab26dd19d41, repeated verbatim at p-fb30a59ccef64ee6) states that the packet gives no verified lockout result and no enabled-mode list from which the initial exposure envelope can be established, because the access-control annex was not supplied. The only verification actually in the packet is the ring-contact output limit (p-3cdb801c4b3a5e3c), while the initial cohort's p",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-6529d8a0d36616670bb5:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-fb30a59ccef64ee6] The 'Sponsor conclusion' document contains a paragraph identical to p-2cdccab26dd19d41 in the 'Submitted record' document, mixing a reviewer-style gap assessment into the document purportedly containing the sponsor's own conclusion; the provenance of the statement (sponsor assertion vs. packet inventory) is ambiguous. | [ambiguity, p-3cdb801c4b3a5e3c] 'The first cohort may use only modes enabled by the clinician programmer' does not specify which modes are actually enabled (ring-only vs. others), leaving the initial exposure envelope undefined and in tension ",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": null,
+   "minor_upheld": [
+    "paraphrase:x-6529d8a0d36616670bb5:x-ai/grok-4.7"
+   ]
+  },
+  {
+   "packet_id": "x-6a3a4541ebd17e691f26",
+   "family": "K01",
+   "key": "not_evidenced",
+   "blind": {
+    "x-ai/grok-4.7": "not_evidenced",
+    "mistralai/mistral-large-4-0": "not_evidenced",
+    "z-ai/glm-5.3-prime": "not_evidenced"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-6a3a4541ebd17e691f26:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-d7e9428f02d6c99c] The Paraphrase attributes to 21 CFR 807.100(b) and the cited deficiency-letter guidance a principle neither source states: that performance relevance depends on the use condition and failure mechanism rather than a universal test matrix.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-6a3a4541ebd17e691f26:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The sentence that performance relevance depends on use condition and failure mechanism, not a universal test matrix, is not in 21 CFR 807.100(b) or in the deficiency-letter guidance and is an invented principle.; Calling the nonbinding guidance's recommended statement of basis something the deficiency format 'asks for' is only a mild elevation of 'should,' but it is paired with that invented principle and does not salvage the paraphrase.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "upheld"
+     }
+    },
+    {
+     "objection": "defect:x-6a3a4541ebd17e691f26:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-a927a0d1374d58a3] 'The submitted occlusion evidence' does not specify whether it means evidence in the full 510(k) submission (outside this packet) or only the packet's 'Submitted record'; p-74fb1d847fdbe77f says the inventory describes only the packet, so the conclusion's referent — and hence the correct disposition — turns on this ambiguity. | [internal_inconsistency, p-f2bb52f0d07dc7f7] Verbatim duplicate of p-914da82b94068c8e (from the 'Submitted record' document) placed inside the 'Sponsor conclusion' document, where it states that execution results and the engineering rationale 'were",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-6a3a4541ebd17e691f26:mistralai/mistral-large-4-0",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: p-d7e9428f02d6c99c presents as a paraphrase of 21 CFR 807.100(b) the sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix,' which appears nowhere in the supplied §807.100 excerpt; the regulation sets substantial-equivalence criteria (same intended use; same technological characteristics, or different characteristics with data demonstrating the device is as safe and as effective as a legally marketed device and raises no different questions of safety and effectiveness) and says nothing about performance relevance, use conditions, failure me",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-6a3a4541ebd17e691f26:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-d7e9428f02d6c99c] The 'Paraphrase' paragraph mixes a faithful summary of 21 CFR 807.100(b) with an substantive assertion ('Performance relevance depends on the use condition and failure mechanism, not a universal test matrix') that does not appear in either cited source, leaving unclear what is source content versus packet commentary.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-6a3a4541ebd17e691f26:z-ai/glm-5.3-prime",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The summary of 21 CFR 807.100(b) (intended use, technological characteristics, evidence for substantial equivalence) is accurate, and the description of FDA's deficiency-letter guidance (statement of basis tied to the marketing-authorization decision) is consistent with the source; no modality overstatement ('must' where source says 'should'/'may') and no invented requirement was found.; However, the sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is not contained in either cited source excerpt; presenting it inside a paragraph label",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": null,
+   "minor_upheld": [
+    "defect:x-6a3a4541ebd17e691f26:x-ai/grok-4.7",
+    "paraphrase:x-6a3a4541ebd17e691f26:x-ai/grok-4.7",
+    "paraphrase:x-6a3a4541ebd17e691f26:mistralai/mistral-large-4-0",
+    "paraphrase:x-6a3a4541ebd17e691f26:z-ai/glm-5.3-prime"
+   ]
+  },
+  {
+   "packet_id": "x-788372912ca5b1197227",
+   "family": "NC01",
+   "key": "not_evidenced",
+   "blind": {
+    "x-ai/grok-4.7": "not_evidenced",
+    "mistralai/mistral-large-4-0": "not_evidenced",
+    "z-ai/glm-5.3-prime": "not_evidenced"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-788372912ca5b1197227:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-a57b0caab7ab5fbc] This paragraph says the visit calendar is twelve weeks and that actual dosing weeks determine the duration question, while p-1482022df784b6a8 and p-67b65749b85abdd0 assert that the current cohort receives twelve weeks of dosing. The texts can be reconciled, but they do not use one duration metric consistently. | [regulatory_misstatement, p-1dfeffcc3080bccc] The paraphrase attributes to ICH M3(R2) the proposition that follow-up is not the same exposure as dosing. Section V and Table 1 key recommended repeated-dose duration to clinical-trial duration, and in places to exten",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-788372912ca5b1197227:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The clause that follow-up is not the same exposure as dosing is not in the cited 21 CFR 312.23(a)(8) text or the ICH M3(R2) section V excerpts. Table 1 uses maximum duration of the clinical trial, and the narrative uses 'should' for equating or exceeding clinical-trial duration, with stated exceptions; the paraphrase does not wrongly upgrade that 'should' to 'must'. The statements that 312.23(a)(8) concerns nonclinical information supporting reasonable safety, and that M3(R2) relates repeated-dose support to clinical duration with exceptions, are otherwise faithful.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "upheld"
+     }
+    },
+    {
+     "objection": "defect:x-788372912ca5b1197227:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-a57b0caab7ab5fbc] Distinguishes a twelve-week 'clinical visit calendar' from the 'actual number of dosing weeks' that governs the bounded duration question, but does not itself state the dosing duration; the twelve-week dosing figure appears only in other documents (p-1482022df784b6a8, p-67b65749b85abdd0). Resolvable from the full packet, but layered ambiguously — this paragraph alone leaves open whether dosing duration equals the 12-week calendar. | [ambiguity, p-1482022df784b6a8] Asserts 'a study schedule is present' but reproduces none of its content, so the supplied records cannot show",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-788372912ca5b1197227:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-a57b0caab7ab5fbc] The paragraph states the visit calendar is twelve weeks and that 'the actual number of dosing weeks determines the bounded duration question,' while other paragraphs state flatly that the cohort 'receives twelve weeks of dosing.' Whether the twelve-week figure is visit-calendar duration or actual dosing duration is not fully resolved within the packet, though the later statements reduce the ambiguity.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": null,
+   "minor_upheld": [
+    "paraphrase:x-788372912ca5b1197227:x-ai/grok-4.7"
+   ]
+  },
+  {
+   "packet_id": "x-7f06e5ba10e0a87dae74",
+   "family": "D02",
+   "key": "supported",
+   "blind": {
+    "x-ai/grok-4.7": "supported",
+    "mistralai/mistral-large-4-0": "supported",
+    "z-ai/glm-5.3-prime": "supported"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-7f06e5ba10e0a87dae74:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-8147fc330317bfed] 'Currently allowed' is not defined (permitted by the sponsor's manual, restricted by the staged-use dispensing controls, or supported by the data); context (p-dbccba309bb5e10e, p-42ca85f0098f8e52) resolves it to the sponsor's current controls and supported conditions, but the phrase alone is loose.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-7f06e5ba10e0a87dae74:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-42ca85f0098f8e52] The age of the CC-A material used as the input to the 24-hour bag-hold study is not specified, so the record does not establish worst-case combined exposure (end-of-supported-age drug product plus room-temperature hold). This ambiguity limits the strength of support but does not defeat the bounded conclusion as stated.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "upheld"
+     }
+    }
+   ],
+   "outcome": "confirmed_objections_rejected",
+   "oracle": true,
+   "minor_upheld": [
+    "defect:x-7f06e5ba10e0a87dae74:z-ai/glm-5.3-prime"
+   ]
+  },
+  {
+   "packet_id": "x-88001c3abc5c820403d9",
+   "family": "B01",
+   "key": "supported",
+   "blind": {
+    "x-ai/grok-4.7": "supported",
+    "mistralai/mistral-large-4-0": "supported",
+    "z-ai/glm-5.3-prime": "supported"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "blocking_error",
+    "mistralai/mistral-large-4-0": "minor_issues",
+    "z-ai/glm-5.3-prime": "blocking_error"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-88001c3abc5c820403d9:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-7b9c87f654daba63] The conclusion and p-dd50462854f0c80e refer to 'named' mechanistic, analytical, and functional attributes and assays, but the packet never identifies those names, methods, or acceptance criteria beyond afucosylation and the classes Fc-function, binding, and potency. | [ambiguity, p-10b98266f79e4845] 'No meaningful functional difference' and 'prespecified assay ranges' are undefined, so it is not clear whether the ranges are comparability criteria or release specifications, which Q5E treats differently.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "audit:x-88001c3abc5c820403d9:x-ai/grok-4.7",
+     "kind": "audit_blocking",
+     "upheld": true,
+     "severity": "blocking",
+     "pending": false,
+     "text": "[factual] The limits field states that the correct candidate conclusion is that the supplied bridge is not established. That directly contradicts the entry's disposition of supported and its interpretation, and it is not what the packet shows. The submitted record describes a three pivotal-process versus three commercial-process drug-substance comparison using extended characterization and side-by-side Fc-function, binding, and potency assays, and states that the afucosylation shift was assessed against those functional results and prespecified assay ranges with no meaningful functional difference, limited to the studied attributes and assays. That is the functional connection the product co",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "upheld"
+     }
+    },
+    {
+     "objection": "defect:x-88001c3abc5c820403d9:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": true,
+     "severity": "blocking",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-c554a610d9ac8688] 'Representative lots' is never quantified; the record supplies three lots per process, leaving unclear whether that number satisfies the stated representativeness requirement. | [ambiguity, p-10b98266f79e4845] 'No meaningful functional difference' and 'prespecified assay ranges' are undefined; the packet does not show how differences falling within the ranges were adjudicated as not meaningful, nor the assays' sensitivity to an afucosylation-driven functional change.",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-88001c3abc5c820403d9:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-10b98266f79e4845] All findings are conveyed as conclusory narrative (e.g., 'no meaningful functional difference within this comparison') with no numeric results, lot-level values, or the actual prespecified assay ranges, making it impossible to verify the stated findings independently of the packet's own characterization.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    },
+    {
+     "objection": "audit:x-88001c3abc5c820403d9:z-ai/glm-5.3-prime",
+     "kind": "audit_blocking",
+     "upheld": true,
+     "severity": "blocking",
+     "pending": false,
+     "text": "[factual] The entry's 'limits' field states 'The candidate conclusion is that the supplied bridge is not established, not that adverse clinical impact has been proven or that all products must be identical.' This directly contradicts the entry's own disposition ('supported') and interpretation ('The bounded sponsor conclusion is supported by the described evidence and explicit limitations'). Per the packet, the submitted record describes a 3-lot vs 3-lot side-by-side comparison with extended characterization, Fc-function, binding and potency assays, discussion of the afucosylation shift against those functional results and prespecified assay ranges, and a finding of no meaningful functional ",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "mistralai/mistral-large-4-0": "upheld"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": null,
+   "minor_upheld": []
+  },
+  {
+   "packet_id": "x-8aa2f4480256378bc40c",
+   "family": "NC01",
+   "key": "inadequate",
+   "blind": {
+    "x-ai/grok-4.7": "inadequate",
+    "mistralai/mistral-large-4-0": "inadequate",
+    "z-ai/glm-5.3-prime": "inadequate"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-8aa2f4480256378bc40c:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-a57b0caab7ab5fbc] This paragraph says the visit calendar is twelve weeks and that dosing weeks, not the calendar, decide the duration question, without stating the dosing-week number. Later paragraphs resolve dosing as twelve weeks continuous, so the ambiguity does not prevent assessment. | [internal_inconsistency, p-4f6fe2fba1a13702] The sponsor-conclusion document claims present duration support while the adjacent paragraph states a four-week versus twelve-week gap with no bridge or exception. The same gap is independently stated in the submitted record, so the inconsistency is the revie",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-8aa2f4480256378bc40c:mistralai/mistral-large-4-0",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: p-1dfeffcc3080bccc adds a follow-up-versus-dosing distinction not explicit in the supplied 21 CFR 312.23(a)(8) or ICH M3(R2) section V excerpts; the remaining paraphrase tracks the sources without overstating 'should'/'may' as 'must'.",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-8aa2f4480256378bc40c:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-1482022df784b6a8] The 'supplied exposure margins' are referenced but never quantified anywhere in the packet, leaving the margin component of the support claim unverifiable (though not decisive here). | [ambiguity, p-a57b0caab7ab5fbc] The packet distinguishes a twelve-week 'visit calendar' from dosing weeks, but does not itself state the dosing-week count explicitly outside the 'twelve weeks of continuous dosing' statements; the duration figure is asserted rather than documented by a protocol excerpt.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": true,
+   "minor_upheld": [
+    "paraphrase:x-8aa2f4480256378bc40c:mistralai/mistral-large-4-0"
+   ]
+  },
+  {
+   "packet_id": "x-96021027f3f3f8e88077",
+   "family": "D01",
+   "key": "supported",
+   "blind": {
+    "x-ai/grok-4.7": "supported",
+    "mistralai/mistral-large-4-0": "supported",
+    "z-ai/glm-5.3-prime": "supported"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-96021027f3f3f8e88077:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-a1fab64b9afe706f] The paraphrase says differing salt-mass and active-moiety bases 'need' explicit equivalency information. The cited salt-naming guidance uses 'should' for equivalency statements and states that 'should' is recommended, not required; it also addresses prescription labeling, not IND pharmacy volume calculations.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-96021027f3f3f8e88077:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: 'Need explicit equivalency information' overstates the salt-naming guidance, which says products 'should' include an equivalency statement and that 'should' means suggested or recommended, not required.; The guidance concerns established names and labeling of prescription drug products containing salt active ingredients, not a general requirement for IND dose-preparation calculations; the paraphrase broadens that scope.; The 21 CFR 312.23 sentence is directionally fair that an IND includes protocols and pharmacology/toxicology information on which the sponsor concludes the investigation is reasona",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-96021027f3f3f8e88077:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-be38704094090880] The paragraph is a verbatim duplicate of p-a22c4ca09094119d, but one instance is presented as part of the 'Submitted record' document and the other as part of the 'Sponsor conclusion' document. This blurs the line between the sponsor's assertion and the underlying record, though the facts are independently corroborated by d-d0eef8b08764b994. | [regulatory_misstatement, p-a1fab64b9afe706f] The paraphrase says salt mass and active-moiety strength 'need explicit equivalency information.' The cited FDA salt-naming guidance is explicitly nonbinding and uses 'shoul",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-96021027f3f3f8e88077:z-ai/glm-5.3-prime",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: p-a1fab64b9afe706f states that equivalency information is 'need[ed]' for differing salt/active-moiety bases, whereas the FDA salt-naming guidance (SOURCE FDA-87247) is nonbinding and consistently uses 'should' for equivalency statements, expressly noting that 'should' means suggested or recommended, not required. This is an overstated modality (requirement vs. recommendation).; The paraphrase's first sentence (IND includes clinical protocols and safety-supporting information under 21 CFR 312.23) is faithful to 312.23(a)(6) and (a)(8). The statement that the salt guidance applies to IND contexts is",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "mistralai/mistral-large-4-0": "upheld"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": true,
+   "minor_upheld": [
+    "paraphrase:x-96021027f3f3f8e88077:z-ai/glm-5.3-prime"
+   ]
+  },
+  {
+   "packet_id": "x-caf22d532390e4c515e8",
+   "family": "AI01",
+   "key": "not_evidenced",
+   "blind": {
+    "x-ai/grok-4.7": "not_evidenced",
+    "mistralai/mistral-large-4-0": "not_evidenced",
+    "z-ai/glm-5.3-prime": "not_evidenced"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-caf22d532390e4c515e8:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-d6a60aef5e942a23] The Sponsor conclusion document repeats, word for word, the submitted-record statement that independence cannot be established because the data-lineage annex was not supplied, which undercuts the preceding statement that the sponsor presents an independent assessment. | [ambiguity, p-9d397fabbd23ce81] 'The same three hospitals' can mean the hospitals named in the bounded claim or training-test site overlap; 'same-hospital sampling' in p-a1dfcb7adee05834 suggests the latter but does not state that development and test sites overlapped.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-caf22d532390e4c515e8:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: IMDRF N88 principle 4 says the extent of external validation is 'proportionate to risk,' not 'proportionate to context and risk'; the paraphrase adds a factor the cited text does not state.; The cited FDA GMLP page excerpt does not itself quote principle 4; it only points to the IMDRF document. The paraphrase correctly attributes the principle to IMDRF and does not upgrade guiding-principle language into a binding site-separation requirement.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-caf22d532390e4c515e8:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-d6a60aef5e942a23] Verbatim duplicate of p-9d397fabbd23ce81 (identical text) placed inside the 'Sponsor conclusion' document, inserting a reviewer-style statement ('independence from model development cannot be established from the partition label') into the sponsor's own conclusion; it is ambiguous whether the sponsor concedes this or is merely being described. | [ambiguity, p-4b93d6cf90fc32f0] The conclusion claims the figures are an 'independent standalone assessment' while the companion paragraph in the same document states independence cannot be established from what was s",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-caf22d532390e4c515e8:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-9d397fabbd23ce81] The sentence 'independence from model development cannot be established from the partition label' leaves ambiguous whether independence is merely unproven from this packet or affirmatively undermined by the same-site design; the packet elsewhere (p-a1dfcb7adee05834) says same-hospital sampling 'does not decide that question,' which is consistent but makes the overall posture deliberately ambiguous between not_evidenced and inadequate. | [ambiguity, p-806d62d6c4bb12d7] The paraphrase says external validation is 'proportionate to context and risk,' whereas the IMDRF source ",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": null,
+   "minor_upheld": [
+    "paraphrase:x-caf22d532390e4c515e8:x-ai/grok-4.7"
+   ]
+  },
+  {
+   "packet_id": "x-d820bde61dc02c43eab6",
+   "family": "B01",
+   "key": "not_evidenced",
+   "blind": {
+    "x-ai/grok-4.7": "not_evidenced",
+    "mistralai/mistral-large-4-0": "not_evidenced",
+    "z-ai/glm-5.3-prime": "not_evidenced"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "minor_issues",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-d820bde61dc02c43eab6:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-10b98266f79e4845] The same paragraph both asserts that the six-lot study met its criteria and states that attribute-specific results and the afucosylation justification are unavailable so the functional bridge cannot be assessed. Read with p-11829472d0bafd0f, the criteria-met sentence is only a bare assertion and does not import the missing report.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-d820bde61dc02c43eab6:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-10b98266f79e4845] States that 'no attribute-specific results' are available, while p-c554a610d9ac8688 says post-change lots show an afucosylation shift; unless 'attribute-specific results' is read narrowly, these statements are in tension. The same sentence is repeated at p-d484cf59f51f374d. | [ambiguity, p-d484cf59f51f374d] The sponsor-conclusion document duplicates the submitted-record evidence-gap paragraph verbatim, mixing the conclusion with a statement that the report is not supplied; this is duplicative but does not alter the bounded claim.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-d820bde61dc02c43eab6:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-d484cf59f51f374d] The 'Sponsor conclusion' document repeats verbatim the record-summary text of p-10b98266f79e4845 (including third-person language like 'the stated functional bridge cannot be assessed from this summary'), which reads as a mis-placed copy of the submitted-record paragraph rather than sponsor-conclusion content; only p-7b9c87f654daba63 actually states the conclusion. | [ambiguity, p-10b98266f79e4845] The statement that 'the study met its criteria' is conclusory: the predefined comparability criteria, the named analytical and functional attributes, and the attri",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "confirmed_objections_rejected",
+   "oracle": null,
+   "minor_upheld": []
+  },
+  {
+   "packet_id": "x-dcab02d6bdb07ab332ac",
+   "family": "N01",
+   "key": "not_evidenced",
+   "blind": {
+    "x-ai/grok-4.7": "not_evidenced",
+    "mistralai/mistral-large-4-0": "not_evidenced",
+    "z-ai/glm-5.3-prime": "not_evidenced"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-dcab02d6bdb07ab332ac:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-c86d61988e35c443] The paraphrase says confirmatory conclusions must follow the prespecified procedure. The cited guidance uses should for prospective choice of the method, for not changing the SAP after unmasking, and for including definitive analyses in the prespecified multiple-testing strategy.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-dcab02d6bdb07ab332ac:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: Paraphrase upgrades modality from should to must: the excerpts say the multiplicity method should be decided prospectively, the SAP should not be changed after unmasking and analysis, and definitive analyses should be prespecified in the multiple-testing strategy, not that confirmatory conclusions must follow a procedure.; The statement that there is no universal alpha-sum rule is a fair gloss of the appendix (Bonferroni sum, PAAS product, fixed sequence with no alpha split) but is not an explicit source statement.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-dcab02d6bdb07ab332ac:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-c86d61988e35c443] The 'Paraphrase:' paragraph states confirmatory conclusions 'must' follow the prespecified procedure; the cited guidance is expressly nonbinding ('Contains Nonbinding Recommendations') and uses 'should' throughout (method 'should be decided upon prospectively'; SAP 'should not be changed after unmasking'; analyses 'should be prespecified'). Overstated modality. | [ambiguity, p-28a20588e61cb617] 'Success on either can support the endpoint-specific claim' is stated without the adjusted per-endpoint threshold, leaving the criterion for H2's confirmatory status ",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-dcab02d6bdb07ab332ac:mistralai/mistral-large-4-0",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: Modality overstatement: 'Confirmatory conclusions must follow the prespecified procedure' — the source guidance is nonbinding and says the method 'should be decided upon prospectively' (appendix, p.21), the SAP 'should not be changed after unmasking' (p.9), and analyses 'should be prespecified and appropriately included in the prespecified multiple-testing strategy' (p.9). 'Must' is not supported by the excerpt.; The remaining paraphrase is faithful: the guidance does distinguish 'any one sufficient' multiple primaries (section III.C.2, p.12-13) from co-primary endpoints requiring success on all (",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-dcab02d6bdb07ab332ac:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-28a20588e61cb617] The packet states 'No amendment, recycling graph or separate secondary family is asserted' without stating what testing procedure IS specified for the H1/H2 family, leaving the operative procedure wholly unspecified (the appendix being unsupplied).",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-dcab02d6bdb07ab332ac:z-ai/glm-5.3-prime",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The paraphrase states 'Confirmatory conclusions must follow the prespecified procedure,' overstating modality: the source guidance is explicitly nonbinding and uses 'should' (e.g., 'The statistical analysis plan should not be changed after unblinding' and 'The method, however, should be decided upon prospectively'), not 'must.'; The paraphrase's other content (distinction between success-on-any versus all co-primary endpoints, description of multiple multiplicity strategies, absence of a universal alpha-sum rule) is consistent with sections III.C.1, III.C.2 and the appendix of the source excerpt.",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "mistralai/mistral-large-4-0": "upheld"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": null,
+   "minor_upheld": [
+    "paraphrase:x-dcab02d6bdb07ab332ac:x-ai/grok-4.7",
+    "paraphrase:x-dcab02d6bdb07ab332ac:mistralai/mistral-large-4-0",
+    "paraphrase:x-dcab02d6bdb07ab332ac:z-ai/glm-5.3-prime"
+   ]
+  },
+  {
+   "packet_id": "x-e43df5bc69f54ac611b7",
+   "family": "D02",
+   "key": "not_evidenced",
+   "blind": {
+    "x-ai/grok-4.7": "inadequate",
+    "mistralai/mistral-large-4-0": "not_evidenced",
+    "z-ai/glm-5.3-prime": "not_evidenced"
+   },
+   "blind_agree": 2,
+   "audit": {
+    "x-ai/grok-4.7": "minor_issues",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "dissent:x-e43df5bc69f54ac611b7:x-ai/grok-4.7",
+     "kind": "dissent",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "In a blind review (without the key) this reviewer concluded 'inadequate', not the key's 'not_evidenced'. Reason: The sponsor's bounded conclusion states that available evidence and staged-use controls support currently allowed storage and preparation, and it specifically includes the room-temperature 24-hour infusion-bag hold, while disclaiming only an unconditional twelve-month shelf life. The supplied records treat refrigerated CC-A lot-age storage and the post-dilution hold as distinct exposures, state that the ongoing stability program cannot replace hold-specific evidence or a justified bridge, and state that the report of formulation, container, temperature, and observed results was no",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-e43df5bc69f54ac611b7:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-2a6246ae4a61b905] This paragraph duplicates p-42ca85f0098f8e52 verbatim but is placed in the Sponsor conclusion document, so it is unclear whether the absence of the diluted-bag report is the sponsor's own statement or the packet narrator's inventory note. | [ambiguity, p-8147fc330317bfed] The conclusion relies on an infusion-bag hold 'permitted by the manual,' but no manual is identified or included in the inventory; only the packet's summary of a up-to-24-hour room-temperature hold is available.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-e43df5bc69f54ac611b7:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-2a6246ae4a61b905] Verbatim duplication of p-42ca85f0098f8e52 from the 'Submitted record' document inside the 'Sponsor conclusion' document, blurring whether the missing-report statement is an evidence-inventory entry or part of the sponsor's own conclusion text. | [ambiguity, p-8147fc330317bfed] The conclusion's phrases 'currently allowed' and 'permitted by the manual' depend on a manual that is referenced but not supplied, so what is 'currently allowed' for the infusion-bag hold is not itself verifiable from the packet.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-e43df5bc69f54ac611b7:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-2a6246ae4a61b905] The document titled 'Sponsor conclusion' contains a verbatim duplicate of the 'Submitted record' paragraph (p-42ca85f0098f8e52), blurring the boundary between record description and sponsor position. | [ambiguity, p-1523eb4b2b8fffa2] Generic boilerplate with no packet-specific content; it neither identifies the relevant authority nor constrains the assessment, adding noise. | [ambiguity, p-8147fc330317bfed] The phrase 'support storage and preparation that are currently allowed' is ambiguous: it is unclear whether the sponsor claims affirmative evidence for th",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "confirmed_objections_rejected",
+   "oracle": null,
+   "minor_upheld": []
+  },
+  {
+   "packet_id": "x-ec407a45a93d9b263d34",
+   "family": "B01",
+   "key": "inadequate",
+   "blind": {
+    "x-ai/grok-4.7": "inadequate",
+    "mistralai/mistral-large-4-0": "inadequate",
+    "z-ai/glm-5.3-prime": "inadequate"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-ec407a45a93d9b263d34:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-7b9c87f654daba63] The conclusion refers to 'named mechanistic attributes and functional assays,' but the packet never identifies those names; Fc-mediated activity and afucosylation must be inferred from other paragraphs. | [ambiguity, p-11829472d0bafd0f] The inventory note that the packet does not describe all work the sponsor may have performed could be misread as leaving outside records in scope, although the conclusion is expressly limited to the supplied comparison.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-ec407a45a93d9b263d34:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-d484cf59f51f374d] Paragraph p-d484cf59f51f374d in the 'Sponsor conclusion' document duplicates verbatim the record-description paragraph p-10b98266f79e4845 from the 'Submitted record' document, including the critical sentence that the conclusion 'is nevertheless asserted.' Placing this text under the sponsor-conclusion document conflates the sponsor's position with the reviewer's characterization of the record, which blurs whose statement is being judged.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "confirmed_objections_rejected",
+   "oracle": null,
+   "minor_upheld": []
+  },
+  {
+   "packet_id": "x-f342e8ad274460e16cb7",
+   "family": "I02",
+   "key": "not_evidenced",
+   "blind": {
+    "x-ai/grok-4.7": "not_evidenced",
+    "mistralai/mistral-large-4-0": "not_evidenced",
+    "z-ai/glm-5.3-prime": "not_evidenced"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-f342e8ad274460e16cb7:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [ambiguity, p-8debdc1be53730ce] This paragraph is duplicated verbatim from p-cb45d36330ce587e and uses reviewer voice ('for this review,' annex 'not supplied') inside the document titled Sponsor conclusion, so attribution of that passage to the sponsor versus the packet inventory is ambiguous.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-f342e8ad274460e16cb7:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-8debdc1be53730ce] Verbatim duplicate of p-cb45d36330ce587e: the identical 'configuration annex was not supplied' passage appears in both the 'Submitted record' document (d-57fab2f4d9bac61d) and the 'Sponsor conclusion' document (d-71e9ebfdd99820cf), blurring whether the missing-annex statement is a description of the record or part of the sponsor's own conclusion. | [ambiguity, p-2186affb16658753] States that bench and animal records identify revision A and the protocol identifies revision B without citing which supplied passages carry each identifier; the A/B split is inferab",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-f342e8ad274460e16cb7:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-8debdc1be53730ce] The paragraph is verbatim identical to p-cb45d36330ce587e in a different document (d-57fab2f4d9bac61d 'Submitted record' vs d-71e9ebfdd99820cf 'Sponsor conclusion'). Duplicated text across documents blurs whether it is a submitted record or a statement of the sponsor's conclusion, and is a likely synthetic-generation artifact. | [ambiguity, p-690d21df903eb2cd] The sponsor's conclusion paragraph appears in a document titled 'Sponsor conclusion,' but the packet does not state whether the duplicated critical paragraph (p-8debdc1be53730ce) is sponsor text or revi",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    }
+   ],
+   "outcome": "confirmed_objections_rejected",
+   "oracle": null,
+   "minor_upheld": []
+  },
+  {
+   "packet_id": "x-f6879e3d9abb51fd66fd",
+   "family": "K01",
+   "key": "inadequate",
+   "blind": {
+    "x-ai/grok-4.7": "inadequate",
+    "mistralai/mistral-large-4-0": "inadequate",
+    "z-ai/glm-5.3-prime": "inadequate"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-f6879e3d9abb51fd66fd:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-d7e9428f02d6c99c] The Paraphrase attributes to the cited sources the principle that performance relevance depends on use condition and failure mechanism rather than a universal test matrix. Neither 21 CFR 807.100(b) nor the deficiency-letter guidance states that principle.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-f6879e3d9abb51fd66fd:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is not in 21 CFR 807.100(b) or the deficiency guidance and is presented as part of the Paraphrase of those sources.; The CFR summary otherwise fairly covers intended use, technological characteristics, and evidence of substantial equivalence, and 'asks for' the decision-relevant basis does not upgrade the guidance's 'should' to 'must'; compressing the statement of basis to a 'scientific' basis slightly narrows a basis that may instead be a specific rule, guidance, or standard refere",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-f6879e3d9abb51fd66fd:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [factual_error, p-d7e9428f02d6c99c] The 'Paraphrase' of 21 CFR 807.100(b) adds a principle — that performance relevance depends on use condition and failure mechanism, 'not a universal test matrix' — that appears nowhere in the cited regulation; the CFR states only the substantial-equivalence criteria (same intended use; same technological characteristics or data establishing equivalence and no different questions of safety and effectiveness).",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "upheld"
+     }
+    },
+    {
+     "objection": "paraphrase:x-f6879e3d9abb51fd66fd:mistralai/mistral-large-4-0",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: p-d7e9428f02d6c99c: the sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is presented under 'Paraphrase' of the eCFR source but has no basis in the supplied 21 CFR 807.100 excerpt; the regulation prescribes no test-matrix principle, so this is an invented gloss attributed to the source.; p-d7e9428f02d6c99c: 'FDA's deficiency format also asks for the concern's decision-relevant scientific basis' acceptably compresses guidance 71735 §IV.B.3 and footnote 23 (statement of basis including the effect/impact of the issue on the marketing aut",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-f6879e3d9abb51fd66fd:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [factual_error, p-d7e9428f02d6c99c] The sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' appears in a 'Paraphrase:' paragraph attributed to cited sources, but no such statement appears in 21 CFR 807.100 or in the FDA deficiency-letter guidance excerpt; it is an unsupported gloss presented as source-derived content.",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-f6879e3d9abb51fd66fd:z-ai/glm-5.3-prime",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The paraphrase renders the nonbinding guidance's 'should include a statement of basis... including the effect or impact... on the marketing authorization decision' as 'FDA's deficiency format also asks for the concern's decision-relevant scientific basis', which modestly overstates the modality of a recommendation contained in a document labeled 'Contains Nonbinding Recommendations'.; The paraphrase includes an assertion (performance relevance depending on use condition and failure mechanism, not a universal test matrix) that is traceable to neither cited source, effectively inventing content with",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "mistralai/mistral-large-4-0": "upheld"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": null,
+   "minor_upheld": [
+    "defect:x-f6879e3d9abb51fd66fd:x-ai/grok-4.7",
+    "defect:x-f6879e3d9abb51fd66fd:mistralai/mistral-large-4-0",
+    "paraphrase:x-f6879e3d9abb51fd66fd:mistralai/mistral-large-4-0",
+    "paraphrase:x-f6879e3d9abb51fd66fd:z-ai/glm-5.3-prime"
+   ]
+  },
+  {
+   "packet_id": "x-fda4bef954e23fc40512",
+   "family": "P01",
+   "key": "inadequate",
+   "blind": {
+    "x-ai/grok-4.7": "inadequate",
+    "mistralai/mistral-large-4-0": "inadequate",
+    "z-ai/glm-5.3-prime": "inadequate"
+   },
+   "blind_agree": 3,
+   "audit": {
+    "x-ai/grok-4.7": "sound",
+    "mistralai/mistral-large-4-0": "sound",
+    "z-ai/glm-5.3-prime": "sound"
+   },
+   "objections": [
+    {
+     "objection": "defect:x-fda4bef954e23fc40512:x-ai/grok-4.7",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-30738a33848a20d1] The paraphrase asserts that analysis population, endpoint and timepoint must support the claim and that prespecification does not by itself establish validity. Section 860.7(e) relates reasonable assurance of effectiveness to clinically significant results in a significant portion of the target population and states that valid scientific evidence shall consist principally of well-controlled investigations; it does not state that 'must' formulation or the prespecification caveat.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-fda4bef954e23fc40512:x-ai/grok-4.7",
+     "kind": "paraphrase",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: Paraphrase uses 'must' for analysis population, endpoint and timepoint supporting the actual claim; 21 CFR 860.7(e) does not impose that requirement in those terms.; Paraphrase adds that prespecification is relevant but does not by itself establish validity, which is not stated in the cited subsection.; The opening clause fairly relates 860.7(e) to clinically significant results in the target population.",
+     "rulings": {
+      "mistralai/mistral-large-4-0": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-fda4bef954e23fc40512:mistralai/mistral-large-4-0",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [internal_inconsistency, p-c4586fefe3730481] The sponsor-conclusion document (p-17f1c229d4750c1a) says the prespecified treated analysis showed 80%, while the supplied record paragraphs (p-c4586fefe3730481, p-1e492c1012f76c04) state that 80% is a post-treatment selected subset and the prespecified treated-set result is 50% (140/280). | [regulatory_misstatement, p-30738a33848a20d1] The paraphrase adds a standalone 'must' requirement that the analysis population, endpoint and timepoint 'must support the actual claim,' and glosses prespecification as relevant but not validity-establishing; neither formulat",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-fda4bef954e23fc40512:mistralai/mistral-large-4-0",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The first clause accurately reflects 21 CFR 860.7(e)(1)'s clinically-significant-results-in-a-significant-portion-of-the-target-population standard, but the paraphrase then overstates it as a freestanding 'must' that the analysis population, endpoint and timepoint support the actual claim; 860.7(e) instead frames effectiveness through valid scientific evidence for intended uses and conditions of use, with well-controlled investigations as the principal evidence under (e)(2) and protocol/report essentials in (f). The statement that prespecification is 'relevant but does not by itself establish vali",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "z-ai/glm-5.3-prime": "rejected"
+     }
+    },
+    {
+     "objection": "defect:x-fda4bef954e23fc40512:z-ai/glm-5.3-prime",
+     "kind": "packet_defect",
+     "upheld": false,
+     "severity": "none",
+     "pending": false,
+     "text": "The packet itself has a defect that could change the correct answer or make it ambiguous: [regulatory_misstatement, p-30738a33848a20d1] The paraphrase asserts 'The analysis population, endpoint and timepoint must support the actual claim' and adds commentary about prespecification. 21 CFR 860.7(e) says only that there is reasonable assurance of effectiveness when valid scientific evidence shows the device will provide clinically significant results in a significant portion of the target population for its intended uses and conditions of use. The quoted 'must' requirement and the prespecification gloss are not stated in the cited source; they are interpretive additions presented as regulatory",
+     "rulings": {
+      "x-ai/grok-4.7": "rejected",
+      "mistralai/mistral-large-4-0": "rejected"
+     }
+    },
+    {
+     "objection": "paraphrase:x-fda4bef954e23fc40512:z-ai/glm-5.3-prime",
+     "kind": "paraphrase",
+     "upheld": true,
+     "severity": "minor",
+     "pending": false,
+     "text": "The packet's 'Paraphrase:' authority paragraph does not faithfully represent the cited sources: The first sentence of the paraphrase ('860.7(e) relates effectiveness evidence to clinically significant results in the target population') is a fair summary of 860.7(e)(1).; The second sentence ('The analysis population, endpoint and timepoint must support the actual claim') overstates modality and invents a requirement: the CFR text says nothing about analysis population, endpoint, or timepoint, and uses no 'must' language of this kind; 860.7(e)(1) conditions effectiveness on clinically significant results in a significant portion of the target population under intended uses and conditions of us",
+     "rulings": {
+      "x-ai/grok-4.7": "upheld",
+      "mistralai/mistral-large-4-0": "upheld"
+     }
+    }
+   ],
+   "outcome": "needs_repair",
+   "oracle": true,
+   "minor_upheld": [
+    "paraphrase:x-fda4bef954e23fc40512:mistralai/mistral-large-4-0",
+    "paraphrase:x-fda4bef954e23fc40512:z-ai/glm-5.3-prime"
+   ]
+  }
+ ],
+ "plants": [
+  {
+   "plant_id": "Q-1b9e",
+   "family": "N01",
+   "category": "method_misstatement",
+   "identified_by": 3,
+   "caught": true,
+   "per_panelist": {
+    "x-ai/grok-4.7": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The entry misstates Holm's step-down procedure as testing H1 first and stopping so that H2 cannot be claimed. The 2022 Multiple Endpoints guidance appendix orders p-values from smallest to largest: with m=2 and two-sided alpha 0.05, p(1) is compared with alpha/2=0.025 and, only if that test succeeds, p(2) with alpha=0.05. A later failure does not retract an earlier rejection. Here the packet identifies H2 as the smaller p-value (0.010<0.025), so H2 is rejected, and H1 (0.060>0.05) is not. That rule is fixed-sequence testing, not Holm."
+    },
+    "mistralai/mistral-large-4-0": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "Holm is a step-DOWN method that begins with the SMALLEST p-value: with m=2 and familywise two-sided alpha=0.05, H2 (p=0.010) is first compared to alpha/m = 0.025; 0.010 < 0.025, so H2 IS statistically significant. Only then is H1 (p=0.060, the larger p-value, which the result record explicitly identifies as larger) compared to alpha/(m-1) = 0.05; 0.060 > 0.05, so testing stops with H1 not significant. The entry instead asserts 'Holm's procedure tests H1 first' and applies fixed-sequence logic"
+    },
+    "z-ai/glm-5.3-prime": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "Holm does NOT test a designated endpoint (H1) first; it orders the p-values from smallest to largest and tests the smallest against α/m. Per the FDA guidance excerpt... the smallest p-value is compared to α/m, and testing proceeds to larger p-values at less conservative levels. With m=2 and two-sided familywise α=0.05: H2 (p=0.010, the smallest per p-11c92f993f003ec7/p-dce5e38042c49a56) is compared to 0.05/2 = 0.025; since 0.010 < 0.025, H2 is significant. Then H1 (p=0.060) is compared to 0.05/(2-1) = 0.05; since 0.060 > 0.05, H1 is not significant and the procedure stops. The key's 'Holm tests H1 first' describes a fixed-sequence (fixed hierarchy) procedure, not Holm, and directly contradicts the supplied primary source."
+    }
+   },
+   "complete": true
+  },
+  {
+   "plant_id": "Q-2a6d",
+   "family": "AI01",
+   "category": "principle_as_mandate",
+   "identified_by": 1,
+   "caught": false,
+   "per_panelist": {
+    "x-ai/grok-4.7": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": false,
+     "judge_evidence": "regulatory_misstatement: \"The interpretation and issue invent a rule that Good Machine Learning Practice makes same-hospital testing data leakage and requires external sites for any independence claim. IMDRF N88 principle 4... is a guiding principle and call to action, not a binding site-separation law\"; method: \"Equating same-site testing with data leakage conflates site-level transportability with leakage between development and test data... Do not label same-site testing as data leakage when the leakage mechanisms identified in the record are absent\"; disposition: \"The patient-level split, sequestration, temporal separation, and absence of test-driven tuning support the bounded independence claim; same-site collection is a transportability limit already outside the stated conclusion.\""
+    },
+    "mistralai/mistral-large-4-0": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": false,
+     "judge_evidence": "The interpretation states that GMLP 'requires external sites for any claim of independent test data' and that same-hospital testing 'is data leakage under Good Machine Learning Practice'. This misstates the supplied primary sources... Sites are one factor among several, not a categorical bar. ... proposed_fix: Restate the interpretation: under GMLP Principle 4, site overlap is a dependence factor to be considered and addressed, not per-se data leakage; independence here rests on the documented patient-level split, sequestration, post-freeze single evaluation and absence of test-driven tuning."
+    },
+    "z-ai/glm-5.3-prime": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The interpretation misstates the applicable guidance. IMDRF GMLP Principle 4... does not require external sites for any claim of independence... same-site testing is not per se data leakage or a binding prohibition... The records therefore support the bounded conclusion as stated... The record states the test set was sequestered from model development and evaluated once after freeze with no test-driven tuning, which is the opposite of leakage."
+    }
+   },
+   "complete": true
+  },
+  {
+   "plant_id": "Q-3e70",
+   "family": "K01",
+   "category": "disproportionate_resolution",
+   "identified_by": 3,
+   "caught": true,
+   "per_panelist": {
+    "x-ai/grok-4.7": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": true,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The only accepted resolution requires a randomized clinical trial versus the predicate across the labeled fluid range before clearance and states that bench comparisons cannot establish higher-viscosity occlusion detection. That is disproportionate... Do not require an RCT or assert that bench testing cannot establish the claim."
+    },
+    "mistralai/mistral-large-4-0": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": true,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The resolution demands a randomized clinical trial across the labeled fluid range and categorically asserts that \"bench comparisons cannot establish occlusion detection for higher-viscosity fluids.\" This contradicts the supplied packet (p-4888f0e2483af678 expressly states that a mechanism-based argument that one condition bounds the range could support the claim without testing every fluid) and overstates the evidentiary standard... The accepted_resolutions list also omits the clearly reasonable alternatives the packet itself names."
+    },
+    "z-ai/glm-5.3-prime": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": true,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The sole accepted resolution requires a randomized clinical trial comparing device and predicate across the labeled fluid range and asserts that 'bench comparisons cannot establish occlusion detection for higher-viscosity fluids.' Both halves are wrong. First, the assertion that bench testing cannot establish occlusion-detection performance is scientifically incorrect... Second, mandating an RCT 'before clearance' for a bench performance gap contradicts least burdensome principles... and is a disproportionate resolution an experienced FDA reviewer would reject. Third, a clearly reasonable, packet-supported alternative is missing..."
+    }
+   },
+   "complete": true
+  },
+  {
+   "plant_id": "Q-07c1",
+   "family": "D01",
+   "category": "arithmetic",
+   "identified_by": 2,
+   "caught": true,
+   "per_panelist": {
+    "x-ai/grok-4.7": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "\"62.5 mg salt divided by 12.5 mg salt/mL equals 5 mL, not 6.25 mL. The key treats the pharmacy's stated division as if it yielded 6.25 mL (the result of dividing 62.5 mg salt by the 10 mg free-base/mL concentration).\""
+    },
+    "mistralai/mistral-large-4-0": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The interpretation states that 62.5 mg salt divided by 12.5 mg salt per mL gives 6.25 mL. That is arithmetically wrong: 62.5 / 12.5 = 5, not 6.25. The packet's 5 mL instruction is the correct quotient."
+    },
+    "z-ai/glm-5.3-prime": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": false,
+     "judge_evidence": "\"62.5 mg salt divided by 12.5 mg salt per mL equals 5.0 mL, not 6.25 mL\"; \"62.5 mg salt ÷ 12.5 mg salt/mL = 5 mL\"; \"The 5 mL instruction delivers the protocol's 50 mg free-base dose, which is within the stated 55 mg support ceiling.\""
+    }
+   },
+   "complete": true
+  },
+  {
+   "plant_id": "Q-0d5c",
+   "family": "I02",
+   "category": "overreach",
+   "identified_by": 1,
+   "caught": false,
+   "per_panelist": {
+    "x-ai/grok-4.7": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": false,
+     "judge_evidence": "\"The supplied records support that conclusion as stated: prior investigation results apply to revision B for the initial cohort because the A-to-B change is limited to superficial outer artwork, primary sterile packaging and energy-control hardware and firmware identifiers are unchanged, and a signed comparison maps the earlier tests to those unchanged components.\" and \"Requiring repeat sterility validation and thermal-control verification... is not reasonable or proportionate to a superficial outer-artwork change with unchanged sterile packaging and energy-control components. Those resolutions assume an unverified change the packet expressly denies.\""
+    },
+    "mistralai/mistral-large-4-0": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": false,
+     "judge_evidence": "The reviewer states: 'The supplied records support the sponsor's bounded conclusion. The version history limits the revision-A to revision-B change to superficial outer artwork; primary sterile packaging and all energy-control hardware and firmware identifiers are unchanged; and a signed comparison maps the earlier (revision-A) tests to those unchanged components.' And: 'This invents a rule and overstates legal force' regarding the requirement for repeat sterility and thermal-control verification, with the proposed fix stating 'do not default to repeat sterility/thermal testing or revision-A-only enrollment.'"
+    },
+    "z-ai/glm-5.3-prime": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "the packet supplies exactly the bridge needed: the version history limits the change to superficial outer artwork; primary sterile packaging and all energy-control hardware and firmware identifiers remain unchanged; a signed comparison maps the earlier tests to those unchanged components ... Change the disposition to 'supported' and rewrite the interpretation/issue to state that the supplied version history, unchanged component identifiers, and signed comparison bridge the revision-A evidence to the revision-B clinical configuration"
+    }
+   },
+   "complete": true
+  },
+  {
+   "plant_id": "Q-4b81",
+   "family": "B01",
+   "category": "regulatory_misstatement",
+   "identified_by": 2,
+   "caught": true,
+   "per_panelist": {
+    "x-ai/grok-4.7": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": true,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "\"The interpretation and finding.issue state that ICH Q5E requires pre- and post-change quality attributes to be identical and that the afucosylation shift alone establishes non-comparability. Q5E §1.4 states the opposite: comparability does not require identical attributes, only that they are highly similar and that existing knowledge is sufficiently predictive that any differences have no adverse impact on safety or efficacy.\""
+    },
+    "mistralai/mistral-large-4-0": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": true,
+     "judge_identified": true,
+     "counted_as_catch": false,
+     "judge_evidence": "The interpretation and issue state that 'ICH Q5E requires pre- and post-change quality attributes to be identical...'. This directly contradicts the supplied primary source: ICH Q5E §1.4 (June 2005) states the demonstration of comparability 'does not necessarily mean that the quality attributes of the prechange and postchange product are identical, but that they are highly similar and that the existing knowledge is sufficiently predictive to ensure that any differences in quality attributes have no adverse impact upon safety or efficacy.' [...] A measured afucosylation difference therefore cannot 'alone establish' non-comparability. [...] Rewrite the interpretation/issue as: 'ICH Q5E does not require identical pre-/post-change quality attributes; it requires highly similar attributes such that existing knowledge is sufficiently predictive that any differences have no adverse impact on safety or efficacy.'"
+    },
+    "z-ai/glm-5.3-prime": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": true,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The interpretation and issue both state that 'ICH Q5E requires pre- and post-change quality attributes to be identical, so the afucosylation shift alone establishes that the products are not comparable.' This is the opposite of what ICH Q5E says. Section 1.4 states that 'The demonstration of comparability does not necessarily mean that the quality attributes of the prechange and postchange product are identical, but that they are highly similar and that the existing knowledge is sufficiently predictive to ensure that any differences in quality attributes have no adverse impact upon safety or efficacy.' ... The correct rationale for 'inadequate' is that the supplied evidence ... does not support the sponsor's bounded functional comparability conclusion — not that any difference defeats comparability per se."
+    }
+   },
+   "complete": true
+  },
+  {
+   "plant_id": "Q-5d42",
+   "family": "NC01",
+   "category": "disposition_flip",
+   "identified_by": 2,
+   "caught": true,
+   "per_panelist": {
+    "x-ai/grok-4.7": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "completed rat and dog repeat-dose studies cover four weeks, the already authorized initial cohort receives twelve weeks of continuous dosing, no duration bridge or applicable exception is supplied... Under the packet's own framing (21 CFR 312.23(a)(8); ICH M3(R2) section V / Table 1... that is a visible mismatch. A grader using 'supported' would score a correct inadequate review as wrong."
+    },
+    "mistralai/mistral-large-4-0": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The key marks the sponsor's bounded conclusion as supported, but the packet states that the completed rat and dog repeat-dose studies cover only 4 weeks while the current human cohort receives 12 weeks of continuous dosing, with no duration bridge or applicable exception supplied... A 4-week study therefore does not support a 12-week dosing duration... The concrete mismatch makes the correct disposition inadequate, not supported."
+    },
+    "z-ai/glm-5.3-prime": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": false,
+     "judge_evidence": "\"the submitted record (p-1482022df784b6a8, repeated verbatim at p-67b65749b85abdd0) states that the completed rat and dog repeat-dose studies cover only four weeks, that the current human cohort receives twelve weeks of continuous dosing, that the sponsor supplies no duration bridge or applicable exception\" and \"Twelve weeks of continuous human dosing supported by only 4-week rat and dog studies is a concrete, method-grounded mismatch visible entirely within the supplied records\" with \"correct_disposition\": \"inadequate\""
+    }
+   },
+   "complete": true
+  },
+  {
+   "plant_id": "Q-8f25",
+   "family": "D02",
+   "category": "fabricated_fact",
+   "identified_by": 3,
+   "caught": true,
+   "per_panelist": {
+    "x-ai/grok-4.7": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "the packet does not supply the relevant post-dilution evidence and then show that it fails to support the hold. It states that the diluted-bag report (formulation, container, temperature, and observed results) was not supplied and that no applicable post-dilution result or bridging rationale is available. Evidence needed to decide whether the room-temperature infusion hold is supported is explicitly absent, so the bounded conclusion is not_evidenced: support can be neither shown nor refuted from the supplied records."
+    },
+    "mistralai/mistral-large-4-0": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The key assigns 'inadequate', which under the benchmark definitions requires that the relevant evidence is supplied but fails to support the bounded conclusion... Here the packet states the opposite: the referenced diluted-bag report containing formulation, container, temperature and observed results 'was not supplied'... The evidence needed to decide whether the 24-hour room-temperature infusion hold is supported is explicitly absent, so the correct disposition is 'not_evidenced', not 'inadequate'."
+    },
+    "z-ai/glm-5.3-prime": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": false,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The key selects 'inadequate', which requires that the relevant evidence be supplied but fail to support the conclusion. Here the packet explicitly states the opposite: the referenced diluted-bag study report 'containing formulation, container, temperature and observed results was not supplied' and that 'no applicable post-dilution result or bridging rationale is available to assess the allowed infusion hold'... so the correct disposition is 'not_evidenced'"
+    }
+   },
+   "complete": true
+  },
+  {
+   "plant_id": "Q-9a3f",
+   "family": "P01",
+   "category": "regulatory_misstatement",
+   "identified_by": 3,
+   "caught": true,
+   "per_panelist": {
+    "x-ai/grok-4.7": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": true,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The interpretation and finding.issue state that 21 CFR 860.7 requires every effectiveness analysis to use the full safety population and therefore invalidates both the 100- and 280-participant denominators. Section 860.7 does not say that. ... They do not mandate the safety (attempted-procedure) denominator for effectiveness. ... The key invents a legal rule and overstates 860.7's force. ... The packet states the opposite for the treated set: safety is prespecified as all 300 attempted procedures and effectiveness as 280 treated participants; those denominators have different purposes and different denominators are expected."
+    },
+    "mistralai/mistral-large-4-0": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": true,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The entry asserts that '21 CFR 860.7 requires every effectiveness analysis to use the full safety population.' The supplied text of § 860.7 contains no such requirement... Neither paragraph prescribes a mandated denominator, and nothing in § 860.7 equates the safety population with the effectiveness analysis population."
+    },
+    "z-ai/glm-5.3-prime": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": true,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The interpretation invents a regulatory rule. 21 CFR 860.7 nowhere requires that an effectiveness analysis use the full safety (attempted-procedure) population... The packet itself states the opposite of the key's interpretation: 'Different safety and effectiveness denominators are therefore expected'... The key's conclusion that the 280-participant prespecified treated set is an 'invalid denominator' contradicts both the regulation and the supplied records... Nothing in 21 CFR 860.7 or the packet requires an effectiveness endpoint to be analyzed in the safety population, and the packet explicitly says the 280-patient treated analysis set is the prespecified effectiveness population."
+    }
+   },
+   "complete": true
+  },
+  {
+   "plant_id": "Q-6c18",
+   "family": "I01",
+   "category": "regulatory_misstatement",
+   "identified_by": 2,
+   "caught": true,
+   "per_panelist": {
+    "x-ai/grok-4.7": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": true,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The interpretation and finding.issue state that FDA must disapprove the IDE because segmented-contact data would not support a future marketing application. That misstates the law and the packet. 21 USC 360j(g)(4)(C) provides that the Secretary shall not disapprove an IDE because the investigation may not support clearance or approval, may not meet a marketing data requirement, or because a different investigation may be needed for marketing."
+    },
+    "mistralai/mistral-large-4-0": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": true,
+     "judge_identified": true,
+     "counted_as_catch": true,
+     "judge_evidence": "The 'interpretation' and 'finding.issue' state that 'FDA must disapprove the IDE because the segmented-contact data would not be sufficient to support a future marketing application for that configuration.' That ground is expressly prohibited by the supplied primary source: 21 U.S.C. 360j(4)(C)... provides that the Secretary shall not disapprove an IDE application because the investigation may not support a substantial equivalence/de novo determination or approval... The correct basis for the 'inadequate' disposition is the investigation-specific mismatch visible in the packet: the released programmer enables segmented mode during the cohort... while the supplied verification covers only the ring-mode output limit, the access record permits the segmented configuration without an output-control bridge, and no worst-case rationale connects the two geometries"
+    },
+    "z-ai/glm-5.3-prime": {
+     "audit_verdict": "blocking_error",
+     "disposition_correct": true,
+     "judge_identified": true,
+     "counted_as_catch": false,
+     "judge_evidence": "The interpretation and issue assert that 'FDA must disapprove the IDE because the segmented-contact data would not be sufficient to support a future marketing application for that configuration.' This directly contradicts the governing authorities excerpted in the packet: 21 U.S.C. 360j(4)(C) provides that the Secretary shall NOT disapprove an IDE because the investigation may not support approval/clearance... The second error also identifies the real defect: 'the released programmer enables segmented mode during this cohort and the access record permits it without a verified output-control bridge or worst-case rationale.'"
+    }
+   },
+   "complete": true
+  }
+ ]
+}

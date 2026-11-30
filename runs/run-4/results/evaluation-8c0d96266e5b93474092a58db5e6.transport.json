@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057773-trtaNwbuqrtM8J7098CL",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1704,
+    "completion_tokens": 708,
+    "total_tokens": 2412,
+    "cost": "0.0095664",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0095664",
+      "upstream_inference_prompt_cost": "0.0024864",
+      "upstream_inference_completions_cost": "0.00708"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 104,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-37eccc92239f06068eb6\",\"disposition\":\"inadequate\",\"summary\":\"The staged six-month lot-age control may constrain refrigerated lot use, but it does not support the separately permitted 24-hour room-temperature hold of a prepared infusion bag. The only submitted 24-hour study tested undiluted material in a sealed glass vial under refrigeration, with no container or condition bridge; therefore, the sponsor's conclusion is inadequate insofar as it includes that infusion-bag hold.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the available evidence and staged-use controls support currently allowed storage and preparation, expressly including the manual's room-temperature infusion-bag hold, while not claiming an unconditional twelve-month shelf life.\",\"issue\":\"The evidence does not adequately support the permitted hold of a prepared, diluted infusion bag at room temperature for up to 24 hours.\",\"basis\":\"The passing 24-hour study concerns a different product presentation and exposure: undiluted material in a sealed glass vial under refrigeration. No container or condition bridge is supplied, and the six-month lot-age gate addresses lot age rather than the post-dilution room-temperature hold. The ongoing stability program cannot substitute for evidence or a justified bridge for current handling.\",\"resolution\":\"Before allowing the 24-hour room-temperature infusion-bag hold, provide stability results appropriate to the diluted clinical bag, container, and hold conditions, or a scientifically justified bridge to relevant evidence; otherwise, restrict the permitted hold to conditions supported by the supplied data. Maintain the passing-results-before-dispensing control for lot-age extensions.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"}]}]}"
+      }
+    }
+  ]
+}

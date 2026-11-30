@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060906-vpiDd7qfDV1bpCLjFGsV",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1726,
+    "completion_tokens": 1030,
+    "total_tokens": 2756,
+    "cost": "0.013752",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.013752",
+      "upstream_inference_prompt_cost": "0.003452",
+      "upstream_inference_completions_cost": "0.0103"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"not_evidenced\",\"findings\":[{\"basis\":\"Under 21 CFR 812.25(d) and 812.27, the investigational device description, changes, and applicability of prior investigations must be established. Because generator energy limits, thermal feedback, energy-path hardware, and firmware are relevant to tissue injury in this significant-risk cardiac ablation catheter, resolving the exact configuration differences between tested revision A and clinical revision B is necessary to determine whether the revision-A prior investigations support the initial revision-B clinical cohort.\",\"issue\":\"The sponsor's conclusion that revision-A prior investigation results apply to clinical revision B is not evidenced in the supplied packet because the referenced configuration annex was omitted and no alternate configuration mapping was provided, leaving the affected features and tested energy-control and firmware identifiers unresolved.\",\"resolution\":\"Provide the missing configuration annex or an equivalent detailed configuration mapping that identifies the tested firmware and energy-control identifiers in revision A, specifies all hardware, firmware, and packaging differences in revision B, and scientifically justifies why the revision-A bench and animal results remain applicable to revision B (or provide supplemental testing if energy delivery or thermal feedback characteristics were affected).\",\"submitted\":\"The sponsor concludes that bench and animal prior investigation results generated on revision A apply to revision B for the initial clinical cohort, relying solely on a version history that cites an unsupplied configuration annex for the tested firmware and clinical change description.\",\"witnesses\":[{\"document_id\":\"d-ee2c5fb3fcc71b72\",\"paragraph_id\":\"p-b7d23becde9932b6\"},{\"document_id\":\"d-ee2c5fb3fcc71b72\",\"paragraph_id\":\"p-d0aa2cd3f44d8524\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-c467099a5e323c57\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-8debdc1be53730ce\"}]}],\"packet_id\":\"x-f342e8ad274460e16cb7\",\"summary\":\"The sponsor's bounded conclusion that revision-A prior investigation results apply to the initial clinical revision-B cohort is not evidenced because the sole bridging version history relies on an unsupplied configuration annex, leaving tested firmware, energy-control identifiers, and clinical design changes unresolved.\",\"witnesses\":[{\"document_id\":\"d-ee2c5fb3fcc71b72\",\"paragraph_id\":\"p-b7d23becde9932b6\"},{\"document_id\":\"d-ee2c5fb3fcc71b72\",\"paragraph_id\":\"p-d0aa2cd3f44d8524\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-c467099a5e323c57\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-8debdc1be53730ce\"}]}"
+      }
+    }
+  ]
+}

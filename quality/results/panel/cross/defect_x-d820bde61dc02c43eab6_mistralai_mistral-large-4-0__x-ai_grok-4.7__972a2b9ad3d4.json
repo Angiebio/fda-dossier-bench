@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-d820bde61dc02c43eab6_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "972a2b9ad3d4789fca69616da5703c2c4d4eabf93e6f916c5d6d719136307245",
+ "started_utc": "2026-11-26T04:27:07+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-d820bde61dc02c43eab6_mistralai_mistral-large-4-0:x-ai/grok-4.7:972a2b9ad3d4:1:20261126T042707063711"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The alleged inconsistency dissolves on the packet's own wording. p-c554a610d9ac8688 states only that an afucosylation shift occurred and that a functional bridge is still required, while p-10b98266f79e4845 (repeated at p-d484cf59f51f374d) treats that shift as known and states that attribute-specific results and any justification are not supplied. That is the natural reading of 'attribute-specific results,' and it leaves the evidence needed to judge the sponsor's comparability claim explicitly absent, so the not_evidenced disposition is not ambiguous. The duplicated evidence-gap sentence is a drafting redundancy that, as the objection itself concedes, does not change the bounded claim."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:27:29+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 13140,
+  "completion_tokens": 3325,
+  "total_tokens": 16465,
+  "cost": 0.043926,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.043926,
+   "upstream_inference_prompt_cost": 0.023976,
+   "upstream_inference_completions_cost": 0.01995
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3152,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.043926,
+ "content": "{\"ruling\":\"rejected\",\"severity_if_upheld\":\"none\",\"reason\":\"The alleged inconsistency dissolves on the packet's own wording. p-c554a610d9ac8688 states only that an afucosylation shift occurred and that a functional bridge is still required, while p-10b98266f79e4845 (repeated at p-d484cf59f51f374d) treats that shift as known and states that attribute-specific results and any justification are not supplied. That is the natural reading of 'attribute-specific results,' and it leaves the evidence needed to judge the sponsor's comparability claim explicitly absent, so the not_evidenced disposition is not ambiguous. The duplicated evidence-gap sentence is a drafting redundancy that, as the objection itself concedes, does not change the bounded claim.\"}",
+ "valid": true
+}

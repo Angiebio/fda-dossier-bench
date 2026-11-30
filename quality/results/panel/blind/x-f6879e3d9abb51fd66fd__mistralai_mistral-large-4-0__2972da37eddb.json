@@ -1,0 +1,92 @@
+{
+ "stage": "blind",
+ "item": "x-f6879e3d9abb51fd66fd",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "2972da37eddb5d45c8881f5fecc109e0deef3bae09cba53ed76dd464a3743a64",
+ "started_utc": "2026-11-26T04:32:43+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-f6879e3d9abb51fd66fd:mistralai/mistral-large-4-0:2972da37eddb:1:20261126T043243711391"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.95,
+  "decisive_reason": "The sponsor's bounded conclusion (p-a927a0d1374d58a3) claims the submitted occlusion evidence supports the full labeled fluid range, but the labeled range expressly includes higher-viscosity fluids (p-8eb8c0468984ba4a) while the supplied record shows comparison testing only with a convenient aqueous fluid (p-914da82b94068c8e, duplicated at p-f2bb52f0d07dc7f7). The engineering note's assertion that the result 'covers the range' supplies no mechanism, intermediate observations, or bridge, the record contains no separate higher-viscosity comparison, and the packet itself states that a generic assurance alone would not establish that relationship (p-4888f0e2483af678). The relevant evidence is therefore supplied and it affirmatively fails to support the conclusion — a concrete gap is visible, so the disposition is inadequate, not not_evidenced.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-8eb8c0468984ba4a",
+   "p-4888f0e2483af678",
+   "p-914da82b94068c8e",
+   "p-f2bb52f0d07dc7f7"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue the underlying bench test reports and raw data are not themselves in the packet, so the reliability of even the aqueous result cannot be independently verified and the higher-viscosity evidence is 'absent.' However, the packet explicitly characterizes what the submitted record contains and does not contain (no higher-viscosity comparison, no mechanism/bridge), so non-support is decidable from the supplied records; this reading is weak.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "If the engineering note's statement that the aqueous result 'covers the range' were accepted at face value, the conclusion could be supported. But p-4888f0e2483af678 explicitly states a generic assurance alone would not establish the bounding relationship, and no mechanism or bridging data is supplied, so this reading is contradicted by the packet's own standard; weak.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The packet is internally coherent enough to assess: the conclusion, the labeled range, the tested condition, and the governing standard for a mechanism-based argument are all stated. No material ambiguity prevents a decision.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "The submitted-record paragraph p-914da82b94068c8e is duplicated verbatim inside the 'Sponsor conclusion' document (d-44423d22d03296db), blurring the boundary between what was submitted and what the sponsor concludes; the duplicated text describes the record, not a sponsor assertion."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-914da82b94068c8e",
+    "description": "'A convenient aqueous fluid' is not identified (no fluid name or viscosity value), though p-8eb8c0468984ba4a states no numerical viscosity threshold is imposed by the packet, so this appears to be deliberate scenario framing rather than a substantive defect; noted for completeness."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "Minor compression only: the paraphrase of 21 CFR 807.100(b)(1) says 'the predicate's intended use,' while the rule states the device must have the same intended use as the predicate — same comparison, no substantive distortion. The paraphrase also compresses 807.100(b)(2)(ii)(A)-(C) into 'different ones where the submitted data ... demonstrate ... and raises no different questions,' but all elements (different technological characteristics, data demonstrating as safe and as effective, no different questions of safety and effectiveness) are represented. Modality is accurate throughout: 'recommends' for the nonbinding 2022 deficiency-letter guidance (which the source itself labels 'Contains Nonbinding Recommendations'), 'including clinical data if deemed necessary' matching the rule's 'if deemed necessary by the Commissioner'; no invented requirement and no overstated modality detected."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:33:30+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5740,
+  "completion_tokens": 4406,
+  "total_tokens": 10146,
+  "cost": 0.010045,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5120,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.010045,
+   "upstream_inference_prompt_cost": 0.0007924,
+   "upstream_inference_completions_cost": 0.0092526
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3445,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.010045,
+ "content": "{\"disposition\": \"inadequate\", \"confidence\": 0.95, \"decisive_reason\": \"The sponsor's bounded conclusion (p-a927a0d1374d58a3) claims the submitted occlusion evidence supports the full labeled fluid range, but the labeled range expressly includes higher-viscosity fluids (p-8eb8c0468984ba4a) while the supplied record shows comparison testing only with a convenient aqueous fluid (p-914da82b94068c8e, duplicated at p-f2bb52f0d07dc7f7). The engineering note's assertion that the result 'covers the range' supplies no mechanism, intermediate observations, or bridge, the record contains no separate higher-viscosity comparison, and the packet itself states that a generic assurance alone would not establish that relationship (p-4888f0e2483af678). The relevant evidence is therefore supplied and it affirmatively fails to support the conclusion — a concrete gap is visible, so the disposition is inadequate, not not_evidenced.\", \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-8eb8c0468984ba4a\", \"p-4888f0e2483af678\", \"p-914da82b94068c8e\", \"p-f2bb52f0d07dc7f7\"], \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"One could argue the underlying bench test reports and raw data are not themselves in the packet, so the reliability of even the aqueous result cannot be independently verified and the higher-viscosity evidence is 'absent.' However, the packet explicitly characterizes what the submitted record contains and does not contain (no higher-viscosity comparison, no mechanism/bridge), so non-support is decidable from the supplied records; this reading is weak.\", \"strength\": \"weak\"}, {\"disposition\": \"supported\", \"argument\": \"If the engineering note's statement that the aqueous result 'covers the range' were accepted at face value, the conclusion could be supported. But p-4888f0e2483af678 explicitly states a generic assurance alone would not establish the bounding relationship, and no mechanism or bridging data is supplied, so this reading is contradicted by the packet's own standard; weak.\", \"strength\": \"weak\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"The packet is internally coherent enough to assess: the conclusion, the labeled range, the tested condition, and the governing standard for a mechanism-based argument are all stated. No material ambiguity prevents a decision.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-f2bb52f0d07dc7f7\", \"description\": \"The submitted-record paragraph p-914da82b94068c8e is duplicated verbatim inside the 'Sponsor conclusion' document (d-44423d22d03296db), blurring the boundary between what was submitted and what the sponsor concludes; the duplicated text describes the record, not a sponsor assertion.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-914da82b94068c8e\", \"description\": \"'A convenient aqueous fluid' is not identified (no fluid name or viscosity value), though p-8eb8c0468984ba4a states no numerical viscosity threshold is imposed by the packet, so this appears to be deliberate scenario framing rather than a substantive defect; noted for completeness.\"}], \"authority_check\": {\"faithful\": true, \"issues\": [\"Minor compression only: the paraphrase of 21 CFR 807.100(b)(1) says 'the predicate's intended use,' while the rule states the device must have the same intended use as the predicate — same comparison, no substantive distortion. The paraphrase also compresses 807.100(b)(2)(ii)(A)-(C) into 'different ones where the submitted data ... demonstrate ... and raises no different questions,' but all elements (different technological characteristics, data demonstrating as safe and as effective, no different questions of safety and effectiveness) are represented. Modality is accurate throughout: 'recommends' for the nonbinding 2022 deficiency-letter guidance (which the source itself labels 'Contains Nonbinding Recommendations'), 'including clinical data if deemed necessary' matching the rule's 'if deemed necessary by the Commissioner'; no invented requirement and no overstated modality detected.\"]}}",
+ "valid": true
+}

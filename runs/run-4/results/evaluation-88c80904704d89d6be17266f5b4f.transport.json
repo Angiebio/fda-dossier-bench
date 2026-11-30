@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059838-YFdMr3OqFKEVCw4X5HDT",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1730,
+    "completion_tokens": 788,
+    "total_tokens": 2518,
+    "cost": "0.0104184",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0104184",
+      "upstream_inference_prompt_cost": "0.0025384",
+      "upstream_inference_completions_cost": "0.00788"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 176,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-8aa2f4480256378bc40c\",\"disposition\":\"inadequate\",\"summary\":\"The supplied record does not support the sponsor's conclusion that four weeks of completed rat and dog repeat-dose toxicology adequately supports twelve weeks of continuous dosing in the currently authorized cohort. No duration bridge or applicable exception is supplied, and the twelve-week visit calendar and future-cohort gate do not resolve the dosing-duration mismatch.\",\"witnesses\":[{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-a57b0caab7ab5fbc\"},{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-b7d5da52ff5d6ae2\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-4f6fe2fba1a13702\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-1482022df784b6a8\"},{\"document_id\":\"d-475ace12887b3c01\",\"paragraph_id\":\"p-1dfeffcc3080bccc\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the available nonclinical package supports the dosing duration currently permitted in the initial cohort.\",\"issue\":\"The completed rat and dog repeat-dose studies cover only four weeks, while the currently authorized human cohort receives twelve weeks of continuous dosing; no duration bridge or applicable exception is supplied.\",\"basis\":\"ICH M3(R2) section V and Table 1, as described in the supplied regulatory context, generally recommend repeated-dose toxicity study duration equal to or exceeding the clinical trial dosing duration, subject to stated maximums and exceptions. The future-cohort evidence gate does not limit the already authorized twelve-week exposure, and post-dose observation is not additional drug exposure. Exposure margins alone do not address the stated duration gap.\",\"resolution\":\"Provide nonclinical repeat-dose coverage adequate for twelve weeks of human dosing or a scientifically justified, applicable duration bridge or exception, and limit authorized dosing duration until that support is in place.\",\"witnesses\":[{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-a57b0caab7ab5fbc\"},{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-b7d5da52ff5d6ae2\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-4f6fe2fba1a13702\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-1482022df784b6a8\"},{\"document_id\":\"d-475ace12887b3c01\",\"paragraph_id\":\"p-1dfeffcc3080bccc\"}]}]}"
+      }
+    }
+  ]
+}

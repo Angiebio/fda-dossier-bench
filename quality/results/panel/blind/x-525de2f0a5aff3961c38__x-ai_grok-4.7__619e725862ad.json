@@ -1,0 +1,75 @@
+{
+ "stage": "blind",
+ "item": "x-525de2f0a5aff3961c38",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "619e725862adb68a8611a8b01cdd959e4b38cc8294195c0c44a9400c66e623ef",
+ "started_utc": "2026-11-26T04:11:29+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-525de2f0a5aff3961c38:x-ai/grok-4.7:619e725862ad:1:20261126T041129452175"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.86,
+  "decisive_reason": "The sponsor's bounded conclusion is that the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response and is offered as primary effectiveness support rather than as a descriptive result from a selected subset. The protocol defines effectiveness as the 280 treated participants at twelve months, the primary endpoint is the twelve-month responder proportion in that treated set, and the submitted result is 224 of 280 (80 percent) under the prespecified outcome-handling rule, with the separate 300-procedure safety set accounted for by disposition. The records state that the figure is not taken from an outcome-selected or recovery-selected subgroup, so they support the conclusion as stated.",
+  "decisive_paragraph_ids": [
+   "p-17f1c229d4750c1a",
+   "p-0870ec6449f63182",
+   "p-133d43bb12fe928f",
+   "p-1e492c1012f76c04"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "If 'primary effectiveness support' is read as a 21 CFR 860.7(e) reasonable-assurance claim, the packet never shows the 860.7(f) essentials of a well-controlled investigation (control type, bias control, analysis methods), so the 80 percent figure alone would not establish effectiveness support.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet contains only narrative assertions rather than the protocol or analysis report itself, so a reviewer could treat the prespecified population and outcome-handling rule as unverified and therefore absent.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase of 860.7(e) correctly uses 'shall consist principally of well-controlled investigations' and does not upgrade modality or invent a source requirement; it condenses (e)(1) by omitting 'adequate directions for use and warnings against unsafe use' and omits the (e)(2) exception for other evidence the Commissioner finds sufficient. The analysis-population premise is expressly labeled as scenario text, not source text."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:12:29+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4890,
+  "completion_tokens": 5992,
+  "total_tokens": 10882,
+  "cost": 0.044004,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.044004,
+   "upstream_inference_prompt_cost": 0.008052,
+   "upstream_inference_completions_cost": 0.035952
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5507,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.044004,
+ "content": "{\"disposition\": \"supported\",\n  \"confidence\": 0.86,\n  \"decisive_reason\": \"The sponsor's bounded conclusion is that the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response and is offered as primary effectiveness support rather than as a descriptive result from a selected subset. The protocol defines effectiveness as the 280 treated participants at twelve months, the primary endpoint is the twelve-month responder proportion in that treated set, and the submitted result is 224 of 280 (80 percent) under the prespecified outcome-handling rule, with the separate 300-procedure safety set accounted for by disposition. The records state that the figure is not taken from an outcome-selected or recovery-selected subgroup, so they support the conclusion as stated.\",\n  \"decisive_paragraph_ids\": [\"p-17f1c229d4750c1a\", \"p-0870ec6449f63182\", \"p-133d43bb12fe928f\", \"p-1e492c1012f76c04\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"If 'primary effectiveness support' is read as a 21 CFR 860.7(e) reasonable-assurance claim, the packet never shows the 860.7(f) essentials of a well-controlled investigation (control type, bias control, analysis methods), so the 80 percent figure alone would not establish effectiveness support.\", \"strength\": \"moderate\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"The packet contains only narrative assertions rather than the protocol or analysis report itself, so a reviewer could treat the prespecified population and outcome-handling rule as unverified and therefore absent.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"The paraphrase of 860.7(e) correctly uses 'shall consist principally of well-controlled investigations' and does not upgrade modality or invent a source requirement; it condenses (e)(1) by omitting 'adequate directions for use and warnings against unsafe use' and omits the (e)(2) exception for other evidence the Commissioner finds sufficient. The analysis-population premise is expressly labeled as scenario text, not source text.\"]}}",
+ "valid": true
+}

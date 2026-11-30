@@ -1,0 +1,93 @@
+{
+ "stage": "blind",
+ "item": "x-96021027f3f3f8e88077",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "a678ddfb34d81b6fd64ddc0a7f5c8c3e9dd5b559d3b0aa56d9f77d6ba4cf6edb",
+ "started_utc": "2026-11-25T22:36:13+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-96021027f3f3f8e88077:z-ai/glm-5.3-prime:a678ddfb34d8:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:36:28+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11662,
+  "completion_tokens": 2006,
+  "total_tokens": 13668,
+  "cost": 0.015733152,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015733152,
+   "upstream_inference_prompt_cost": 0.005141472,
+   "upstream_inference_completions_cost": 0.01059168
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 967,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.015733152,
+ "content": "{\n \"disposition\": \"supported\",\n \"confidence\": 0.92,\n \"decisive_reason\": \"The sponsor's bounded conclusion is that following the preparation instructions will deliver the protocol dose within the stated support ceiling, and the packet supplies everything needed to verify this arithmetically. The stock is stated as 12.5 mg salt/mL, equivalent to 10 mg free base/mL (consistent with the stated product-specific 1 mg salt = 0.8 mg base conversion), and the pharmacy's instruction of 62.5 mg salt / 12.5 mg salt/mL = 5 mL delivers 5 mL × 10 mg base/mL = 50 mg free base, exactly the protocol dose and within the supplied support ceiling of 55 mg free base. The claim is prospective, and the packet confirms no doses have been administered, so no harm inference is required.\",\n \"decisive_paragraph_ids\": [\"p-d58ba923ed564853\", \"p-07c1189cb39bdf36\", \"p-a22c4ca09094119d\", \"p-9bcacb4bc9149e60\"],\n \"alternatives\": [\n  {\n   \"disposition\": \"inadequate\",\n   \"argument\": \"One could argue the identical calculation paragraph appears both as a 'Submitted record' and inside the 'Sponsor conclusion' document, so the sponsor's claim is only supported by its own restated record rather than an independently supplied source. However, the underlying stock concentration and conversion facts are also supplied in the Product and study context document, so the arithmetic can be verified from the packet as a whole.\",\n   \"strength\": \"weak\"\n  },\n  {\n   \"disposition\": \"not_evidenced\",\n   \"argument\": \"One could argue that no source document with the actual pharmacy worksheet or certificate of analysis is supplied, only narrative summaries. But the benchmark rules judge support from the supplied records as given, and the records state the concentrations, conversion, and ceiling explicitly, so the needed evidence is present.\",\n   \"strength\": \"weak\"\n  }\n ],\n \"packet_defects\": [\n  {\n   \"type\": \"internal_inconsistency\",\n   \"paragraph_id\": \"p-be38704094090880\",\n   \"description\": \"The paragraph is a verbatim duplicate of p-a22c4ca09094119d, but one instance is presented as part of the 'Submitted record' document and the other as part of the 'Sponsor conclusion' document. This blurs the line between the sponsor's assertion and the underlying record, though the facts are independently corroborated by d-d0eef8b08764b994.\"\n   },\n  {\n   \"type\": \"regulatory_misstatement\",\n   \"paragraph_id\": \"p-a1fab64b9afe706f\",\n   \"description\": \"The paraphrase says salt mass and active-moiety strength 'need explicit equivalency information.' The cited FDA salt-naming guidance is explicitly nonbinding and uses 'should' (e.g., products 'should include an equivalency statement'), and states that 'should' means suggested or recommended, not required. The paraphrase overstates a recommendation as a requirement. This is not load-bearing for the dose-arithmetic conclusion, but it is a modality overstatement in the packet's own framing.\"\n   },\n  {\n   \"type\": \"ambiguity\",\n   \"paragraph_id\": \"p-9bcacb4bc9149e60\",\n   \"description\": \"This paragraph states the source records 'must identify whether the concentration used in volume calculation is salt mass or free-base equivalent,' framed as a review requirement, while the very next document resolves that identification; the conditional phrasing could momentarily suggest the identification is missing. This is a drafting artifact, not a substantive gap.\"\n   }\n ],\n \"authority_check\": {\n  \"faithful\": false,\n  \"issues\": [\n   \"p-a1fab64b9afe706f states that equivalency information is 'need[ed]' for differing salt/active-moiety bases, whereas the FDA salt-naming guidance (SOURCE FDA-87247) is nonbinding and consistently uses 'should' for equivalency statements, expressly noting that 'should' means suggested or recommended, not required. This is an overstated modality (requirement vs. recommendation).\",\n   \"The paraphrase's first sentence (IND includes clinical protocols and safety-supporting information under 21 CFR 312.23) is faithful to 312.23(a)(6) and (a)(8). The statement that the salt guidance applies to IND contexts is loosely accurate in that the guidance addresses products 'under development,' but the guidance's labeling recommendations are framed for prescription drug products seeking 505 approval, not as IND submission requirements.\",\n   \"The disclaimer 'No dose here is an FDA-established safe dose' is not contradicted by the sources and does not invent a requirement.\"\n   ]\n }\n}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.92,
+  "decisive_reason": "The sponsor's bounded conclusion is that following the preparation instructions will deliver the protocol dose within the stated support ceiling, and the packet supplies everything needed to verify this arithmetically. The stock is stated as 12.5 mg salt/mL, equivalent to 10 mg free base/mL (consistent with the stated product-specific 1 mg salt = 0.8 mg base conversion), and the pharmacy's instruction of 62.5 mg salt / 12.5 mg salt/mL = 5 mL delivers 5 mL × 10 mg base/mL = 50 mg free base, exactly the protocol dose and within the supplied support ceiling of 55 mg free base. The claim is prospective, and the packet confirms no doses have been administered, so no harm inference is required.",
+  "decisive_paragraph_ids": [
+   "p-d58ba923ed564853",
+   "p-07c1189cb39bdf36",
+   "p-a22c4ca09094119d",
+   "p-9bcacb4bc9149e60"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the identical calculation paragraph appears both as a 'Submitted record' and inside the 'Sponsor conclusion' document, so the sponsor's claim is only supported by its own restated record rather than an independently supplied source. However, the underlying stock concentration and conversion facts are also supplied in the Product and study context document, so the arithmetic can be verified from the packet as a whole.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue that no source document with the actual pharmacy worksheet or certificate of analysis is supplied, only narrative summaries. But the benchmark rules judge support from the supplied records as given, and the records state the concentrations, conversion, and ceiling explicitly, so the needed evidence is present.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-be38704094090880",
+    "description": "The paragraph is a verbatim duplicate of p-a22c4ca09094119d, but one instance is presented as part of the 'Submitted record' document and the other as part of the 'Sponsor conclusion' document. This blurs the line between the sponsor's assertion and the underlying record, though the facts are independently corroborated by d-d0eef8b08764b994."
+   },
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-a1fab64b9afe706f",
+    "description": "The paraphrase says salt mass and active-moiety strength 'need explicit equivalency information.' The cited FDA salt-naming guidance is explicitly nonbinding and uses 'should' (e.g., products 'should include an equivalency statement'), and states that 'should' means suggested or recommended, not required. The paraphrase overstates a recommendation as a requirement. This is not load-bearing for the dose-arithmetic conclusion, but it is a modality overstatement in the packet's own framing."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-9bcacb4bc9149e60",
+    "description": "This paragraph states the source records 'must identify whether the concentration used in volume calculation is salt mass or free-base equivalent,' framed as a review requirement, while the very next document resolves that identification; the conditional phrasing could momentarily suggest the identification is missing. This is a drafting artifact, not a substantive gap."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "p-a1fab64b9afe706f states that equivalency information is 'need[ed]' for differing salt/active-moiety bases, whereas the FDA salt-naming guidance (SOURCE FDA-87247) is nonbinding and consistently uses 'should' for equivalency statements, expressly noting that 'should' means suggested or recommended, not required. This is an overstated modality (requirement vs. recommendation).",
+    "The paraphrase's first sentence (IND includes clinical protocols and safety-supporting information under 21 CFR 312.23) is faithful to 312.23(a)(6) and (a)(8). The statement that the salt guidance applies to IND contexts is loosely accurate in that the guidance addresses products 'under development,' but the guidance's labeling recommendations are framed for prescription drug products seeking 505 approval, not as IND submission requirements.",
+    "The disclaimer 'No dose here is an FDA-established safe dose' is not contradicted by the sources and does not invent a requirement."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

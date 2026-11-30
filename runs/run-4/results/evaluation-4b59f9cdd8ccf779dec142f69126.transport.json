@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058360-iCWDvP159Ayda9FDohgs",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2573,
+    "completion_tokens": 525,
+    "total_tokens": 3098,
+    "cost": "0.041584",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.041584",
+      "upstream_inference_prompt_cost": "0.020584",
+      "upstream_inference_completions_cost": "0.021"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-4bce6a03ff3a38d9e5dc\",\"disposition\":\"supported\",\"summary\":\"On the supplied records, the sponsor's bounded conclusion that revision-A bench and animal results apply to revision B for the initial cohort is supported. The context identifies energy limits and thermal feedback as the features relevant to tissue injury and notes that packaging, energy-path hardware and firmware carry separate identifiers. The version history limits the revision A to B change to superficial outer artwork, states that primary sterile packaging and all energy-control hardware and firmware identifiers are unchanged, and a signed comparison maps the earlier tests to those unchanged components. The sponsor does not rely on the revision letter alone for sterility or thermal control and does not extend the claim to later design changes. This assessment is limited to the supplied packet; it does not predict an FDA decision or address the completeness of the original application.\",\"witnesses\":[{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-8debdc1be53730ce\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

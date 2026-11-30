@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-0c1d60bc57b7f77afdea_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "5022f1b8ae79ed7f93cd808c367be3a0ac479bc951bb545cb8c06edad1d462a7",
+ "started_utc": "2026-11-26T03:43:58+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-0c1d60bc57b7f77afdea_x-ai_grok-4.7:z-ai/glm-5.3-prime:5022f1b8ae79:1:20261126T034358651896"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection identifies real textual imperfections, but neither changes the disposition. The sponsor's bounded conclusion concerns the control envelope for the initial cohort, not marketing-evidence grounds, so the misattributed paraphrase in p-af2d93aadc73d591 is not load-bearing; moreover, the correct statutory rule (21 USC 360j(g)(4)(C)) is supplied among the primary-source excerpts, so the packet does not mislead on the law. The 'clinical controller build' versus 'released programmer' terminology gap is cured by the unqualified statements in d-2f1dcde9c1eb6982 and d-c51b4785d86f0bbc that ring-mode output verification covers every mode currently enabled and that the access-control challenge confirms the segmented-mode block cannot be bypassed — which the objector concedes independently supports the claim. The 'supported' disposition therefore stands."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:44:09+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4003,
+  "completion_tokens": 1473,
+  "total_tokens": 5476,
+  "cost": 0.014158416,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.014158416,
+   "upstream_inference_prompt_cost": 0.006380976,
+   "upstream_inference_completions_cost": 0.00777744
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1262,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.014158416,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection identifies real textual imperfections, but neither changes the disposition. The sponsor's bounded conclusion concerns the control envelope for the initial cohort, not marketing-evidence grounds, so the misattributed paraphrase in p-af2d93aadc73d591 is not load-bearing; moreover, the correct statutory rule (21 USC 360j(g)(4)(C)) is supplied among the primary-source excerpts, so the packet does not mislead on the law. The 'clinical controller build' versus 'released programmer' terminology gap is cured by the unqualified statements in d-2f1dcde9c1eb6982 and d-c51b4785d86f0bbc that ring-mode output verification covers every mode currently enabled and that the access-control challenge confirms the segmented-mode block cannot be bypassed — which the objector concedes independently supports the claim. The 'supported' disposition therefore stands.\"}",
+ "valid": true
+}

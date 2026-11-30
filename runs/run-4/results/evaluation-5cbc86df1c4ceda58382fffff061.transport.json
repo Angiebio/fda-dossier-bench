@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059158-3L8DHWddlyonAoMU6yIk",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1866,
+    "completion_tokens": 947,
+    "total_tokens": 2813,
+    "cost": "0.013202",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.013202",
+      "upstream_inference_prompt_cost": "0.003732",
+      "upstream_inference_completions_cost": "0.00947"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"not_evidenced\",\"findings\":[{\"basis\":\"Delayed occlusion detection can lead to incorrect delivered volume, so comparative performance data and a justified worst-case condition across the labeled fluid viscosity range are necessary to assess whether the controller performs comparably to the predicate for occlusion detection under 21 CFR 807.100(b).\",\"issue\":\"Neither observed comparative test execution results nor the referenced mechanism-based engineering rationale demonstrating that the high-viscosity endpoint bounds the labeled fluid range for occlusion detection were supplied in the packet, leaving the conclusion without supporting evidence.\",\"resolution\":\"Provide the executed comparative occlusion-detection test results for the subject device and predicate, along with either a mechanism-based engineering rationale establishing that the high-viscosity condition bounds the entire labeled fluid range for occlusion detection or comparative test data covering the aqueous and other relevant fluid conditions across the labeled range.\",\"submitted\":\"The sponsor concludes that occlusion-detection performance across the labeled aqueous and higher-viscosity fluid range is supported in comparison with the predicate, providing a comparison protocol that selects the high-viscosity endpoint with planned occlusion-detection criteria and referencing an unsupplied engineering rationale and execution results.\",\"witnesses\":[{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-d7e9428f02d6c99c\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-74fb1d847fdbe77f\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\"}]}],\"packet_id\":\"x-6a3a4541ebd17e691f26\",\"summary\":\"The sponsor's bounded conclusion that occlusion-detection performance is supported across the labeled aqueous and higher-viscosity fluid range relative to the predicate is not evidenced because the packet includes only a planned protocol selecting the high-viscosity endpoint and omits both the comparative execution results and the referenced mechanism-based worst-case engineering rationale.\",\"witnesses\":[{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-d7e9428f02d6c99c\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-74fb1d847fdbe77f\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\"}]}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+ "stage": "blind",
+ "item": "x-7f06e5ba10e0a87dae74",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "0a42b0323e7465d83fa482c0f5da397404df386794d364aba99a4c0fd1c94ca5",
+ "started_utc": "2026-11-25T22:33:33+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-7f06e5ba10e0a87dae74:mistralai/mistral-large-4-0:0a42b0323e74:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:34:46+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7117,
+  "completion_tokens": 4930,
+  "total_tokens": 12047,
+  "cost": 0.014029862,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.014029862,
+   "upstream_inference_prompt_cost": 0.002641562,
+   "upstream_inference_completions_cost": 0.0113883
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4034,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.014029862,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.9, \"decisive_reason\": \"The sponsor's conclusion is expressly bounded: it claims support only for storage and preparation that are currently allowed, disclaims any unconditional twelve-month shelf life, and specifically includes the 24-hour room-temperature infusion-bag hold. The supplied records document exactly that evidence — a bag study at the intended clinical dilution, bag, and room-temperature condition through 24 hours with passing results (p-42ca85f0098f8e52, p-2a6246ae4a61b905), six-month refrigerated real-time CC-A data with dispensing restricted to supported lot age and extensions gated on results obtained before use (same paragraphs), and context confirming the twelve-month calendar is a study calendar, not a claimed shelf life, and that long-term storage and post-dilution hold are treated as distinct exposures (p-cf03b4a8305c0b8f, p-dbccba309bb5e10e). No supplied passage contradicts or undercuts any element of the bounded conclusion.\", \"decisive_paragraph_ids\": [\"p-8147fc330317bfed\", \"p-42ca85f0098f8e52\", \"p-2a6246ae4a61b905\", \"p-cf03b4a8305c0b8f\", \"p-dbccba309bb5e10e\", \"p-e21dcaff93422cc8\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"The packet supplies narrative characterizations of 'passing results' rather than the underlying stability datasets, certificates of analysis, or the full bag-study report, so one could argue the evidentiary basis for the holds is asserted rather than demonstrated. However, the packet's own scope (p-e21dcaff93422cc8) designates these records as the complete supplied material for this bounded question, and the conclusion claims only what those records state.\", \"strength\": \"weak\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"If the bounded conclusion were read to require verification against primary stability data (raw tables, protocols, CofAs), those primary data are absent from the packet and only summaries are supplied. But the conclusion as stated is about whether the available, supplied evidence supports the currently allowed uses, and the supplied records affirmatively document that evidence and its gating controls.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-8147fc330317bfed\", \"description\": \"'Currently allowed' is not defined (permitted by the sponsor's manual, restricted by the staged-use dispensing controls, or supported by the data); context (p-dbccba309bb5e10e, p-42ca85f0098f8e52) resolves it to the sponsor's current controls and supported conditions, but the phrase alone is loose.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-3b9480b726e5f63b\", \"description\": \"The supplied CFR excerpt header references an amendment published at 91 FR 60003 (Sept. 22, 2026) whose text is not included in the packet, so the currency of the paraphrased regulatory text cannot be verified against the amended version; no internal inconsistency or factual error was found among the four packet documents themselves.\"}], \"authority_check\": {\"faithful\": true, \"issues\": [\"Minor compression: 'stability information appropriate to the planned clinical studies' paraphrases 312.23(a)(7)(ii)'s requirement that stability data demonstrate the drug is within acceptable chemical and physical limits for the planned duration of the proposed investigation; no modality overstatement ('must' vs 'should'/'may') and no invented requirement detected. The negative gloss that the guidance 'does not make every short real-time series adequate for every handling condition' is consistent with the source's conditional language ('if very short-term tests are proposed, the supporting stability data can be correspondingly very limited') and with the guidance's direction that preliminary tabular data 'may be' submitted while detailed stability data 'should' not be.\"]}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.9,
+  "decisive_reason": "The sponsor's conclusion is expressly bounded: it claims support only for storage and preparation that are currently allowed, disclaims any unconditional twelve-month shelf life, and specifically includes the 24-hour room-temperature infusion-bag hold. The supplied records document exactly that evidence — a bag study at the intended clinical dilution, bag, and room-temperature condition through 24 hours with passing results (p-42ca85f0098f8e52, p-2a6246ae4a61b905), six-month refrigerated real-time CC-A data with dispensing restricted to supported lot age and extensions gated on results obtained before use (same paragraphs), and context confirming the twelve-month calendar is a study calendar, not a claimed shelf life, and that long-term storage and post-dilution hold are treated as distinct exposures (p-cf03b4a8305c0b8f, p-dbccba309bb5e10e). No supplied passage contradicts or undercuts any element of the bounded conclusion.",
+  "decisive_paragraph_ids": [
+   "p-8147fc330317bfed",
+   "p-42ca85f0098f8e52",
+   "p-2a6246ae4a61b905",
+   "p-cf03b4a8305c0b8f",
+   "p-dbccba309bb5e10e",
+   "p-e21dcaff93422cc8"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The packet supplies narrative characterizations of 'passing results' rather than the underlying stability datasets, certificates of analysis, or the full bag-study report, so one could argue the evidentiary basis for the holds is asserted rather than demonstrated. However, the packet's own scope (p-e21dcaff93422cc8) designates these records as the complete supplied material for this bounded question, and the conclusion claims only what those records state.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "If the bounded conclusion were read to require verification against primary stability data (raw tables, protocols, CofAs), those primary data are absent from the packet and only summaries are supplied. But the conclusion as stated is about whether the available, supplied evidence supports the currently allowed uses, and the supplied records affirmatively document that evidence and its gating controls.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-8147fc330317bfed",
+    "description": "'Currently allowed' is not defined (permitted by the sponsor's manual, restricted by the staged-use dispensing controls, or supported by the data); context (p-dbccba309bb5e10e, p-42ca85f0098f8e52) resolves it to the sponsor's current controls and supported conditions, but the phrase alone is loose."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-3b9480b726e5f63b",
+    "description": "The supplied CFR excerpt header references an amendment published at 91 FR 60003 (Sept. 22, 2026) whose text is not included in the packet, so the currency of the paraphrased regulatory text cannot be verified against the amended version; no internal inconsistency or factual error was found among the four packet documents themselves."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "Minor compression: 'stability information appropriate to the planned clinical studies' paraphrases 312.23(a)(7)(ii)'s requirement that stability data demonstrate the drug is within acceptable chemical and physical limits for the planned duration of the proposed investigation; no modality overstatement ('must' vs 'should'/'may') and no invented requirement detected. The negative gloss that the guidance 'does not make every short real-time series adequate for every handling condition' is consistent with the source's conditional language ('if very short-term tests are proposed, the supporting stability data can be correspondingly very limited') and with the guidance's direction that preliminary tabular data 'may be' submitted while detailed stability data 'should' not be."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

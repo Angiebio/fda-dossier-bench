@@ -1,0 +1,13 @@
+{
+  "schema_version": "0.2",
+  "study_lead": "Angela N. Johnson",
+  "study_role": "Lead study author and regulatory domain-design lead",
+  "status": "awaiting_expert_pattern_session",
+  "human_authored_patterns": [],
+  "author_signoffs": [],
+  "independent_reviews": [],
+  "notes": [
+    "The project direction is human-led; existing examples remain explicitly agent-proposed.",
+    "No human approval or authorship of a particular deficiency pattern is inferred from the request to revise the benchmark."
+  ]
+}

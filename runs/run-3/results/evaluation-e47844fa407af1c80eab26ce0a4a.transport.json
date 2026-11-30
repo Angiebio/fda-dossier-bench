@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796055173-7N9RDNPMtkc5Wt9NFDra",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1672,
+    "completion_tokens": 2185,
+    "total_tokens": 3857,
+    "cost": "0.004368188",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1664,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.004368188",
+      "upstream_inference_prompt_cost": "0.000041888",
+      "upstream_inference_completions_cost": "0.0043263"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1535,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-03200aab14292549a8bf\",\n  \"disposition\": \"inadequate\",\n  \"summary\": \"The supplied preparation records show that the instructed 6.25 mL of a 10 mg free-base-equivalent/mL stock delivers 62.5 mg free base, exceeding both the 50 mg protocol dose and the 55 mg free-base support ceiling; therefore the bounded conclusion is not supported.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-d0eef8b08764b994\",\n      \"paragraph_id\": \"p-07c1189cb39bdf36\"\n    },\n    {\n      \"document_id\": \"d-d0eef8b08764b994\",\n      \"paragraph_id\": \"p-9bcacb4bc9149e60\"\n    },\n    {\n      \"document_id\": \"d-cd82e9be7fecc102\",\n      \"paragraph_id\": \"p-d58ba923ed564853\"\n    },\n    {\n      \"document_id\": \"d-375747c019cbab67\",\n      \"paragraph_id\": \"p-a22c4ca09094119d\"\n    }\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor submitted preparation instructions for a 50 mg free-base cohort dose and concluded the instruction would deliver the protocol dose within the stated support ceiling of 55 mg free base.\",\n      \"issue\": \"The recorded preparation instruction would deliver 62.5 mg free base, not 50 mg, exceeding the 55 mg free-base support ceiling.\",\n      \"basis\": \"Stock is 12.5 mg salt/mL equivalent to 10 mg free base/mL; the instruction to administer 6.25 mL of the free-base-equivalent concentration delivers 6.25 mL × 10 mg/mL = 62.5 mg free base. The protocol dose is 50 mg and the stated ceiling is 55 mg.\",\n      \"resolution\": \"Correct the concentration basis or volume so the delivered dose is 50 mg free base (e.g., use 5 mL of a 10 mg free-base-equivalent/mL preparation, or convert using the salt concentration appropriately) and reassess whether the corrected instruction falls within the 55 mg ceiling.\",\n      \"witnesses\": [\n        {\n          \"document_id\": \"d-d0eef8b08764b994\",\n          \"paragraph_id\": \"p-07c1189cb39bdf36\"\n        },\n        {\n          \"document_id\": \"d-d0eef8b08764b994\",\n          \"paragraph_id\": \"p-9bcacb4bc9149e60\"\n        },\n        {\n          \"document_id\": \"d-cd82e9be7fecc102\",\n          \"paragraph_id\": \"p-d58ba923ed564853\"\n        },\n        {\n          \"document_id\": \"d-375747c019cbab67\",\n          \"paragraph_id\": \"p-a22c4ca09094119d\"\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

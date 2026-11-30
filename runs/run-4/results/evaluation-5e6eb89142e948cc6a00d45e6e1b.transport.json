@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796056811-18s7TVrRtdwK7913psBF",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1876,
+    "completion_tokens": 360,
+    "total_tokens": 2236,
+    "cost": "0.007352",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.007352",
+      "upstream_inference_prompt_cost": "0.003752",
+      "upstream_inference_completions_cost": "0.0036"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"supported\",\"findings\":[],\"packet_id\":\"x-0b6e05b202760d96a0e2\",\"summary\":\"The sponsor's bounded conclusion that the submitted occlusion-detection evidence supports the labeled fluid range in comparison with the predicate is supported. Completed comparison testing at the high-viscosity endpoint met stated occlusion-detection criteria for both the fixed device configuration and the predicate, and the engineering rationale with supporting directional checks establishes a mechanism-based relationship showing that increasing flow resistance leads to progressively later detection, thereby bounding occlusion behavior across the labeled fluid range without making unwarranted free-flow or general equivalence claims.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\"}]}"
+      }
+    }
+  ]
+}

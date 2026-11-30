@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060035-R6ueYFMuHzcIlQVPDTkc",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1748,
+    "completion_tokens": 1191,
+    "total_tokens": 2939,
+    "cost": "0.015406",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.015406",
+      "upstream_inference_prompt_cost": "0.003496",
+      "upstream_inference_completions_cost": "0.01191"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 152,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"not_evidenced\",\"findings\":[{\"basis\":\"Independence between model development and test data cannot be established solely from a 'held out' partition label; evaluating independence within the same hospitals and scanner types requires evidence regarding the split unit, patient-identity overlap, data sequestration, and model-freeze chronology so that test data did not leak into or influence tuning.\",\"issue\":\"The supplied packet lacks the evidence needed to verify that the 200-examination test set was independent of model development, because critical data-management details rely on an unsupplied data-lineage annex.\",\"resolution\":\"Provide the omitted data-lineage annex or equivalent primary documentation establishing the data-splitting unit (such as patient-level separation without patient-identity overlap), test-set sequestration procedures, and the chronology of model freeze relative to test evaluation, or revise the conclusion so it does not claim independent validation.\",\"submitted\":\"The sponsor concludes that the reported 90 percent sensitivity and 88 percent specificity on 200 test examinations represent an independent standalone assessment for the three studied hospitals and named scanner types, citing a held-out test set while referencing split unit, patient-identity overlap, sequestration, and model-freeze chronology to an unsupplied data-lineage annex.\",\"witnesses\":[{\"document_id\":\"d-630aabcf00e6cf3a\",\"paragraph_id\":\"p-806d62d6c4bb12d7\"},{\"document_id\":\"d-630aabcf00e6cf3a\",\"paragraph_id\":\"p-49b31fcd4eb9b70c\"},{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-b047e7bfbd603ee7\"},{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-a1dfcb7adee05834\"},{\"document_id\":\"d-bfa13a9684c71cf0\",\"paragraph_id\":\"p-9d397fabbd23ce81\"},{\"document_id\":\"d-bfa13a9684c71cf0\",\"paragraph_id\":\"p-5892f0858ea35904\"},{\"document_id\":\"d-e89cd9fda26375af\",\"paragraph_id\":\"p-4b93d6cf90fc32f0\"},{\"document_id\":\"d-e89cd9fda26375af\",\"paragraph_id\":\"p-d6a60aef5e942a23\"}]}],\"packet_id\":\"x-caf22d532390e4c515e8\",\"summary\":\"The sponsor's bounded conclusion that the reported 90 percent sensitivity and 88 percent specificity represent an independent standalone assessment for the three studied hospitals and named scanner types is not evidenced by the supplied packet. While same-hospital sampling does not by itself invalidate independence, the supplied record only labels the 200-examination test set as 'held out' and defers essential details—split unit, patient-identity overlap, sequestration, and model-freeze chronology—to an unsupplied data-lineage annex.\",\"witnesses\":[{\"document_id\":\"d-630aabcf00e6cf3a\",\"paragraph_id\":\"p-806d62d6c4bb12d7\"},{\"document_id\":\"d-630aabcf00e6cf3a\",\"paragraph_id\":\"p-49b31fcd4eb9b70c\"},{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-b047e7bfbd603ee7\"},{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-a1dfcb7adee05834\"},{\"document_id\":\"d-bfa13a9684c71cf0\",\"paragraph_id\":\"p-9d397fabbd23ce81\"},{\"document_id\":\"d-bfa13a9684c71cf0\",\"paragraph_id\":\"p-5892f0858ea35904\"},{\"document_id\":\"d-e89cd9fda26375af\",\"paragraph_id\":\"p-4b93d6cf90fc32f0\"},{\"document_id\":\"d-e89cd9fda26375af\",\"paragraph_id\":\"p-d6a60aef5e942a23\"}]}"
+      }
+    }
+  ]
+}

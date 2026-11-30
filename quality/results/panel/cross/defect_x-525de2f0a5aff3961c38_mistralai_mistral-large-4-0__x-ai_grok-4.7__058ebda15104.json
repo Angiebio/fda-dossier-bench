@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-525de2f0a5aff3961c38_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "058ebda1510418fdf85dec12432955292848c0901f314411025d883057e68284",
+ "started_utc": "2026-11-26T03:52:21+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-525de2f0a5aff3961c38_mistralai_mistral-large-4-0:x-ai/grok-4.7:058ebda15104:1:20261126T035221324357"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "blocking",
+  "reason": "The objection is correct on both cited defects. The labeled paraphrase in p-30738a33848a20d1 adds a normative “must” that analysis population, endpoint, and timepoint support the claim and treats prespecification as a validity factor; §860.7(e) instead defines effectiveness through valid scientific evidence of clinically significant results in a significant portion of the target population for the intended uses, and §860.7(f) lists protocol elements without that rule. Separately, p-17f1c229d4750c1a proposes the 80% result “as support for the indication,” but the packet never states the indication or the clinical meaning of “responder,” so that regulatory claim is not decidable from the supplied records even though the narrower 224/280 prespecified treated-set calculation is clear. A reviewer applying the primary source could therefore mark the sponsor’s stated conclusion not_evidenced or inadequate rather than supported, which is blocking."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:53:33+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4948,
+  "completion_tokens": 5726,
+  "total_tokens": 10674,
+  "cost": 0.042524,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.042524,
+   "upstream_inference_prompt_cost": 0.008168,
+   "upstream_inference_completions_cost": 0.034356
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5505,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.042524,
+ "content": "{\"ruling\":\"upheld\",\"severity_if_upheld\":\"blocking\",\"reason\":\"The objection is correct on both cited defects. The labeled paraphrase in p-30738a33848a20d1 adds a normative “must” that analysis population, endpoint, and timepoint support the claim and treats prespecification as a validity factor; §860.7(e) instead defines effectiveness through valid scientific evidence of clinically significant results in a significant portion of the target population for the intended uses, and §860.7(f) lists protocol elements without that rule. Separately, p-17f1c229d4750c1a proposes the 80% result “as support for the indication,” but the packet never states the indication or the clinical meaning of “responder,” so that regulatory claim is not decidable from the supplied records even though the narrower 224/280 prespecified treated-set calculation is clear. A reviewer applying the primary source could therefore mark the sponsor’s stated conclusion not_evidenced or inadequate rather than supported, which is blocking.\"}",
+ "valid": true
+}

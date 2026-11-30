@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-51eb34f4304af1dfebaf_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "504eedc41e6f41d6b95e3ce365f7c355fdc9ca2370d5bf83824dfaaf3c39fb98",
+ "started_utc": "2026-11-26T04:25:30+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-51eb34f4304af1dfebaf_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:504eedc41e6f:1:20261126T042530263252"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The challenged sentence is a scope note, not evidence bearing on test-set independence. Read with the dossier inventory, \"four records\" plainly denotes the four supplied documents and their included passages; no substantive claim depends on paragraph counts or on the label \"records\" versus \"documents.\" The objection identifies at most stylistic imprecision and does not create ambiguity about the patient-level split, sequestration, model freeze, or the bounded site/scanner claim, so it cannot change the supported disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:25:38+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10288,
+  "completion_tokens": 892,
+  "total_tokens": 11180,
+  "cost": 0.00294616,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 9728,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00294616,
+   "upstream_inference_prompt_cost": 0.00107296,
+   "upstream_inference_completions_cost": 0.0018732
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 769,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00294616,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The challenged sentence is a scope note, not evidence bearing on test-set independence. Read with the dossier inventory, \\\"four records\\\" plainly denotes the four supplied documents and their included passages; no substantive claim depends on paragraph counts or on the label \\\"records\\\" versus \\\"documents.\\\" The objection identifies at most stylistic imprecision and does not create ambiguity about the patient-level split, sequestration, model freeze, or the bounded site/scanner claim, so it cannot change the supported disposition.\"}",
+ "valid": true
+}

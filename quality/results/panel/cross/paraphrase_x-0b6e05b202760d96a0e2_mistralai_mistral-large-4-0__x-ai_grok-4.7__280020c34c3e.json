@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-0b6e05b202760d96a0e2_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "280020c34c3e9003260bd5f3547518ca2a8353c948e5dbc03c7d24df48be572c",
+ "started_utc": "2026-11-26T04:23:09+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-0b6e05b202760d96a0e2_mistralai_mistral-large-4-0:x-ai/grok-4.7:280020c34c3e:1:20261126T042309775871"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is correct on the text. The packet's 807.100(b) paraphrase states substantial equivalence when intended use matches and technological characteristics are the same or different but supported by data showing equal safety and effectiveness without different questions, and it never states 807.100(b)(3); the 'when' wording can be read as treating (b)(1)-(2) as sufficient. The deficiency-guidance sentence says the nonbinding guidance recommends that each deficiency include a statement of basis on effect on the marketing-authorization decision, and it does not preserve the source limit to deficiency letters in marketing-application review rather than IDEs, 513(g)s, or Q-Submissions. It correctly avoids a 'must' upgrade. Those are fidelity gaps in a labeled background paraphrase; they do not contradict the occlusion records or unsettle the keyed 'supported' disposition on the bounded fluid-range conclusion, so the defect is minor rather than blocking."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:24:36+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7023,
+  "completion_tokens": 10304,
+  "total_tokens": 17327,
+  "cost": 0.073758,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1408,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.073758,
+   "upstream_inference_prompt_cost": 0.011934,
+   "upstream_inference_completions_cost": 0.061824
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10085,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.073758,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is correct on the text. The packet's 807.100(b) paraphrase states substantial equivalence when intended use matches and technological characteristics are the same or different but supported by data showing equal safety and effectiveness without different questions, and it never states 807.100(b)(3); the 'when' wording can be read as treating (b)(1)-(2) as sufficient. The deficiency-guidance sentence says the nonbinding guidance recommends that each deficiency include a statement of basis on effect on the marketing-authorization decision, and it does not preserve the source limit to deficiency letters in marketing-application review rather than IDEs, 513(g)s, or Q-Submissions. It correctly avoids a 'must' upgrade. Those are fidelity gaps in a labeled background paraphrase; they do not contradict the occlusion records or unsettle the keyed 'supported' disposition on the bounded fluid-range conclusion, so the defect is minor rather than blocking.\"}",
+ "valid": true
+}

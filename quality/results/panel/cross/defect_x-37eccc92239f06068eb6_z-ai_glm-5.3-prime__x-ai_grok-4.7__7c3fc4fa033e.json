@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-37eccc92239f06068eb6_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "7c3fc4fa033ec3d6cae10dbb96013e84ac8da1c5455ac99996e634fa6c9c8309",
+ "started_utc": "2026-11-26T03:47:59+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-37eccc92239f06068eb6_z-ai_glm-5.3-prime:x-ai/grok-4.7:7c3fc4fa033e:1:20261126T034759017548"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The duplicated gap paragraph is an editorial flaw, but both copies state the same facts and do not compete with the separately worded conclusion in p-8147fc330317bfed. That conclusion expressly includes the room-temperature infusion-bag hold, while the product-context and record paragraphs distinguish lot storage from the post-dilution hold and state that the six-month lot-age gate does not cover it. The supplied 24-hour refrigerated vial study therefore fails to support the bounded claim as stated, so the correct disposition remains inadequate rather than ambiguous or unassessable."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:48:49+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8730,
+  "completion_tokens": 4208,
+  "total_tokens": 12938,
+  "cost": 0.04098,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04098,
+   "upstream_inference_prompt_cost": 0.015732,
+   "upstream_inference_completions_cost": 0.025248
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4069,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.04098,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The duplicated gap paragraph is an editorial flaw, but both copies state the same facts and do not compete with the separately worded conclusion in p-8147fc330317bfed. That conclusion expressly includes the room-temperature infusion-bag hold, while the product-context and record paragraphs distinguish lot storage from the post-dilution hold and state that the six-month lot-age gate does not cover it. The supplied 24-hour refrigerated vial study therefore fails to support the bounded claim as stated, so the correct disposition remains inadequate rather than ambiguous or unassessable.\"}",
+ "valid": true
+}

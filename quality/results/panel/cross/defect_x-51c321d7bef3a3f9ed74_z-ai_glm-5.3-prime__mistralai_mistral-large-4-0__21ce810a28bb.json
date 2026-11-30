@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-51c321d7bef3a3f9ed74_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "21ce810a28bb5a7ebb152fe061702c4befb2677725128aa55edb326be9883e1b",
+ "started_utc": "2026-11-26T03:51:30+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-51c321d7bef3a3f9ed74_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:21ce810a28bb:1:20261126T035130805751"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The packet expressly states that the four supplied records are the complete bounded packet and that references do not import unavailable results, so the answer key properly relies on the supplied characterizations rather than on an unexhibited version-history file. The inadequacy finding rests on concrete supplied facts: revision A bench/animal records versus revision B protocol, a generator power-limit firmware change, no affected-test mapping or repeat energy-control results, and only an unsupported no-impact bridge with the earlier tested limit not shown to bound the clinical limit. The 'revision letter alone is not a harm mechanism' phrase is contextual, not the load-bearing basis, and its lack of a separate citation does not make the packet too ambiguous to assess under 21 CFR 812.27 and 812.30(b)(5)(i)."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:51:44+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3416,
+  "completion_tokens": 1211,
+  "total_tokens": 4627,
+  "cost": 0.003298834,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3072,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.003298834,
+   "upstream_inference_prompt_cost": 0.000501424,
+   "upstream_inference_completions_cost": 0.00279741
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1022,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.003298834,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The packet expressly states that the four supplied records are the complete bounded packet and that references do not import unavailable results, so the answer key properly relies on the supplied characterizations rather than on an unexhibited version-history file. The inadequacy finding rests on concrete supplied facts: revision A bench/animal records versus revision B protocol, a generator power-limit firmware change, no affected-test mapping or repeat energy-control results, and only an unsupported no-impact bridge with the earlier tested limit not shown to bound the clinical limit. The 'revision letter alone is not a harm mechanism' phrase is contextual, not the load-bearing basis, and its lack of a separate citation does not make the packet too ambiguous to assess under 21 CFR 812.27 and 812.30(b)(5)(i).\"}",
+ "valid": true
+}

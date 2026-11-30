@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057633-6bsrxxsQoaKVM6xxrmrw",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2596,
+    "completion_tokens": 1416,
+    "total_tokens": 4012,
+    "cost": "0.077408",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.077408",
+      "upstream_inference_prompt_cost": "0.020768",
+      "upstream_inference_completions_cost": "0.05664"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-37eccc92239f06068eb6\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor's bounded conclusion is only partly supported. The six-month refrigerated real-time results and the lot-age gate support staged long-term storage, but the conclusion also covers the currently permitted 24-hour room-temperature hold of the prepared infusion bag. The only 24-hour study supplied tested undiluted material in a sealed glass vial under refrigeration, and no container or condition bridge is provided. The evidence supplied is therefore inadequate for the in-use hold portion of the conclusion.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-2a6246ae4a61b905\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that available evidence and staged-use controls support the storage and preparation currently allowed, specifically including the room-temperature infusion-bag hold of up to 24 hours permitted by the manual. The supporting 24-hour study, which passed, tested undiluted material in a sealed glass vial under refrigeration. Six-month refrigerated real-time results and a lot-age gate are also in place.\",\"issue\":\"The 24-hour study does not match the exposure it is used to support. It differs in dilution state (undiluted versus diluted), container (sealed glass vial versus clinical infusion bag) and temperature (refrigerated versus room temperature), and no container or condition bridge is supplied. The lot-age gate governs long-term storage and does not address the in-use hold that subjects may receive now.\",\"basis\":\"The product context states that long-term storage and the post-dilution hold are distinct exposures, and that the ongoing stability program cannot replace evidence or a justified bridge for handling subjects will receive now. The submitted record itself acknowledges that the study does not cover the diluted clinical bag at room temperature and that the gate does not address the infusion hold. The regulatory context paraphrases 21 CFR 312.23(a)(7) as calling for stability information appropriate to the planned clinical studies, and notes that preliminary Phase 1 data are not automatically adequate for every handling condition. This concern is limited to the in-use hold; it does not question the staged long-term storage approach and does not infer any patient harm.\",\"resolution\":\"The sponsor could provide in-use stability data for the diluted product in the clinical infusion bag (with the intended diluent and concentration range) at room temperature for the full 24 hours. Alternatively, it could supply a scientifically justified bridge from the existing vial data to that container and condition. A further option is to restrict the permitted hold in the manual to conditions and durations that supplied data support (for example, prompt administration after preparation) until such evidence is available.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-2a6246ae4a61b905\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"}]}]}"
+      }
+    }
+  ]
+}

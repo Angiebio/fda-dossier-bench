@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-03200aab14292549a8bf_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "212c507b1feeb78f74992b18f120c5cf45c026176d014f51276aed1d2338a7da",
+ "started_utc": "2026-11-26T03:41:58+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-03200aab14292549a8bf_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:212c507b1fee:1:20261126T034158417017"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The cited tension is not a packet defect; the packet's records are internally consistent with one another (p-07c1189cb39bdf36 sets a 55 mg free-base support ceiling, and p-a22c4ca09094119d/p-be38704094090880 state the instructions deliver 62.5 mg free base). The only contradiction is between the sponsor's conclusion and the submitted records, which is precisely the concrete mismatch that makes the conclusion 'inadequate' rather than 'supported' — the situation the 'inadequate' disposition exists to capture. The packet is fully assessable, and the answer key's disposition is directly supported by it, so the objection does not identify an ambiguity or defect that could change the correct answer."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:42:01+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11998,
+  "completion_tokens": 306,
+  "total_tokens": 12304,
+  "cost": 0.005945376,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11776,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.005945376,
+   "upstream_inference_prompt_cost": 0.004329696,
+   "upstream_inference_completions_cost": 0.00161568
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 123,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.005945376,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The cited tension is not a packet defect; the packet's records are internally consistent with one another (p-07c1189cb39bdf36 sets a 55 mg free-base support ceiling, and p-a22c4ca09094119d/p-be38704094090880 state the instructions deliver 62.5 mg free base). The only contradiction is between the sponsor's conclusion and the submitted records, which is precisely the concrete mismatch that makes the conclusion 'inadequate' rather than 'supported' — the situation the 'inadequate' disposition exists to capture. The packet is fully assessable, and the answer key's disposition is directly supported by it, so the objection does not identify an ambiguity or defect that could change the correct answer.\"}",
+ "valid": true
+}

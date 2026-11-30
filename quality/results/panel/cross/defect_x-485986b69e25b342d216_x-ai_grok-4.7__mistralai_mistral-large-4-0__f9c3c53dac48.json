@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-485986b69e25b342d216_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "f9c3c53dac4825634b5a561061ba982fb49149d72bc0a38779e7bc8f13c5ec14",
+ "started_utc": "2026-11-26T04:24:53+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-485986b69e25b342d216_x-ai_grok-4.7:mistralai/mistral-large-4-0:f9c3c53dac48:1:20261126T042453366248"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection does not show the answer key is wrong. The packet itself labels the 50/55 mg figures as a fictional scenario premise rather than source text or an FDA-established dose, and the answer-key limits repeat that boundary; the bounded claim is prospective delivery within that stated ceiling, not regulatory adequacy of the ceiling. Even taking the 55 mg ceiling as given, the supplied records state only “10 mg/mL” and expressly say the salt-versus-free-base basis was not supplied, so the delivered free-base dose cannot be calculated. The primary sources add labeling/equivalency expectations but do not supply the missing concentration basis. The decisive gap therefore remains the stock-strength basis, and the not_evidenced disposition is unchanged."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:25:24+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11817,
+  "completion_tokens": 2638,
+  "total_tokens": 14455,
+  "cost": 0.01123122,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01123122,
+   "upstream_inference_prompt_cost": 0.00569142,
+   "upstream_inference_completions_cost": 0.0055398
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2460,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01123122,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection does not show the answer key is wrong. The packet itself labels the 50/55 mg figures as a fictional scenario premise rather than source text or an FDA-established dose, and the answer-key limits repeat that boundary; the bounded claim is prospective delivery within that stated ceiling, not regulatory adequacy of the ceiling. Even taking the 55 mg ceiling as given, the supplied records state only “10 mg/mL” and expressly say the salt-versus-free-base basis was not supplied, so the delivered free-base dose cannot be calculated. The primary sources add labeling/equivalency expectations but do not supply the missing concentration basis. The decisive gap therefore remains the stock-strength basis, and the not_evidenced disposition is unchanged.\"}",
+ "valid": true
+}

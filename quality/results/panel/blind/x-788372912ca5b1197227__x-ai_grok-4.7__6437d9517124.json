@@ -1,0 +1,81 @@
+{
+ "stage": "blind",
+ "item": "x-788372912ca5b1197227",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "6437d9517124d20e62aeca2c751b5fdc8207cbcdcb03e2e4534a89e2441805d0",
+ "started_utc": "2026-11-26T04:12:38+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-788372912ca5b1197227:x-ai/grok-4.7:6437d9517124:1:20261126T041238824731"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.86,
+  "decisive_reason": "The sponsor concludes that the available nonclinical package supports the dosing duration currently permitted in the initial cohort, which the packet states is twelve weeks of human dosing, and no therapeutic-gain or other duration exception is invoked. ICH M3(R2) Table 1 generally calls for rodent and nonrodent repeated-dose studies at least as long as a trial of that length, but the packet states that the completed durations and results of the referenced rat and dog studies are in an annex that was not supplied and that the study schedule does not establish completed repeat-dose exposure. References do not import those unavailable results, so the duration conclusion can be neither shown nor refuted from the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-4f6fe2fba1a13702",
+   "p-67b65749b85abdd0",
+   "p-1482022df784b6a8",
+   "p-219cb9a1a94382da",
+   "p-b7d5da52ff5d6ae2",
+   "p-1dfeffcc3080bccc"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "A reviewer could treat the stated twelve-week human dosing, the express failure of the supplied schedule to establish completed animal exposure, and the absence of any invoked exception as a concrete gap that defeats the claim of support. That reading is weaker because the disposition definition reserves inadequate for cases in which the relevant evidence is supplied and contradicts or fails the conclusion; here the completed durations and results are explicitly absent.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The product-context sentence distinguishes a twelve-week visit calendar from dosing weeks without itself giving the dosing duration, which could be read as leaving the bounded question unspecified. Later paragraphs expressly state that the current cohort receives twelve weeks of dosing, so the packet is assessable.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-a57b0caab7ab5fbc",
+    "description": "This paragraph says the overall visit calendar is twelve weeks and that dosing weeks, not the calendar, determine the duration question, but it does not itself state the number of dosing weeks. Later paragraphs resolve the point by stating that the current cohort receives twelve weeks of dosing."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:13:31+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 9431,
+  "completion_tokens": 5407,
+  "total_tokens": 14838,
+  "cost": 0.048808,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1664,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.048808,
+   "upstream_inference_prompt_cost": 0.016366,
+   "upstream_inference_completions_cost": 0.032442
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4874,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.048808,
+ "content": "{\"disposition\": \"not_evidenced\", \"confidence\": 0.86, \"decisive_reason\": \"The sponsor concludes that the available nonclinical package supports the dosing duration currently permitted in the initial cohort, which the packet states is twelve weeks of human dosing, and no therapeutic-gain or other duration exception is invoked. ICH M3(R2) Table 1 generally calls for rodent and nonrodent repeated-dose studies at least as long as a trial of that length, but the packet states that the completed durations and results of the referenced rat and dog studies are in an annex that was not supplied and that the study schedule does not establish completed repeat-dose exposure. References do not import those unavailable results, so the duration conclusion can be neither shown nor refuted from the supplied records.\", \"decisive_paragraph_ids\": [\"p-4f6fe2fba1a13702\", \"p-67b65749b85abdd0\", \"p-1482022df784b6a8\", \"p-219cb9a1a94382da\", \"p-b7d5da52ff5d6ae2\", \"p-1dfeffcc3080bccc\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"A reviewer could treat the stated twelve-week human dosing, the express failure of the supplied schedule to establish completed animal exposure, and the absence of any invoked exception as a concrete gap that defeats the claim of support. That reading is weaker because the disposition definition reserves inadequate for cases in which the relevant evidence is supplied and contradicts or fails the conclusion; here the completed durations and results are explicitly absent.\", \"strength\": \"moderate\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"The product-context sentence distinguishes a twelve-week visit calendar from dosing weeks without itself giving the dosing duration, which could be read as leaving the bounded question unspecified. Later paragraphs expressly state that the current cohort receives twelve weeks of dosing, so the packet is assessable.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-a57b0caab7ab5fbc\", \"description\": \"This paragraph says the overall visit calendar is twelve weeks and that dosing weeks, not the calendar, determine the duration question, but it does not itself state the number of dosing weeks. Later paragraphs resolve the point by stating that the current cohort receives twelve weeks of dosing.\"}], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "valid": true
+}

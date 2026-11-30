@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058028-Vt5t5V6ABPYrS06rrfRI",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1629,
+    "completion_tokens": 303,
+    "total_tokens": 1932,
+    "cost": "0.035505",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1626,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.035505",
+      "upstream_inference_prompt_cost": "0.020355",
+      "upstream_inference_completions_cost": "0.01515"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-43ec864fd77ba1c36bf6\",\"disposition\":\"supported\",\"summary\":\"The sponsor's bounded conclusion is supported. The operative SAP prospectively specified Holm's step-down procedure for two primary endpoints at a two-sided familywise level of 0.05. H2, the smaller p-value, satisfies the first threshold of 0.05/2 = 0.025 because p=0.010, establishing its confirmatory statistical significance. H1 then fails the 0.05 threshold because p=0.060; this does not invalidate H2's rejection. Success on either endpoint can support its endpoint-specific claim, and the sponsor claims significance only for H2. This assessment does not establish absence of an H1 effect or an observed familywise error rate.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

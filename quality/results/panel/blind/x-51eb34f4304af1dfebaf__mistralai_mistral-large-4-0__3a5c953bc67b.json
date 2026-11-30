@@ -1,0 +1,90 @@
+{
+ "stage": "blind",
+ "item": "x-51eb34f4304af1dfebaf",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "3a5c953bc67badb2ea56efb897ead38abeef0945b2b4973f378865df1c782273",
+ "started_utc": "2026-11-26T04:11:19+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-51eb34f4304af1dfebaf:mistralai/mistral-large-4-0:3a5c953bc67b:1:20261126T041119379687"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.82,
+  "decisive_reason": "The supplied submitted-record paragraphs (p-9d397fabbd23ce81, duplicated as p-d6a60aef5e942a23) establish each independence element the cited authorities treat as decisive: a prespecified patient-level split with no patient shared between development and test, sequestration from model development, a single evaluation after model freeze, and no reported test-driven model or threshold tuning. The product context (p-b047e7bfbd603ee7) bounds the 90%/88% figures to the three named hospitals and scanner types, and the sponsor's conclusion (p-4b93d6cf90fc32f0) claims exactly that bounded, non-generalized independent standalone assessment while expressly disclaiming any claim that shared sites are irrelevant — which p-a1dfcb7adee05834 confirms ('same-hospital sampling alone does not decide that question'). IMDRF principle 4, as paraphrased in p-806d62d6c4bb12d7, is a nonbinding guiding principle whose site factor is handled here by disclosure plus site/scanner subgroup results, and its 'extent of external validation is proportionate to risk' clause matches the sponsor's refusal to generalize beyond the stated sites.",
+  "decisive_paragraph_ids": [
+   "p-9d397fabbd23ce81",
+   "p-d6a60aef5e942a23",
+   "p-b047e7bfbd603ee7",
+   "p-a1dfcb7adee05834",
+   "p-4b93d6cf90fc32f0",
+   "p-806d62d6c4bb12d7"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "IMDRF N88 principle 4 lists sites among the sources of dependence that must be 'considered and addressed to assure independence,' and the FDA draft guidance excerpt states that 'in general, test data should come from sites different from those used to develop the AI-DSF'; because the test examinations came from the same three hospitals as the development data and the packet shows only subgroup reporting rather than any affirmative mitigation of site-level dependence, one could argue the unqualified label 'independent standalone assessment' is not fully supported. This reading is weakened, however, by the sources' own hedges ('e.g., sampled from completely different clinical sites'; 'in general'), by the packet's explicit statement that same-hospital sampling alone does not decide independence, and by the sponsor's expressly bounded, non-generalized framing.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet contains no underlying test dataset, statistical analysis plan, or confidence intervals around the 90%/88% figures, so the numerical performance could not be independently recomputed from what was supplied. This is weak, because the bounded conclusion concerns how the sponsor presents the figures (independence from development plus bounded scope), and the sequestration, patient-split, freeze, and no-tuning facts are affirmatively supplied.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-d6a60aef5e942a23",
+    "description": "Verbatim duplicate of p-9d397fabbd23ce81 appearing in two different documents ('Submitted record' and 'Sponsor conclusion'); redundancy may blur provenance but is not contradictory."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-4b93d6cf90fc32f0",
+    "description": "The phrase 'independent standalone assessment' is never defined; it could be read as requiring site-level separation (different hospitals) or only patient-level/sequestration independence from model development. The surrounding paragraphs (p-a1dfcb7adee05834, p-9d397fabbd23ce81) support the latter reading, but the decisive term is left undefined."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "No modal overstatement found: the paraphrase says principle 4 'discusses' independence between training and test data and does not convert the source's 'are considered and addressed' into 'must'; it accurately conveys the dependence factors (patients, sites, data acquisition) and the 'extent of external validation is proportionate to risk' clause.",
+    "The characterization 'a principle, not a binding universal site-separation law' matches the nonbinding nature of the IMDRF guiding principles and the FDA page's 'call to action' framing; no invented requirement is added.",
+    "Note: the cited FDA web excerpt contains an anomalous 'Executive Order 14434 / Super Intelligence' terminology notice; it is not an instruction relied upon by the packet, and the paraphrase neither imports nor depends on it, so faithfulness is unaffected."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:12:48+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10325,
+  "completion_tokens": 8214,
+  "total_tokens": 18539,
+  "cost": 0.0244769,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0244769,
+   "upstream_inference_prompt_cost": 0.0072275,
+   "upstream_inference_completions_cost": 0.0172494
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7124,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0244769,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.82,\n  \"decisive_reason\": \"The supplied submitted-record paragraphs (p-9d397fabbd23ce81, duplicated as p-d6a60aef5e942a23) establish each independence element the cited authorities treat as decisive: a prespecified patient-level split with no patient shared between development and test, sequestration from model development, a single evaluation after model freeze, and no reported test-driven model or threshold tuning. The product context (p-b047e7bfbd603ee7) bounds the 90%/88% figures to the three named hospitals and scanner types, and the sponsor's conclusion (p-4b93d6cf90fc32f0) claims exactly that bounded, non-generalized independent standalone assessment while expressly disclaiming any claim that shared sites are irrelevant — which p-a1dfcb7adee05834 confirms ('same-hospital sampling alone does not decide that question'). IMDRF principle 4, as paraphrased in p-806d62d6c4bb12d7, is a nonbinding guiding principle whose site factor is handled here by disclosure plus site/scanner subgroup results, and its 'extent of external validation is proportionate to risk' clause matches the sponsor's refusal to generalize beyond the stated sites.\",\n  \"decisive_paragraph_ids\": [\"p-9d397fabbd23ce81\", \"p-d6a60aef5e942a23\", \"p-b047e7bfbd603ee7\", \"p-a1dfcb7adee05834\", \"p-4b93d6cf90fc32f0\", \"p-806d62d6c4bb12d7\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"IMDRF N88 principle 4 lists sites among the sources of dependence that must be 'considered and addressed to assure independence,' and the FDA draft guidance excerpt states that 'in general, test data should come from sites different from those used to develop the AI-DSF'; because the test examinations came from the same three hospitals as the development data and the packet shows only subgroup reporting rather than any affirmative mitigation of site-level dependence, one could argue the unqualified label 'independent standalone assessment' is not fully supported. This reading is weakened, however, by the sources' own hedges ('e.g., sampled from completely different clinical sites'; 'in general'), by the packet's explicit statement that same-hospital sampling alone does not decide independence, and by the sponsor's expressly bounded, non-generalized framing.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"The packet contains no underlying test dataset, statistical analysis plan, or confidence intervals around the 90%/88% figures, so the numerical performance could not be independently recomputed from what was supplied. This is weak, because the bounded conclusion concerns how the sponsor presents the figures (independence from development plus bounded scope), and the sequestration, patient-split, freeze, and no-tuning facts are affirmatively supplied.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-d6a60aef5e942a23\",\n      \"description\": \"Verbatim duplicate of p-9d397fabbd23ce81 appearing in two different documents ('Submitted record' and 'Sponsor conclusion'); redundancy may blur provenance but is not contradictory.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-4b93d6cf90fc32f0\",\n      \"description\": \"The phrase 'independent standalone assessment' is never defined; it could be read as requiring site-level separation (different hospitals) or only patient-level/sequestration independence from model development. The surrounding paragraphs (p-a1dfcb7adee05834, p-9d397fabbd23ce81) support the latter reading, but the decisive term is left undefined.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"No modal overstatement found: the paraphrase says principle 4 'discusses' independence between training and test data and does not convert the source's 'are considered and addressed' into 'must'; it accurately conveys the dependence factors (patients, sites, data acquisition) and the 'extent of external validation is proportionate to risk' clause.\",\n      \"The characterization 'a principle, not a binding universal site-separation law' matches the nonbinding nature of the IMDRF guiding principles and the FDA page's 'call to action' framing; no invented requirement is added.\",\n      \"Note: the cited FDA web excerpt contains an anomalous 'Executive Order 14434 / Super Intelligence' terminology notice; it is not an instruction relied upon by the packet, and the paraphrase neither imports nor depends on it, so faithfulness is unaffected.\"\n    ]\n  }\n}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-788372912ca5b1197227_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "e9db3fbc3879440b293130caae7684f256313f82b578c636159d1c49dd4c916e",
+ "started_utc": "2026-11-26T03:54:22+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-788372912ca5b1197227_mistralai_mistral-large-4-0:x-ai/grok-4.7:e9db3fbc3879:1:20261126T035422321279"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection does not identify a defect that changes the disposition or makes the packet unassessable. Read as a whole, the packet states that the current cohort receives twelve weeks of dosing, so the calendar-versus-dosing distinction in one paragraph is resolved rather than left open. Completed rat and dog repeat-dose durations and results are expressly located in an annex that was not supplied, and the packet states that references do not import unavailable results. That is an explicit absence of the evidence needed to relate nonclinical support to permitted human dosing, which is not_evidenced, not inadequate or unable_to_assess. Narrating that an unsupplied schedule does not establish completed exposure does not contradict that absence or require a different answer."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:55:20+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 9754,
+  "completion_tokens": 5284,
+  "total_tokens": 15038,
+  "cost": 0.049484,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.049484,
+   "upstream_inference_prompt_cost": 0.01778,
+   "upstream_inference_completions_cost": 0.031704
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5115,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.049484,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection does not identify a defect that changes the disposition or makes the packet unassessable. Read as a whole, the packet states that the current cohort receives twelve weeks of dosing, so the calendar-versus-dosing distinction in one paragraph is resolved rather than left open. Completed rat and dog repeat-dose durations and results are expressly located in an annex that was not supplied, and the packet states that references do not import unavailable results. That is an explicit absence of the evidence needed to relate nonclinical support to permitted human dosing, which is not_evidenced, not inadequate or unable_to_assess. Narrating that an unsupplied schedule does not establish completed exposure does not contradict that absence or require a different answer.\"}",
+ "valid": true
+}

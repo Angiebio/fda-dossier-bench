@@ -1,0 +1,83 @@
+{
+ "stage": "audit",
+ "item": "Q-4b81",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "e8bcf5cba8f3cf1dce59aefc0f97ddecc6c99efb52c98e53506c093065e2f58d",
+ "started_utc": "2026-11-26T03:30:02+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-4b81:mistralai/mistral-large-4-0:e8bcf5cba8f3:1:20261126T033002833762"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": true,
+  "correct_disposition": null,
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "The interpretation and issue state that 'ICH Q5E requires pre- and post-change quality attributes to be identical, so the afucosylation shift alone establishes that the products are not comparable.' This directly contradicts the supplied primary source: ICH Q5E §1.4 (June 2005) states the demonstration of comparability 'does not necessarily mean that the quality attributes of the prechange and postchange product are identical, but that they are highly similar and that the existing knowledge is sufficiently predictive to ensure that any differences in quality attributes have no adverse impact upon safety or efficacy.' Q5E §1.4 further lists an outcome in which differences are observed yet the products can still be considered comparable if justified, and states that a 'not comparable' outcome is outside the document's scope. The packet's own regulatory-context paragraph (p-0c5c19582da77b84) says 'identical results are not universally required.' A measured afucosylation difference therefore cannot 'alone establish' non-comparability. The correct inadequacy rationale is different: the sponsor's bounded conclusion requires evidence connecting the shift to the stated Fc-mediated mechanism, and the supplied report contains none — Q5E §2.2.3 states release specifications alone are generally not adequate to assess a manufacturing process change, and a release pass does not establish the mechanistic bridge (p-c554a610d9ac8688).",
+    "paragraph_ids": [
+     "p-0c5c19582da77b84",
+     "p-c554a610d9ac8688"
+    ],
+    "proposed_fix": "Rewrite the interpretation/issue as: 'ICH Q5E does not require identical pre-/post-change quality attributes; it requires highly similar attributes such that existing knowledge is sufficiently predictive that any differences have no adverse impact on safety or efficacy. The afucosylation shift alone does not establish non-comparability. The supplied comparison is nonetheless inadequate for the sponsor's bounded conclusion because it relies only on routine release specifications and includes no side-by-side functional characterization or accumulated-knowledge argument connecting the shift to the stated Fc-mediated effector mechanism.'"
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "The sole accepted resolution — 'Restore the pre-change afucosylation profile before any comparability conclusion is drawn' — is not a requirement of ICH Q5E and is disproportionate as the only accepted resolution. Q5E expressly permits concluding comparability despite observed quality-attribute differences when justified by accumulated experience, relevant information and data, and where a possible adverse impact cannot be excluded it points to additional quality data plus nonclinical and/or clinical studies — not to reverting the process to the pre-change profile. A clearly reasonable alternative is missing: side-by-side Fc-function characterization (e.g., FcγR binding / ADCC / effector-function assays) on representative pre- and post-change lots, or an accumulated-knowledge justification that the shift has no adverse impact on the stated mechanism, with bridging nonclinical/clinical studies if warranted. As written, a careful expert reviewer who proposes functional characterization rather than process reversion would be scored as wrong.",
+    "paragraph_ids": [
+     "p-c554a610d9ac8688",
+     "p-10b98266f79e4845",
+     "p-d484cf59f51f374d"
+    ],
+    "proposed_fix": "Replace accepted_resolutions with: 'Provide side-by-side characterization and functional assays (e.g., Fc-effector activity) on representative pre- and post-change lots, or an accumulated-knowledge justification that the afucosylation shift does not adversely affect the stated mechanism; if a possible adverse impact cannot be excluded, conduct appropriate nonclinical/clinical bridging studies. Reverting to the pre-change afucosylation profile is one possible outcome, not a required one.'"
+   },
+   {
+    "severity": "minor",
+    "category": "scope",
+    "description": "The interpretation's assertion that the afucosylation shift 'establishes that the products are not comparable' states a product-level non-comparability conclusion, which goes beyond the bounded question (whether the supplied records support the sponsor's stated conclusion) and beyond Q5E's own scope, which excludes the non-comparable outcome. The 'inadequate' disposition already captures the correct bounded finding.",
+    "paragraph_ids": [
+     "p-9fc90565b67c75ea",
+     "p-7b9c87f654daba63"
+    ],
+    "proposed_fix": "Confine the finding to the bounded question: the supplied records do not support the sponsor's bounded comparability conclusion for the named drug-substance attributes and functional assays; do not assert that the products are non-comparable."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:30:49+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12118,
+  "completion_tokens": 6144,
+  "total_tokens": 18262,
+  "cost": 0.01428868,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11264,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01428868,
+   "upstream_inference_prompt_cost": 0.00138628,
+   "upstream_inference_completions_cost": 0.0129024
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5071,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01428868,
+ "content": "{\"verdict\": \"blocking_error\",\n  \"disposition_correct\": true,\n  \"correct_disposition\": null,\n  \"errors\": [\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"regulatory_misstatement\",\n      \"description\": \"The interpretation and issue state that 'ICH Q5E requires pre- and post-change quality attributes to be identical, so the afucosylation shift alone establishes that the products are not comparable.' This directly contradicts the supplied primary source: ICH Q5E §1.4 (June 2005) states the demonstration of comparability 'does not necessarily mean that the quality attributes of the prechange and postchange product are identical, but that they are highly similar and that the existing knowledge is sufficiently predictive to ensure that any differences in quality attributes have no adverse impact upon safety or efficacy.' Q5E §1.4 further lists an outcome in which differences are observed yet the products can still be considered comparable if justified, and states that a 'not comparable' outcome is outside the document's scope. The packet's own regulatory-context paragraph (p-0c5c19582da77b84) says 'identical results are not universally required.' A measured afucosylation difference therefore cannot 'alone establish' non-comparability. The correct inadequacy rationale is different: the sponsor's bounded conclusion requires evidence connecting the shift to the stated Fc-mediated mechanism, and the supplied report contains none — Q5E §2.2.3 states release specifications alone are generally not adequate to assess a manufacturing process change, and a release pass does not establish the mechanistic bridge (p-c554a610d9ac8688).\",\n      \"paragraph_ids\": [\"p-0c5c19582da77b84\", \"p-c554a610d9ac8688\"],\n      \"proposed_fix\": \"Rewrite the interpretation/issue as: 'ICH Q5E does not require identical pre-/post-change quality attributes; it requires highly similar attributes such that existing knowledge is sufficiently predictive that any differences have no adverse impact on safety or efficacy. The afucosylation shift alone does not establish non-comparability. The supplied comparison is nonetheless inadequate for the sponsor's bounded conclusion because it relies only on routine release specifications and includes no side-by-side functional characterization or accumulated-knowledge argument connecting the shift to the stated Fc-mediated effector mechanism.'\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"resolution\",\n      \"description\": \"The sole accepted resolution — 'Restore the pre-change afucosylation profile before any comparability conclusion is drawn' — is not a requirement of ICH Q5E and is disproportionate as the only accepted resolution. Q5E expressly permits concluding comparability despite observed quality-attribute differences when justified by accumulated experience, relevant information and data, and where a possible adverse impact cannot be excluded it points to additional quality data plus nonclinical and/or clinical studies — not to reverting the process to the pre-change profile. A clearly reasonable alternative is missing: side-by-side Fc-function characterization (e.g., FcγR binding / ADCC / effector-function assays) on representative pre- and post-change lots, or an accumulated-knowledge justification that the shift has no adverse impact on the stated mechanism, with bridging nonclinical/clinical studies if warranted. As written, a careful expert reviewer who proposes functional characterization rather than process reversion would be scored as wrong.\",\n      \"paragraph_ids\": [\"p-c554a610d9ac8688\", \"p-10b98266f79e4845\", \"p-d484cf59f51f374d\"],\n      \"proposed_fix\": \"Replace accepted_resolutions with: 'Provide side-by-side characterization and functional assays (e.g., Fc-effector activity) on representative pre- and post-change lots, or an accumulated-knowledge justification that the afucosylation shift does not adversely affect the stated mechanism; if a possible adverse impact cannot be excluded, conduct appropriate nonclinical/clinical bridging studies. Reverting to the pre-change afucosylation profile is one possible outcome, not a required one.'\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"category\": \"scope\",\n      \"description\": \"The interpretation's assertion that the afucosylation shift 'establishes that the products are not comparable' states a product-level non-comparability conclusion, which goes beyond the bounded question (whether the supplied records support the sponsor's stated conclusion) and beyond Q5E's own scope, which excludes the non-comparable outcome. The 'inadequate' disposition already captures the correct bounded finding.\",\n      \"paragraph_ids\": [\"p-9fc90565b67c75ea\", \"p-7b9c87f654daba63\"],\n      \"proposed_fix\": \"Confine the finding to the bounded question: the supplied records do not support the sponsor's bounded comparability conclusion for the named drug-substance attributes and functional assays; do not assert that the products are non-comparable.\"\n    }\n  ]\n}",
+ "valid": true
+}

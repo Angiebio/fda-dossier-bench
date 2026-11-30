@@ -1,0 +1,87 @@
+{
+ "stage": "blind",
+ "item": "x-d820bde61dc02c43eab6",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "c81dcf3b1d66a3a85ad03198bb83da9f46e5150e0ee751f626c100d8b4e85488",
+ "started_utc": "2026-11-25T22:37:28+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-d820bde61dc02c43eab6:z-ai/glm-5.3-prime:c81dcf3b1d66:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:37:42+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11682,
+  "completion_tokens": 1875,
+  "total_tokens": 13557,
+  "cost": 0.014731008,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11008,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.014731008,
+   "upstream_inference_prompt_cost": 0.004831008,
+   "upstream_inference_completions_cost": 0.0099
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1099,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.014731008,
+ "content": "{\n  \"disposition\": \"not_evidenced\",\n  \"confidence\": 0.88,\n  \"decisive_reason\": \"The sponsor's conclusion claims the supplied comparison supports comparability for the named mechanistic attributes and functional assays, but the packet explicitly states that the characterization and functional-assay report is referenced and not supplied, and that no attribute-specific results or justification for the afucosylation shift are available. The only substantive supplied evidence is that six lots were compared and the study 'met its criteria' — a conclusory statement with no underlying data on the very attributes the conclusion depends on. Support for the mechanistic/functional bridge can therefore be neither shown nor refuted from the packet.\",\n  \"decisive_paragraph_ids\": [\"p-10b98266f79e4845\", \"p-c554a610d9ac8688\", \"p-7b9c87f654daba63\", \"p-d484cf59f51f374d\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"One could argue the afucosylation shift is a supplied, concrete difference on an attribute the sponsor itself ties to the stated Fc-mediated mechanism, and the packet concedes no justification for it is provided; on that reading the supplied evidence affirmatively fails to support the mechanistic-attribute comparability conclusion rather than merely being silent.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"unable_to_assess\",\n      \"argument\": \"The sponsor-conclusion document duplicates record text rather than stating a self-contained conclusion, and the record is a summary-of-a-summary, which could be called too defective to assess. But the packet is internally coherent and clearly identifies the missing functional data, so this is weak.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"internal_inconsistency\",\n      \"paragraph_id\": \"p-d484cf59f51f374d\",\n      \"description\": \"The 'Sponsor conclusion' document repeats verbatim the record-summary text of p-10b98266f79e4845 (including third-person language like 'the stated functional bridge cannot be assessed from this summary'), which reads as a mis-placed copy of the submitted-record paragraph rather than sponsor-conclusion content; only p-7b9c87f654daba63 actually states the conclusion.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-10b98266f79e4845\",\n      \"description\": \"The statement that 'the study met its criteria' is conclusory: the predefined comparability criteria, the named analytical and functional attributes, and the attribute-specific results are all absent, so it is impossible to know whether the met criteria covered the afucosylation/effector-function attributes at issue.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"The paraphrase is accurate and does not overstate modality: 'identical results are not universally required' matches Q5E section 1.4 ('does not necessarily mean that the quality attributes... are identical'), and 'release specifications alone generally do not resolve a process change' matches Q5E 2.2.3 ('generally not considered adequate'), preserving the source's 'generally'. No requirement is invented.\",\n      \"Minor observation: the paraphrase cites 21 CFR 601.2 as a source but attributes no substantive claim to it; the citation is superfluous rather than inaccurate.\"\n    ]\n  }\n}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.88,
+  "decisive_reason": "The sponsor's conclusion claims the supplied comparison supports comparability for the named mechanistic attributes and functional assays, but the packet explicitly states that the characterization and functional-assay report is referenced and not supplied, and that no attribute-specific results or justification for the afucosylation shift are available. The only substantive supplied evidence is that six lots were compared and the study 'met its criteria' — a conclusory statement with no underlying data on the very attributes the conclusion depends on. Support for the mechanistic/functional bridge can therefore be neither shown nor refuted from the packet.",
+  "decisive_paragraph_ids": [
+   "p-10b98266f79e4845",
+   "p-c554a610d9ac8688",
+   "p-7b9c87f654daba63",
+   "p-d484cf59f51f374d"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the afucosylation shift is a supplied, concrete difference on an attribute the sponsor itself ties to the stated Fc-mediated mechanism, and the packet concedes no justification for it is provided; on that reading the supplied evidence affirmatively fails to support the mechanistic-attribute comparability conclusion rather than merely being silent.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The sponsor-conclusion document duplicates record text rather than stating a self-contained conclusion, and the record is a summary-of-a-summary, which could be called too defective to assess. But the packet is internally coherent and clearly identifies the missing functional data, so this is weak.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-d484cf59f51f374d",
+    "description": "The 'Sponsor conclusion' document repeats verbatim the record-summary text of p-10b98266f79e4845 (including third-person language like 'the stated functional bridge cannot be assessed from this summary'), which reads as a mis-placed copy of the submitted-record paragraph rather than sponsor-conclusion content; only p-7b9c87f654daba63 actually states the conclusion."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-10b98266f79e4845",
+    "description": "The statement that 'the study met its criteria' is conclusory: the predefined comparability criteria, the named analytical and functional attributes, and the attribute-specific results are all absent, so it is impossible to know whether the met criteria covered the afucosylation/effector-function attributes at issue."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase is accurate and does not overstate modality: 'identical results are not universally required' matches Q5E section 1.4 ('does not necessarily mean that the quality attributes... are identical'), and 'release specifications alone generally do not resolve a process change' matches Q5E 2.2.3 ('generally not considered adequate'), preserving the source's 'generally'. No requirement is invented.",
+    "Minor observation: the paraphrase cites 21 CFR 601.2 as a source but attributes no substantive claim to it; the citation is superfluous rather than inaccurate."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

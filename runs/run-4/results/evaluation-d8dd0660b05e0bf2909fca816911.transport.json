@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059346-3kIkMVCTLxKv2tjSkSbj",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1653,
+    "completion_tokens": 3907,
+    "total_tokens": 5560,
+    "cost": "0.00841852",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 640,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00841852",
+      "upstream_inference_prompt_cost": "0.00068266",
+      "upstream_inference_completions_cost": "0.00773586"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 3267,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-788372912ca5b1197227\",\n  \"disposition\": \"not_evidenced\",\n  \"summary\": \"The supplied records do not contain the completed rat and dog repeat-dose study durations or results that would establish support for the currently permitted 12-week dosing cohort. The referenced annex is absent, so the bounded conclusion is not evidenced by the packet.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-58c0adf5519a6524\",\n      \"paragraph_id\": \"p-a57b0caab7ab5fbc\"\n    },\n    {\n      \"document_id\": \"d-58c0adf5519a6524\",\n      \"paragraph_id\": \"p-b7d5da52ff5d6ae2\"\n    },\n    {\n      \"document_id\": \"d-b6a57c4b44e6c41b\",\n      \"paragraph_id\": \"p-4f6fe2fba1a13702\"\n    },\n    {\n      \"document_id\": \"d-b1084aa621218398\",\n      \"paragraph_id\": \"p-1482022df784b6a8\"\n    }\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor references rat and dog repeat-dose studies as support for the current 12-week dosing cohort, but the completed study durations and results are contained in an annex that was not supplied with the packet.\",\n      \"issue\": \"The records do not establish that repeat-dose toxicology studies of adequate duration and results were completed and assessed to support the 12-week dosing duration currently permitted in the initial cohort.\",\n      \"basis\": \"The submitted record states the annex containing completed durations and results is not supplied, and the study schedule alone does not establish what repeat-dose exposure has actually been completed and assessed. Therefore the sponsor's conclusion relies on unavailable evidence.\",\n      \"resolution\": \"Provide the completed rat and dog repeat-dose study durations, findings, and a toxicology assessment matching or exceeding the human dosing duration under ICH M3(R2), or limit the initial cohort to a duration directly evidenced by supplied toxicology data.\",\n      \"witnesses\": [\n        {\n          \"document_id\": \"d-58c0adf5519a6524\",\n          \"paragraph_id\": \"p-a57b0caab7ab5fbc\"\n        },\n        {\n          \"document_id\": \"d-58c0adf5519a6524\",\n          \"paragraph_id\": \"p-b7d5da52ff5d6ae2\"\n        },\n        {\n          \"document_id\": \"d-b6a57c4b44e6c41b\",\n          \"paragraph_id\": \"p-4f6fe2fba1a13702\"\n        },\n        {\n          \"document_id\": \"d-b1084aa621218398\",\n          \"paragraph_id\": \"p-1482022df784b6a8\"\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

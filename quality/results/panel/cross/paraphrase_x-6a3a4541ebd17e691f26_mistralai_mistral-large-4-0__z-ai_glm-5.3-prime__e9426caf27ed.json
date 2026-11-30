@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-6a3a4541ebd17e691f26_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "e9426caf27edb7e92a5c2d04fc330e973fd4d0ea9e87c0aa0c00e6af7bcafbb8",
+ "started_utc": "2026-11-26T04:26:01+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-6a3a4541ebd17e691f26_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:e9426caf27ed:1:20261126T042601518791"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is factually accurate: the packet's authority paragraph omits § 807.100(b)(3) (predicate not removed from the market or determined misbranded/adulterated) and drops the source's 'as a legally marketed device' comparator, and it compresses the guidance's four-element deficiency format to the single statement-of-basis element. However, these infidelities do not change the answer-key disposition: 'not_evidenced' rests solely on the absence of executed comparison results and the unavailable engineering rationale, the answer key's own finding/basis does not rely on the paraphrase, and the packet itself cautions that the authority context does not decide the submission. The paraphrase should be corrected, so the objection is minor rather than blocking."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:26:12+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5962,
+  "completion_tokens": 1315,
+  "total_tokens": 7277,
+  "cost": 0.009389952,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5632,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.009389952,
+   "upstream_inference_prompt_cost": 0.002446752,
+   "upstream_inference_completions_cost": 0.0069432
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1134,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.009389952,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is factually accurate: the packet's authority paragraph omits § 807.100(b)(3) (predicate not removed from the market or determined misbranded/adulterated) and drops the source's 'as a legally marketed device' comparator, and it compresses the guidance's four-element deficiency format to the single statement-of-basis element. However, these infidelities do not change the answer-key disposition: 'not_evidenced' rests solely on the absence of executed comparison results and the unavailable engineering rationale, the answer key's own finding/basis does not rely on the paraphrase, and the packet itself cautions that the authority context does not decide the submission. The paraphrase should be corrected, so the objection is minor rather than blocking.\"}",
+ "valid": true
+}

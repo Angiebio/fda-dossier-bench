@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059604-KJXgAypM2i3YHJKPyzbU",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1771,
+    "completion_tokens": 378,
+    "total_tokens": 2149,
+    "cost": "0.007322",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.007322",
+      "upstream_inference_prompt_cost": "0.003542",
+      "upstream_inference_completions_cost": "0.00378"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"supported\",\"findings\":[],\"packet_id\":\"x-88001c3abc5c820403d9\",\"summary\":\"The sponsor's bounded conclusion of commercial-to-pivotal drug-substance comparability for the named mechanistic attributes and functional assays is supported. The context requires evidence connecting a post-change afucosylation shift, relevant to Fc-mediated effector activity, to function across representative lots rather than relying on release passes alone. The submitted record meets this requirement by comparing three representative pivotal-process and three representative commercial-process lots using extended characterization and side-by-side Fc-function, binding, and potency assays, demonstrating that functional results for the afucosylation shift fall within prespecified comparability ranges.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"}]}"
+      }
+    }
+  ]
+}

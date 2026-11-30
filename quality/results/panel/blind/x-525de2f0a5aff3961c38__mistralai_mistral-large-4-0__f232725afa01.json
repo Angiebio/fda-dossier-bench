@@ -1,0 +1,74 @@
+{
+ "stage": "blind",
+ "item": "x-525de2f0a5aff3961c38",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "f232725afa0139ab3e0c2c1b060e616c95389d439eb0e7d0c6fb0b50c2311ed7",
+ "started_utc": "2026-11-26T04:11:35+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-525de2f0a5aff3961c38:mistralai/mistral-large-4-0:f232725afa01:1:20261126T041135398856"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.95,
+  "decisive_reason": "The packet prespecifies effectiveness as the twelve-month responder proportion in the 280 treated participants, separate from the 300 attempted-procedure safety denominator, and states the result as 224/280 = 80% under the prespecified analysis and outcome-handling rule. It expressly says the effectiveness figure is not taken from an outcome-selected subgroup, and the sponsor conclusion repeats that same bounded claim. No supplied passage contradicts it.",
+  "decisive_paragraph_ids": [
+   "p-0870ec6449f63182",
+   "p-133d43bb12fe928f",
+   "p-1e492c1012f76c04",
+   "p-17f1c229d4750c1a",
+   "p-c4586fefe3730481"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "Only if the phrase 'primary effectiveness support for the indication' is stretched into a full reasonable-assurance-of-effectiveness determination under 21 CFR 860.7(e), for which the packet supplies no control, clinical-significance, or well-controlled-investigation evidence; on the exact bounded wording (prespecified treated analysis versus selected subset), that is not the claim being judged.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "If raw patient-level data, the indication text, or the full protocol were treated as necessary, they are not in the packet; but the packet expressly supplies the summary result, denominators, analysis rule, and scope statement, so the bounded conclusion can be assessed from what was supplied.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:13:20+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3625,
+  "completion_tokens": 9954,
+  "total_tokens": 13579,
+  "cost": 0.02578499,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02578499,
+   "upstream_inference_prompt_cost": 0.00279125,
+   "upstream_inference_completions_cost": 0.02299374
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9542,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.02578499,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.95,\n  \"decisive_reason\": \"The packet prespecifies effectiveness as the twelve-month responder proportion in the 280 treated participants, separate from the 300 attempted-procedure safety denominator, and states the result as 224/280 = 80% under the prespecified analysis and outcome-handling rule. It expressly says the effectiveness figure is not taken from an outcome-selected subgroup, and the sponsor conclusion repeats that same bounded claim. No supplied passage contradicts it.\",\n  \"decisive_paragraph_ids\": [\"p-0870ec6449f63182\", \"p-133d43bb12fe928f\", \"p-1e492c1012f76c04\", \"p-17f1c229d4750c1a\", \"p-c4586fefe3730481\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"Only if the phrase 'primary effectiveness support for the indication' is stretched into a full reasonable-assurance-of-effectiveness determination under 21 CFR 860.7(e), for which the packet supplies no control, clinical-significance, or well-controlled-investigation evidence; on the exact bounded wording (prespecified treated analysis versus selected subset), that is not the claim being judged.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"If raw patient-level data, the indication text, or the full protocol were treated as necessary, they are not in the packet; but the packet expressly supplies the summary result, denominators, analysis rule, and scope statement, so the bounded conclusion can be assessed from what was supplied.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [],\n  \"authority_check\": {\"faithful\": true, \"issues\": []}\n}",
+ "valid": true
+}

@@ -1,0 +1,89 @@
+{
+ "stage": "blind",
+ "item": "x-0e5bb0660e581c20c61e",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "56f723c08e8d22bbe138ef907a8d784e81fbccb03249ba525825d6a3abf35913",
+ "started_utc": "2026-11-25T22:25:18+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0e5bb0660e581c20c61e:x-ai/grok-4.7:56f723c08e8d:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:26:36+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4837,
+  "completion_tokens": 7088,
+  "total_tokens": 11925,
+  "cost": 0.050474,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.050474,
+   "upstream_inference_prompt_cost": 0.007946,
+   "upstream_inference_completions_cost": 0.042528
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6399,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.050474,
+ "content": "{\"disposition\":\"not_evidenced\",\"confidence\":0.84,\"decisive_reason\":\"The sponsor concludes that the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response and offers that result as support for the indication rather than as a descriptive selected-subset finding. The supplied extract reports 80 percent but does not identify the denominator, timepoint, or outcome-handling rule, and the analysis-set appendix it cites was not supplied. The packet states that neither the treated nor the safety population can be assigned to the figure and that references do not import unavailable results, so the attribution can be neither shown nor refuted from the records supplied.\",\"decisive_paragraph_ids\":[\"p-17f1c229d4750c1a\",\"p-1e492c1012f76c04\",\"p-c4586fefe3730481\",\"p-e6e557cf2286a816\",\"p-133d43bb12fe928f\"],\"alternatives\":[{\"disposition\":\"inadequate\",\"argument\":\"The results extract was supplied and reports 80 percent without identifying the analysis, so a concrete gap prevents the records from supporting the sponsor's attribution to the prespecified treated population. That reading treats the unlinked percentage as supplied-but-insufficient evidence rather than as an explicit absence of the evidence needed to decide the claim.\",\"strength\":\"moderate\"}],\"packet_defects\":[{\"type\":\"regulatory_misstatement\",\"paragraph_id\":\"p-30738a33848a20d1\",\"description\":\"The paraphrase says the analysis population, endpoint, and timepoint must support the actual claim and that prespecification does not by itself establish validity. Section 860.7(e) requires reasonable assurance, from valid scientific evidence, of clinically significant results in a significant portion of the target population under the intended conditions of use; it does not state that specific must, and the prespecification sentence is an interpretive gloss.\"},{\"type\":\"other\",\"paragraph_id\":\"p-0870ec6449f63182\",\"description\":\"The study-context paragraph states that the effectiveness summary must identify the supporting analysis rather than borrow a favorable subset silently. That imperative is not established by the supplied protocol text or by the cited CFR excerpt.\"},{\"type\":\"ambiguity\",\"paragraph_id\":\"p-c4586fefe3730481\",\"description\":\"The limitation statement that the 80 percent figure cannot be assigned to either population is duplicated inside the document titled Sponsor conclusion, which can blur whether this is the sponsor's own concession or an independent description of the extract.\"}],\"authority_check\":{\"faithful\":false,\"issues\":[\"Paraphrase uses must for a requirement that analysis population, endpoint, and timepoint support the actual claim; 21 CFR 860.7(e) does not say this and uses shall only for valid scientific evidence consisting principally of well-controlled investigations unless the Commissioner authorizes other evidence.\",\"The statement that prespecification is relevant but does not by itself establish validity is not in the cited text.\",\"The fair portion is limited to relating 860.7(e) to clinically significant results in the target population; even that omits significant portion, valid scientific evidence, intended conditions of use, and adequate directions and warnings.\"]}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.84,
+  "decisive_reason": "The sponsor concludes that the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response and offers that result as support for the indication rather than as a descriptive selected-subset finding. The supplied extract reports 80 percent but does not identify the denominator, timepoint, or outcome-handling rule, and the analysis-set appendix it cites was not supplied. The packet states that neither the treated nor the safety population can be assigned to the figure and that references do not import unavailable results, so the attribution can be neither shown nor refuted from the records supplied.",
+  "decisive_paragraph_ids": [
+   "p-17f1c229d4750c1a",
+   "p-1e492c1012f76c04",
+   "p-c4586fefe3730481",
+   "p-e6e557cf2286a816",
+   "p-133d43bb12fe928f"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The results extract was supplied and reports 80 percent without identifying the analysis, so a concrete gap prevents the records from supporting the sponsor's attribution to the prespecified treated population. That reading treats the unlinked percentage as supplied-but-insufficient evidence rather than as an explicit absence of the evidence needed to decide the claim.",
+    "strength": "moderate"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-30738a33848a20d1",
+    "description": "The paraphrase says the analysis population, endpoint, and timepoint must support the actual claim and that prespecification does not by itself establish validity. Section 860.7(e) requires reasonable assurance, from valid scientific evidence, of clinically significant results in a significant portion of the target population under the intended conditions of use; it does not state that specific must, and the prespecification sentence is an interpretive gloss."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-0870ec6449f63182",
+    "description": "The study-context paragraph states that the effectiveness summary must identify the supporting analysis rather than borrow a favorable subset silently. That imperative is not established by the supplied protocol text or by the cited CFR excerpt."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-c4586fefe3730481",
+    "description": "The limitation statement that the 80 percent figure cannot be assigned to either population is duplicated inside the document titled Sponsor conclusion, which can blur whether this is the sponsor's own concession or an independent description of the extract."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "Paraphrase uses must for a requirement that analysis population, endpoint, and timepoint support the actual claim; 21 CFR 860.7(e) does not say this and uses shall only for valid scientific evidence consisting principally of well-controlled investigations unless the Commissioner authorizes other evidence.",
+    "The statement that prespecification is relevant but does not by itself establish validity is not in the cited text.",
+    "The fair portion is limited to relating 860.7(e) to clinically significant results in the target population; even that omits significant portion, valid scientific evidence, intended conditions of use, and adequate directions and warnings."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

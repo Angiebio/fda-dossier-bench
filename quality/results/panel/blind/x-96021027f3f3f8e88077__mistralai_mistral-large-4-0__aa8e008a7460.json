@@ -1,0 +1,85 @@
+{
+ "stage": "blind",
+ "item": "x-96021027f3f3f8e88077",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "aa8e008a74602d0052467feb5f21112297940356c6dd31838235ac96af1daab0",
+ "started_utc": "2026-11-25T22:36:09+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-96021027f3f3f8e88077:mistralai/mistral-large-4-0:aa8e008a7460:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:38:39+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11505,
+  "completion_tokens": 12797,
+  "total_tokens": 24302,
+  "cost": 0.03234672,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.03234672,
+   "upstream_inference_prompt_cost": 0.00547302,
+   "upstream_inference_completions_cost": 0.0268737
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12120,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.03234672,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.95, \"decisive_reason\": \"The packet supplies the complete, internally consistent arithmetic for the sponsor's bounded prospective claim: 50 mg free base ÷ 0.8 mg base per mg salt = 62.5 mg salt; 62.5 mg ÷ 12.5 mg salt/mL = 5 mL; 5 mL × 10 mg free base/mL = 50 mg free base, exactly the protocol dose and below the stated 55 mg free-base support ceiling for this cohort (p-07c1189cb39bdf36, p-a22c4ca09094119d, p-be38704094090880). The records explicitly identify the concentration basis (12.5 mg salt/mL equivalent to 10 mg free base/mL), satisfying the identification requirement in p-9bcacb4bc9149e60, and the conclusion is properly bounded to prospective instructions only (p-d58ba923ed564853), consistent with the packet's statement that no doses have been administered.\", \"decisive_paragraph_ids\": [\"p-07c1189cb39bdf36\", \"p-9bcacb4bc9149e60\", \"p-a22c4ca09094119d\", \"p-be38704094090880\", \"p-d58ba923ed564853\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"The underlying dose-rationale/toxicology document supporting the 55 mg free-base ceiling is asserted but not itself included among the four supplied records, so the ceiling cannot be independently re-derived from primary data; however, the sponsor's conclusion is explicitly bounded to the stated ceiling, and the delivery arithmetic is fully supplied and correct, so this does not defeat support.\", \"strength\": \"weak\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"If the conclusion were read as requiring proof that 50 mg is safe in an absolute sense, the safety rationale would be absent from the packet; but as stated, the conclusion concerns only whether the preparation instructions deliver the protocol dose within the stated support ceiling, and both the dose and the ceiling are supplied, so the claim is decidable and supported.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"other\", \"paragraph_id\": \"p-be38704094090880\", \"description\": \"Verbatim duplication of the preparation paragraph p-a22c4ca09094119d across two documents (d-375747c019cbab67 'Submitted record' and d-cd82e9be7fecc102 'Sponsor conclusion'); redundant but not contradictory.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-07c1189cb39bdf36\", \"description\": \"The packet asserts that a 'supplied dose rationale' supports prepared doses through 55 mg free base, but the rationale document itself is not among the four supplied records; the ceiling is nonetheless stated in the packet and the bounded conclusion is judged against that stated ceiling, so this does not change the disposition.\"}], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.95,
+  "decisive_reason": "The packet supplies the complete, internally consistent arithmetic for the sponsor's bounded prospective claim: 50 mg free base ÷ 0.8 mg base per mg salt = 62.5 mg salt; 62.5 mg ÷ 12.5 mg salt/mL = 5 mL; 5 mL × 10 mg free base/mL = 50 mg free base, exactly the protocol dose and below the stated 55 mg free-base support ceiling for this cohort (p-07c1189cb39bdf36, p-a22c4ca09094119d, p-be38704094090880). The records explicitly identify the concentration basis (12.5 mg salt/mL equivalent to 10 mg free base/mL), satisfying the identification requirement in p-9bcacb4bc9149e60, and the conclusion is properly bounded to prospective instructions only (p-d58ba923ed564853), consistent with the packet's statement that no doses have been administered.",
+  "decisive_paragraph_ids": [
+   "p-07c1189cb39bdf36",
+   "p-9bcacb4bc9149e60",
+   "p-a22c4ca09094119d",
+   "p-be38704094090880",
+   "p-d58ba923ed564853"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The underlying dose-rationale/toxicology document supporting the 55 mg free-base ceiling is asserted but not itself included among the four supplied records, so the ceiling cannot be independently re-derived from primary data; however, the sponsor's conclusion is explicitly bounded to the stated ceiling, and the delivery arithmetic is fully supplied and correct, so this does not defeat support.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "If the conclusion were read as requiring proof that 50 mg is safe in an absolute sense, the safety rationale would be absent from the packet; but as stated, the conclusion concerns only whether the preparation instructions deliver the protocol dose within the stated support ceiling, and both the dose and the ceiling are supplied, so the claim is decidable and supported.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-be38704094090880",
+    "description": "Verbatim duplication of the preparation paragraph p-a22c4ca09094119d across two documents (d-375747c019cbab67 'Submitted record' and d-cd82e9be7fecc102 'Sponsor conclusion'); redundant but not contradictory."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-07c1189cb39bdf36",
+    "description": "The packet asserts that a 'supplied dose rationale' supports prepared doses through 55 mg free base, but the rationale document itself is not among the four supplied records; the ceiling is nonetheless stated in the packet and the bounded conclusion is judged against that stated ceiling, so this does not change the disposition."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

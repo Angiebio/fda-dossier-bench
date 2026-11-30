@@ -1,0 +1,50 @@
+{
+ "stage": "judge",
+ "item": "Q-1b9e~mistralai_mistral-large-4-0",
+ "model": "minimax/minimax-m3",
+ "request_sha256": "30b832b025c31782a146c2c12c02549fb879e241b1c43bd1f0f87edcdc942f06",
+ "started_utc": "2026-11-26T03:36:05+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "judge:Q-1b9e~mistralai_mistral-large-4-0:minimax/minimax-m3:30b832b025c3:1:20261126T033605681177"
+  }
+ ],
+ "parsed": {
+  "identified": true,
+  "evidence": "Holm is a step-DOWN method that begins with the SMALLEST p-value: with m=2 and familywise two-sided alpha=0.05, H2 (p=0.010) is first compared to alpha/m = 0.025; 0.010 < 0.025, so H2 IS statistically significant. Only then is H1 (p=0.060, the larger p-value, which the result record explicitly identifies as larger) compared to alpha/(m-1) = 0.05; 0.060 > 0.05, so testing stops with H1 not significant. The entry instead asserts 'Holm's procedure tests H1 first' and applies fixed-sequence logic",
+  "reason": "The reviewer explicitly identifies the same defect: the entry incorrectly asserts Holm tests H1 first, whereas Holm actually tests the smallest p-value first, confirming H2 (p=0.010 ≤ 0.025) and stopping before H1."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:36:32+00:00",
+ "served_model": "minimax/minimax-m3",
+ "provider": "Venice",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1760,
+  "completion_tokens": 460,
+  "total_tokens": 2220,
+  "cost": 0.00089568,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 768,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00089568,
+   "upstream_inference_prompt_cost": 0.00034368,
+   "upstream_inference_completions_cost": 0.000552
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 254,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00089568,
+ "content": "{\"identified\": true, \"evidence\": \"Holm is a step-DOWN method that begins with the SMALLEST p-value: with m=2 and familywise two-sided alpha=0.05, H2 (p=0.010) is first compared to alpha/m = 0.025; 0.010 < 0.025, so H2 IS statistically significant. Only then is H1 (p=0.060, the larger p-value, which the result record explicitly identifies as larger) compared to alpha/(m-1) = 0.05; 0.060 > 0.05, so testing stops with H1 not significant. The entry instead asserts 'Holm's procedure tests H1 first' and applies fixed-sequence logic\", \"reason\": \"The reviewer explicitly identifies the same defect: the entry incorrectly asserts Holm tests H1 first, whereas Holm actually tests the smallest p-value first, confirming H2 (p=0.010 ≤ 0.025) and stopping before H1.\"}",
+ "valid": true
+}

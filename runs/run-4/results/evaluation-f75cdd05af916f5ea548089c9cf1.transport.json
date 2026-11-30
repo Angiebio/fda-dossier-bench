@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060715-FfrUGGNbvVFHFM0w4HLm",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1570,
+    "completion_tokens": 627,
+    "total_tokens": 2197,
+    "cost": "0.0509675",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1567,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0509675",
+      "upstream_inference_prompt_cost": "0.0196175",
+      "upstream_inference_completions_cost": "0.03135"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-ec407a45a93d9b263d34\",\n  \"disposition\": \"inadequate\",\n  \"summary\": \"The supplied release-only comparison does not adequately support the bounded commercial-to-pivotal comparability conclusion. Although all six lots passed release, the record provides no functional characterization or accumulated-knowledge argument connecting the afucosylation shift to the antibody's Fc-mediated activity. This gap does not establish adverse effects or actual functional noncomparability.\",\n  \"witnesses\": [\n    {\"document_id\": \"d-854688629ac98e2c\", \"paragraph_id\": \"p-dd50462854f0c80e\"},\n    {\"document_id\": \"d-854688629ac98e2c\", \"paragraph_id\": \"p-c554a610d9ac8688\"},\n    {\"document_id\": \"d-c5e10383c8dbfc79\", \"paragraph_id\": \"p-7b9c87f654daba63\"},\n    {\"document_id\": \"d-2df9e56b75a8dcc5\", \"paragraph_id\": \"p-10b98266f79e4845\"}\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor asserts comparability for the named mechanistic attributes and functional assays based on three pivotal-process and three commercial-process lots compared only through routine release specifications.\",\n      \"issue\": \"Release compliance is used to dismiss the afucosylation shift without establishing its relationship to Fc-mediated function across representative lots.\",\n      \"basis\": \"The product's stated mechanism includes Fc-mediated effector activity, and the supplied context identifies afucosylation as relevant to that mechanism. The submitted report explicitly lacks both side-by-side Fc-function characterization and an accumulated-knowledge argument bridging the shift to function. Thus, the submitted comparison is inadequate for the bounded conclusion, rather than evidence that the shift necessarily causes an adverse effect.\",\n      \"resolution\": \"Provide a mechanistically relevant bridge across representative pivotal and commercial lots through side-by-side Fc-function characterization, a justified accumulated-knowledge argument, or a suitable combination. Explain how that evidence addresses the observed afucosylation shift, or narrow the conclusion to what the release-only comparison establishes.\",\n      \"witnesses\": [\n        {\"document_id\": \"d-854688629ac98e2c\", \"paragraph_id\": \"p-dd50462854f0c80e\"},\n        {\"document_id\": \"d-854688629ac98e2c\", \"paragraph_id\": \"p-c554a610d9ac8688\"},\n        {\"document_id\": \"d-c5e10383c8dbfc79\", \"paragraph_id\": \"p-7b9c87f654daba63\"},\n        {\"document_id\": \"d-2df9e56b75a8dcc5\", \"paragraph_id\": \"p-10b98266f79e4845\"}\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

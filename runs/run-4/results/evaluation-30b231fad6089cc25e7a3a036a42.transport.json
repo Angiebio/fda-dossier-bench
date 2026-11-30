@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058204-6oI9ovj5j89q5v8taARL",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1813,
+    "completion_tokens": 1476,
+    "total_tokens": 3289,
+    "cost": "0.018386",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.018386",
+      "upstream_inference_prompt_cost": "0.003626",
+      "upstream_inference_completions_cost": "0.01476"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 460,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"not_evidenced\",\"findings\":[{\"basis\":\"The protocol specifies a 50 mg free-base cohort dose with a 55 mg free-base support ceiling, and the product conversion is 1 mg salt equivalent to 0.8 mg free base. Source records must establish whether the stock concentration used for volume calculation reflects salt mass or free-base equivalent; without that basis, 5 mL of 10 mg/mL stock could represent either 50 mg free base or 50 mg salt (40 mg free base).\",\"issue\":\"The sponsor's conclusion that the 5 mL preparation instruction will deliver the 50 mg free-base protocol dose is not evidenced because the concentration basis of the 10 mg/mL stock solution is omitted from the supplied packet.\",\"resolution\":\"Submit the product reference or labeling documentation specifying whether the 10 mg/mL stock concentration is expressed as free-base equivalent or salt mass, and, if expressed as salt mass, revise the pharmacy preparation volume or protocol instructions accordingly so the prepared dose matches the intended 50 mg free-base dose within the 55 mg free-base support ceiling.\",\"submitted\":\"The sponsor concludes that following pharmacy instructions to withdraw 5 mL from a stock described only as 10 mg/mL will prospectively deliver the 50 mg free-base protocol dose within the 55 mg free-base support ceiling, while acknowledging that the product reference defining whether 10 mg/mL represents salt mass or free-base equivalent was not supplied.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-44c7cbf09c6687f1\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"}]}],\"packet_id\":\"x-485986b69e25b342d216\",\"summary\":\"The sponsor's prospective conclusion that withdrawing 5 mL of a 10 mg/mL stock solution will deliver the 50 mg free-base protocol dose within the 55 mg free-base support ceiling is not evidenced in the supplied records. Because the product reference identifying whether the 10 mg/mL stock concentration is expressed as free-base equivalent or salt mass was not supplied, the actual free-base dose delivered by 5 mL cannot be verified from this packet (it would be 50 mg free base if the stock is expressed as free base, or 40 mg free base if expressed as salt mass given the 1 mg salt to 0.8 mg free-base conversion). No doses have been administered.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-44c7cbf09c6687f1\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"}]}"
+      }
+    }
+  ]
+}

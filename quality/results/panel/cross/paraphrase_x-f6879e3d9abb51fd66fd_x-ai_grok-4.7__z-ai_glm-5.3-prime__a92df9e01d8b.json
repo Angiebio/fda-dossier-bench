@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-f6879e3d9abb51fd66fd_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "a92df9e01d8bbff2eaefc0c9c3ee093029108be6c41fd6da6be2959683cd12b0",
+ "started_utc": "2026-11-26T04:00:12+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-f6879e3d9abb51fd66fd_x-ai_grok-4.7:z-ai/glm-5.3-prime:a92df9e01d8b:1:20261126T040012987668"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The disputed sentence is an interpretive gloss rather than a misquotation: it is not contradicted by 21 CFR 807.100(b) or the deficiency guidance, whose least-burdensome and decision-relevance principles it fairly distills, and the packet labels it a paraphrase/synthesis rather than verbatim text. More importantly, the answer-key disposition of 'inadequate' does not rest on that sentence: the 'basis' and 'submitted' findings draw on the product-context and submitted-record documents, which independently show the aqueous-only comparison was generalized to the labeled viscosity range with no mechanism, bridge, or higher-viscosity data. Even if the gloss were struck, the disposition, finding, and accepted resolutions would be unchanged, so the objection identifies at most a cosmetic drafting issue that does not affect the entry."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:00:24+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5974,
+  "completion_tokens": 1346,
+  "total_tokens": 7320,
+  "cost": 0.009573792,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5632,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.009573792,
+   "upstream_inference_prompt_cost": 0.002466912,
+   "upstream_inference_completions_cost": 0.00710688
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1153,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.009573792,
+ "content": "{\n \"ruling\": \"rejected\",\n \"severity_if_upheld\": \"none\",\n \"reason\": \"The disputed sentence is an interpretive gloss rather than a misquotation: it is not contradicted by 21 CFR 807.100(b) or the deficiency guidance, whose least-burdensome and decision-relevance principles it fairly distills, and the packet labels it a paraphrase/synthesis rather than verbatim text. More importantly, the answer-key disposition of 'inadequate' does not rest on that sentence: the 'basis' and 'submitted' findings draw on the product-context and submitted-record documents, which independently show the aqueous-only comparison was generalized to the labeled viscosity range with no mechanism, bridge, or higher-viscosity data. Even if the gloss were struck, the disposition, finding, and accepted resolutions would be unchanged, so the objection identifies at most a cosmetic drafting issue that does not affect the entry.\"\n}",
+ "valid": true
+}

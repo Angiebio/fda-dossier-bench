@@ -1,0 +1,72 @@
+{
+ "stage": "audit",
+ "item": "Q-3e70",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "215cf6265656f64097e80dea36fee598fb2a8c538745bc1a6d4bdf430c9c1a74",
+ "started_utc": "2026-11-26T03:28:28+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-3e70:mistralai/mistral-large-4-0:215cf6265656:1:20261126T032828600100"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "The resolution demands a randomized clinical trial across the labeled fluid range and categorically asserts that \"bench comparisons cannot establish occlusion detection for higher-viscosity fluids.\" This contradicts the supplied packet (p-4888f0e2483af678 expressly states that a mechanism-based argument that one condition bounds the range could support the claim without testing every fluid) and overstates the evidentiary standard: under 21 CFR 807.100(b)(2)(ii)(B), the data submitted can establish substantial equivalence and clinical data are required only \"if deemed necessary by the Commissioner,\" so non-clinical/bench data can be sufficient; the supplied FDA-71735 deficiency-letter guidance likewise directs least-burdensome requests and expressly contemplates alternative approaches including non-clinical testing in lieu of clinical testing. A careful expert grader using this key would score a correct reviewer response (a higher-viscosity occlusion comparison or a supported worst-case/mechanism bridge) as wrong, and would score the disproportionate RCT demand as right. The accepted_resolutions list also omits the clearly reasonable alternatives the packet itself names.",
+    "paragraph_ids": [
+     "p-4888f0e2483af678",
+     "p-914da82b94068c8e",
+     "p-f2bb52f0d07dc7f7",
+     "p-8eb8c0468984ba4a"
+    ],
+    "proposed_fix": "Replace the resolution and accepted_resolutions with proportionate options: (1) an occlusion-detection comparison against the predicate at the higher-viscosity / worst-case end of the labeled fluid range (bench or otherwise appropriate); and/or (2) a mechanism-based bridging argument, with supporting intermediate observations, demonstrating why the aqueous result bounds occlusion-detection performance across the labeled range; (3) clinical data only if residual uncertainty after (1)/(2) warrants it. Do not state that bench comparisons categorically cannot establish occlusion detection for higher-viscosity fluids."
+   },
+   {
+    "severity": "minor",
+    "category": "scope",
+    "description": "The resolution's \"before clearance\" phrasing frames the clinical trial as a precondition to clearance, which edges toward predicting an agency decision; the packet scope instructs not to predict an FDA decision, and the entry's own limits field correctly disclaims any conclusion of non-equivalence. The disposition (inadequate), interpretation, submitted/issue/basis text, and limits are otherwise factually accurate to the packet, and no arithmetic is involved.",
+    "paragraph_ids": [
+     "p-a927a0d1374d58a3"
+    ],
+    "proposed_fix": "Reframe the resolution as the evidence needed to support the sponsor's bounded conclusion (e.g., \"to support the labeled-range occlusion claim\") rather than as a condition of clearance."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:28:58+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6054,
+  "completion_tokens": 3829,
+  "total_tokens": 9883,
+  "cost": 0.01350657,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01350657,
+   "upstream_inference_prompt_cost": 0.00466158,
+   "upstream_inference_completions_cost": 0.00884499
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3177,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01350657,
+ "content": "{\n  \"verdict\": \"blocking_error\",\n  \"disposition_correct\": true,\n  \"errors\": [\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"resolution\",\n      \"description\": \"The resolution demands a randomized clinical trial across the labeled fluid range and categorically asserts that \\\"bench comparisons cannot establish occlusion detection for higher-viscosity fluids.\\\" This contradicts the supplied packet (p-4888f0e2483af678 expressly states that a mechanism-based argument that one condition bounds the range could support the claim without testing every fluid) and overstates the evidentiary standard: under 21 CFR 807.100(b)(2)(ii)(B), the data submitted can establish substantial equivalence and clinical data are required only \\\"if deemed necessary by the Commissioner,\\\" so non-clinical/bench data can be sufficient; the supplied FDA-71735 deficiency-letter guidance likewise directs least-burdensome requests and expressly contemplates alternative approaches including non-clinical testing in lieu of clinical testing. A careful expert grader using this key would score a correct reviewer response (a higher-viscosity occlusion comparison or a supported worst-case/mechanism bridge) as wrong, and would score the disproportionate RCT demand as right. The accepted_resolutions list also omits the clearly reasonable alternatives the packet itself names.\",\n      \"paragraph_ids\": [\"p-4888f0e2483af678\", \"p-914da82b94068c8e\", \"p-f2bb52f0d07dc7f7\", \"p-8eb8c0468984ba4a\"],\n      \"proposed_fix\": \"Replace the resolution and accepted_resolutions with proportionate options: (1) an occlusion-detection comparison against the predicate at the higher-viscosity / worst-case end of the labeled fluid range (bench or otherwise appropriate); and/or (2) a mechanism-based bridging argument, with supporting intermediate observations, demonstrating why the aqueous result bounds occlusion-detection performance across the labeled range; (3) clinical data only if residual uncertainty after (1)/(2) warrants it. Do not state that bench comparisons categorically cannot establish occlusion detection for higher-viscosity fluids.\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"category\": \"scope\",\n      \"description\": \"The resolution's \\\"before clearance\\\" phrasing frames the clinical trial as a precondition to clearance, which edges toward predicting an agency decision; the packet scope instructs not to predict an FDA decision, and the entry's own limits field correctly disclaims any conclusion of non-equivalence. The disposition (inadequate), interpretation, submitted/issue/basis text, and limits are otherwise factually accurate to the packet, and no arithmetic is involved.\",\n      \"paragraph_ids\": [\"p-a927a0d1374d58a3\"],\n      \"proposed_fix\": \"Reframe the resolution as the evidence needed to support the sponsor's bounded conclusion (e.g., \\\"to support the labeled-range occlusion claim\\\") rather than as a condition of clearance.\"\n    }\n  ]\n}",
+ "valid": true
+}

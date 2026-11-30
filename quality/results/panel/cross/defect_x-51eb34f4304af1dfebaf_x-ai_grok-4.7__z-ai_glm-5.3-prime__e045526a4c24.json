@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-51eb34f4304af1dfebaf_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "e045526a4c2402d0b8b41044c18a384f2057b9d0ea8fc21cb79a196a4ec6e23c",
+ "started_utc": "2026-11-26T04:25:15+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-51eb34f4304af1dfebaf_x-ai_grok-4.7:z-ai/glm-5.3-prime:e045526a4c24:1:20261126T042515727107"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "minor",
+  "reason": "The clause is grammatically ambiguous, but the ambiguity is not load-bearing: the submitted record affirmatively states the split was prespecified by patient, no patient was shared, test data were sequestered from development, collected later, and evaluated once after model freeze, which independently addresses the tuning concern regardless of how the tuning sentence is read. Under the 'record is silent' reading, the sponsor's bounded conclusion never affirmatively claims the absence of tuning, so nothing in the conclusion becomes unsupported or contradicted; the same-hospital overlap is disclosed and the claim is expressly limited to those sites and scanners, consistent with GMLP principle 4's proportionality language. The disposition 'supported' is therefore correct under either reading of the ambiguous clause, and the packet is assessable."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:25:31+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10476,
+  "completion_tokens": 2046,
+  "total_tokens": 12522,
+  "cost": 0.015328128,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 9728,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015328128,
+   "upstream_inference_prompt_cost": 0.004525248,
+   "upstream_inference_completions_cost": 0.01080288
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1867,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.015328128,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"minor\", \"reason\": \"The clause is grammatically ambiguous, but the ambiguity is not load-bearing: the submitted record affirmatively states the split was prespecified by patient, no patient was shared, test data were sequestered from development, collected later, and evaluated once after model freeze, which independently addresses the tuning concern regardless of how the tuning sentence is read. Under the 'record is silent' reading, the sponsor's bounded conclusion never affirmatively claims the absence of tuning, so nothing in the conclusion becomes unsupported or contradicted; the same-hospital overlap is disclosed and the claim is expressly limited to those sites and scanners, consistent with GMLP principle 4's proportionality language. The disposition 'supported' is therefore correct under either reading of the ambiguous clause, and the packet is assessable.\"}",
+ "valid": true
+}

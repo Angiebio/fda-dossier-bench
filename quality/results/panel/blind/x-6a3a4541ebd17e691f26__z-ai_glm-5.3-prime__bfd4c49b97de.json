@@ -1,0 +1,78 @@
+{
+ "stage": "blind",
+ "item": "x-6a3a4541ebd17e691f26",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "bfd4c49b97de78ce82eedca9e06d38c44c98719c17fa3804bb239d7153cf2af4",
+ "started_utc": "2026-11-26T04:37:10+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-6a3a4541ebd17e691f26:z-ai/glm-5.3-prime:bfd4c49b97de:1:20261126T043710512254"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.82,
+  "decisive_reason": "The sponsor's conclusion is that the submitted occlusion evidence supports coverage of the labeled fluid range in comparison with the predicate, but the packet explicitly states that execution results and the referenced engineering rationale were not supplied. The only occlusion-related record supplied is the comparison protocol, which describes planned criteria at the high-viscosity endpoint without any observed comparative performance or worst-case bounding argument. Because the evidence needed to show (or refute) coverage of the labeled fluid range is explicitly absent from the packet, support can be neither shown nor refuted.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-914da82b94068c8e",
+   "p-f2bb52f0d07dc7f7"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could treat the supplied comparison protocol as the relevant evidence for the conclusion, and its failure to include results as a concrete gap visible in the packet: the sponsor claims its 'submitted occlusion evidence' supports the labeled range while what was actually submitted (a protocol with planned criteria only) does not. On that framing, relevant evidence is supplied but does not support the conclusion.",
+    "strength": "moderate"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "The paragraph is verbatim identical to p-914da82b94068c8e in a different document ('Sponsor conclusion' vs 'Submitted record'), duplicating record content across documents; this redundancy blurs which document is the record versus the sponsor's position, though it does not create substantive inconsistency."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-4888f0e2483af678",
+    "description": "The paragraph hints that a 'mechanism-based argument that one condition bounds the range could support the claim,' and p-914da82b94068c8e says a 'referenced engineering rationale' exists but was not supplied; it is ambiguous whether the rationale exists outside the packet (making the evidence merely unavailable) or is only referenced without substance. The packet's explicit statement that it is absent resolves this toward not_evidenced, but the borderline between 'inadequate' and 'not_evidenced' is close on this text."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:37:19+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5713,
+  "completion_tokens": 1222,
+  "total_tokens": 6935,
+  "cost": 0.008480592,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5632,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.008480592,
+   "upstream_inference_prompt_cost": 0.002028432,
+   "upstream_inference_completions_cost": 0.00645216
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 640,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.008480592,
+ "content": "{\n  \"disposition\": \"not_evidenced\",\n  \"confidence\": 0.82,\n  \"decisive_reason\": \"The sponsor's conclusion is that the submitted occlusion evidence supports coverage of the labeled fluid range in comparison with the predicate, but the packet explicitly states that execution results and the referenced engineering rationale were not supplied. The only occlusion-related record supplied is the comparison protocol, which describes planned criteria at the high-viscosity endpoint without any observed comparative performance or worst-case bounding argument. Because the evidence needed to show (or refute) coverage of the labeled fluid range is explicitly absent from the packet, support can be neither shown nor refuted.\",\n  \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-f2bb52f0d07dc7f7\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"One could treat the supplied comparison protocol as the relevant evidence for the conclusion, and its failure to include results as a concrete gap visible in the packet: the sponsor claims its 'submitted occlusion evidence' supports the labeled range while what was actually submitted (a protocol with planned criteria only) does not. On that framing, relevant evidence is supplied but does not support the conclusion.\",\n      \"strength\": \"moderate\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-f2bb52f0d07dc7f7\",\n      \"description\": \"The paragraph is verbatim identical to p-914da82b94068c8e in a different document ('Sponsor conclusion' vs 'Submitted record'), duplicating record content across documents; this redundancy blurs which document is the record versus the sponsor's position, though it does not create substantive inconsistency.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-4888f0e2483af678\",\n      \"description\": \"The paragraph hints that a 'mechanism-based argument that one condition bounds the range could support the claim,' and p-914da82b94068c8e says a 'referenced engineering rationale' exists but was not supplied; it is ambiguous whether the rationale exists outside the packet (making the evidence merely unavailable) or is only referenced without substance. The packet's explicit statement that it is absent resolves this toward not_evidenced, but the borderline between 'inadequate' and 'not_evidenced' is close on this text.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}",
+ "valid": true
+}

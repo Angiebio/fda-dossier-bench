@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060142-1WXmOHbohUQKgzuVb3ue",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1701,
+    "completion_tokens": 727,
+    "total_tokens": 2428,
+    "cost": "0.0097504",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0097504",
+      "upstream_inference_prompt_cost": "0.0024804",
+      "upstream_inference_completions_cost": "0.00727"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 181,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-caf22d532390e4c515e8\",\"disposition\":\"not_evidenced\",\"summary\":\"The sensitivity and specificity figures are reported for the three studied hospitals and named scanner types, but the supplied record does not establish that the test data were independent of model development. The missing data-lineage annex leaves the split unit, patient-identity overlap, sequestration, and model-freeze chronology unresolved.\",\"witnesses\":[{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-b047e7bfbd603ee7\"},{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-a1dfcb7adee05834\"},{\"document_id\":\"d-e89cd9fda26375af\",\"paragraph_id\":\"p-4b93d6cf90fc32f0\"},{\"document_id\":\"d-bfa13a9684c71cf0\",\"paragraph_id\":\"p-9d397fabbd23ce81\"}],\"findings\":[{\"submitted\":\"The sponsor presents sensitivity of 90 percent and specificity of 88 percent as an independent standalone assessment limited to the three studied hospitals and named scanner types.\",\"issue\":\"Independence of the 200-examination test set from model development is not evidenced by the supplied records.\",\"basis\":\"The test set is described only as held out. The data-lineage annex addressing the split unit, patient-identity overlap, sequestration, and model-freeze chronology was not supplied, so the partition label alone cannot establish independence; shared hospitals do not themselves resolve that question.\",\"resolution\":\"Provide the data-lineage annex or equivalent records demonstrating the split unit and patient-level separation, test-set sequestration, model-freeze chronology, and that test results did not influence model tuning.\",\"witnesses\":[{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-b047e7bfbd603ee7\"},{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-a1dfcb7adee05834\"},{\"document_id\":\"d-e89cd9fda26375af\",\"paragraph_id\":\"p-4b93d6cf90fc32f0\"},{\"document_id\":\"d-bfa13a9684c71cf0\",\"paragraph_id\":\"p-9d397fabbd23ce81\"},{\"document_id\":\"d-630aabcf00e6cf3a\",\"paragraph_id\":\"p-806d62d6c4bb12d7\"}]}]}"
+      }
+    }
+  ]
+}

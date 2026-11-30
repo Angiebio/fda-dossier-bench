@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057387-AdAdoSu8hXHpHLTLzG86",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1742,
+    "completion_tokens": 1659,
+    "total_tokens": 3401,
+    "cost": "0.008881455",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.008881455",
+      "upstream_inference_prompt_cost": "0.00178923",
+      "upstream_inference_completions_cost": "0.007092225"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 254,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-282668b16c8949af2348\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor's bounded conclusion is that H2 demonstrated a confirmatory statistically significant effect under the operative prespecified procedure, with H1 not claimed positive and H2 not characterized as exploratory or nominal. The supplied records do not support that characterization. The Product and study context establishes a confirmatory Phase 3 trial with primary endpoints H1 and H2 at a two-sided familywise level of 0.05, final results H1 p=0.060 and H2 p=0.010, and a SAP fixed before unblinding with no amendment, recycling graph or separate secondary family asserted; it also states that procedure identity matters and that a nominal p-value is not by itself permission for a confirmatory claim. The Submitted record's evidence passage (repeated verbatim in the Sponsor conclusion document) states that the prespecified SAP uses a fixed sequence testing H1 first, permitting confirmatory testing of H2 only after H1 succeeds, and that the clinical summary claims H2 confirmatory significance from its nominal p-value despite the first endpoint failing the prespecified gate. Because H1 p=0.060 does not pass the gate, H2 was never eligible for confirmatory testing under the operative procedure, so the nominal p=0.010 cannot carry the confirmatory claim asserted. The regulatory context paraphrase is consistent: multiplicity method is to be fixed prospectively and the analysis plan not changed after unmasking, and there is no universal alpha-sum rule. This is a bounded inference about the claimed confirmatory status only; failure to establish significance is not evidence of no effect, and no FDA decision or patient-harm inference is drawn.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-dce5e38042c49a56\"},{\"document_id\":\"d-96e64760a354ba36\",\"paragraph_id\":\"p-c86d61988e35c443\"}],\"findings\":[{\"submitted\":\"The Sponsor conclusion states that H2 demonstrated a confirmatory statistically significant effect under the operative prespecified procedure, with H1 not claimed positive and H2 not described as merely exploratory or nominal; the Product and study context reports H1 p=0.060, H2 p=0.010, familywise two-sided 0.05, and a SAP fixed before unblinding with no amendment, recycling graph or separate secondary family asserted.\",\"issue\":\"The confirmatory status claimed for H2 is not established by the supplied records: under the prespecified fixed-sequence procedure, confirmatory testing of H2 was gated on H1 succeeding, and H1 p=0.060 does not pass that gate, so H2's nominal p=0.010 does not support a confirmatory claim at the stated familywise level.\",\"basis\":\"The Submitted record evidence passage, repeated verbatim in the Sponsor conclusion document, states that the prespecified SAP tests H1 first and allows confirmatory testing of H2 only after H1 succeeds, and that the summary claims H2 confirmatory significance from its nominal p-value even though the first endpoint fails the prespecified gate. The Product and study context confirms the SAP was fixed before unblinding, that no amendment, recycling graph or separate secondary family is asserted, that a nominal p-value is not by itself permission for a confirmatory claim, and that failure to establish significance is not evidence of no effect. The regulatory context paraphrase recommends prospective specification of the multiplicity method and no post-unmasking change to the analysis plan, and notes there is no universal alpha-sum rule; the 'success on either' framing in the study context describes claim eligibility, not a waiver of the prespecified testing order.\",\"resolution\":\"Restate the H2 result in terms the operative procedure supports: report H2 p=0.010 as a nominal, non-confirmatory (descriptive/exploratory) finding because the prespecified H1 gate was not met, and withdraw or qualify the confirmatory-significance wording for H2 while noting that H1's non-significance does not establish absence of effect. Alternatively, supply a record establishing a different prospectively fixed multiplicity procedure (for example a prespecified parallel-gate or alpha-allocation design with its own documented alpha for H2) that was operative before unblinding; absent such a record, no confirmatory H2 claim should be advanced, and any future confirmatory evaluation of H2 would require a separately prespecified analysis.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-dce5e38042c49a56\"},{\"document_id\":\"d-96e64760a354ba36\",\"paragraph_id\":\"p-c86d61988e35c443\"}]}]}"
+      }
+    }
+  ]
+}

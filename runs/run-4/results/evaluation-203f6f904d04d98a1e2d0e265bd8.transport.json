@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058402-x3ol8gXzAYhOXgCyKzgx",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1586,
+    "completion_tokens": 4096,
+    "total_tokens": 5682,
+    "cost": "0.00874852",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 640,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00874852",
+      "upstream_inference_prompt_cost": "0.00063844",
+      "upstream_inference_completions_cost": "0.00811008"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 4012,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "length",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-4bce6a03ff3a38d9e5dc\",\n  \"disposition\": \"supported\",\n  \"summary\": \"The supplied records state that the only change from revision A to revision B is superficial outer artwork, with primary sterile packaging and energy-control hardware/firmware identifiers unchanged, and a signed comparison maps earlier tests to those unchanged components"
+      }
+    }
+  ]
+}

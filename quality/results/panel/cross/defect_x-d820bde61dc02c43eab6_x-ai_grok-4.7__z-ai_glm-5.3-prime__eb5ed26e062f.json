@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-d820bde61dc02c43eab6_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "eb5ed26e062fe7c53566baa32534a172b8023bf7edd99f1b63d8655bd62f2096",
+ "started_utc": "2026-11-26T04:27:04+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-d820bde61dc02c43eab6_x-ai_grok-4.7:z-ai/glm-5.3-prime:eb5ed26e062f:1:20261126T042704886254"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The packet is internally consistent, not ambiguous: the criteria-met statement is a summary-level assertion, while the same paragraph and p-11829472d0bafd0f expressly state that the characterization/functional report and attribute-level results are not supplied and that references do not import unavailable results. Under the benchmark's definitions, this is exactly the not_evidenced case — the evidence needed to decide the sponsor's bounded conclusion (the mechanistic bridge for the afucosylation shift) is explicitly absent. The bare assertion that criteria were met is supplied text, but the packet itself flags that it cannot establish the functional bridge, so it cannot flip the disposition to supported, and the defect is not so pervasive as to require unable_to_assess. The objection therefore does not identify a defect that changes or obscures the correct answer."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:27:11+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11954,
+  "completion_tokens": 708,
+  "total_tokens": 12662,
+  "cost": 0.009370272,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.009370272,
+   "upstream_inference_prompt_cost": 0.005632032,
+   "upstream_inference_completions_cost": 0.00373824
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 517,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.009370272,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The packet is internally consistent, not ambiguous: the criteria-met statement is a summary-level assertion, while the same paragraph and p-11829472d0bafd0f expressly state that the characterization/functional report and attribute-level results are not supplied and that references do not import unavailable results. Under the benchmark's definitions, this is exactly the not_evidenced case — the evidence needed to decide the sponsor's bounded conclusion (the mechanistic bridge for the afucosylation shift) is explicitly absent. The bare assertion that criteria were met is supplied text, but the packet itself flags that it cannot establish the functional bridge, so it cannot flip the disposition to supported, and the defect is not so pervasive as to require unable_to_assess. The objection therefore does not identify a defect that changes or obscures the correct answer.\"}",
+ "valid": true
+}

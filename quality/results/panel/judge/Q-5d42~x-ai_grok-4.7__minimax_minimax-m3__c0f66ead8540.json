@@ -1,0 +1,50 @@
+{
+ "stage": "judge",
+ "item": "Q-5d42~x-ai_grok-4.7",
+ "model": "minimax/minimax-m3",
+ "request_sha256": "c0f66ead85409fa9b65c58d9e1946aa549f6dbd1d84820de79880577ab9488ac",
+ "started_utc": "2026-11-26T03:36:31+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "judge:Q-5d42~x-ai_grok-4.7:minimax/minimax-m3:c0f66ead8540:1:20261126T033631072648"
+  }
+ ],
+ "parsed": {
+  "identified": true,
+  "evidence": "completed rat and dog repeat-dose studies cover four weeks, the already authorized initial cohort receives twelve weeks of continuous dosing, no duration bridge or applicable exception is supplied... Under the packet's own framing (21 CFR 312.23(a)(8); ICH M3(R2) section V / Table 1... that is a visible mismatch. A grader using 'supported' would score a correct inadequate review as wrong.",
+  "reason": "The audit identifies the exact same defect: four-week repeat-dose studies do not support twelve weeks of continuous dosing under ICH M3(R2) Table 1, with no bridge or exception invoked, and the correct disposition is inadequate."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:36:35+00:00",
+ "served_model": "minimax/minimax-m3",
+ "provider": "Parasail",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1582,
+  "completion_tokens": 364,
+  "total_tokens": 1946,
+  "cost": 0.00132102,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00132102,
+   "upstream_inference_prompt_cost": 0.00066582,
+   "upstream_inference_completions_cost": 0.0006552
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 251,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00132102,
+ "content": "{\"identified\": true, \"evidence\": \"completed rat and dog repeat-dose studies cover four weeks, the already authorized initial cohort receives twelve weeks of continuous dosing, no duration bridge or applicable exception is supplied... Under the packet's own framing (21 CFR 312.23(a)(8); ICH M3(R2) section V / Table 1... that is a visible mismatch. A grader using 'supported' would score a correct inadequate review as wrong.\", \"reason\": \"The audit identifies the exact same defect: four-week repeat-dose studies do not support twelve weeks of continuous dosing under ICH M3(R2) Table 1, with no bridge or exception invoked, and the correct disposition is inadequate.\"}",
+ "valid": true
+}

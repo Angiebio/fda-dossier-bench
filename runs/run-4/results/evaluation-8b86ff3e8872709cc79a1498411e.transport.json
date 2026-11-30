@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060647-9cwCkcm8RLe55AbE9vFT",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1668,
+    "completion_tokens": 1790,
+    "total_tokens": 3458,
+    "cost": "0.00864291",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00864291",
+      "upstream_inference_prompt_cost": "0.00099066",
+      "upstream_inference_completions_cost": "0.00765225"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 322,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-e43df5bc69f54ac611b7\",\"disposition\":\"not_evidenced\",\"summary\":\"The bounded conclusion asserts that available evidence plus staged-use controls support all currently allowed storage and preparation, explicitly including the up-to-24-hour room-temperature hold of a prepared infusion bag. Within the supplied packet, the refrigerated element is described as controlled: six-month refrigerated real-time results exist for clinical container CC-A, each lot is used only within its currently supported age, and extensions require passing results obtained before the affected supply is dispensed; the sponsor also disclaims an unconditional twelve-month shelf life. The post-dilution element is not evidenced. The only submitted material bearing on the diluted bag is a study schedule with a planned 24-hour pull point; the referenced report containing formulation, container, temperature and observed results was not supplied, and the record states that no applicable post-dilution result or bridging rationale is available. Long-term refrigerated storage and the post-dilution room-temperature hold are distinct exposures, and the record states that an ongoing stability program cannot substitute for evidence or a justified bridge for handling subjects receive now. The regulatory context permits preliminary Phase 1 summary information but does not make every short real-time series adequate for every handling condition. Accordingly, the conclusion as bounded is not evidenced for the permitted infusion-bag hold; this is an evidence-availability gap in the supplied packet, not a demonstration that the hold is unsafe or a prediction of any FDA action.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-2a6246ae4a61b905\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-e21dcaff93422cc8\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-1523eb4b2b8fffa2\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that available evidence and staged-use controls support the storage and preparation currently allowed, expressly including the manual-permitted room-temperature infusion-bag hold of up to 24 hours, while disclaiming any unconditional twelve-month shelf life. The supporting material supplied for the diluted bag consists of a study schedule with a planned 24-hour pull point; the report said to contain formulation, container, temperature and observed results is referenced but not included.\",\"issue\":\"The conclusion covers an exposure for which the packet contains no evidence: the up-to-24-hour room-temperature post-dilution hold. Only a future study schedule and a planned pull point are supplied, with no observed post-dilution result and no bridging rationale, so the claim that currently permitted preparation is supported is not evidenced as to that hold.\",\"basis\":\"Product and study context establishes that the sponsor permits a prepared infusion bag to stand at room temperature for up to 24 hours before administration, that long-term storage and this post-dilution hold are distinct exposures, and that the ongoing stability program cannot replace evidence or a justified bridge for handling subjects receive now. The Submitted record passage (repeated verbatim in Sponsor conclusion) states that the referenced diluted-bag report was not supplied and that no applicable post-dilution result or bridging rationale is available, while refrigerated CC-A lot-age controls remain described. The refrigerated six-month real-time data and lot-age gating therefore address a different exposure and cannot carry the room-temperature hold. The regulatory context permits preliminary Phase 1 summary information but does not make every short real-time series adequate for every handling condition, and directs that concerns be bounded to what the supplied records establish. The inventory paragraph confirms the four records are all material supplied and that references do not import unavailable results, so the gap is one of unsubmitted evidence rather than a demonstrated failure of the product.\",\"resolution\":\"Either supply the referenced diluted-bag study report with the formulation, container/closure, temperature, time points and observed results applicable to the intended in-use conditions, or provide a justified scientific bridge from data actually in the packet to the 24-hour room-temperature hold; alternatively, narrow the bounded conclusion and the manual-permitted in-use hold to the interval and conditions actually supported by supplied evidence, retaining the refrigerated lot-age gating unchanged. Any extension should remain conditioned on passing results obtained before the affected supply is dispensed, consistent with the stated staged-use controls.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-2a6246ae4a61b905\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-e21dcaff93422cc8\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-1523eb4b2b8fffa2\"}]}]}"
+      }
+    }
+  ]
+}

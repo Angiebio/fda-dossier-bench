@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796055673-RlKz7lDSgEYSm9pLawXC",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1712,
+    "completion_tokens": 1220,
+    "total_tokens": 2932,
+    "cost": "0.00696198",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00696198",
+      "upstream_inference_prompt_cost": "0.00174648",
+      "upstream_inference_completions_cost": "0.0052155"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 243,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-0a05b686c106c5c824b9\",\"disposition\":\"supported\",\"summary\":\"The bounded conclusion is that the available nonclinical package supports only the dosing duration the currently authorized initial cohort may receive, and the supplied records establish that bound. Product and study context identifies an original early Phase 1 IND for a conventional small molecule in adult healthy volunteers, outside oncology and biotechnology-derived pathways, supported by rat and dog repeat-dose programs, with the actual number of dosing weeks (not the twelve-week visit calendar) governing the duration question (d-58c0adf5519a6524/p-a57b0caab7ab5fbc); it also states the claim is limited to exposure the current cohort can receive, with no significant-therapeutic-gain exception, prior prolonged human exposure, or alternative product-specific framework invoked, and longer future cohorts gated on additional evidence (d-58c0adf5519a6524/p-b7d5da52ff5d6ae2). The submitted evidence passage records completed four-week rat and dog repeat-dose studies at the supplied exposure margins, a current human cohort receiving two weeks of dosing followed by ten weeks of observation, a protocol prohibition on extending dosing in this cohort, and gating of any longer future cohort (d-b1084aa621218398/p-1482022df784b6a8), repeated verbatim in the sponsor conclusion document (d-b6a57c4b44e6c41b/p-67b65749b85abdd0). The sponsor's conclusion paragraph claims support only for the currently permitted dosing duration and expressly does not rely on a different product class or on a future planned study as present support (d-b6a57c4b44e6c41b/p-4f6fe2fba1a13702). Under the supplied regulatory paraphrase, ICH M3(R2) section V and Table 1 tie recommended repeat-dose study duration to the duration of human dosing up to stated maximums, and the scenario premise confirms that post-dose observation is not further drug exposure (d-475ace12887b3c01/p-1dfeffcc3080bccc). Two weeks of dosing therefore falls within the four completed weeks of two-species repeat-dose coverage, and the ten observation weeks do not enlarge the exposure requiring support; the authority context does not itself decide the question and the concern remains bounded to the supplied records (d-475ace12887b3c01/p-24b3c20c0d66cc87). The conclusion as bounded is supported; this assessment does not assert original-application completeness, predict an FDA decision, or address any longer future cohort, which the records place behind an unsatisfied evidence gate.\",\"witnesses\":[{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-a57b0caab7ab5fbc\"},{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-b7d5da52ff5d6ae2\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-4f6fe2fba1a13702\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-1482022df784b6a8\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-67b65749b85abdd0\"},{\"document_id\":\"d-475ace12887b3c01\",\"paragraph_id\":\"p-1dfeffcc3080bccc\"},{\"document_id\":\"d-475ace12887b3c01\",\"paragraph_id\":\"p-24b3c20c0d66cc87\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-219cb9a1a94382da\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

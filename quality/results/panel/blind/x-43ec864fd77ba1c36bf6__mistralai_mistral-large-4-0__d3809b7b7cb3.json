@@ -1,0 +1,79 @@
+{
+ "stage": "blind",
+ "item": "x-43ec864fd77ba1c36bf6",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "d3809b7b7cb379289bd5376840a4f4b4777c755292930183f30678d3f7ac82ee",
+ "started_utc": "2026-11-26T04:10:44+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-43ec864fd77ba1c36bf6:mistralai/mistral-large-4-0:d3809b7b7cb3:1:20261126T041044549688"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.96,
+  "decisive_reason": "The design is a two-endpoint primary family in which success on either endpoint can support a claim, so multiplicity control is required; the supplied record states the operative SAP was fixed before unblinding and used Holm at two-sided familywise 0.05. Under Holm with m=2, the smaller p-value H2=0.010 is compared first with alpha/2=0.025 and is significant; H1=0.060 is then compared with alpha=0.05 and is not significant, matching the sponsor's claim of confirmatory significance for H2 only and no H1 claim. This follows the supplied FDA excerpt's Holm algorithm, and no supplied record contradicts it.",
+  "decisive_paragraph_ids": [
+   "p-28a20588e61cb617",
+   "p-fe890cbefea1fa10",
+   "p-11c92f993f003ec7",
+   "p-7fa7297d0fe8380c"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "A hyper-strict reading could demand the verbatim SAP text, unblinding log, or numeric alpha weights rather than the packet's express statements that the SAP was fixed pre-unblinding and used Holm with H2 the smaller p-value; those needed facts are nevertheless supplied, so this is weak.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "inadequate",
+    "argument": "One could misread H1 p=0.060 as undermining H2, but Holm's step-down establishes H2 at the stricter 0.025 threshold before H1 is considered, and H1 is not claimed positive; so this reading is weak.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-dce5e38042c49a56",
+    "description": "Near-verbatim duplication of p-11c92f993f003ec7 in the sponsor-conclusion document; redundant but not contradictory and does not affect the bounded assessment."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:12:31+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11300,
+  "completion_tokens": 6577,
+  "total_tokens": 17877,
+  "cost": 0.0217217,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0217217,
+   "upstream_inference_prompt_cost": 0.00791,
+   "upstream_inference_completions_cost": 0.0138117
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6063,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0217217,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.96,\n  \"decisive_reason\": \"The design is a two-endpoint primary family in which success on either endpoint can support a claim, so multiplicity control is required; the supplied record states the operative SAP was fixed before unblinding and used Holm at two-sided familywise 0.05. Under Holm with m=2, the smaller p-value H2=0.010 is compared first with alpha/2=0.025 and is significant; H1=0.060 is then compared with alpha=0.05 and is not significant, matching the sponsor's claim of confirmatory significance for H2 only and no H1 claim. This follows the supplied FDA excerpt's Holm algorithm, and no supplied record contradicts it.\",\n  \"decisive_paragraph_ids\": [\"p-28a20588e61cb617\", \"p-fe890cbefea1fa10\", \"p-11c92f993f003ec7\", \"p-7fa7297d0fe8380c\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"A hyper-strict reading could demand the verbatim SAP text, unblinding log, or numeric alpha weights rather than the packet's express statements that the SAP was fixed pre-unblinding and used Holm with H2 the smaller p-value; those needed facts are nevertheless supplied, so this is weak.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"One could misread H1 p=0.060 as undermining H2, but Holm's step-down establishes H2 at the stricter 0.025 threshold before H1 is considered, and H1 is not claimed positive; so this reading is weak.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-dce5e38042c49a56\",\n      \"description\": \"Near-verbatim duplication of p-11c92f993f003ec7 in the sponsor-conclusion document; redundant but not contradictory and does not affect the bounded assessment.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}",
+ "valid": true
+}

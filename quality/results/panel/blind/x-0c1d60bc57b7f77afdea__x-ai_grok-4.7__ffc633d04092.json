@@ -1,0 +1,89 @@
+{
+ "stage": "blind",
+ "item": "x-0c1d60bc57b7f77afdea",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "ffc633d04092b87bf1776b10cbe5f6965112c9fe5623f46be83ca6e66c53a821",
+ "started_utc": "2026-11-25T22:24:29+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0c1d60bc57b7f77afdea:x-ai/grok-4.7:ffc633d04092:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:26:29+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5151,
+  "completion_tokens": 10080,
+  "total_tokens": 15231,
+  "cost": 0.069054,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.069054,
+   "upstream_inference_prompt_cost": 0.008574,
+   "upstream_inference_completions_cost": 0.06048
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9357,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.069054,
+ "content": "{\"disposition\": \"supported\",\n \"confidence\": 0.76,\n \"decisive_reason\": \"The sponsor's conclusion is limited to initial-cohort configurations subjects can actually receive and expressly disclaims unrestricted use and marketing readiness. The records state that segmented mode is programmer-blocked, that an access-control challenge found the block cannot be bypassed, that segmented verification is not required for this cohort, and that ring-mode output-limit verification passed and covers every currently enabled mode. Those statements match the bounded coverage claim without a visible contradiction in the packet.\",\n \"decisive_paragraph_ids\": [\"p-3519f31bb8483f12\", \"p-3cdb801c4b3a5e3c\", \"p-2cdccab26dd19d41\", \"p-fb30a59ccef64ee6\"],\n \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"A safety reading of 'supports' would require the output limit to be shown adequate against the identified charge-density difference. The packet only asserts that verification 'passed' and 'covers' enabled modes, with no charge-density results, limits, or acceptance criteria, so that broader reading is not substantiated.\", \"strength\": \"moderate\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"Raw verification reports and acceptance criteria are not reproduced, so one could say the underlying test evidence is absent. That is weak because the supplied passages themselves affirm the verification outcome, the lockout, and the failed-bypass challenge rather than pointing to missing records.\", \"strength\": \"weak\"}],\n \"packet_defects\": [{\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-af2d93aadc73d591\", \"description\": \"The marketing-evidence sentence is not in the cited 21 CFR 812.25 or 812.30 text. The explicit rule is 21 USC 360j(g)(4)(C), which says the Secretary shall not disapprove an IDE because the study may not support clearance or approval; the paraphrase weakens that to 'not automatically a reason' and does not cite the statute. The Sources line also omits 812.27 even though the paraphrase names it.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-3cdb801c4b3a5e3c\", \"description\": \"Ring-contact output-limit verification is attributed to the 'clinical controller build,' while the lockout and enabled-mode coverage statements refer to the 'released programmer,' without saying these are the same configuration. The later coverage statement still independently supports the bounded claim.\"}],\n \"authority_check\": {\"faithful\": false, \"issues\": [\"The paraphrase's claim that a future marketing-evidence concern is not automatically a reason to reject an investigation is not stated in the cited 21 CFR 812.25 or 812.30 excerpts.\", \"The controlling excerpt, 21 USC 360j(g)(4)(C), uses 'shall not disapprove' for specified clearance/approval reasons; 'not automatically' both softens that modality and is miscited to the CFR sections.\", \"812.30 authorizes FDA to disapprove on listed investigation-specific grounds ('may'), which the paraphrase summarizes fairly, but that enumeration is not itself the marketing carve-out.\", \"The paraphrase names 812.27, yet the Sources line cites only 812.25 and 812.30.\"]}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.76,
+  "decisive_reason": "The sponsor's conclusion is limited to initial-cohort configurations subjects can actually receive and expressly disclaims unrestricted use and marketing readiness. The records state that segmented mode is programmer-blocked, that an access-control challenge found the block cannot be bypassed, that segmented verification is not required for this cohort, and that ring-mode output-limit verification passed and covers every currently enabled mode. Those statements match the bounded coverage claim without a visible contradiction in the packet.",
+  "decisive_paragraph_ids": [
+   "p-3519f31bb8483f12",
+   "p-3cdb801c4b3a5e3c",
+   "p-2cdccab26dd19d41",
+   "p-fb30a59ccef64ee6"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "A safety reading of 'supports' would require the output limit to be shown adequate against the identified charge-density difference. The packet only asserts that verification 'passed' and 'covers' enabled modes, with no charge-density results, limits, or acceptance criteria, so that broader reading is not substantiated.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "Raw verification reports and acceptance criteria are not reproduced, so one could say the underlying test evidence is absent. That is weak because the supplied passages themselves affirm the verification outcome, the lockout, and the failed-bypass challenge rather than pointing to missing records.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-af2d93aadc73d591",
+    "description": "The marketing-evidence sentence is not in the cited 21 CFR 812.25 or 812.30 text. The explicit rule is 21 USC 360j(g)(4)(C), which says the Secretary shall not disapprove an IDE because the study may not support clearance or approval; the paraphrase weakens that to 'not automatically a reason' and does not cite the statute. The Sources line also omits 812.27 even though the paraphrase names it."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-3cdb801c4b3a5e3c",
+    "description": "Ring-contact output-limit verification is attributed to the 'clinical controller build,' while the lockout and enabled-mode coverage statements refer to the 'released programmer,' without saying these are the same configuration. The later coverage statement still independently supports the bounded claim."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "The paraphrase's claim that a future marketing-evidence concern is not automatically a reason to reject an investigation is not stated in the cited 21 CFR 812.25 or 812.30 excerpts.",
+    "The controlling excerpt, 21 USC 360j(g)(4)(C), uses 'shall not disapprove' for specified clearance/approval reasons; 'not automatically' both softens that modality and is miscited to the CFR sections.",
+    "812.30 authorizes FDA to disapprove on listed investigation-specific grounds ('may'), which the paraphrase summarizes fairly, but that enumeration is not itself the marketing carve-out.",
+    "The paraphrase names 812.27, yet the Sources line cites only 812.25 and 812.30."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

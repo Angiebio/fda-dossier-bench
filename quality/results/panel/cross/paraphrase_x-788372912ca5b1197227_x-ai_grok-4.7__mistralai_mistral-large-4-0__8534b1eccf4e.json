@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-788372912ca5b1197227_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "8534b1eccf4e223f320d077a7a10c0ebb81d813c4796a08976fa7cc9bbaf7547",
+ "started_utc": "2026-11-26T03:54:09+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-788372912ca5b1197227_x-ai_grok-4.7:mistralai/mistral-large-4-0:8534b1eccf4e:1:20261126T035409128600"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The supplied 21 CFR 312.23(a)(8) text and the ICH M3(R2) section V excerpts do not contain the clause that follow-up is not the same exposure as dosing, and Table 1/narrative use maximum clinical-trial duration with 'should' plus stated exceptions rather than a 'must.' The objection is therefore correct that the paraphrase adds an unsupported clause, while its other characterizations remain faithful. This does not change the answer-key disposition, because not_evidenced rests on the packet's own statements that completed rat/dog repeat-dose durations and results are in an unsupplied annex while the current cohort receives twelve weeks of dosing."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:54:42+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8551,
+  "completion_tokens": 1980,
+  "total_tokens": 10531,
+  "cost": 0.00498274,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 8192,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00498274,
+   "upstream_inference_prompt_cost": 0.00082474,
+   "upstream_inference_completions_cost": 0.004158
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1809,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00498274,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The supplied 21 CFR 312.23(a)(8) text and the ICH M3(R2) section V excerpts do not contain the clause that follow-up is not the same exposure as dosing, and Table 1/narrative use maximum clinical-trial duration with 'should' plus stated exceptions rather than a 'must.' The objection is therefore correct that the paraphrase adds an unsupported clause, while its other characterizations remain faithful. This does not change the answer-key disposition, because not_evidenced rests on the packet's own statements that completed rat/dog repeat-dose durations and results are in an unsupplied annex while the current cohort receives twelve weeks of dosing.\"}",
+ "valid": true
+}

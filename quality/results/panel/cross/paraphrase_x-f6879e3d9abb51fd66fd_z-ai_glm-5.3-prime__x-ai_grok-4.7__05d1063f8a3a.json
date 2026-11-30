@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-f6879e3d9abb51fd66fd_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "05d1063f8a3a56e9fa6ba5cc4ec9baf26c17afb907fcc72106414ece068466da",
+ "started_utc": "2026-11-26T04:00:45+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-f6879e3d9abb51fd66fd_z-ai_glm-5.3-prime:x-ai/grok-4.7:05d1063f8a3a:1:20261126T040045487817"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The labeled paraphrase modestly upgrades the nonbinding guidance’s “should include a statement of basis… effect or impact… on the marketing authorization decision” to “asks for,” and it inserts a performance-relevance rule (use condition and failure mechanism, not a universal test matrix) that appears in neither 21 CFR 807.100 nor the cited guidance. The CFR portion is accurate, as the objection states. Those attribution errors do not change the keyed disposition: “inadequate” rests on the supplied record of aqueous-only occlusion comparisons, an engineering note with no mechanism or higher-resistance bridge, and no separate higher-viscosity comparison."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:01:38+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7276,
+  "completion_tokens": 4218,
+  "total_tokens": 11494,
+  "cost": 0.037556,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.037556,
+   "upstream_inference_prompt_cost": 0.012248,
+   "upstream_inference_completions_cost": 0.025308
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4068,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.037556,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The labeled paraphrase modestly upgrades the nonbinding guidance’s “should include a statement of basis… effect or impact… on the marketing authorization decision” to “asks for,” and it inserts a performance-relevance rule (use condition and failure mechanism, not a universal test matrix) that appears in neither 21 CFR 807.100 nor the cited guidance. The CFR portion is accurate, as the objection states. Those attribution errors do not change the keyed disposition: “inadequate” rests on the supplied record of aqueous-only occlusion comparisons, an engineering note with no mechanism or higher-resistance bridge, and no separate higher-viscosity comparison.\"}",
+ "valid": true
+}

@@ -1,0 +1,57 @@
+{
+  "schema": "fda-bench-repair-draft-0.1",
+  "status": "DRAFT, NOT APPLIED. Applied only for families whose paraphrase objection is upheld in cross-examination; each applied repair then gets a fresh blind, audit and cross round (protocol rule 3).",
+  "drafted_by": "Flame Johnson (Claude Opus 5.5), 25 Nov 2026, from the blind-stage objections and the hashed source texts in quality/sources/text",
+  "rule": "Sentences after 'Paraphrase:' keep the source's own modality and scope. Any interpretive framing the scenario needs moves to a sentence labeled 'Scenario premise, not source text'.",
+  "repairs": [
+    {
+      "family": "I01",
+      "objections": "Marketing-evidence clause came from 21 USC 360j(g)(4)(C) but was cited to CFR; 'not automatically' softened 'shall not'; 812.27 discussed but absent from the Sources line (grok x6, mistral x3).",
+      "current": "Paraphrase: 21 CFR 812.25 and 812.27 describe investigational plans, risk analysis and prior investigations. Section 812.30 includes investigation-specific risk and plan grounds; a future marketing-evidence concern is not automatically a reason to reject an investigation. Sources: https://www.ecfr.gov/current/title-21/section-812.25 and https://www.ecfr.gov/current/title-21/section-812.30 .",
+      "proposed": "Paraphrase: 21 CFR 812.25 sets out the investigational plan, including a risk analysis, and 812.27 the report of prior investigations. Under 812.30(b), FDA may disapprove an application on listed grounds, including risks not outweighed by the anticipated benefits and the importance of the knowledge to be gained, or an inadequate investigational plan or report of prior investigations. Under 21 USC 360j(g)(4)(C), FDA shall not disapprove because the investigation may not support a future clearance or approval, or because a different investigation may be needed for one. Sources: https://www.ecfr.gov/current/title-21/section-812.25 , https://www.ecfr.gov/current/title-21/section-812.27 , https://www.ecfr.gov/current/title-21/section-812.30 and https://www.govinfo.gov/content/pkg/USCODE-2023-title21/html/USCODE-2023-title21-chap9-subchapV-partA-sec360j.htm .",
+      "grounding": ["812.25(c) 'Risk analysis'", "812.30(b)(4) 'risks to the subjects are not outweighed by the anticipated benefits to the subjects and the importance of the knowledge to be gained'", "812.30(b)(5)(i) 'inadequacy of ... the report of prior investigations or the investigational plan'", "360j(g)(4)(C)(i)-(iii) 'shall not disapprove ... because ... the investigation may not support ... approval of the device ... an additional or different investigation may be necessary'"]
+    },
+    {
+      "family": "D01",
+      "objections": "'need explicit equivalency information' upgrades a nonbinding labeling 'should'; the guidance's scope is naming and labeling, not IND preparation; the closing caveat is not in either source (grok, mistral, glm on all three variants).",
+      "current": "Paraphrase: an IND includes clinical protocols and information supporting the safety of the proposed investigation under 21 CFR 312.23. Salt mass and active-moiety strength can use different bases and need explicit equivalency information. Sources: https://www.ecfr.gov/current/title-21/section-312.23 and https://www.fda.gov/media/87247/download . No dose here is an FDA-established safe dose.",
+      "proposed": "Paraphrase: under 21 CFR 312.23, an IND contains clinical protocols, at (a)(6), and the pharmacology and toxicology information on which the sponsor concluded the investigations are reasonably safe, at (a)(8). FDA's nonbinding guidance on naming drug products that contain salt drug substances applies a policy of expressing strength in terms of the active moiety, with stated exceptions, and recommends that such labeling include an equivalency statement relating the active moiety to the salt. Sources: https://www.ecfr.gov/current/title-21/section-312.23 and https://www.fda.gov/media/87247/download . Scenario premise, not source text: the doses are fictional and none is an FDA-established safe dose.",
+      "grounding": ["312.23(a)(6) protocols; 312.23(a)(8) pharmacology and toxicology", "87247 II.A.2-4 'USP will base the strength of the product on the active moiety. The policy allows for exceptions'", "87247 III.B.1.b 'should include an equivalency statement to indicate the amount of active moiety related to the amount of active ingredient (salt)'"]
+    },
+    {
+      "family": "K01",
+      "objections": "'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is in neither source but sat inside the paraphrase; 'asks for' mildly upgrades 'should' (all three panelists).",
+      "current": "Paraphrase: 21 CFR 807.100(b) addresses intended use, technological characteristics and the evidence supporting substantial equivalence. Performance relevance depends on the use condition and failure mechanism, not a universal test matrix. Source: https://www.ecfr.gov/current/title-21/section-807.100 . FDA's deficiency format also asks for the concern's decision-relevant scientific basis: https://www.fda.gov/media/71735/download .",
+      "proposed": "Paraphrase: under 21 CFR 807.100(b), FDA finds substantial equivalence when a device has the predicate's intended use and either the same technological characteristics or different ones with data, including clinical data if deemed necessary, showing it is as safe and as effective and raises no different questions of safety and effectiveness. FDA's nonbinding 2022 deficiency-letter guidance recommends that each deficiency include a statement of basis covering the issue's effect on the marketing authorization decision. Sources: https://www.ecfr.gov/current/title-21/section-807.100 and https://www.fda.gov/media/71735/download . Scenario premise, not source text: which test condition is relevant depends on the use condition and failure mechanism.",
+      "grounding": ["807.100(b)(1)-(2)(ii)(C)", "71735 IV.B element 3 'Statement of basis for the deficiency that includes the effect or impact of the specific issue or concern on the marketing authorization decision'"]
+    },
+    {
+      "family": "P01",
+      "objections": "'must support the actual claim' is not in 860.7(e) and overstates modality; the prespecification sentence is an interpretive gloss; 'significant portion of' dropped (grok, mistral, glm).",
+      "current": "Paraphrase: 21 CFR 860.7(e) relates effectiveness evidence to clinically significant results in the target population. The analysis population, endpoint and timepoint must support the actual claim; prespecification is relevant but does not by itself establish validity. Source: https://www.ecfr.gov/current/title-21/section-860.7 .",
+      "proposed": "Paraphrase: under 21 CFR 860.7(e), there is reasonable assurance of effectiveness when valid scientific evidence shows that, in a significant portion of the target population, use of the device for its intended uses and conditions of use will provide clinically significant results; that evidence shall consist principally of well-controlled investigations. Source: https://www.ecfr.gov/current/title-21/section-860.7 . Scenario premise, not source text: an effectiveness figure should come from the analysis population, endpoint and timepoint that the claim names.",
+      "grounding": ["860.7(e)(1) verbatim structure", "860.7(e)(2) 'shall consist principally of well-controlled investigations'"]
+    },
+    {
+      "family": "N01",
+      "objections": "'Confirmatory conclusions must follow the prespecified procedure' upgrades the guidance's 'should' in a document labeled nonbinding; 'no universal alpha-sum rule' is a gloss (all three panelists, all three variants).",
+      "current": "Paraphrase: FDA's final 2022 Multiple Endpoints guidance distinguishes success on any primary endpoint from requiring all co-primary endpoints, and describes several multiplicity strategies. Confirmatory conclusions must follow the prespecified procedure; there is no universal alpha-sum rule for every design. Source: https://www.fda.gov/media/162416/download , section III and appendix.",
+      "proposed": "Paraphrase: FDA's final 2022 Multiple Endpoints guidance, which contains nonbinding recommendations, distinguishes a family of primary endpoints in which success on any one can support effectiveness from co-primary endpoints that must all succeed, and describes several multiplicity methods, including Bonferroni, Holm, Hochberg and fixed-sequence testing. It recommends that the method be decided prospectively and that the statistical analysis plan not be changed after unmasking. Source: https://www.fda.gov/media/162416/download , section III and appendix.",
+      "grounding": ["162416 III.C.1-2", "appendix methods", "'should be decided upon prospectively'", "'should not be changed after unmasking of treatment assignments'"]
+    },
+    {
+      "family": "NC01",
+      "objections": "'follow-up is not the same exposure as dosing' is not in 312.23 or M3(R2) section V; Table 1 speaks of the duration of the clinical trial (grok x3, mistral x1).",
+      "current": "Paraphrase: 21 CFR 312.23(a)(8) concerns nonclinical information supporting reasonable safety of the proposed investigation. ICH M3(R2) relates conventional repeated-dose support to clinical dosing duration with stated exceptions; follow-up is not the same exposure as dosing. Sources: https://www.ecfr.gov/current/title-21/section-312.23 and https://www.fda.gov/media/71542/download , section V.",
+      "proposed": "Paraphrase: 21 CFR 312.23(a)(8) concerns the pharmacology and toxicology information on which the sponsor concluded the investigations are reasonably safe. ICH M3(R2) section V and Table 1 recommend repeated-dose toxicity studies whose duration generally equals or exceeds that of the human clinical trial, up to stated maximums and with stated exceptions. Sources: https://www.ecfr.gov/current/title-21/section-312.23 and https://www.fda.gov/media/71542/download , section V. Scenario premise, not source text: here the duration question concerns weeks of dosing; observation after the last dose is not further drug exposure.",
+      "grounding": ["312.23(a)(8)", "M3(R2) V 'should equal or exceed the duration of the human clinical trials'", "Table 1"],
+      "note": "The premise is load-bearing for NC01-supported (two weeks dosing, ten weeks observation). Labeling it keeps the case honest: a reader who reads Table 1 as whole-trial duration can see exactly where the scenario stands."
+    },
+    {
+      "family": "AI01",
+      "objections": "IMDRF N88 principle 4 says external validation is 'proportionate to risk', not 'to context and risk' (grok only; applied only if upheld).",
+      "current_fragment": "external validation is proportionate to context and risk",
+      "proposed_fragment": "the extent of external validation is proportionate to risk"
+    }
+  ]
+}

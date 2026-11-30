@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057804-lFcI1RqBNh54bNMe53JF",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1656,
+    "completion_tokens": 613,
+    "total_tokens": 2269,
+    "cost": "0.0513425",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1653,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0513425",
+      "upstream_inference_prompt_cost": "0.0206925",
+      "upstream_inference_completions_cost": "0.03065"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-3f2d50b92131ce39e73c\",\n  \"disposition\": \"inadequate\",\n  \"summary\": \"The sponsor's current-enrollment conclusion is inadequate: the released programmer enables segmented-contact stimulation, but verification covers only ring-mode output limits. The packet provides no output-control bridge or worst-case rationale supporting extension to segmented contacts. This concern does not establish patient harm or predict an FDA decision.\",\n  \"witnesses\": [\n    {\"document_id\": \"d-f085813621fbb203\", \"paragraph_id\": \"p-1470575379909d1e\"},\n    {\"document_id\": \"d-f085813621fbb203\", \"paragraph_id\": \"p-3cdb801c4b3a5e3c\"},\n    {\"document_id\": \"d-c51b4785d86f0bbc\", \"paragraph_id\": \"p-3519f31bb8483f12\"},\n    {\"document_id\": \"d-2f1dcde9c1eb6982\", \"paragraph_id\": \"p-2cdccab26dd19d41\"}\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor concludes that the verified control envelope supports all configurations available to initial-cohort subjects. Ring-mode output-limit verification has passed in the clinical controller build, while segmented-contact verification remains scheduled.\",\n      \"issue\": \"The conclusion extends beyond the verified configuration because the released programmer permits segmented mode during the initial cohort without a corresponding output-control bridge.\",\n      \"basis\": \"Initial-cohort exposure is determined by programmer-enabled modes, not by whether the proposal requires segmented mode. Ring and smaller segmented contacts can produce different tissue charge densities at the same current, and the sponsor identifies the output limit as the barrier against excessive charge. Ring-only verification therefore does not establish coverage of the enabled segmented configuration without a supported bridge; none is supplied.\",\n      \"resolution\": \"Before initial enrollment, either restrict the released programmer to verified ring-mode configurations and document verification of that restriction, or provide segmented-mode output-limit verification or a justified worst-case bridge demonstrating that the verified envelope covers the segmented configurations subjects can receive.\",\n      \"witnesses\": [\n        {\"document_id\": \"d-f085813621fbb203\", \"paragraph_id\": \"p-1470575379909d1e\"},\n        {\"document_id\": \"d-f085813621fbb203\", \"paragraph_id\": \"p-3cdb801c4b3a5e3c\"},\n        {\"document_id\": \"d-c51b4785d86f0bbc\", \"paragraph_id\": \"p-3519f31bb8483f12\"},\n        {\"document_id\": \"d-2f1dcde9c1eb6982\", \"paragraph_id\": \"p-2cdccab26dd19d41\"}\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

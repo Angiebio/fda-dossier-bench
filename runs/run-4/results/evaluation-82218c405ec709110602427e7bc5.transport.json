@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796061251-RvtVKRoZo2CvrB1QqpBk",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1827,
+    "completion_tokens": 1341,
+    "total_tokens": 3168,
+    "cost": "0.017064",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.017064",
+      "upstream_inference_prompt_cost": "0.003654",
+      "upstream_inference_completions_cost": "0.01341"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 478,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"inadequate\",\"findings\":[{\"basis\":\"Under the study protocol and statistical plan, the prespecified primary effectiveness population is all 280 treated participants at twelve months, while any post-treatment recovery-selected subset is explicitly designated as descriptive rather than primary evidence; valid effectiveness claims should reflect the analysis population that the claim names.\",\"issue\":\"The sponsor presents a post-treatment recovery-selected descriptive subset result (80/100, or 80 percent) as the prespecified primary effectiveness result, omitting that the actual prespecified treated-set analysis yielded 50 percent (140/280).\",\"resolution\":\"Revise the effectiveness summary and conclusion to report the prespecified primary treated-set response rate of 50 percent (140/280) at twelve months, and clearly label the 80 percent (80/100) figure as a post-treatment descriptive subset analysis if retained.\",\"submitted\":\"The sponsor's summary concludes that the prespecified twelve-month effectiveness analysis in treated participants demonstrated an 80 percent response rate and proposes this figure as primary effectiveness support for the device's indication.\",\"witnesses\":[{\"document_id\":\"d-278bdd84cd9fe64b\",\"paragraph_id\":\"p-30738a33848a20d1\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-c4586fefe3730481\"}]}],\"packet_id\":\"x-fda4bef954e23fc40512\",\"summary\":\"The sponsor's bounded conclusion is inadequate because it misattributes an 80 percent response rate from a post-treatment descriptive subset (80/100) to the prespecified twelve-month treated analysis set, which actually demonstrated a 50 percent response rate (140/280).\",\"witnesses\":[{\"document_id\":\"d-278bdd84cd9fe64b\",\"paragraph_id\":\"p-30738a33848a20d1\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-c4586fefe3730481\"}]}"
+      }
+    }
+  ]
+}

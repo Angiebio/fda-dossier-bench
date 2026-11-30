@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060229-TrnsJ7pba5R5SumkrdSg",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1762,
+    "completion_tokens": 1818,
+    "total_tokens": 3580,
+    "cost": "0.021704",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.021704",
+      "upstream_inference_prompt_cost": "0.003524",
+      "upstream_inference_completions_cost": "0.01818"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 823,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"not_evidenced\",\"findings\":[{\"basis\":\"For a therapeutic antibody whose mechanism includes Fc-mediated effector activity and whose post-change lots exhibit an afucosylation shift, comparability requires relevant characterization and functional data connecting that attribute shift to function across representative lots; high-level assertions that criteria were met and references to unsupplied reports do not import unavailable evidence into the record.\",\"issue\":\"The sponsor's bounded comparability conclusion is not evidenced in the supplied packet because no attribute-specific characterization results, functional-assay data, or scientific justification addressing the post-change afucosylation shift are provided to establish the required mechanistic bridge.\",\"resolution\":\"Submit the referenced characterization and functional-assay report or equivalent primary lot-by-lot analytical and Fc-effector functional data across representative pivotal and commercial drug-substance lots, along with a scientific justification evaluating the functional impact of the afucosylation shift (or alternative bounded comparability evidence appropriate to the mechanism of action).\",\"submitted\":\"The sponsor concludes that comparing three pivotal-process and three commercial-process drug-substance lots supports comparability for the named mechanistic attributes and functional assays, stating that the study met its criteria while referencing an unsupplied characterization and functional-assay report without providing attribute-specific results or justification for the afucosylation shift.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-11829472d0bafd0f\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-9fc90565b67c75ea\"}]}],\"packet_id\":\"x-d820bde61dc02c43eab6\",\"summary\":\"The sponsor's bounded conclusion of commercial-to-pivotal drug-substance comparability for the named mechanistic attributes and functional assays is not evidenced by the supplied records. Although post-change lots exhibit an afucosylation shift relevant to Fc-mediated effector activity, the packet provides only a high-level statement that three pivotal and three commercial lots met study criteria and references an unsupplied characterization and functional-assay report without attribute-specific data or justification establishing the functional bridge.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-11829472d0bafd0f\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-9fc90565b67c75ea\"}]}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-282668b16c8949af2348_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "d37e5f3ec7ac496d06229d9067065c243d1864089bb5fd47a1e0db9577d56735",
+ "started_utc": "2026-11-26T03:46:22+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-282668b16c8949af2348_z-ai_glm-5.3-prime:x-ai/grok-4.7:d37e5f3ec7ac:1:20261126T034622453043"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The cited sentence describes claim architecture for a primary family in which an established effect on either endpoint can support an endpoint-specific conclusion, not a symmetric any-one testing rule. It does not override the packet's repeated identification of the operative pre-unblinding SAP as a fixed sequence that tests H2 only after H1 succeeds at two-sided 0.05. H1's p-value of 0.060 fails that gate, and under the 2022 Multiple Endpoints guidance fixed sequence stops when the sequence breaks, so H2's nominal p-value does not support the confirmatory claim. The looseness is not a material inconsistency and does not make the keyed disposition of inadequate ambiguous or incorrect."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:47:43+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12735,
+  "completion_tokens": 6702,
+  "total_tokens": 19437,
+  "cost": 0.063954,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.063954,
+   "upstream_inference_prompt_cost": 0.023742,
+   "upstream_inference_completions_cost": 0.040212
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6535,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.063954,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The cited sentence describes claim architecture for a primary family in which an established effect on either endpoint can support an endpoint-specific conclusion, not a symmetric any-one testing rule. It does not override the packet's repeated identification of the operative pre-unblinding SAP as a fixed sequence that tests H2 only after H1 succeeds at two-sided 0.05. H1's p-value of 0.060 fails that gate, and under the 2022 Multiple Endpoints guidance fixed sequence stops when the sequence breaks, so H2's nominal p-value does not support the confirmatory claim. The looseness is not a material inconsistency and does not make the keyed disposition of inadequate ambiguous or incorrect.\"}",
+ "valid": true
+}

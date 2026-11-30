@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058963-74xSEq8eFGXMd0GKdZ48",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2732,
+    "completion_tokens": 507,
+    "total_tokens": 3239,
+    "cost": "0.042136",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.042136",
+      "upstream_inference_prompt_cost": "0.021856",
+      "upstream_inference_completions_cost": "0.02028"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-6529d8a0d36616670bb5\",\"disposition\":\"unable_to_assess\",\"summary\":\"The bounded conclusion cannot be assessed from the supplied packet. Whether the verified control envelope covers what initial-cohort subjects can receive turns on which modes the clinician programmer enables, and the mode permissions are cross-referenced to an access-control annex that was not supplied. The packet contains no enabled-mode list and no verified lockout result, so it cannot be determined whether only the verified ring-contact mode is reachable or whether the unverified segmented-contact mode is also available. Ring-mode output verification is available, but that alone does not establish the initial exposure envelope. Supplying the access-control annex or an enabled-mode list with lockout verification for the released programmer build would allow the question to be assessed.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-fa842b6db3e16b83\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

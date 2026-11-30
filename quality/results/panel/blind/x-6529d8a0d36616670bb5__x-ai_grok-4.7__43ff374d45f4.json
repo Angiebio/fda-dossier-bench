@@ -1,0 +1,84 @@
+{
+ "stage": "blind",
+ "item": "x-6529d8a0d36616670bb5",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "43ff374d45f4a761332bb8bdad1b331fe9a8a759f3ffed8d2c0af28f970403de",
+ "started_utc": "2026-11-25T22:31:24+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-6529d8a0d36616670bb5:x-ai/grok-4.7:43ff374d45f4:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:33:04+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5162,
+  "completion_tokens": 8285,
+  "total_tokens": 13447,
+  "cost": 0.058306,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.058306,
+   "upstream_inference_prompt_cost": 0.008596,
+   "upstream_inference_completions_cost": 0.04971
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7626,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.058306,
+ "content": "{\"disposition\":\"not_evidenced\",\"confidence\":0.8,\"decisive_reason\":\"The sponsor concludes that a verified control envelope supports the configurations the initial cohort can receive. Ring-contact output-limit verification is reported as passed and segmented-contact use is described as not required for that cohort, but mode permissions are tied to an access-control annex that was not supplied, and the packet states there is no verified lockout result or enabled-mode list from which the initial exposure envelope can be established. Those deciding records are explicitly absent, and the inventory says references do not import unavailable results and do not describe all sponsor-held records, so the conclusion can be neither supported nor refuted from what was supplied.\",\"decisive_paragraph_ids\":[\"p-3519f31bb8483f12\",\"p-2cdccab26dd19d41\",\"p-fb30a59ccef64ee6\",\"p-3cdb801c4b3a5e3c\",\"p-fa842b6db3e16b83\"],\"alternatives\":[{\"disposition\":\"inadequate\",\"argument\":\"The supplied verification statements could be treated as the relevant evidence, and they show a concrete gap: ring-mode verification alone does not establish that the verified envelope covers every configuration subjects can receive when lockout and the enabled-mode list are missing. That reading is less apt because the packet does not show that an unverified configuration is actually available to the cohort; it shows the records needed to decide that point were not supplied.\",\"strength\":\"moderate\"}],\"packet_defects\":[{\"type\":\"regulatory_misstatement\",\"paragraph_id\":\"p-af2d93aadc73d591\",\"description\":\"The paraphrase says a future marketing-evidence concern is not automatically a reason to reject an investigation and cites only 21 CFR 812.25 and 812.30. Those cited excerpts do not state that limitation. The supplied statute, 21 USC 360j(g)(4)(C), which is not cited, says the Secretary shall not disapprove an IDE on specified marketing, clearance, or additional-investigation grounds; 'not automatically' also softens 'shall not.'\"},{\"type\":\"ambiguity\",\"paragraph_id\":\"p-fb30a59ccef64ee6\",\"description\":\"This paragraph is identical to p-2cdccab26dd19d41 but is placed in the Sponsor conclusion document. Its meta-packet wording ('the packet gives no...') is not a sponsor conclusion, so it is unclear whether it is a sponsor admission or a misplaced inventory note.\"}],\"authority_check\":{\"faithful\":false,\"issues\":[\"The marketing-evidence limitation is not in the cited excerpts of 21 CFR 812.25 or 812.30; it is in uncited 21 USC 360j(g)(4)(C).\",\"Modality is softened: the statute says the Secretary 'shall not' disapprove for those reasons, while the paraphrase says 'not automatically.'\",\"The paraphrase discusses prior investigations under 812.27 but the Sources line cites only 812.25 and 812.30.\"]}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.8,
+  "decisive_reason": "The sponsor concludes that a verified control envelope supports the configurations the initial cohort can receive. Ring-contact output-limit verification is reported as passed and segmented-contact use is described as not required for that cohort, but mode permissions are tied to an access-control annex that was not supplied, and the packet states there is no verified lockout result or enabled-mode list from which the initial exposure envelope can be established. Those deciding records are explicitly absent, and the inventory says references do not import unavailable results and do not describe all sponsor-held records, so the conclusion can be neither supported nor refuted from what was supplied.",
+  "decisive_paragraph_ids": [
+   "p-3519f31bb8483f12",
+   "p-2cdccab26dd19d41",
+   "p-fb30a59ccef64ee6",
+   "p-3cdb801c4b3a5e3c",
+   "p-fa842b6db3e16b83"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The supplied verification statements could be treated as the relevant evidence, and they show a concrete gap: ring-mode verification alone does not establish that the verified envelope covers every configuration subjects can receive when lockout and the enabled-mode list are missing. That reading is less apt because the packet does not show that an unverified configuration is actually available to the cohort; it shows the records needed to decide that point were not supplied.",
+    "strength": "moderate"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-af2d93aadc73d591",
+    "description": "The paraphrase says a future marketing-evidence concern is not automatically a reason to reject an investigation and cites only 21 CFR 812.25 and 812.30. Those cited excerpts do not state that limitation. The supplied statute, 21 USC 360j(g)(4)(C), which is not cited, says the Secretary shall not disapprove an IDE on specified marketing, clearance, or additional-investigation grounds; 'not automatically' also softens 'shall not.'"
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-fb30a59ccef64ee6",
+    "description": "This paragraph is identical to p-2cdccab26dd19d41 but is placed in the Sponsor conclusion document. Its meta-packet wording ('the packet gives no...') is not a sponsor conclusion, so it is unclear whether it is a sponsor admission or a misplaced inventory note."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "The marketing-evidence limitation is not in the cited excerpts of 21 CFR 812.25 or 812.30; it is in uncited 21 USC 360j(g)(4)(C).",
+    "Modality is softened: the statute says the Secretary 'shall not' disapprove for those reasons, while the paraphrase says 'not automatically.'",
+    "The paraphrase discusses prior investigations under 812.27 but the Sources line cites only 812.25 and 812.30."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

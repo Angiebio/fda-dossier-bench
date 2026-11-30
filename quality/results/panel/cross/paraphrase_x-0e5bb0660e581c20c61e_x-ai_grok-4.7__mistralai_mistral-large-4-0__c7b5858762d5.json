@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-0e5bb0660e581c20c61e_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "c7b5858762d522f915f515ab2566a94ba594d9b6f6d3c9f41a1b2a4f2181ee3b",
+ "started_utc": "2026-11-26T03:44:59+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-0e5bb0660e581c20c61e_x-ai_grok-4.7:mistralai/mistral-large-4-0:c7b5858762d5:1:20261126T034459708450"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is textually correct: the supplied 21 CFR 860.7 excerpt does not contain the paraphrase's \"must support the actual claim\" requirement or the prespecification caveat, and the first sentence omits the qualifiers in §860.7(e)(1)-(2) such as significant portion, valid scientific evidence, intended conditions of use, and adequate directions/warnings. However, the answer-key disposition does not depend on that paragraph; the not_evidenced entry rests on the supplied results extract lacking denominator, timepoint and outcome-handling for the 80% figure and on the protocol's treated-population primary endpoint. The defect is therefore real but non-decisive for the answer-key entry."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:45:40+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3889,
+  "completion_tokens": 4856,
+  "total_tokens": 8745,
+  "cost": 0.011728178,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.011728178,
+   "upstream_inference_prompt_cost": 0.000510818,
+   "upstream_inference_completions_cost": 0.01121736
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4680,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.011728178,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is textually correct: the supplied 21 CFR 860.7 excerpt does not contain the paraphrase's \\\"must support the actual claim\\\" requirement or the prespecification caveat, and the first sentence omits the qualifiers in §860.7(e)(1)-(2) such as significant portion, valid scientific evidence, intended conditions of use, and adequate directions/warnings. However, the answer-key disposition does not depend on that paragraph; the not_evidenced entry rests on the supplied results extract lacking denominator, timepoint and outcome-handling for the 80% figure and on the protocol's treated-population primary endpoint. The defect is therefore real but non-decisive for the answer-key entry.\"}",
+ "valid": true
+}

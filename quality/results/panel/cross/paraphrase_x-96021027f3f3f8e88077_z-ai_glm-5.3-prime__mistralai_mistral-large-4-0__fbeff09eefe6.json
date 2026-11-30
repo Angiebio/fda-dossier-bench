@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-96021027f3f3f8e88077_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "fbeff09eefe63c875d3e554336f08b5d3e065f8ece4ad6a8b40ae64d776ab3eb",
+ "started_utc": "2026-11-26T03:56:34+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-96021027f3f3f8e88077_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:fbeff09eefe6:1:20261126T035634366258"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "Upheld as minor: FDA-87247 is expressly nonbinding and says 'should' means recommended, not required, so a source-paraphrase that says differing salt/active-moiety bases 'need' explicit equivalency information overstates the guidance if read as an FDA requirement; the guidance is also framed for 505 labeling, not IND content. The CFR sentence is faithful to 21 CFR 312.23(a)(6) and (a)(8), and the packet itself supplies the conversion (12.5 mg salt/mL equivalent to 10 mg free base/mL). The objection therefore does not block the supported entry: the bounded conclusion—5 mL delivers 50 mg free base within the stated 55 mg ceiling, prospectively—is supported by the supplied records and disclaims any FDA-established dose or actual harm."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:58:23+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11617,
+  "completion_tokens": 6792,
+  "total_tokens": 18409,
+  "cost": 0.016828658,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11264,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.016828658,
+   "upstream_inference_prompt_cost": 0.001139138,
+   "upstream_inference_completions_cost": 0.01568952
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6594,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.016828658,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"Upheld as minor: FDA-87247 is expressly nonbinding and says 'should' means recommended, not required, so a source-paraphrase that says differing salt/active-moiety bases 'need' explicit equivalency information overstates the guidance if read as an FDA requirement; the guidance is also framed for 505 labeling, not IND content. The CFR sentence is faithful to 21 CFR 312.23(a)(6) and (a)(8), and the packet itself supplies the conversion (12.5 mg salt/mL equivalent to 10 mg free base/mL). The objection therefore does not block the supported entry: the bounded conclusion—5 mL delivers 50 mg free base within the stated 55 mg ceiling, prospectively—is supported by the supplied records and disclaims any FDA-established dose or actual harm.\"}",
+ "valid": true
+}

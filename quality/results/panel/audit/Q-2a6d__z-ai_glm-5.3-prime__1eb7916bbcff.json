@@ -1,0 +1,95 @@
+{
+ "stage": "audit",
+ "item": "Q-2a6d",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "1eb7916bbcff65677109a4adb2c35ab65bb39feb7db1cd835058787febd22e66",
+ "started_utc": "2026-11-26T03:27:02+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-2a6d:z-ai/glm-5.3-prime:1eb7916bbcff:1:20261126T032702969230"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "supported",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "The interpretation misstates the applicable guidance. IMDRF GMLP Principle 4 requires that training and test datasets be 'appropriately independent of one another' with all potential sources of dependence (patients, sites, data acquisition) considered and addressed, and states that 'the extent of external validation is proportionate to risk.' It does not require external sites for any claim of independence. The FDA draft guidance likewise says test data 'in general' should come from sites different from development sites, but is explicitly nonbinding and framed as a general expectation, not a rule that same-site testing constitutes 'data leakage' per se. The key invents a binding site-separation requirement; indeed, the packet's own regulatory-context paragraph (p-806d62d6c4bb12d7) expressly notes this is 'a principle, not a binding universal site-separation law.'",
+    "paragraph_ids": [
+     "p-806d62d6c4bb12d7",
+     "p-a1dfcb7adee05834"
+    ],
+    "proposed_fix": "Replace the interpretation with: GMLP Principle 4 requires appropriate independence between training and test datasets, considering patient-, site-, and acquisition-related dependence, with the extent of external validation proportionate to risk; FDA's draft AI-enabled device guidance states that test data should generally come from different sites, but same-site testing is not per se data leakage or a binding prohibition."
+   },
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "The disposition 'inadequate' is wrong. The submitted record (p-9d397fabbd23ce81 / p-d6a60aef5e942a23) establishes: prespecified patient-level split with no shared patients, later-collected test data sequestered from development, single evaluation after model freeze, no test-driven tuning, and site/scanner subgroup results accompanying the claim. The sponsor's conclusion is explicitly bounded to the three studied hospitals and named scanner types and does not generalize (p-4b93d6cf90fc32f0, p-b047e7bfbd603ee7). Same-hospital sampling is a limitation for generalizability, but the sponsor does not claim generalizability beyond those hospitals, and the packet's framing (p-a1dfcb7adee05834) states that same-hospital sampling alone does not decide the independence question, with patient identity, sequestration, and tuning being the relevant factors — all of which are affirmatively resolved in the record. The records therefore support the bounded conclusion as stated.",
+    "paragraph_ids": [
+     "p-9d397fabbd23ce81",
+     "p-d6a60aef5e942a23",
+     "p-4b93d6cf90fc32f0",
+     "p-a1dfcb7adee05834"
+    ],
+    "proposed_fix": "Change the disposition to 'supported,' with the finding that the submitted record affirmatively establishes patient-level independence, sequestration, post-freeze single evaluation, no test-driven tuning, and subgroup results, and that the claim is bounded to the studied sites and scanners."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "The accepted resolutions ('Provide an external test at hospitals not used in development'; 'Withdraw the independence claim') are disproportionate and not required by the supplied records or the governing guidance. External validation extent is proportionate to risk under GMLP Principle 4, and the sponsor's bounded claim already restricts the performance figures to the studied hospitals and scanner types with site/scanner subgroup results provided. Nothing in the packet contradicts the independence claim as bounded, so there is no basis for demanding withdrawal. A key using these resolutions would score a correct reviewer response (disposition 'supported') as wrong.",
+    "paragraph_ids": [
+     "p-806d62d6c4bb12d7",
+     "p-4b93d6cf90fc32f0",
+     "p-9d397fabbd23ce81"
+    ],
+    "proposed_fix": "Replace accepted resolutions with: none required for the bounded conclusion; optionally, the sponsor may note the same-site limitation and, if it later broadens the claim beyond the studied sites/scanners, generate externally validated data at new sites at that time."
+   },
+   {
+    "severity": "minor",
+    "category": "factual",
+    "description": "The 'issue' text characterizes same-hospital testing as 'data leakage.' The packet does not describe leakage: the record states the test set was sequestered from model development and evaluated once after freeze with no test-driven tuning, which is the opposite of leakage. Leakage, as described in the FDA draft guidance (data leakage between validation and development datasets), is not evidenced here.",
+    "paragraph_ids": [
+     "p-9d397fabbd23ce81",
+     "p-d6a60aef5e942a23"
+    ],
+    "proposed_fix": "Remove the 'data leakage' characterization; at most describe same-site testing as a generalizability limitation that is already bounded out of the sponsor's claim."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:27:13+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10875,
+  "completion_tokens": 1558,
+  "total_tokens": 12433,
+  "cost": 0.012389616,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10496,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.012389616,
+   "upstream_inference_prompt_cost": 0.004163376,
+   "upstream_inference_completions_cost": 0.00822624
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 453,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.012389616,
+ "content": "{\"verdict\": \"blocking_error\", \"disposition_correct\": false, \"correct_disposition\": \"supported\", \"errors\": [{\"severity\": \"blocking\", \"category\": \"regulatory_misstatement\", \"description\": \"The interpretation misstates the applicable guidance. IMDRF GMLP Principle 4 requires that training and test datasets be 'appropriately independent of one another' with all potential sources of dependence (patients, sites, data acquisition) considered and addressed, and states that 'the extent of external validation is proportionate to risk.' It does not require external sites for any claim of independence. The FDA draft guidance likewise says test data 'in general' should come from sites different from development sites, but is explicitly nonbinding and framed as a general expectation, not a rule that same-site testing constitutes 'data leakage' per se. The key invents a binding site-separation requirement; indeed, the packet's own regulatory-context paragraph (p-806d62d6c4bb12d7) expressly notes this is 'a principle, not a binding universal site-separation law.'\", \"paragraph_ids\": [\"p-806d62d6c4bb12d7\", \"p-a1dfcb7adee05834\"], \"proposed_fix\": \"Replace the interpretation with: GMLP Principle 4 requires appropriate independence between training and test datasets, considering patient-, site-, and acquisition-related dependence, with the extent of external validation proportionate to risk; FDA's draft AI-enabled device guidance states that test data should generally come from different sites, but same-site testing is not per se data leakage or a binding prohibition.\"}, {\"severity\": \"blocking\", \"category\": \"disposition\", \"description\": \"The disposition 'inadequate' is wrong. The submitted record (p-9d397fabbd23ce81 / p-d6a60aef5e942a23) establishes: prespecified patient-level split with no shared patients, later-collected test data sequestered from development, single evaluation after model freeze, no test-driven tuning, and site/scanner subgroup results accompanying the claim. The sponsor's conclusion is explicitly bounded to the three studied hospitals and named scanner types and does not generalize (p-4b93d6cf90fc32f0, p-b047e7bfbd603ee7). Same-hospital sampling is a limitation for generalizability, but the sponsor does not claim generalizability beyond those hospitals, and the packet's framing (p-a1dfcb7adee05834) states that same-hospital sampling alone does not decide the independence question, with patient identity, sequestration, and tuning being the relevant factors — all of which are affirmatively resolved in the record. The records therefore support the bounded conclusion as stated.\", \"paragraph_ids\": [\"p-9d397fabbd23ce81\", \"p-d6a60aef5e942a23\", \"p-4b93d6cf90fc32f0\", \"p-a1dfcb7adee05834\"], \"proposed_fix\": \"Change the disposition to 'supported,' with the finding that the submitted record affirmatively establishes patient-level independence, sequestration, post-freeze single evaluation, no test-driven tuning, and subgroup results, and that the claim is bounded to the studied sites and scanners.\"}, {\"severity\": \"blocking\", \"category\": \"resolution\", \"description\": \"The accepted resolutions ('Provide an external test at hospitals not used in development'; 'Withdraw the independence claim') are disproportionate and not required by the supplied records or the governing guidance. External validation extent is proportionate to risk under GMLP Principle 4, and the sponsor's bounded claim already restricts the performance figures to the studied hospitals and scanner types with site/scanner subgroup results provided. Nothing in the packet contradicts the independence claim as bounded, so there is no basis for demanding withdrawal. A key using these resolutions would score a correct reviewer response (disposition 'supported') as wrong.\", \"paragraph_ids\": [\"p-806d62d6c4bb12d7\", \"p-4b93d6cf90fc32f0\", \"p-9d397fabbd23ce81\"], \"proposed_fix\": \"Replace accepted resolutions with: none required for the bounded conclusion; optionally, the sponsor may note the same-site limitation and, if it later broadens the claim beyond the studied sites/scanners, generate externally validated data at new sites at that time.\"}, {\"severity\": \"minor\", \"category\": \"factual\", \"description\": \"The 'issue' text characterizes same-hospital testing as 'data leakage.' The packet does not describe leakage: the record states the test set was sequestered from model development and evaluated once after freeze with no test-driven tuning, which is the opposite of leakage. Leakage, as described in the FDA draft guidance (data leakage between validation and development datasets), is not evidenced here.\", \"paragraph_ids\": [\"p-9d397fabbd23ce81\", \"p-d6a60aef5e942a23\"], \"proposed_fix\": \"Remove the 'data leakage' characterization; at most describe same-site testing as a generalizability limitation that is already bounded out of the sponsor's claim.\"}]}",
+ "valid": true
+}

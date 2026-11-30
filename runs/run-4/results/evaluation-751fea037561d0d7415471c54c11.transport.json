@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057115-IFKemqZCYYpNSwA5Yw5O",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2625,
+    "completion_tokens": 1349,
+    "total_tokens": 3974,
+    "cost": "0.07496",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.07496",
+      "upstream_inference_prompt_cost": "0.021",
+      "upstream_inference_completions_cost": "0.05396"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-0e5bb0660e581c20c61e\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor states that the prespecified twelve-month effectiveness analysis in treated participants showed 80 percent response and offers it as primary effectiveness support. The supplied results extract reports 80 percent but does not identify the denominator, timepoint or outcome-handling rule, and the analysis-set appendix it references was not supplied. The attribution of the figure to the prespecified treated analysis set (280 participants at twelve months) is therefore not evidenced in this packet; this does not show the figure is wrong or drawn from a selected subset.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-c4586fefe3730481\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-e6e557cf2286a816\"},{\"document_id\":\"d-278bdd84cd9fe64b\",\"paragraph_id\":\"p-30738a33848a20d1\"}],\"findings\":[{\"submitted\":\"The sponsor's summary states that the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response and proposes it as the primary effectiveness support for the indication. The supplied results extract reports 80 percent response and refers to an analysis-set appendix that is not in the packet.\",\"issue\":\"The supplied records do not show that the 80 percent figure comes from the prespecified primary analysis. The extract does not identify the denominator, the timepoint or the outcome-handling rule, and neither the treated set of 280 nor the safety set of 300 can be assigned to the figure. Whether the result is the primary treated-set analysis or a descriptive, recovery-selected subset cannot be determined from what was supplied.\",\"basis\":\"The protocol defines effectiveness as 280 treated participants at twelve months, with outcome handling set before unblinding, and labels any later recovery-selected subset as descriptive. The scenario premise in the regulatory context is that an effectiveness figure should come from the analysis population, endpoint and timepoint the claim names. The packet inventory states that references do not import unavailable results, so the unsupplied appendix cannot fill the gap.\",\"resolution\":\"Provide the referenced analysis-set appendix or an equivalent results table showing the numerator and denominator, the twelve-month timepoint and the outcome-handling rule applied to the 80 percent figure, with a reconciliation to the 280-participant treated set. If the figure instead derives from a later-selected subset, present it as descriptive and supply the prespecified treated-set primary result.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-c4586fefe3730481\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-e6e557cf2286a816\"},{\"document_id\":\"d-278bdd84cd9fe64b\",\"paragraph_id\":\"p-30738a33848a20d1\"}]}]}"
+      }
+    }
+  ]
+}

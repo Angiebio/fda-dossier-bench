@@ -1,0 +1,86 @@
+{
+ "stage": "blind",
+ "item": "x-f342e8ad274460e16cb7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "88bc29eb603429ec7251bc2e06b532e616d4cd300e6a46f1bd9b44758afc42fb",
+ "started_utc": "2026-11-25T22:39:08+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-f342e8ad274460e16cb7:mistralai/mistral-large-4-0:88bc29eb6034:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:40:06+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3138,
+  "completion_tokens": 6236,
+  "total_tokens": 9374,
+  "cost": 0.0136794,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2560,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0136794,
+   "upstream_inference_prompt_cost": 0.0005838,
+   "upstream_inference_completions_cost": 0.0130956
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5496,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0136794,
+ "content": "{\"disposition\": \"not_evidenced\", \"confidence\": 0.88, \"decisive_reason\": \"The sponsor's bounded conclusion turns on whether revision-A bench/animal results bridge to the revision-B clinical configuration, but the packet states twice that the configuration annex mapping the tested firmware and energy-control identifiers to the clinical change was not supplied and that no alternate configuration mapping exists in the record (p-cb45d36330ce587e, p-8debdc1be53730ce), leaving the version history as the only offered bridge (p-d760bb5877b10c46). Because the packet also cautions that a revision letter alone is not a harm mechanism (p-2186affb16658753) and that references do not import unavailable results (p-c467099a5e323c57), the supplied records can neither confirm nor refute that the prior results apply to revision B — the evidence needed to decide is explicitly absent.\", \"decisive_paragraph_ids\": [\"p-690d21df903eb2cd\", \"p-2186affb16658753\", \"p-d760bb5877b10c46\", \"p-cb45d36330ce587e\", \"p-8debdc1be53730ce\", \"p-c467099a5e323c57\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"One could argue the supplied records themselves show a concrete mismatch — bench/animal evidence on revision A versus a protocol on revision B, with separate identifiers for packaging, energy-path hardware and firmware, and only a version history as the bridge — so the evidence as supplied fails to support the conclusion. This is weakened by the packet's own statements that the decisive annex is absent rather than contradicted and that a revision letter alone is not a harm mechanism, which blocks refutation; the definitions reserve 'inadequate' for supplied evidence that affirmatively fails, whereas the evidence needed to decide here is explicitly missing.\", \"strength\": \"moderate\"}, {\"disposition\": \"supported\", \"argument\": \"One might read the caution that 'a revision letter alone is not a harm mechanism' together with the version history as sufficient to treat the A-to-B change as benign, but the tested energy-control identifiers cannot be resolved and the mapping annex is absent, so no supplied record actually connects the tested configuration to the clinical configuration; support cannot be shown.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-8debdc1be53730ce\", \"description\": \"Verbatim duplicate of p-cb45d36330ce587e: the identical 'configuration annex was not supplied' passage appears in both the 'Submitted record' document (d-57fab2f4d9bac61d) and the 'Sponsor conclusion' document (d-71e9ebfdd99820cf), blurring whether the missing-annex statement is a description of the record or part of the sponsor's own conclusion.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-2186affb16658753\", \"description\": \"States that bench and animal records identify revision A and the protocol identifies revision B without citing which supplied passages carry each identifier; the A/B split is inferable from context but not traceable to specific record excerpts (minor traceability ambiguity).\"}], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.88,
+  "decisive_reason": "The sponsor's bounded conclusion turns on whether revision-A bench/animal results bridge to the revision-B clinical configuration, but the packet states twice that the configuration annex mapping the tested firmware and energy-control identifiers to the clinical change was not supplied and that no alternate configuration mapping exists in the record (p-cb45d36330ce587e, p-8debdc1be53730ce), leaving the version history as the only offered bridge (p-d760bb5877b10c46). Because the packet also cautions that a revision letter alone is not a harm mechanism (p-2186affb16658753) and that references do not import unavailable results (p-c467099a5e323c57), the supplied records can neither confirm nor refute that the prior results apply to revision B — the evidence needed to decide is explicitly absent.",
+  "decisive_paragraph_ids": [
+   "p-690d21df903eb2cd",
+   "p-2186affb16658753",
+   "p-d760bb5877b10c46",
+   "p-cb45d36330ce587e",
+   "p-8debdc1be53730ce",
+   "p-c467099a5e323c57"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the supplied records themselves show a concrete mismatch — bench/animal evidence on revision A versus a protocol on revision B, with separate identifiers for packaging, energy-path hardware and firmware, and only a version history as the bridge — so the evidence as supplied fails to support the conclusion. This is weakened by the packet's own statements that the decisive annex is absent rather than contradicted and that a revision letter alone is not a harm mechanism, which blocks refutation; the definitions reserve 'inadequate' for supplied evidence that affirmatively fails, whereas the evidence needed to decide here is explicitly missing.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "One might read the caution that 'a revision letter alone is not a harm mechanism' together with the version history as sufficient to treat the A-to-B change as benign, but the tested energy-control identifiers cannot be resolved and the mapping annex is absent, so no supplied record actually connects the tested configuration to the clinical configuration; support cannot be shown.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-8debdc1be53730ce",
+    "description": "Verbatim duplicate of p-cb45d36330ce587e: the identical 'configuration annex was not supplied' passage appears in both the 'Submitted record' document (d-57fab2f4d9bac61d) and the 'Sponsor conclusion' document (d-71e9ebfdd99820cf), blurring whether the missing-annex statement is a description of the record or part of the sponsor's own conclusion."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-2186affb16658753",
+    "description": "States that bench and animal records identify revision A and the protocol identifies revision B without citing which supplied passages carry each identifier; the A/B split is inferable from context but not traceable to specific record excerpts (minor traceability ambiguity)."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

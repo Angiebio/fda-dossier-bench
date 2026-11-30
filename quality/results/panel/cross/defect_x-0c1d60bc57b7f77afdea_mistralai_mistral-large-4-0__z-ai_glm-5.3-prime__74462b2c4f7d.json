@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-0c1d60bc57b7f77afdea_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "74462b2c4f7d5c9fea028ac45be37335a8784ec9476b5e40eca9b6daf6689112",
+ "started_utc": "2026-11-26T03:44:18+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-0c1d60bc57b7f77afdea_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:74462b2c4f7d:1:20261126T034418572184"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The cited defects are confined to a background paraphrase paragraph (p-af2d93aadc73d591) that the sponsor's bounded conclusion does not depend on: the conclusion rests on the product/study, submitted-record, and sponsor-conclusion documents (programmer block, completed access-control challenge, ring-mode output verification). The full primary sources, including 21 USC 360j(4)(C) and 812.25/812.27/812.30, are supplied verbatim in the excerpts, so an incomplete 'Sources:' line in a paraphrase cannot create substantive ambiguity, and 'not automatically a reason to reject' is a fair general rendering of the statutory limits on disapproval. Nothing in the objection undermines the 'supported' disposition or makes the packet unable to assess."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:44:26+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3931,
+  "completion_tokens": 940,
+  "total_tokens": 4871,
+  "cost": 0.006750384,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.006750384,
+   "upstream_inference_prompt_cost": 0.001787184,
+   "upstream_inference_completions_cost": 0.0049632
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 752,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.006750384,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The cited defects are confined to a background paraphrase paragraph (p-af2d93aadc73d591) that the sponsor's bounded conclusion does not depend on: the conclusion rests on the product/study, submitted-record, and sponsor-conclusion documents (programmer block, completed access-control challenge, ring-mode output verification). The full primary sources, including 21 USC 360j(4)(C) and 812.25/812.27/812.30, are supplied verbatim in the excerpts, so an incomplete 'Sources:' line in a paraphrase cannot create substantive ambiguity, and 'not automatically a reason to reject' is a fair general rendering of the statutory limits on disapproval. Nothing in the objection undermines the 'supported' disposition or makes the packet unable to assess.\"}",
+ "valid": true
+}

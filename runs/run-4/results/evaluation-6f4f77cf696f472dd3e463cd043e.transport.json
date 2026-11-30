@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796056470-60AzDwwISQXpeUjHOStk",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1630,
+    "completion_tokens": 585,
+    "total_tokens": 2215,
+    "cost": "0.030907",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1627,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.030907",
+      "upstream_inference_prompt_cost": "0.001657",
+      "upstream_inference_completions_cost": "0.02925"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-03200aab14292549a8bf\",\"disposition\":\"inadequate\",\"summary\":\"The supplied instructions contradict the sponsor's conclusion: 6.25 mL delivers 62.5 mg free base, exceeding both the proposed 50 mg dose and the 55 mg support ceiling. This is a prospective preparation error; no doses have been administered.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that following the preparation instructions will deliver the protocol dose within the stated support ceiling. The instructions convert 50 mg free base to 62.5 mg salt, then divide by 10 mg free-base equivalent per mL to specify 6.25 mL.\",\"issue\":\"The calculation mixes salt mass with free-base concentration, producing an instruction that delivers 62.5 mg free base rather than 50 mg and exceeds the supported ceiling by 7.5 mg.\",\"basis\":\"The stock contains 12.5 mg salt per mL, equivalent to 10 mg free base per mL. Thus, 6.25 mL delivers 62.5 mg free base. The supplied rationale supports prepared doses only through 55 mg free base. The identified unit mismatch, not merely a numerical difference between salt and base quantities, defeats the bounded conclusion.\",\"resolution\":\"Revise the preparation calculation to use consistent units: 50 mg free base divided by 10 mg free base per mL, or 62.5 mg salt divided by 12.5 mg salt per mL, gives 5 mL. Align the prospective instructions and conclusion with that volume, which delivers the proposed 50 mg free-base dose within the stated support ceiling.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"}]}]}"
+      }
+    }
+  ]
+}

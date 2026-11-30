@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059218-PIWkir7uiyz5fPuZXfsy",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1766,
+    "completion_tokens": 1625,
+    "total_tokens": 3391,
+    "cost": "0.008770305",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.008770305",
+      "upstream_inference_prompt_cost": "0.00182343",
+      "upstream_inference_completions_cost": "0.006946875"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 341,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-6a3a4541ebd17e691f26\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor's bounded conclusion is that the submitted occlusion evidence supports occlusion detection across the labeled aqueous-to-higher-viscosity fluid range in comparison with the predicate. The supplied packet contains only a comparison protocol that selects the high-viscosity endpoint and states planned occlusion-detection criteria; the submitted record expressly states that execution results and the referenced engineering rationale were not supplied, and the same passage is repeated in the sponsor conclusion document. The product context allows a mechanism-based worst-case argument to substitute for testing every fluid, but requires that the bounding relationship actually be established rather than generically asserted, and it notes that a free-flow worst case may differ from an occlusion worst case. With neither observed comparative performance nor an available bounding rationale in the packet, the bounded claim is not evidenced by the supplied records. This is a statement about the supplied packet only; it does not assert that the work was never performed, does not predict an FDA substantial-equivalence decision, and does not infer patient harm.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-74fb1d847fdbe77f\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the submitted occlusion evidence supports the labeled fluid range in comparison with the predicate, bounded to occlusion detection and not extended to all failure modes or to an agency substantial-equivalence decision.\",\"issue\":\"No evidence in the supplied packet supports that bounded conclusion. The only occlusion material supplied is a protocol selecting the high-viscosity endpoint with planned device and predicate detection criteria; there are no execution results and no available worst-case or mechanism-based argument showing that the selected condition bounds the labeled aqueous-to-higher-viscosity range for the occlusion failure mechanism.\",\"basis\":\"The submitted record states that execution results and the referenced engineering rationale were not supplied and that the packet contains neither observed comparative performance nor an available worst-case argument establishing range coverage; that passage is repeated verbatim in the sponsor conclusion document. The product context permits a mechanism-based bounding argument in place of testing every fluid but states that a generic assurance would not establish the relationship, and warns that a free-flow worst case may differ from an occlusion worst case, so endpoint selection alone does not demonstrate coverage. The regulatory context frames substantial equivalence as requiring submitted data demonstrating the device is as safe and effective as the predicate for the intended use, and recommends that each deficiency state its basis in terms of the effect on the marketing authorization decision: without comparative occlusion data or a bounding rationale, the record cannot support the safety-and-effectiveness comparison for the labeled range that this conclusion asserts. The submitted-record inventory clarifies that references do not import unavailable results and that the packet is not a statement of all work the sponsor holds, so this finding is bounded to the supplied records.\",\"resolution\":\"Supply the executed comparative occlusion-detection results for the fixed device model and firmware against the predicate under the protocol's stated criteria, reporting outcomes at the selected high-viscosity endpoint and identifying which labeled fluid conditions were actually challenged; or supply the referenced engineering rationale as a mechanism-based argument that explains, for the occlusion failure mechanism and the labeled use conditions, why the tested condition bounds the remaining labeled fluids, including why any free-flow worst case is or is not transferable to occlusion. If neither can be supplied, narrow the conclusion to the conditions actually evidenced and identify the untested portion of the labeled range as an open item.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-74fb1d847fdbe77f\"},{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-d7e9428f02d6c99c\"},{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-5654b9c594024bc4\"}]}]}"
+      }
+    }
+  ]
+}

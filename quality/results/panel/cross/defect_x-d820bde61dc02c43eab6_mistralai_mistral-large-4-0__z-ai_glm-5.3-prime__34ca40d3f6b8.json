@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-d820bde61dc02c43eab6_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "34ca40d3f6b86e4f65926051696bad065b9d49794e99ce5bbdaee822bd159ace",
+ "started_utc": "2026-11-26T03:57:39+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-d820bde61dc02c43eab6_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:34ca40d3f6b8:1:20261126T035739488345"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The alleged inconsistency is reconcilable on a straightforward reading: p-c554a610d9ac8688 reports the existence of an afucosylation shift as context, while p-10b98266f79e4845 (and its duplicate p-d484cf59f51f374d) states that no attribute-specific results or justification for that shift are supplied — i.e., the observation is asserted, but the underlying data are absent, which is internally coherent. Even adopting the broader reading, the disposition is unchanged: the characterization/functional-assay report and acceptance criteria are explicitly referenced but not supplied, so support for the functional bridge can neither be shown nor refuted, which is exactly the not_evidenced finding. The objection's second point (verbatim duplication of the gap paragraph in the sponsor-conclusion document) is expressly acknowledged not to alter the bounded claim, and it does not, since the packet's inventory and scope statements flag the duplication as the same evidence-gap statement."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:57:48+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12020,
+  "completion_tokens": 980,
+  "total_tokens": 13000,
+  "cost": 0.009541056,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11776,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.009541056,
+   "upstream_inference_prompt_cost": 0.004366656,
+   "upstream_inference_completions_cost": 0.0051744
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 751,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.009541056,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The alleged inconsistency is reconcilable on a straightforward reading: p-c554a610d9ac8688 reports the existence of an afucosylation shift as context, while p-10b98266f79e4845 (and its duplicate p-d484cf59f51f374d) states that no attribute-specific results or justification for that shift are supplied — i.e., the observation is asserted, but the underlying data are absent, which is internally coherent. Even adopting the broader reading, the disposition is unchanged: the characterization/functional-assay report and acceptance criteria are explicitly referenced but not supplied, so support for the functional bridge can neither be shown nor refuted, which is exactly the not_evidenced finding. The objection's second point (verbatim duplication of the gap paragraph in the sponsor-conclusion document) is expressly acknowledged not to alter the bounded claim, and it does not, since the packet's inventory and scope statements flag the duplication as the same evidence-gap statement.\"}",
+ "valid": true
+}

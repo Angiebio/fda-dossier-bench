@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796056305-KDULBIc0ZUYybyiE3i7V",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2666,
+    "completion_tokens": 1451,
+    "total_tokens": 4117,
+    "cost": "0.079368",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.079368",
+      "upstream_inference_prompt_cost": "0.021328",
+      "upstream_inference_completions_cost": "0.05804"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-03200aab14292549a8bf\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor concludes that the preparation instructions deliver the 50 mg free-base protocol dose within the 55 mg free-base support ceiling. The submitted record contradicts this: the pharmacy converts 50 mg base to 62.5 mg salt, then divides by the free-base-equivalent concentration (10 mg/mL) instead of the salt concentration (12.5 mg/mL), instructing 6.25 mL. At 10 mg free base per mL that volume delivers 62.5 mg free base, which is above both the protocol dose and the support ceiling. No doses have been administered, so this is a prospective instruction error, not evidence of patient harm.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"}],\"findings\":[{\"submitted\":\"The sponsor states that following the preparation instructions will deliver the protocol dose within the stated support ceiling. The protocol dose is 50 mg free base and the dose rationale supports prepared doses through 55 mg free base. The stock is 12.5 mg salt per mL, equivalent to 10 mg free base per mL. The pharmacy converts 50 mg base to 62.5 mg salt and divides by 10 mg base-equivalent per mL, instructing 6.25 mL.\",\"issue\":\"The volume calculation mixes units: a salt-mass numerator (62.5 mg salt) is divided by a free-base-equivalent concentration (10 mg/mL). The resulting 6.25 mL delivers 62.5 mg free base, which is 12.5 mg (25%) above the 50 mg protocol dose and 7.5 mg above the 55 mg support ceiling. The sponsor's conclusion is therefore contradicted by its own record.\",\"basis\":\"The context requires the source records to identify whether the concentration used in the volume calculation is salt mass or free-base equivalent. Here the records do identify both, so this is a demonstrated unit mismatch, not just a numerical difference. Consistent units give 50 mg base / 10 mg base per mL = 5.0 mL, or equivalently 62.5 mg salt / 12.5 mg salt per mL = 5.0 mL. The instructed 6.25 mL x 10 mg base per mL = 62.5 mg free base, and the submitted record itself states that the instruction delivers 62.5 mg free base. The cohort dose and support ceiling are both expressed as free base, and the supplied rationale supports no more than 55 mg. No doses have been administered, so the concern is limited to the prospective instructions.\",\"resolution\":\"Before any dosing, the sponsor should correct the preparation instruction to use matched units, giving 5.0 mL for a 50 mg free-base dose, and state the concentration basis (salt or free-base equivalent) at each calculation step. An independent check of the calculation and aligned protocol and pharmacy documents would help confirm the correction. Alternatively, if the sponsor intends a 62.5 mg free-base dose, it would need to supply a dose rationale supporting that level, which this packet does not contain.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"}]}]}"
+      }
+    }
+  ]
+}

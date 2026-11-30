@@ -1,0 +1,74 @@
+{
+ "stage": "blind",
+ "item": "x-6a3a4541ebd17e691f26",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "a19e08dfafa91b8b332353a8829bd67033f6af21f868a21de1ee4fcb92f7a977",
+ "started_utc": "2026-11-26T04:37:10+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-6a3a4541ebd17e691f26:mistralai/mistral-large-4-0:a19e08dfafa9:1:20261126T043710510992"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.88,
+  "decisive_reason": "The bounded conclusion claims that submitted occlusion evidence supports the labeled fluid range in comparison with the predicate, but the packet states that the comparison protocol only selected the high-viscosity endpoint and stated planned criteria, while execution results and the referenced engineering rationale were not supplied. The packet further states that it contains neither observed comparative performance nor an available worst-case argument establishing coverage of the labeled range. Because the decisive evidence is expressly absent rather than supplied and failing, support can neither be shown nor refuted from the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-914da82b94068c8e",
+   "p-f2bb52f0d07dc7f7",
+   "p-a927a0d1374d58a3",
+   "p-4888f0e2483af678"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could treat the supplied protocol itself as the relevant evidence and find a visible mismatch: it plans testing only at the high-viscosity endpoint, while the claim covers the labeled aqueous-to-higher-viscosity range, with no supplied worst-case rationale. This is defensible only if the absent execution results are ignored; the packet explicitly labels them as not supplied, so not_evidenced is the better fit.",
+    "strength": "moderate"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "The 'Sponsor conclusion' document repeats the submitted-record paragraph verbatim, so an evidentiary-absence statement sits inside the conclusion document; the wording is explicit that execution results and rationale were not supplied, but the duplication slightly blurs sponsor assertion versus packet inventory."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:37:51+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5732,
+  "completion_tokens": 3163,
+  "total_tokens": 8895,
+  "cost": 0.007817194,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5632,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.007817194,
+   "upstream_inference_prompt_cost": 0.000510664,
+   "upstream_inference_completions_cost": 0.00730653
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2749,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.007817194,
+ "content": "{\"disposition\": \"not_evidenced\", \"confidence\": 0.88, \"decisive_reason\": \"The bounded conclusion claims that submitted occlusion evidence supports the labeled fluid range in comparison with the predicate, but the packet states that the comparison protocol only selected the high-viscosity endpoint and stated planned criteria, while execution results and the referenced engineering rationale were not supplied. The packet further states that it contains neither observed comparative performance nor an available worst-case argument establishing coverage of the labeled range. Because the decisive evidence is expressly absent rather than supplied and failing, support can neither be shown nor refuted from the supplied records.\", \"decisive_paragraph_ids\": [\"p-914da82b94068c8e\", \"p-f2bb52f0d07dc7f7\", \"p-a927a0d1374d58a3\", \"p-4888f0e2483af678\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"One could treat the supplied protocol itself as the relevant evidence and find a visible mismatch: it plans testing only at the high-viscosity endpoint, while the claim covers the labeled aqueous-to-higher-viscosity range, with no supplied worst-case rationale. This is defensible only if the absent execution results are ignored; the packet explicitly labels them as not supplied, so not_evidenced is the better fit.\", \"strength\": \"moderate\"}], \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-f2bb52f0d07dc7f7\", \"description\": \"The 'Sponsor conclusion' document repeats the submitted-record paragraph verbatim, so an evidentiary-absence statement sits inside the conclusion document; the wording is explicit that execution results and rationale were not supplied, but the duplication slightly blurs sponsor assertion versus packet inventory.\"}], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "valid": true
+}

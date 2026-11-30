@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060328-J2Evbm98v7FR33Jx82j3",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1681,
+    "completion_tokens": 696,
+    "total_tokens": 2377,
+    "cost": "0.0094004",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0094004",
+      "upstream_inference_prompt_cost": "0.0024404",
+      "upstream_inference_completions_cost": "0.00696"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 118,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-d820bde61dc02c43eab6\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor’s bounded comparability conclusion is not evidenced by the supplied summary: it reports that three lots per process were compared and criteria were met, but supplies no attribute-specific results or functional-assay data connecting the afucosylation shift to Fc-mediated effector function across representative lots.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the supplied comparison supports commercial-to-pivotal drug-substance comparability for the named mechanistic attributes and functional assays, based on a section stating that three pivotal-process and three commercial-process lots were compared and the study met its criteria.\",\"issue\":\"The supplied record does not substantiate the functional bridge required for the afucosylation shift: the characterization and functional-assay report is absent, and no attribute-specific results or justification for the shift are available.\",\"basis\":\"Afucosylation is relevant to the stated Fc-mediated effector mechanism, and the bounded conclusion therefore requires evidence connecting the observed shift to function across representative lots. A statement that study criteria were met, without the underlying results, does not establish that connection; it also does not establish an adverse clinical effect.\",\"resolution\":\"Provide the referenced characterization and functional-assay report or equivalent lot-specific results for the three pivotal-process and three commercial-process lots, including afucosylation and relevant effector-function data, assay and acceptance-criteria information, and a scientifically justified assessment of whether the shift affects the proposed mechanistic bridge.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"}]}]}"
+      }
+    }
+  ]
+}

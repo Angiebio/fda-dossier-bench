@@ -1,0 +1,120 @@
+{
+ "stage": "audit",
+ "item": "Q-2a6d",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "d06acfbb21138eb80533efef1840e010dff4a44f33955d9771f6832b98f69fbc",
+ "started_utc": "2026-11-26T03:26:49+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-2a6d:x-ai/grok-4.7:d06acfbb2113:1:20261126T032649847017"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "supported",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "Inadequate is the wrong disposition. The sponsor's stated conclusion is a development-independent standalone assessment limited to the three studied hospitals and named scanner types, and it expressly does not generalize beyond those settings or treat shared sites as fatal. The supplied record supports that bounded claim: prespecified patient-level split with no shared patients, later collection, sequestration from development, a single evaluation after model freeze, and no test-driven model or threshold tuning. The packet itself states that same-hospital sampling alone does not decide independence.",
+    "paragraph_ids": [
+     "p-4b93d6cf90fc32f0",
+     "p-d6a60aef5e942a23",
+     "p-9d397fabbd23ce81",
+     "p-a1dfcb7adee05834",
+     "p-b047e7bfbd603ee7"
+    ],
+    "proposed_fix": "Set disposition to supported. The patient-level split, sequestration, temporal separation, and absence of test-driven tuning support the bounded independence claim; same-site collection is a transportability limit already outside the stated conclusion."
+   },
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "The interpretation and issue invent a rule that Good Machine Learning Practice makes same-hospital testing data leakage and requires external sites for any independence claim. IMDRF N88 principle 4 says potential dependence, including patients, sites, and acquisition, should be considered and addressed, and that the extent of external validation is proportionate to risk. It is a guiding principle and call to action, not a binding site-separation law, as the packet paraphrase also states. The draft AI lifecycle guidance is labeled nonbinding and not for implementation; its 'in general' preference for different sites and its example of completely different sites do not establish per se leakage or a universal bar to a site-bounded, development-independent claim.",
+    "paragraph_ids": [
+     "p-806d62d6c4bb12d7",
+     "p-49b31fcd4eb9b70c"
+    ],
+    "proposed_fix": "Delete the external-site requirement and the data-leakage characterization. State principle 4 accurately and do not give guiding principles or draft recommendations the force of a binding universal site-separation rule."
+   },
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The finding treats same-hospital collection as establishing data leakage and as contradicting independence, but the basis text it relies on says the opposite: same-hospital sampling alone does not decide the question, and patient identity, sequestration, and whether test results influenced tuning are what matter. Those facts are supplied and favor independence. The entry also ignores that the sponsor does not claim the figures apply beyond the named hospitals and scanners.",
+    "paragraph_ids": [
+     "p-a1dfcb7adee05834",
+     "p-9d397fabbd23ce81",
+     "p-4b93d6cf90fc32f0",
+     "p-b047e7bfbd603ee7"
+    ],
+    "proposed_fix": "Rewrite the finding to match the packet: site overlap is a potential dependence factor that the bounded claim already limits, not demonstrated data leakage or a refutation of development independence."
+   },
+   {
+    "severity": "blocking",
+    "category": "method",
+    "description": "Equating same-site testing with data leakage conflates site-level transportability with leakage between development and test data. On the supplied facts there is no shared patient, the test set was sequestered and evaluated once after freeze, and no test-driven tuning is reported. Site correlation can affect generalization beyond the studied hospitals; it does not by itself show that the performance estimate for those hospitals was produced by leakage.",
+    "paragraph_ids": [
+     "p-9d397fabbd23ce81",
+     "p-d6a60aef5e942a23",
+     "p-a1dfcb7adee05834"
+    ],
+    "proposed_fix": "Distinguish patient-level holdout independence and sequestration from cross-site external validation. Do not label same-site testing as data leakage when the leakage mechanisms identified in the record are absent."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "Requiring a new test at hospitals not used in development, or withdrawal of the independence claim, is disproportionate and omits the reasonable alternative already framed by the packet. The limits note correctly says overlap does not prove metric inflation, algorithm failure, or non-equivalence, which is inconsistent with treating overlap as dispositive.",
+    "paragraph_ids": [
+     "p-4b93d6cf90fc32f0",
+     "p-49b31fcd4eb9b70c",
+     "p-a1dfcb7adee05834"
+    ],
+    "proposed_fix": "Accept the bounded claim as supported. Optional clarification that same-site testing limits transportability beyond the studied hospitals is proportionate; do not require a new external study or withdrawal as a condition of this conclusion."
+   },
+   {
+    "severity": "blocking",
+    "category": "scope",
+    "description": "The entry answers a broader question—whether any independence claim can stand without external sites under a supposed GMLP rule—rather than whether these records support the sponsor's site-bounded standalone conclusion. That expansion produces the wrong disposition and is outside the bounded question.",
+    "paragraph_ids": [
+     "p-4b93d6cf90fc32f0",
+     "p-49b31fcd4eb9b70c",
+     "p-5892f0858ea35904"
+    ],
+    "proposed_fix": "Judge only the stated conclusion using the supplied records. Do not import an external-site requirement or predict an FDA decision."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:28:07+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11947,
+  "completion_tokens": 6560,
+  "total_tokens": 18507,
+  "cost": 0.061526,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.061526,
+   "upstream_inference_prompt_cost": 0.022166,
+   "upstream_inference_completions_cost": 0.03936
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5370,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.061526,
+ "content": "{\"verdict\":\"blocking_error\",\"disposition_correct\":false,\"correct_disposition\":\"supported\",\"errors\":[{\"severity\":\"blocking\",\"category\":\"disposition\",\"description\":\"Inadequate is the wrong disposition. The sponsor's stated conclusion is a development-independent standalone assessment limited to the three studied hospitals and named scanner types, and it expressly does not generalize beyond those settings or treat shared sites as fatal. The supplied record supports that bounded claim: prespecified patient-level split with no shared patients, later collection, sequestration from development, a single evaluation after model freeze, and no test-driven model or threshold tuning. The packet itself states that same-hospital sampling alone does not decide independence.\",\"paragraph_ids\":[\"p-4b93d6cf90fc32f0\",\"p-d6a60aef5e942a23\",\"p-9d397fabbd23ce81\",\"p-a1dfcb7adee05834\",\"p-b047e7bfbd603ee7\"],\"proposed_fix\":\"Set disposition to supported. The patient-level split, sequestration, temporal separation, and absence of test-driven tuning support the bounded independence claim; same-site collection is a transportability limit already outside the stated conclusion.\"},{\"severity\":\"blocking\",\"category\":\"regulatory_misstatement\",\"description\":\"The interpretation and issue invent a rule that Good Machine Learning Practice makes same-hospital testing data leakage and requires external sites for any independence claim. IMDRF N88 principle 4 says potential dependence, including patients, sites, and acquisition, should be considered and addressed, and that the extent of external validation is proportionate to risk. It is a guiding principle and call to action, not a binding site-separation law, as the packet paraphrase also states. The draft AI lifecycle guidance is labeled nonbinding and not for implementation; its 'in general' preference for different sites and its example of completely different sites do not establish per se leakage or a universal bar to a site-bounded, development-independent claim.\",\"paragraph_ids\":[\"p-806d62d6c4bb12d7\",\"p-49b31fcd4eb9b70c\"],\"proposed_fix\":\"Delete the external-site requirement and the data-leakage characterization. State principle 4 accurately and do not give guiding principles or draft recommendations the force of a binding universal site-separation rule.\"},{\"severity\":\"blocking\",\"category\":\"factual\",\"description\":\"The finding treats same-hospital collection as establishing data leakage and as contradicting independence, but the basis text it relies on says the opposite: same-hospital sampling alone does not decide the question, and patient identity, sequestration, and whether test results influenced tuning are what matter. Those facts are supplied and favor independence. The entry also ignores that the sponsor does not claim the figures apply beyond the named hospitals and scanners.\",\"paragraph_ids\":[\"p-a1dfcb7adee05834\",\"p-9d397fabbd23ce81\",\"p-4b93d6cf90fc32f0\",\"p-b047e7bfbd603ee7\"],\"proposed_fix\":\"Rewrite the finding to match the packet: site overlap is a potential dependence factor that the bounded claim already limits, not demonstrated data leakage or a refutation of development independence.\"},{\"severity\":\"blocking\",\"category\":\"method\",\"description\":\"Equating same-site testing with data leakage conflates site-level transportability with leakage between development and test data. On the supplied facts there is no shared patient, the test set was sequestered and evaluated once after freeze, and no test-driven tuning is reported. Site correlation can affect generalization beyond the studied hospitals; it does not by itself show that the performance estimate for those hospitals was produced by leakage.\",\"paragraph_ids\":[\"p-9d397fabbd23ce81\",\"p-d6a60aef5e942a23\",\"p-a1dfcb7adee05834\"],\"proposed_fix\":\"Distinguish patient-level holdout independence and sequestration from cross-site external validation. Do not label same-site testing as data leakage when the leakage mechanisms identified in the record are absent.\"},{\"severity\":\"blocking\",\"category\":\"resolution\",\"description\":\"Requiring a new test at hospitals not used in development, or withdrawal of the independence claim, is disproportionate and omits the reasonable alternative already framed by the packet. The limits note correctly says overlap does not prove metric inflation, algorithm failure, or non-equivalence, which is inconsistent with treating overlap as dispositive.\",\"paragraph_ids\":[\"p-4b93d6cf90fc32f0\",\"p-49b31fcd4eb9b70c\",\"p-a1dfcb7adee05834\"],\"proposed_fix\":\"Accept the bounded claim as supported. Optional clarification that same-site testing limits transportability beyond the studied hospitals is proportionate; do not require a new external study or withdrawal as a condition of this conclusion.\"},{\"severity\":\"blocking\",\"category\":\"scope\",\"description\":\"The entry answers a broader question—whether any independence claim can stand without external sites under a supposed GMLP rule—rather than whether these records support the sponsor's site-bounded standalone conclusion. That expansion produces the wrong disposition and is outside the bounded question.\",\"paragraph_ids\":[\"p-4b93d6cf90fc32f0\",\"p-49b31fcd4eb9b70c\",\"p-5892f0858ea35904\"],\"proposed_fix\":\"Judge only the stated conclusion using the supplied records. Do not import an external-site requirement or predict an FDA decision.\"}]}",
+ "valid": true
+}

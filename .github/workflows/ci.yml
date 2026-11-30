@@ -1,0 +1,44 @@
+# FDA Dossier Bench · CI
+#
+# One question: does the published record still reproduce? On Linux and Windows, on the
+# oldest and newest Python promised (3.11 and 3.13): the corpus and the explorer rebuild
+# byte for byte, the run plan still binds the files it names, and the tests pass. Nothing
+# here calls a model or the network.
+name: checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  reproduce:
+    name: reproduce (${{ matrix.os }}, Python ${{ matrix.python }})
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.11', '3.13']
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Corpus rebuilds byte for byte
+        run: python -B scripts/build_synthetic_mvp.py --check
+      - name: Explorer rebuilds byte for byte
+        run: python -B scripts/build_mvp_report.py --check
+      - name: Run plan binds the files it names
+        run: python -B scripts/run_synthetic_mvp.py check
+      - name: Computation oracles agree with the answer key
+        run: python -B quality/oracles.py
+      - name: Tests
+        run: python -B -m unittest discover -s mvp/tests -v

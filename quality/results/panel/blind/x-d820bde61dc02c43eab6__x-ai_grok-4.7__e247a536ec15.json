@@ -1,0 +1,91 @@
+{
+ "stage": "blind",
+ "item": "x-d820bde61dc02c43eab6",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "e247a536ec15e3b91e4e2792e2f05bc1da915af6d6565824cba2344ed3a49c05",
+ "started_utc": "2026-11-25T22:36:33+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-d820bde61dc02c43eab6:x-ai/grok-4.7:e247a536ec15:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:37:43+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12796,
+  "completion_tokens": 6340,
+  "total_tokens": 19136,
+  "cost": 0.061136,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1664,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.061136,
+   "upstream_inference_prompt_cost": 0.023096,
+   "upstream_inference_completions_cost": 0.03804
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5608,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.061136,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.86,\n  \"decisive_reason\": \"The sponsor's bounded conclusion is that the supplied comparison supports commercial-to-pivotal drug-substance comparability for the named mechanistic attributes and functional assays. The packet states that post-change lots have an afucosylation shift relevant to Fc effector function and that the conclusion requires a functional bridge across representative lots, but it also states that the characterization and functional-assay report is referenced and not supplied and that no attribute-specific results or justification for that shift are available. Because the evidence needed to accept or reject the stated bridge is explicitly absent, and references do not import unavailable results, support can be neither shown nor refuted from the supplied records.\",\n  \"decisive_paragraph_ids\": [\"p-7b9c87f654daba63\", \"p-c554a610d9ac8688\", \"p-10b98266f79e4845\", \"p-11829472d0bafd0f\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"The packet does supply a comparison summary—three pivotal-process and three commercial-process lots, criteria met—plus an unrebutted afucosylation shift tied to the stated mechanism. A reviewer could treat that supplied summary as the relevant evidence and find a concrete gap because it never connects the shift to function, which the product context says a release pass cannot do.\", \"strength\": \"moderate\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"The gap narrative is duplicated inside the sponsor-conclusion document, so voice and whether 'met its criteria' is sponsor evidence or packet narration are slightly blurred. The absence of the report and of attribute-specific results is still stated plainly enough to choose a disposition.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-10b98266f79e4845\", \"description\": \"The same paragraph both asserts that the six-lot study met its criteria and states that attribute-specific results and the afucosylation justification are unavailable so the functional bridge cannot be assessed. Read with p-11829472d0bafd0f, the criteria-met sentence is only a bare assertion and does not import the missing report.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-d484cf59f51f374d\", \"description\": \"The sponsor-conclusion document repeats verbatim the submitted-record narrator's statement that the report is not supplied and the bridge cannot be assessed, which blurs whether that sentence is sponsor text or packet narration.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-0c5c19582da77b84\", \"description\": \"21 CFR 601.2 is listed as a source, but it addresses BLA filing content and does not supply the comparability or specification principles stated in the paraphrase.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"The paraphrase accurately tracks Q5E: comparability need not mean identical attributes (section 1.4) and specifications alone are generally not adequate to assess a process change (section 2.2.3); modality is not upgraded from 'generally'/'not necessarily' to a requirement. 21 CFR 601.2 is cited but no proposition in the paraphrase is drawn from it, and none is misstated.\"]}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.86,
+  "decisive_reason": "The sponsor's bounded conclusion is that the supplied comparison supports commercial-to-pivotal drug-substance comparability for the named mechanistic attributes and functional assays. The packet states that post-change lots have an afucosylation shift relevant to Fc effector function and that the conclusion requires a functional bridge across representative lots, but it also states that the characterization and functional-assay report is referenced and not supplied and that no attribute-specific results or justification for that shift are available. Because the evidence needed to accept or reject the stated bridge is explicitly absent, and references do not import unavailable results, support can be neither shown nor refuted from the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-7b9c87f654daba63",
+   "p-c554a610d9ac8688",
+   "p-10b98266f79e4845",
+   "p-11829472d0bafd0f"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The packet does supply a comparison summary—three pivotal-process and three commercial-process lots, criteria met—plus an unrebutted afucosylation shift tied to the stated mechanism. A reviewer could treat that supplied summary as the relevant evidence and find a concrete gap because it never connects the shift to function, which the product context says a release pass cannot do.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The gap narrative is duplicated inside the sponsor-conclusion document, so voice and whether 'met its criteria' is sponsor evidence or packet narration are slightly blurred. The absence of the report and of attribute-specific results is still stated plainly enough to choose a disposition.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-10b98266f79e4845",
+    "description": "The same paragraph both asserts that the six-lot study met its criteria and states that attribute-specific results and the afucosylation justification are unavailable so the functional bridge cannot be assessed. Read with p-11829472d0bafd0f, the criteria-met sentence is only a bare assertion and does not import the missing report."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-d484cf59f51f374d",
+    "description": "The sponsor-conclusion document repeats verbatim the submitted-record narrator's statement that the report is not supplied and the bridge cannot be assessed, which blurs whether that sentence is sponsor text or packet narration."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-0c5c19582da77b84",
+    "description": "21 CFR 601.2 is listed as a source, but it addresses BLA filing content and does not supply the comparability or specification principles stated in the paraphrase."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase accurately tracks Q5E: comparability need not mean identical attributes (section 1.4) and specifications alone are generally not adequate to assess a process change (section 2.2.3); modality is not upgraded from 'generally'/'not necessarily' to a requirement. 21 CFR 601.2 is cited but no proposition in the paraphrase is drawn from it, and none is misstated."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

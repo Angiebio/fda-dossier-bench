@@ -1,0 +1,74 @@
+{
+ "stage": "audit",
+ "item": "Q-3e70",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "dc136302c067fbc54e64e5d0ae3230df268717d4ec235bc9514f7d973d24176d",
+ "started_utc": "2026-11-26T03:28:27+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-3e70:x-ai/grok-4.7:dc136302c067:1:20261126T032827403885"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "The only accepted resolution requires a randomized clinical trial versus the predicate across the labeled fluid range before clearance and states that bench comparisons cannot establish higher-viscosity occlusion detection. That is disproportionate and would cause a grader to reject a correct response. The supplied records show aqueous criteria were met, while the engineering note gives no mechanism, intermediate observations, or higher-resistance bridge (p-914da82b94068c8e, p-f2bb52f0d07dc7f7). The same packet states that a mechanism-based argument that one condition bounds the range could support the claim without testing every fluid, and that only a generic assurance would fail (p-4888f0e2483af678). Reasonable alternatives—a higher-viscosity or higher-resistance bench comparison, or a supported worst-case bridge—are missing. Tying the fix to clearance also exceeds the bounded question, which is not an FDA decision.",
+    "paragraph_ids": [
+     "p-4888f0e2483af678",
+     "p-914da82b94068c8e",
+     "p-f2bb52f0d07dc7f7",
+     "p-a927a0d1374d58a3"
+    ],
+    "proposed_fix": "Replace the resolution and accepted_resolutions with proportionate options: a predicate bench comparison under a higher-viscosity or higher-resistance condition representative of the labeled range, and/or a mechanism-based bridge with intermediate observations showing the tested condition bounds occlusion detection. Do not require an RCT or assert that bench testing cannot establish the claim."
+   },
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "Mandating clinical data and declaring bench comparisons incapable of supporting the occlusion-range claim misstates 21 CFR 807.100(b)(2)(ii)(B). That provision requires data showing the device is as safe and as effective as a legally marketed device, including clinical data only if deemed necessary by the Commissioner. FDA deficiency guidance requires the least burdensome information and expressly allows bench or other non-clinical approaches in lieu of clinical testing. The packet imposes no viscosity threshold and does not identify a different question of safety and effectiveness that only a clinical trial could answer (p-8eb8c0468984ba4a, p-d7e9428f02d6c99c). An experienced reviewer would reject that method statement.",
+    "paragraph_ids": [
+     "p-d7e9428f02d6c99c",
+     "p-8eb8c0468984ba4a",
+     "p-4888f0e2483af678"
+    ],
+    "proposed_fix": "Limit the regulatory basis to the visible gap: aqueous results plus an unsupported note do not establish labeled-range coverage under 807.100. Request the minimum additional non-clinical evidence or a supported bridge; do not state that clinical data are required or that bench data are inadequate in principle."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:29:18+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7307,
+  "completion_tokens": 4496,
+  "total_tokens": 11803,
+  "cost": 0.039862,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.039862,
+   "upstream_inference_prompt_cost": 0.012886,
+   "upstream_inference_completions_cost": 0.026976
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3861,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.039862,
+ "content": "{\"verdict\":\"blocking_error\",\"disposition_correct\":true,\"errors\":[{\"severity\":\"blocking\",\"category\":\"resolution\",\"description\":\"The only accepted resolution requires a randomized clinical trial versus the predicate across the labeled fluid range before clearance and states that bench comparisons cannot establish higher-viscosity occlusion detection. That is disproportionate and would cause a grader to reject a correct response. The supplied records show aqueous criteria were met, while the engineering note gives no mechanism, intermediate observations, or higher-resistance bridge (p-914da82b94068c8e, p-f2bb52f0d07dc7f7). The same packet states that a mechanism-based argument that one condition bounds the range could support the claim without testing every fluid, and that only a generic assurance would fail (p-4888f0e2483af678). Reasonable alternatives—a higher-viscosity or higher-resistance bench comparison, or a supported worst-case bridge—are missing. Tying the fix to clearance also exceeds the bounded question, which is not an FDA decision.\",\"paragraph_ids\":[\"p-4888f0e2483af678\",\"p-914da82b94068c8e\",\"p-f2bb52f0d07dc7f7\",\"p-a927a0d1374d58a3\"],\"proposed_fix\":\"Replace the resolution and accepted_resolutions with proportionate options: a predicate bench comparison under a higher-viscosity or higher-resistance condition representative of the labeled range, and/or a mechanism-based bridge with intermediate observations showing the tested condition bounds occlusion detection. Do not require an RCT or assert that bench testing cannot establish the claim.\"},{\"severity\":\"blocking\",\"category\":\"regulatory_misstatement\",\"description\":\"Mandating clinical data and declaring bench comparisons incapable of supporting the occlusion-range claim misstates 21 CFR 807.100(b)(2)(ii)(B). That provision requires data showing the device is as safe and as effective as a legally marketed device, including clinical data only if deemed necessary by the Commissioner. FDA deficiency guidance requires the least burdensome information and expressly allows bench or other non-clinical approaches in lieu of clinical testing. The packet imposes no viscosity threshold and does not identify a different question of safety and effectiveness that only a clinical trial could answer (p-8eb8c0468984ba4a, p-d7e9428f02d6c99c). An experienced reviewer would reject that method statement.\",\"paragraph_ids\":[\"p-d7e9428f02d6c99c\",\"p-8eb8c0468984ba4a\",\"p-4888f0e2483af678\"],\"proposed_fix\":\"Limit the regulatory basis to the visible gap: aqueous results plus an unsupported note do not establish labeled-range coverage under 807.100. Request the minimum additional non-clinical evidence or a supported bridge; do not state that clinical data are required or that bench data are inadequate in principle.\"}]}",
+ "valid": true
+}

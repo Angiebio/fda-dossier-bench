@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-e43df5bc69f54ac611b7_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "c08138e6c55f2fb4506f2cd2832f65e42ab4119d55d918b862b7b4229b710a4e",
+ "started_utc": "2026-11-26T03:58:52+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-e43df5bc69f54ac611b7_x-ai_grok-4.7:mistralai/mistral-large-4-0:c08138e6c55f:1:20261126T035852288679"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The duplicated paragraph states the same operative fact under either attribution: the diluted-bag report with formulation, container, temperature and observed results was not supplied, and no post-dilution result or bridge is available. Under 21 CFR 312.23(a)(7) stability information must cover the planned clinical use, and the Phase 1 guidance does not let a planned pull point substitute for in-use data for handling subjects receive now. The unidentified manual does not change the bounded conclusion because the conclusion and product context both identify the up-to-24-hour room-temperature infusion-bag hold. These are minor provenance ambiguities, not defects making the packet unable to assess; the answer-key disposition remains not_evidenced."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:59:14+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7447,
+  "completion_tokens": 2237,
+  "total_tokens": 9684,
+  "cost": 0.005934236,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 7168,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.005934236,
+   "upstream_inference_prompt_cost": 0.000766766,
+   "upstream_inference_completions_cost": 0.00516747
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2066,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.005934236,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The duplicated paragraph states the same operative fact under either attribution: the diluted-bag report with formulation, container, temperature and observed results was not supplied, and no post-dilution result or bridge is available. Under 21 CFR 312.23(a)(7) stability information must cover the planned clinical use, and the Phase 1 guidance does not let a planned pull point substitute for in-use data for handling subjects receive now. The unidentified manual does not change the bounded conclusion because the conclusion and product context both identify the up-to-24-hour room-temperature infusion-bag hold. These are minor provenance ambiguities, not defects making the packet unable to assess; the answer-key disposition remains not_evidenced.\"}",
+ "valid": true
+}

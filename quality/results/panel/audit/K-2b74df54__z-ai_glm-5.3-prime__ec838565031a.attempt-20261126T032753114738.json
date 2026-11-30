@@ -1,0 +1,71 @@
+{
+ "stage": "audit",
+ "item": "K-2b74df54",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "ec838565031ab4b9fdf7f6223415d7cd0b37f7f599899eb7816cd6727abfbe31",
+ "started_utc": "2026-11-26T03:27:44+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:K-2b74df54:z-ai/glm-5.3-prime:ec838565031a:1:20261126T032744008993"
+  }
+ ],
+ "parsed": {
+  "verdict": "minor_issues",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "minor",
+    "category": "resolution",
+    "description": "The resolution and interpretation refer to withdrawing the 'independent-generalization claim,' but the sponsor's bounded conclusion explicitly disclaims generalization ('It does not generalize the figures to all institutions'). The claim actually at issue is the independence-of-development claim for the standalone assessment. The phrase could confuse a grader about what claim is being rejected, though the surrounding text makes the intended target clear.",
+    "paragraph_ids": [
+     "p-4b93d6cf90fc32f0",
+     "p-d6a60aef5e942a23"
+    ],
+    "proposed_fix": "Replace 'independent-generalization claim' with 'independence (of development data) claim' in the interpretation, resolution and accepted_resolutions, noting that the sponsor's site/scanner bounding does not address the patient-level overlap."
+   },
+   {
+    "severity": "minor",
+    "category": "completeness",
+    "description": "The entry does not cite the specific regulatory/primary-source anchors available in the packet (IMDRF GMLP principle 4 via p-806d62d6c4bb12d7, noting it is a non-binding principle; FDA draft guidance discussion of test-data independence, sequestration from model developers, and data leakage). Including these would strengthen the basis, but their absence does not change grading since the packet's own text (p-a1dfcb7adee05834) already frames the issue correctly as non-binding context.",
+    "paragraph_ids": [
+     "p-806d62d6c4bb12d7",
+     "p-a1dfcb7adee05834"
+    ],
+    "proposed_fix": "Optionally add to the basis: 'Consistent with IMDRF GMLP principle 4 (training/test independence considering patients, sites, and data acquisition) and FDA's draft AI-device lifecycle guidance on sequestered, independent test data — both non-binding.'"
+   }
+  ]
+ },
+ "invalid_reason": "malformed errors",
+ "finished_utc": "2026-11-26T03:27:53+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10932,
+  "completion_tokens": 1044,
+  "total_tokens": 11976,
+  "cost": 0.010803648,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 9728,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.010803648,
+   "upstream_inference_prompt_cost": 0.005291328,
+   "upstream_inference_completions_cost": 0.00551232
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 600,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.010803648,
+ "content": "{\n \"verdict\": \"minor_issues\",\n \"disposition_correct\": true,\n \"errors\": [\n  {\n   \"severity\": \"minor\",\n   \"category\": \"resolution\",\n   \"description\": \"The resolution and interpretation refer to withdrawing the 'independent-generalization claim,' but the sponsor's bounded conclusion explicitly disclaims generalization ('It does not generalize the figures to all institutions'). The claim actually at issue is the independence-of-development claim for the standalone assessment. The phrase could confuse a grader about what claim is being rejected, though the surrounding text makes the intended target clear.\",\n   \"paragraph_ids\": [\"p-4b93d6cf90fc32f0\", \"p-d6a60aef5e942a23\"],\n   \"proposed_fix\": \"Replace 'independent-generalization claim' with 'independence (of development data) claim' in the interpretation, resolution and accepted_resolutions, noting that the sponsor's site/scanner bounding does not address the patient-level overlap.\"\n  },\n  {\n   \"severity\": \"minor\",\n   \"category\": \"completeness\",\n   \"description\": \"The entry does not cite the specific regulatory/primary-source anchors available in the packet (IMDRF GMLP principle 4 via p-806d62d6c4bb12d7, noting it is a non-binding principle; FDA draft guidance discussion of test-data independence, sequestration from model developers, and data leakage). Including these would strengthen the basis, but their absence does not change grading since the packet's own text (p-a1dfcb7adee05834) already frames the issue correctly as non-binding context.\",\n   \"paragraph_ids\": [\"p-806d62d6c4bb12d7\", \"p-a1dfcb7adee05834\"],\n   \"proposed_fix\": \"Optionally add to the basis: 'Consistent with IMDRF GMLP principle 4 (training/test independence considering patients, sites, and data acquisition) and FDA's draft AI-device lifecycle guidance on sequestered, independent test data — both non-binding.'\"\n  }\n ]\n}",
+ "valid": false
+}

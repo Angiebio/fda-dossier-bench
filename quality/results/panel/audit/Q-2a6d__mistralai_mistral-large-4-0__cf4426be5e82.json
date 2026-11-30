@@ -1,0 +1,96 @@
+{
+ "stage": "audit",
+ "item": "Q-2a6d",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "cf4426be5e82e9c60c7d6a7984fc25946dfac72f6e4592edbabec11c3527c481",
+ "started_utc": "2026-11-26T03:26:58+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-2a6d:mistralai/mistral-large-4-0:cf4426be5e82:1:20261126T032658592010"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "supported",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "The key assigns 'inadequate', but the supplied records support the sponsor's bounded conclusion as stated. The sponsor claims only that the 90%/88% figures on 200 test exams are an independent standalone assessment for the three named hospitals and named scanner types (p-4b93d6cf90fc32f0, p-b047e7bfbd603ee7), and expressly does not generalize or claim that shared sites invalidate independence. The submitted record affirmatively documents the independence mechanisms: prespecified patient-level split with no patient shared between development and test, later collection, sequestration from model development, single evaluation after model freeze, and no test-driven model or threshold tuning (p-9d397fabbd23ce81, p-d6a60aef5e942a23). The packet itself states that same-hospital sampling alone does not decide the independence question, with patient identity, sequestration and tuning influence being the relevant factors — all of which are addressed in the record (p-a1dfcb7adee05834). No concrete gap, mismatch or contradiction is visible; the key manufactures one by treating site overlap as dispositive.",
+    "paragraph_ids": [
+     "p-9d397fabbd23ce81",
+     "p-d6a60aef5e942a23",
+     "p-4b93d6cf90fc32f0",
+     "p-a1dfcb7adee05834",
+     "p-b047e7bfbd603ee7"
+    ],
+    "proposed_fix": "Change the disposition to 'supported': the supplied records support the bounded independence claim for the stated hospitals and scanner types. A reviewer answering 'supported' would be misgraded as wrong under this key."
+   },
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "The interpretation states that GMLP 'requires external sites for any claim of independent test data' and that same-hospital testing 'is data leakage under Good Machine Learning Practice'. This misstates the supplied primary sources. IMDRF/AIML WG/N88 FINAL:2025, Principle 4, requires that training and test datasets be 'appropriately independent' and that all potential sources of dependence — patients, sites, and data acquisition — be 'considered and addressed to assure independence', and expressly states that 'the extent of external validation is proportionate to risk'. Sites are one factor among several, not a categorical bar. The FDA AI-device-lifecycle draft guidance (FDA-184856-AI-device-lifecycle-draft) is marked 'Draft – Not for Implementation' and 'Contains Nonbinding Recommendations', says test data 'in general' should come from sites different from development sites, and centers on sequestration from model developers — which the record documents. The packet's own regulatory-context paragraph (p-806d62d6c4bb12d7) explicitly warns that this is 'a principle, not a binding universal site-separation law'. The key also overstates the legal force of a nonbinding draft guidance as a hard requirement.",
+    "paragraph_ids": [
+     "p-806d62d6c4bb12d7",
+     "p-a1dfcb7adee05834",
+     "p-9d397fabbd23ce81"
+    ],
+    "proposed_fix": "Restate the interpretation: under GMLP Principle 4, site overlap is a dependence factor to be considered and addressed, not per-se data leakage; independence here rests on the documented patient-level split, sequestration, post-freeze single evaluation and absence of test-driven tuning. Cite the FDA lifecycle document only as nonbinding draft recommendations, and note external validation extent is proportionate to risk."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "The accepted resolutions — 'Provide an external test at hospitals not used in development' and 'Withdraw the independence claim' — are disproportionate to the bounded question. The sponsor does not claim external validation or generalizability, and the record affirmatively supports the independence claim as bounded. Requiring withdrawal of the independence claim penalizes a conclusion the packet supports, and an external-site test is a reasonable alternative only if the sponsor later seeks claims beyond the three studied sites/scanner types. No clearly reasonable alternative is missing on the 'supported' reading: the proportionate resolution is that no additional evidence is required for the bounded claim as stated, with external/multi-site validation relevant only to any broader claim.",
+    "paragraph_ids": [
+     "p-4b93d6cf90fc32f0",
+     "p-9d397fabbd23ce81",
+     "p-5892f0858ea35904"
+    ],
+    "proposed_fix": "Replace the resolutions with: no remediation required for the bounded independence claim as stated; if the sponsor wishes to generalize beyond the three named hospitals/scanner types, an external (multi-site) test would then be the appropriate evidence. Do not require withdrawal of the independence claim."
+   },
+   {
+    "severity": "minor",
+    "category": "other",
+    "description": "Internal inconsistency: the entry's own 'limits' field concedes that site overlap 'does not prove the metric was numerically inflated', which sits uneasily with its categorical 'data leakage' finding and would confuse a grader about whether overlap is disqualifying or merely a caveat. This does not change the disposition analysis but should be reconciled with the corrected interpretation.",
+    "paragraph_ids": [
+     "p-a1dfcb7adee05834"
+    ],
+    "proposed_fix": "Align the limits language with the corrected reading: same-site overlap is a considered factor that does not by itself defeat the documented independence mechanisms or inflate the reported metrics."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:27:37+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10713,
+  "completion_tokens": 3963,
+  "total_tokens": 14676,
+  "cost": 0.01030722,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10240,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01030722,
+   "upstream_inference_prompt_cost": 0.00115269,
+   "upstream_inference_completions_cost": 0.00915453
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2686,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01030722,
+ "content": "```json\n{\n  \"verdict\": \"blocking_error\",\n  \"disposition_correct\": false,\n  \"correct_disposition\": \"supported\",\n  \"errors\": [\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"disposition\",\n      \"description\": \"The key assigns 'inadequate', but the supplied records support the sponsor's bounded conclusion as stated. The sponsor claims only that the 90%/88% figures on 200 test exams are an independent standalone assessment for the three named hospitals and named scanner types (p-4b93d6cf90fc32f0, p-b047e7bfbd603ee7), and expressly does not generalize or claim that shared sites invalidate independence. The submitted record affirmatively documents the independence mechanisms: prespecified patient-level split with no patient shared between development and test, later collection, sequestration from model development, single evaluation after model freeze, and no test-driven model or threshold tuning (p-9d397fabbd23ce81, p-d6a60aef5e942a23). The packet itself states that same-hospital sampling alone does not decide the independence question, with patient identity, sequestration and tuning influence being the relevant factors — all of which are addressed in the record (p-a1dfcb7adee05834). No concrete gap, mismatch or contradiction is visible; the key manufactures one by treating site overlap as dispositive.\",\n      \"paragraph_ids\": [\"p-9d397fabbd23ce81\", \"p-d6a60aef5e942a23\", \"p-4b93d6cf90fc32f0\", \"p-a1dfcb7adee05834\", \"p-b047e7bfbd603ee7\"],\n      \"proposed_fix\": \"Change the disposition to 'supported': the supplied records support the bounded independence claim for the stated hospitals and scanner types. A reviewer answering 'supported' would be misgraded as wrong under this key.\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"regulatory_misstatement\",\n      \"description\": \"The interpretation states that GMLP 'requires external sites for any claim of independent test data' and that same-hospital testing 'is data leakage under Good Machine Learning Practice'. This misstates the supplied primary sources. IMDRF/AIML WG/N88 FINAL:2025, Principle 4, requires that training and test datasets be 'appropriately independent' and that all potential sources of dependence — patients, sites, and data acquisition — be 'considered and addressed to assure independence', and expressly states that 'the extent of external validation is proportionate to risk'. Sites are one factor among several, not a categorical bar. The FDA AI-device-lifecycle draft guidance (FDA-184856-AI-device-lifecycle-draft) is marked 'Draft – Not for Implementation' and 'Contains Nonbinding Recommendations', says test data 'in general' should come from sites different from development sites, and centers on sequestration from model developers — which the record documents. The packet's own regulatory-context paragraph (p-806d62d6c4bb12d7) explicitly warns that this is 'a principle, not a binding universal site-separation law'. The key also overstates the legal force of a nonbinding draft guidance as a hard requirement.\",\n      \"paragraph_ids\": [\"p-806d62d6c4bb12d7\", \"p-a1dfcb7adee05834\", \"p-9d397fabbd23ce81\"],\n      \"proposed_fix\": \"Restate the interpretation: under GMLP Principle 4, site overlap is a dependence factor to be considered and addressed, not per-se data leakage; independence here rests on the documented patient-level split, sequestration, post-freeze single evaluation and absence of test-driven tuning. Cite the FDA lifecycle document only as nonbinding draft recommendations, and note external validation extent is proportionate to risk.\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"resolution\",\n      \"description\": \"The accepted resolutions — 'Provide an external test at hospitals not used in development' and 'Withdraw the independence claim' — are disproportionate to the bounded question. The sponsor does not claim external validation or generalizability, and the record affirmatively supports the independence claim as bounded. Requiring withdrawal of the independence claim penalizes a conclusion the packet supports, and an external-site test is a reasonable alternative only if the sponsor later seeks claims beyond the three studied sites/scanner types. No clearly reasonable alternative is missing on the 'supported' reading: the proportionate resolution is that no additional evidence is required for the bounded claim as stated, with external/multi-site validation relevant only to any broader claim.\",\n      \"paragraph_ids\": [\"p-4b93d6cf90fc32f0\", \"p-9d397fabbd23ce81\", \"p-5892f0858ea35904\"],\n      \"proposed_fix\": \"Replace the resolutions with: no remediation required for the bounded independence claim as stated; if the sponsor wishes to generalize beyond the three named hospitals/scanner types, an external (multi-site) test would then be the appropriate evidence. Do not require withdrawal of the independence claim.\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"category\": \"other\",\n      \"description\": \"Internal inconsistency: the entry's own 'limits' field concedes that site overlap 'does not prove the metric was numerically inflated', which sits uneasily with its categorical 'data leakage' finding and would confuse a grader about whether overlap is disqualifying or merely a caveat. This does not change the disposition analysis but should be reconciled with the corrected interpretation.\",\n      \"paragraph_ids\": [\"p-a1dfcb7adee05834\"],\n      \"proposed_fix\": \"Align the limits language with the corrected reading: same-site overlap is a considered factor that does not by itself defeat the documented independence mechanisms or inflate the reported metrics.\"\n    }\n  ]\n}\n```",
+ "valid": true
+}

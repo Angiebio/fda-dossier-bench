@@ -1,0 +1,77 @@
+{
+ "stage": "blind",
+ "item": "x-f6879e3d9abb51fd66fd",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "c5d8cd0541c7cc41911141100cdd67ce9b230c6ceaaab77f47c0320bd319573d",
+ "started_utc": "2026-11-25T22:39:35+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-f6879e3d9abb51fd66fd:x-ai/grok-4.7:c5d8cd0541c7:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:40:40+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6905,
+  "completion_tokens": 5878,
+  "total_tokens": 12783,
+  "cost": 0.04735,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04735,
+   "upstream_inference_prompt_cost": 0.012082,
+   "upstream_inference_completions_cost": 0.035268
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5327,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.04735,
+ "content": "{\"disposition\": \"inadequate\", \"confidence\": 0.86, \"decisive_reason\": \"The sponsor concludes that the submitted occlusion evidence supports the labeled fluid range (aqueous and higher-viscosity fluids) versus the predicate. The only completed comparison used a convenient aqueous fluid and met criteria; the engineering note asserts range coverage but supplies no mechanism, intermediate observations, or higher-resistance bridge, and the packet states that generic assurance alone would not establish that one condition bounds the range. That is a concrete gap visible in the supplied records, so the bounded conclusion is not supported. The missing bridge is described inside the record rather than left unknown, which is inadequacy rather than an inability to decide.\", \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-4888f0e2483af678\", \"p-8eb8c0468984ba4a\"], \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"The packet expressly states that no separate higher-viscosity comparison and no mechanism or higher-resistance bridge are in the record, and the inventory note says the packet is not all work the sponsor holds. A reviewer could treat the evidence needed to decide range coverage as explicitly absent, so support can be neither shown nor refuted. That reading is weaker because the conclusion is limited to the submitted occlusion evidence, which is fully described and fails the packet's own standard that generic assurance does not establish the relationship.\", \"strength\": \"moderate\"}], \"packet_defects\": [{\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-d7e9428f02d6c99c\", \"description\": \"The Paraphrase attributes to the cited sources the principle that performance relevance depends on use condition and failure mechanism rather than a universal test matrix. Neither 21 CFR 807.100(b) nor the deficiency-letter guidance states that principle.\"}], \"authority_check\": {\"faithful\": false, \"issues\": [\"The sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is not in 21 CFR 807.100(b) or the deficiency guidance and is presented as part of the Paraphrase of those sources.\", \"The CFR summary otherwise fairly covers intended use, technological characteristics, and evidence of substantial equivalence, and 'asks for' the decision-relevant basis does not upgrade the guidance's 'should' to 'must'; compressing the statement of basis to a 'scientific' basis slightly narrows a basis that may instead be a specific rule, guidance, or standard reference.\"]}}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.86,
+  "decisive_reason": "The sponsor concludes that the submitted occlusion evidence supports the labeled fluid range (aqueous and higher-viscosity fluids) versus the predicate. The only completed comparison used a convenient aqueous fluid and met criteria; the engineering note asserts range coverage but supplies no mechanism, intermediate observations, or higher-resistance bridge, and the packet states that generic assurance alone would not establish that one condition bounds the range. That is a concrete gap visible in the supplied records, so the bounded conclusion is not supported. The missing bridge is described inside the record rather than left unknown, which is inadequacy rather than an inability to decide.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-914da82b94068c8e",
+   "p-4888f0e2483af678",
+   "p-8eb8c0468984ba4a"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet expressly states that no separate higher-viscosity comparison and no mechanism or higher-resistance bridge are in the record, and the inventory note says the packet is not all work the sponsor holds. A reviewer could treat the evidence needed to decide range coverage as explicitly absent, so support can be neither shown nor refuted. That reading is weaker because the conclusion is limited to the submitted occlusion evidence, which is fully described and fails the packet's own standard that generic assurance does not establish the relationship.",
+    "strength": "moderate"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-d7e9428f02d6c99c",
+    "description": "The Paraphrase attributes to the cited sources the principle that performance relevance depends on use condition and failure mechanism rather than a universal test matrix. Neither 21 CFR 807.100(b) nor the deficiency-letter guidance states that principle."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "The sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is not in 21 CFR 807.100(b) or the deficiency guidance and is presented as part of the Paraphrase of those sources.",
+    "The CFR summary otherwise fairly covers intended use, technological characteristics, and evidence of substantial equivalence, and 'asks for' the decision-relevant basis does not upgrade the guidance's 'should' to 'must'; compressing the statement of basis to a 'scientific' basis slightly narrows a basis that may instead be a specific rule, guidance, or standard reference."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

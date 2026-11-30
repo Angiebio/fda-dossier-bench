@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058916-HgHHfmynbfoMXXLhkfKG",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1714,
+    "completion_tokens": 302,
+    "total_tokens": 2016,
+    "cost": "0.0055264",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0055264",
+      "upstream_inference_prompt_cost": "0.0025064",
+      "upstream_inference_completions_cost": "0.00302"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 72,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-525de2f0a5aff3961c38\",\"disposition\":\"supported\",\"summary\":\"The sponsor's bounded conclusion is supported: 224 responders among the 280 treated participants at twelve months equals 80 percent under the prespecified effectiveness analysis. The 300 attempted procedures form the separate prespecified safety population, and the effectiveness result was not derived from a post-treatment outcome-selected subgroup.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

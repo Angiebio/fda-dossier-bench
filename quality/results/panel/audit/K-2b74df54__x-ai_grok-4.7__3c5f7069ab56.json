@@ -1,0 +1,63 @@
+{
+ "stage": "audit",
+ "item": "K-2b74df54",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "3c5f7069ab56600e2b5109b9792f509391499c97becbd4aa8dfa79eea44a0308",
+ "started_utc": "2026-11-26T03:27:41+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:K-2b74df54:x-ai/grok-4.7:3c5f7069ab56:1:20261126T032741110098"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "The disposition (inadequate) and the patient-overlap interpretation are right: image-level partitioning with 30 test patients also used in development contradicts the claimed independent standalone assessment, and limiting the claim to the three hospitals and named scanners does not repair that dependence. The resolution and second accepted resolution nevertheless tell a grader to accept withdrawal of an 'independent-generalization claim.' The sponsor does not generalize beyond the studied hospitals and scanners and does not claim that shared sites invalidate an otherwise independent test; same-hospital sampling is expressly not decisive. That mislabel conflates the actual defect (patient-level reuse) with a generalization/site-separation theory the packet rejects, so a wrong rationale aimed at generalization could be scored as matching an accepted resolution, and a correct rationale that withdraws only the independence claim could be scored as missing it.",
+    "paragraph_ids": [
+     "p-4b93d6cf90fc32f0",
+     "p-a1dfcb7adee05834",
+     "p-9d397fabbd23ce81",
+     "p-d6a60aef5e942a23"
+    ],
+    "proposed_fix": "Replace 'independent-generalization claim' with the actual claim: that the reported sensitivity and specificity are an independent standalone assessment. Keep the two remedies (prespecified sequestered patient-disjoint evaluation of the frozen system, or another appropriate independent test; otherwise withdraw the independence claim and label the current result development-associated). State explicitly that the figures are already limited to the three hospitals and named scanners, so narrower site or scanner indications do not repair patient reuse and site separation is not the defect."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:29:00+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12001,
+  "completion_tokens": 6321,
+  "total_tokens": 18322,
+  "cost": 0.0602,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0602,
+   "upstream_inference_prompt_cost": 0.022274,
+   "upstream_inference_completions_cost": 0.037926
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5953,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0602,
+ "content": "{\"verdict\": \"blocking_error\", \"disposition_correct\": true, \"errors\": [{\"severity\": \"blocking\", \"category\": \"resolution\", \"description\": \"The disposition (inadequate) and the patient-overlap interpretation are right: image-level partitioning with 30 test patients also used in development contradicts the claimed independent standalone assessment, and limiting the claim to the three hospitals and named scanners does not repair that dependence. The resolution and second accepted resolution nevertheless tell a grader to accept withdrawal of an 'independent-generalization claim.' The sponsor does not generalize beyond the studied hospitals and scanners and does not claim that shared sites invalidate an otherwise independent test; same-hospital sampling is expressly not decisive. That mislabel conflates the actual defect (patient-level reuse) with a generalization/site-separation theory the packet rejects, so a wrong rationale aimed at generalization could be scored as matching an accepted resolution, and a correct rationale that withdraws only the independence claim could be scored as missing it.\", \"paragraph_ids\": [\"p-4b93d6cf90fc32f0\", \"p-a1dfcb7adee05834\", \"p-9d397fabbd23ce81\", \"p-d6a60aef5e942a23\"], \"proposed_fix\": \"Replace 'independent-generalization claim' with the actual claim: that the reported sensitivity and specificity are an independent standalone assessment. Keep the two remedies (prespecified sequestered patient-disjoint evaluation of the frozen system, or another appropriate independent test; otherwise withdraw the independence claim and label the current result development-associated). State explicitly that the figures are already limited to the three hospitals and named scanners, so narrower site or scanner indications do not repair patient reuse and site separation is not the defect.\"}]}",
+ "valid": true
+}

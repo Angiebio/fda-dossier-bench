@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058079-Xe4mTLUeA5yyXqLKnp6Q",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1672,
+    "completion_tokens": 1611,
+    "total_tokens": 3283,
+    "cost": "0.00388498",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 640,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00388498",
+      "upstream_inference_prompt_cost": "0.0006952",
+      "upstream_inference_completions_cost": "0.00318978"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1381,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-43ec864fd77ba1c36bf6\",\"disposition\":\"supported\",\"summary\":\"The packet's designated Holm procedure at two-sided 0.05 rejects H2 (p=0.010 vs 0.025) but not H1 (p=0.060 vs 0.05), so the sponsor's bounded conclusion that H2 demonstrated a confirmatory statistically significant effect is supported by the supplied records.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

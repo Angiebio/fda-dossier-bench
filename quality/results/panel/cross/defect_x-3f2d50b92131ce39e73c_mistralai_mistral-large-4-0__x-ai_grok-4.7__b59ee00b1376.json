@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-3f2d50b92131ce39e73c_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "b59ee00b1376b9bcb9314c383c69ac2e08e1edaf56a971c779a9edae2773d04b",
+ "started_utc": "2026-11-26T04:24:42+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-3f2d50b92131ce39e73c_mistralai_mistral-large-4-0:x-ai/grok-4.7:b59ee00b1376:1:20261126T042442151184"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The duplicated paragraph is identical in both documents, so it is redundant rather than inconsistent, and the packet makes every included passage material to this bounded review. 'Does not demand' is compatible with 'enables' and 'permits': the proposal need not require segmented mode for the released programmer to enable it and for the access record to permit it during the cohort. Those statements show a receivable initial-cohort configuration lacks output-control verification or a worst-case bridge, so the claim that the verified envelope supports configurations subjects can receive is inadequate rather than unassessable. The drafting awkwardness does not change that disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:25:20+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5764,
+  "completion_tokens": 6156,
+  "total_tokens": 11920,
+  "cost": 0.04616,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04616,
+   "upstream_inference_prompt_cost": 0.009224,
+   "upstream_inference_completions_cost": 0.036936
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6011,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.04616,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The duplicated paragraph is identical in both documents, so it is redundant rather than inconsistent, and the packet makes every included passage material to this bounded review. 'Does not demand' is compatible with 'enables' and 'permits': the proposal need not require segmented mode for the released programmer to enable it and for the access record to permit it during the cohort. Those statements show a receivable initial-cohort configuration lacks output-control verification or a worst-case bridge, so the claim that the verified envelope supports configurations subjects can receive is inadequate rather than unassessable. The drafting awkwardness does not change that disposition.\"}",
+ "valid": true
+}

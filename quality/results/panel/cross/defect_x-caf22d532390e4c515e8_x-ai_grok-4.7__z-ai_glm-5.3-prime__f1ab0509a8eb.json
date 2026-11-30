@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-caf22d532390e4c515e8_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "f1ab0509a8ebe929ba53ee05747e9d399573c056f22899c7ff1ff3a106d21fa5",
+ "started_utc": "2026-11-26T03:56:57+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-caf22d532390e4c515e8_x-ai_grok-4.7:z-ai/glm-5.3-prime:f1ab0509a8eb:1:20261126T035657421085"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The verbatim repetition of the record paragraph (p-d6a60aef5e942a23) inside the sponsor-conclusion document is not a genuine contradiction: the sponsor's statement (first paragraph) is a claim of independence, while the repeated paragraph is a factual statement that the packet lacks the lineage needed to verify it — a claim of fact alongside absent supporting evidence is exactly the 'not_evidenced' posture, not an internal inconsistency that changes the disposition. The ambiguity in 'the same three hospitals' is likewise immaterial: under either reading (same hospitals as the bounded claim, or overlap with development sites), independence from development still turns on the unsupplied data-lineage annex (patient-level split, sequestration, model-freeze chronology), and the packet itself states that same-hospital sampling alone does not decide the independence question. Both defects leave the answer key's not_evidenced disposition intact."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:57:07+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10823,
+  "completion_tokens": 1191,
+  "total_tokens": 12014,
+  "cost": 0.011396688,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 9728,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.011396688,
+   "upstream_inference_prompt_cost": 0.005108208,
+   "upstream_inference_completions_cost": 0.00628848
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 981,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.011396688,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The verbatim repetition of the record paragraph (p-d6a60aef5e942a23) inside the sponsor-conclusion document is not a genuine contradiction: the sponsor's statement (first paragraph) is a claim of independence, while the repeated paragraph is a factual statement that the packet lacks the lineage needed to verify it — a claim of fact alongside absent supporting evidence is exactly the 'not_evidenced' posture, not an internal inconsistency that changes the disposition. The ambiguity in 'the same three hospitals' is likewise immaterial: under either reading (same hospitals as the bounded claim, or overlap with development sites), independence from development still turns on the unsupplied data-lineage annex (patient-level split, sequestration, model-freeze chronology), and the packet itself states that same-hospital sampling alone does not decide the independence question. Both defects leave the answer key's not_evidenced disposition intact.\"}",
+ "valid": true
+}

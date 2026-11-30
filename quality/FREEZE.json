@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-11-26T04:32:29+00:00",
+  "record": {
+    "files": {
+      "quality/panel.py": "10fa7d36f8a08f7c847e9170be751add17fe98d5d1d15f9de517098faa34da6e",
+      "quality/panel_cross.py": "3c0980aae4c345f7a67d4abb3d457a5a77e721e006099ff8d15c00975da3ebb9",
+      "quality/oracles.py": "e9a56f06f204cbed728cbdd1b6bbb89164218b5b77cfe814b9826d16ecdbb54d",
+      "quality/build_plants.py": "33256be693195f21f0765d5725e3168c3dd7a8011221dc25f57c7b4fd2750269",
+      "quality/planted/planted-key-entries.json": "9e2ea8cfdea62c9405531803ce8db9ba75e9915bb39ecacab3189a7b05f0c4cb",
+      "quality/sources/receipts.json": "0ad4b7813b891b73cc91e2438c86d5c82378cf0e3cb71f39814871dcbee48ffd",
+      "quality/QUALITY-GATE-PROTOCOL-25NOV2026.md": "2e2e1c26040163d0a7f5c318e00a4e27cc65b866925deb8cdc29687da82ca995",
+      "mvp/data/public-packets.jsonl": "7cd3bfc4819912f13805186c6b80cd3bf7ba0c0094279f3c9be44912ea7acad4",
+      "mvp/data/private-gold.jsonl": "f5f5980a1f4a907c5de4e182a034a3733f7dd8b3b6acb72479934a75e058a938"
+    },
+    "bundles": {
+      "AI01": "434c4d98f2f5a9ed99d278aed7b7376a7315999d43b7da7f95501c56aad7a720",
+      "B01": "3ecf196cdbff1f92b08c931a1cc6dd3a6cd5aa3f730cfb1c72479b0a79d20b5d",
+      "D01": "c4614fb6b9d79b63c661a414bd0c1b9ec827f91d2f2605d0b9bd7d32fd08d7d1",
+      "D02": "8c4c0238e01b3314be1685d8a66fd8bf5410cc46a24552693b583a0982aa8243",
+      "I01": "5c23bb790e1d9090bb6fe8ae888697abde99dd462837408f9406917b95bc805b",
+      "I02": "2f82561eac1c48cda268107166b0a325f958e0fedfa5c74b5977fc4ce90281a1",
+      "K01": "446d3f728e3e711ddf359849e5869569f0adaef22263693056857f27517635ac",
+      "N01": "3630a0612a27d540520f1d6cfc231e1880642f135c2146f87a690ee947ebb87d",
+      "NC01": "ea9c162dc80f0ee867fea8d3076afb3bf4b95e857a8bad89ec46b3a8df0e6d80",
+      "P01": "2f55b7ae639ac3db81426013023ce4285ba148cc0fba36edff1ca50f86a647e0"
+    },
+    "panel": [
+      "x-ai/grok-4.7",
+      "mistralai/mistral-large-4-0",
+      "z-ai/glm-5.3-prime"
+    ],
+    "judge": "minimax/minimax-m3",
+    "max_tokens": 16000,
+    "reasoning_effort": "high",
+    "shuffle_seed": 20261125
+  }
+}

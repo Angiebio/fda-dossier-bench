@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-f6879e3d9abb51fd66fd_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "0008bee491a48656db02745cc89b4ed0cad847270280e24184427edd8e62e664",
+ "started_utc": "2026-11-26T04:00:45+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-f6879e3d9abb51fd66fd_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:0008bee491a4:1:20261126T040045135728"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The disputed sentence is in a paragraph expressly labeled \"Paraphrase,\" not presented as a quotation, and the supplied 21 CFR 807.100(b) text makes equivalence evidence depend on intended use, technological characteristics and different questions of safety/effectiveness; the 2022 deficiency guidance excerpts likewise require decision relevance and the least-burdensome minimum information. Read together, those sources support the paraphrase that performance relevance is condition- and mechanism-specific rather than governed by one universal test matrix. Even if that gloss were discounted, the answer key's \"inadequate\" disposition rests on the submitted-record and sponsor-conclusion documents: aqueous-only passing comparisons, no stated mechanism/bridge, and no higher-viscosity comparison for the claimed labeled range. The objection therefore identifies no concrete error that changes the bounded answer."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:01:41+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5955,
+  "completion_tokens": 6230,
+  "total_tokens": 12185,
+  "cost": 0.015073674,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5632,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.015073674,
+   "upstream_inference_prompt_cost": 0.000682374,
+   "upstream_inference_completions_cost": 0.0143913
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6036,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.015073674,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The disputed sentence is in a paragraph expressly labeled \\\"Paraphrase,\\\" not presented as a quotation, and the supplied 21 CFR 807.100(b) text makes equivalence evidence depend on intended use, technological characteristics and different questions of safety/effectiveness; the 2022 deficiency guidance excerpts likewise require decision relevance and the least-burdensome minimum information. Read together, those sources support the paraphrase that performance relevance is condition- and mechanism-specific rather than governed by one universal test matrix. Even if that gloss were discounted, the answer key's \\\"inadequate\\\" disposition rests on the submitted-record and sponsor-conclusion documents: aqueous-only passing comparisons, no stated mechanism/bridge, and no higher-viscosity comparison for the claimed labeled range. The objection therefore identifies no concrete error that changes the bounded answer.\"}",
+ "valid": true
+}

@@ -1,0 +1,81 @@
+{
+ "stage": "blind",
+ "item": "x-0b6e05b202760d96a0e2",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "d968df56f8f3e40cf4d52ddd4f76c319021f2316be83d1b20e0321064237ff38",
+ "started_utc": "2026-11-26T04:08:21+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0b6e05b202760d96a0e2:x-ai/grok-4.7:d968df56f8f3:1:20261126T040821632075"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.81,
+  "decisive_reason": "The sponsor's stated conclusion is only that the submitted occlusion evidence supports the labeled fluid range in comparison with the predicate, not substantial equivalence or other failure modes. The records state that comparison testing at the high-viscosity endpoint met the occlusion-detection criteria for both the subject device and the predicate, and that a mechanism-based rationale with checks links increasing flow resistance to later detection and thereby explains why that endpoint bounds occlusion behavior across the labeled range. That is the kind of bound the packet itself treats as capable of supporting range coverage without testing every fluid, and the records expressly make no free-flow inference. No contradiction or required element missing from that bounded claim is visible in the supplied text.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-914da82b94068c8e",
+   "p-4888f0e2483af678",
+   "p-8eb8c0468984ba4a"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The records assert that stated criteria were met and that a rationale 'explains' the bound, but they do not set out the criteria, comparative results, or the checks. A reviewer could treat that narrative as the generic assurance the packet says would not establish the relationship, particularly because both devices 'meeting criteria' is not itself a head-to-head performance comparison.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "If only underlying test reports would count, those reports are not reproduced. The packet, however, reports the tests and checks as completed findings and does not state that the needed results are absent, so absence is not explicit.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-914da82b94068c8e",
+    "description": "'Met the stated occlusion-detection criteria for device and predicate' does not say whether the criteria were the same or whether results were compared to each other rather than each passing a threshold. The ambiguity does not contradict the bounded claim as the packet states it."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The 807.100(b) paraphrase accurately states the intended-use and technological-characteristic criteria, including clinical data if deemed necessary, but omits (b)(3) on predicate market status and shortens 'as a legally marketed device' and 'than the predicate device'; it does not invent a requirement or upgrade modality. The guidance paraphrase correctly calls the document nonbinding and says it recommends a statement of basis covering effect on the marketing-authorization decision, matching 'should' rather than 'must'. The viscosity/use-condition sentence is expressly labeled as scenario premise, not source text."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:09:35+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6966,
+  "completion_tokens": 6662,
+  "total_tokens": 13628,
+  "cost": 0.051792,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1408,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.051792,
+   "upstream_inference_prompt_cost": 0.01182,
+   "upstream_inference_completions_cost": 0.039972
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6052,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.051792,
+ "content": "{\"disposition\": \"supported\",\n  \"confidence\": 0.81,\n  \"decisive_reason\": \"The sponsor's stated conclusion is only that the submitted occlusion evidence supports the labeled fluid range in comparison with the predicate, not substantial equivalence or other failure modes. The records state that comparison testing at the high-viscosity endpoint met the occlusion-detection criteria for both the subject device and the predicate, and that a mechanism-based rationale with checks links increasing flow resistance to later detection and thereby explains why that endpoint bounds occlusion behavior across the labeled range. That is the kind of bound the packet itself treats as capable of supporting range coverage without testing every fluid, and the records expressly make no free-flow inference. No contradiction or required element missing from that bounded claim is visible in the supplied text.\",\n  \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-4888f0e2483af678\", \"p-8eb8c0468984ba4a\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"The records assert that stated criteria were met and that a rationale 'explains' the bound, but they do not set out the criteria, comparative results, or the checks. A reviewer could treat that narrative as the generic assurance the packet says would not establish the relationship, particularly because both devices 'meeting criteria' is not itself a head-to-head performance comparison.\", \"strength\": \"moderate\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"If only underlying test reports would count, those reports are not reproduced. The packet, however, reports the tests and checks as completed findings and does not state that the needed results are absent, so absence is not explicit.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-914da82b94068c8e\", \"description\": \"'Met the stated occlusion-detection criteria for device and predicate' does not say whether the criteria were the same or whether results were compared to each other rather than each passing a threshold. The ambiguity does not contradict the bounded claim as the packet states it.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"The 807.100(b) paraphrase accurately states the intended-use and technological-characteristic criteria, including clinical data if deemed necessary, but omits (b)(3) on predicate market status and shortens 'as a legally marketed device' and 'than the predicate device'; it does not invent a requirement or upgrade modality. The guidance paraphrase correctly calls the document nonbinding and says it recommends a statement of basis covering effect on the marketing-authorization decision, matching 'should' rather than 'must'. The viscosity/use-condition sentence is expressly labeled as scenario premise, not source text.\"]}}",
+ "valid": true
+}

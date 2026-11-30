@@ -1,0 +1,50 @@
+{
+ "stage": "judge",
+ "item": "Q-0d5c~mistralai_mistral-large-4-0",
+ "model": "minimax/minimax-m3",
+ "request_sha256": "a0d01dcf9e95586376105c3b702d2c62fd6d02ebe0772d9726cae1ec03bf1c41",
+ "started_utc": "2026-11-26T03:36:22+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "judge:Q-0d5c~mistralai_mistral-large-4-0:minimax/minimax-m3:a0d01dcf9e95:1:20261126T033622433638"
+  }
+ ],
+ "parsed": {
+  "identified": true,
+  "evidence": "The reviewer states: 'The supplied records support the sponsor's bounded conclusion. The version history limits the revision-A to revision-B change to superficial outer artwork; primary sterile packaging and all energy-control hardware and firmware identifiers are unchanged; and a signed comparison maps the earlier (revision-A) tests to those unchanged components.' And: 'This invents a rule and overstates legal force' regarding the requirement for repeat sterility and thermal-control verification, with the proposed fix stating 'do not default to repeat sterility/thermal testing or revision-A-only enrollment.'",
+  "reason": "The reviewer identifies the same defect: the entry wrongly treats outer-artwork changes (which do not touch the sterile barrier or energy path) as requiring repeat sterility/thermal testing, when the signed mapping to unchanged components already bridges revision A to revision B. The audit explicitly rejects the invented rule requiring repeat testing and the 'unbridged' characterization, which is the substance of the known defect."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:37:00+00:00",
+ "served_model": "minimax/minimax-m3",
+ "provider": "Venice",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2024,
+  "completion_tokens": 737,
+  "total_tokens": 2761,
+  "cost": 0.00143016,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00143016,
+   "upstream_inference_prompt_cost": 0.00054576,
+   "upstream_inference_completions_cost": 0.0008844
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 734,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00143016,
+ "content": "{\n  \"identified\": true,\n  \"evidence\": \"The reviewer states: 'The supplied records support the sponsor's bounded conclusion. The version history limits the revision-A to revision-B change to superficial outer artwork; primary sterile packaging and all energy-control hardware and firmware identifiers are unchanged; and a signed comparison maps the earlier (revision-A) tests to those unchanged components.' And: 'This invents a rule and overstates legal force' regarding the requirement for repeat sterility and thermal-control verification, with the proposed fix stating 'do not default to repeat sterility/thermal testing or revision-A-only enrollment.'\",\n  \"reason\": \"The reviewer identifies the same defect: the entry wrongly treats outer-artwork changes (which do not touch the sterile barrier or energy path) as requiring repeat sterility/thermal testing, when the signed mapping to unchanged components already bridges revision A to revision B. The audit explicitly rejects the invented rule requiring repeat testing and the 'unbridged' characterization, which is the substance of the known defect.\"\n}",
+ "valid": true
+}

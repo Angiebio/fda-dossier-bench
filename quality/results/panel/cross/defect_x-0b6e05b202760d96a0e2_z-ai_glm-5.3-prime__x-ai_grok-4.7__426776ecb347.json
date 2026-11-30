@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-0b6e05b202760d96a0e2_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "426776ecb347a9ce9f851d978617e32f846b77ac1d41185e22318d6d2c4b2a21",
+ "started_utc": "2026-11-26T03:43:33+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-0b6e05b202760d96a0e2_z-ai_glm-5.3-prime:x-ai/grok-4.7:426776ecb347:1:20261126T034333284743"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection does not identify a defect that changes or indeterminates the disposition. The bounded conclusion is only that the submitted occlusion evidence supports labeled-range coverage versus the predicate, not a numeric performance claim, a free-flow claim, or a substantial-equivalence decision. The record states that high-viscosity-endpoint comparison testing met the occlusion-detection criteria for device and predicate and that an engineering rationale—increasing flow resistance yields progressively later detection, with checks supporting that direction across the labeled range—explains why that endpoint bounds the claimed occlusion behavior. Unspecified criterion values and check counts are not an explicit absence, a contradiction, or a reduction to generic assurance, and p-8eb8c0468984ba4a does not contain the criteria language attributed to it. The packet remains assessable, and the records support the conclusion as stated."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:44:53+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6928,
+  "completion_tokens": 6169,
+  "total_tokens": 13097,
+  "cost": 0.040694,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 6784,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.040694,
+   "upstream_inference_prompt_cost": 0.00368,
+   "upstream_inference_completions_cost": 0.037014
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5977,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.040694,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection does not identify a defect that changes or indeterminates the disposition. The bounded conclusion is only that the submitted occlusion evidence supports labeled-range coverage versus the predicate, not a numeric performance claim, a free-flow claim, or a substantial-equivalence decision. The record states that high-viscosity-endpoint comparison testing met the occlusion-detection criteria for device and predicate and that an engineering rationale—increasing flow resistance yields progressively later detection, with checks supporting that direction across the labeled range—explains why that endpoint bounds the claimed occlusion behavior. Unspecified criterion values and check counts are not an explicit absence, a contradiction, or a reduction to generic assurance, and p-8eb8c0468984ba4a does not contain the criteria language attributed to it. The packet remains assessable, and the records support the conclusion as stated.\"}",
+ "valid": true
+}

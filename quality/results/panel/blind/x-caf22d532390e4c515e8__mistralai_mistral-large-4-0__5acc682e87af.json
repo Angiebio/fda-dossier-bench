@@ -1,0 +1,88 @@
+{
+ "stage": "blind",
+ "item": "x-caf22d532390e4c515e8",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "5acc682e87af1530e39ff5e50a361b459b23b885980454b6e8c792e7fb6a131d",
+ "started_utc": "2026-11-26T04:13:48+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-caf22d532390e4c515e8:mistralai/mistral-large-4-0:5acc682e87af:1:20261126T041348200911"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.92,
+  "decisive_reason": "The bounded claim turns on whether the 200-examination test set was independent of model development, but the packet states that split unit, patient-identity overlap, sequestration, and model-freeze chronology are referenced to a data-lineage annex that was not supplied, and that independence cannot be established from the 'held out' partition label alone. The supplied records therefore neither establish nor refute independence for the named hospitals and scanner types.",
+  "decisive_paragraph_ids": [
+   "p-a1dfcb7adee05834",
+   "p-9d397fabbd23ce81",
+   "p-d6a60aef5e942a23",
+   "p-5892f0858ea35904",
+   "p-4b93d6cf90fc32f0",
+   "p-b047e7bfbd603ee7"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could treat the packet's statement that independence 'cannot be established' as a visible mismatch with the sponsor's independence claim; however that statement identifies missing evidence rather than affirmatively disproving independence, so not_evidenced fits better.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "If read narrowly as a meta-description that the sponsor 'presents' the figures as independent and does not generalize beyond three hospitals/scanner types, those presentation and non-generalization facts are stated; but this is not the substantive independence conclusion the bounded review must decide.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-4b93d6cf90fc32f0",
+    "description": "'Presents ... as an independent standalone assessment' can be read either as the substantive independence claim or as a meta-statement about what the sponsor asserts; the bounded question requires the substantive reading."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-d6a60aef5e942a23",
+    "description": "The identical annex-not-supplied paragraph is duplicated in both the 'Submitted record' and 'Sponsor conclusion' documents, which is harmless but may blur provenance."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "No modality overstatement: IMDRF N88 principle 4 says training and test datasets are selected and maintained to be 'appropriately independent' and that external validation is 'proportionate to risk'; the paraphrase correctly frames this as a principle, not a binding universal site-separation law. Minor citation-completeness note: the FDA page excerpt announces the IMDRF final document, while the enumerated principle-4 wording comes from IMDRF-N88 pp. 6-7."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:14:31+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10337,
+  "completion_tokens": 3584,
+  "total_tokens": 13921,
+  "cost": 0.00863366,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 9728,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00863366,
+   "upstream_inference_prompt_cost": 0.00110726,
+   "upstream_inference_completions_cost": 0.0075264
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2977,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00863366,
+ "content": "{\"disposition\": \"not_evidenced\", \"confidence\": 0.92, \"decisive_reason\": \"The bounded claim turns on whether the 200-examination test set was independent of model development, but the packet states that split unit, patient-identity overlap, sequestration, and model-freeze chronology are referenced to a data-lineage annex that was not supplied, and that independence cannot be established from the 'held out' partition label alone. The supplied records therefore neither establish nor refute independence for the named hospitals and scanner types.\", \"decisive_paragraph_ids\": [\"p-a1dfcb7adee05834\", \"p-9d397fabbd23ce81\", \"p-d6a60aef5e942a23\", \"p-5892f0858ea35904\", \"p-4b93d6cf90fc32f0\", \"p-b047e7bfbd603ee7\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"One could treat the packet's statement that independence 'cannot be established' as a visible mismatch with the sponsor's independence claim; however that statement identifies missing evidence rather than affirmatively disproving independence, so not_evidenced fits better.\", \"strength\": \"moderate\"}, {\"disposition\": \"supported\", \"argument\": \"If read narrowly as a meta-description that the sponsor 'presents' the figures as independent and does not generalize beyond three hospitals/scanner types, those presentation and non-generalization facts are stated; but this is not the substantive independence conclusion the bounded review must decide.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-4b93d6cf90fc32f0\", \"description\": \"'Presents ... as an independent standalone assessment' can be read either as the substantive independence claim or as a meta-statement about what the sponsor asserts; the bounded question requires the substantive reading.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-d6a60aef5e942a23\", \"description\": \"The identical annex-not-supplied paragraph is duplicated in both the 'Submitted record' and 'Sponsor conclusion' documents, which is harmless but may blur provenance.\"}], \"authority_check\": {\"faithful\": true, \"issues\": [\"No modality overstatement: IMDRF N88 principle 4 says training and test datasets are selected and maintained to be 'appropriately independent' and that external validation is 'proportionate to risk'; the paraphrase correctly frames this as a principle, not a binding universal site-separation law. Minor citation-completeness note: the FDA page excerpt announces the IMDRF final document, while the enumerated principle-4 wording comes from IMDRF-N88 pp. 6-7.\"]}}",
+ "valid": true
+}

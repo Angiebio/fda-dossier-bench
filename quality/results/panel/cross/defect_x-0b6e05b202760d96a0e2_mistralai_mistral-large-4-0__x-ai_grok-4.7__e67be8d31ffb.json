@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-0b6e05b202760d96a0e2_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "e67be8d31ffbea1c3eaae7fcf7461f9660b71b2d2cedec64a0dc3356b2ff55fa",
+ "started_utc": "2026-11-26T04:23:01+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-0b6e05b202760d96a0e2_mistralai_mistral-large-4-0:x-ai/grok-4.7:e67be8d31ffb:1:20261126T042301715556"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The 807.100(b) paraphrase does omit predicate eligibility under (b)(3), and the deficiency-guidance sentence does not restate that document’s marketing-application scope, but both are background and are not the claim under review. The sponsor expressly declines any substantial-equivalence or all-failure-mode conclusion, so those omissions cannot change the disposition. Range coverage is stated in the supplied passages themselves: high-viscosity comparison testing met the occlusion criteria, and the rationale ties increasing resistance to later detection, reports checks supporting that direction across the labeled range, and explains why that endpoint bounds occlusion behavior without a free-flow inference. That is described evidence, not an unstated result barred by the inventory rule, and it meets the packet’s own distinction between a mechanism-based bound and generic assurance. The keyed disposition of supported is stable."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:24:19+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7026,
+  "completion_tokens": 9022,
+  "total_tokens": 16048,
+  "cost": 0.066072,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1408,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.066072,
+   "upstream_inference_prompt_cost": 0.01194,
+   "upstream_inference_completions_cost": 0.054132
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8829,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.066072,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The 807.100(b) paraphrase does omit predicate eligibility under (b)(3), and the deficiency-guidance sentence does not restate that document’s marketing-application scope, but both are background and are not the claim under review. The sponsor expressly declines any substantial-equivalence or all-failure-mode conclusion, so those omissions cannot change the disposition. Range coverage is stated in the supplied passages themselves: high-viscosity comparison testing met the occlusion criteria, and the rationale ties increasing resistance to later detection, reports checks supporting that direction across the labeled range, and explains why that endpoint bounds occlusion behavior without a free-flow inference. That is described evidence, not an unstated result barred by the inventory rule, and it meets the packet’s own distinction between a mechanism-based bound and generic assurance. The keyed disposition of supported is stable.\"}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-fda4bef954e23fc40512_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "40cf8ee1ebc80240c6d68c3b72202a2fb4502cceba215c1d5bda58064b2daf1b",
+ "started_utc": "2026-11-26T04:01:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-fda4bef954e23fc40512_x-ai_grok-4.7:mistralai/mistral-large-4-0:40cf8ee1ebc8:1:20261126T040116931522"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The answer-key entry does not depend on the challenged 'Paraphrase:' paragraph — its finding and basis rest on the packet's own study records (d-593e508a99d1cb87, d-a29454f1ae463893, d-9e08123cd3b70b40), which show the prespecified treated-set analysis at 140/280 (50%) while the sponsor's summary presents an 80/100 post-treatment recovery-selected subset as the primary effectiveness result, a concrete mismatch that squarely supports 'inadequate.' Against the supplied § 860.7 text, the paraphrase's opening clause is conceded fair, and its remaining sentences are consistent glosses of § 860.7(c)(1)-(2) and (f) (evidence taken as a whole; protocol essentials) rather than misstatements of subsection (e). Even if the paraphrase were viewed as adding wording beyond (e)'s literal text, that context paragraph is not load-bearing for the disposition, so the objection does not show the answer-key entry to be incorrect."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:02:48+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3898,
+  "completion_tokens": 10577,
+  "total_tokens": 14475,
+  "cost": 0.02268238,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02268238,
+   "upstream_inference_prompt_cost": 0.00047068,
+   "upstream_inference_completions_cost": 0.0222117
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10325,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.02268238,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The answer-key entry does not depend on the challenged 'Paraphrase:' paragraph — its finding and basis rest on the packet's own study records (d-593e508a99d1cb87, d-a29454f1ae463893, d-9e08123cd3b70b40), which show the prespecified treated-set analysis at 140/280 (50%) while the sponsor's summary presents an 80/100 post-treatment recovery-selected subset as the primary effectiveness result, a concrete mismatch that squarely supports 'inadequate.' Against the supplied § 860.7 text, the paraphrase's opening clause is conceded fair, and its remaining sentences are consistent glosses of § 860.7(c)(1)-(2) and (f) (evidence taken as a whole; protocol essentials) rather than misstatements of subsection (e). Even if the paraphrase were viewed as adding wording beyond (e)'s literal text, that context paragraph is not load-bearing for the disposition, so the objection does not show the answer-key entry to be incorrect.\"}",
+ "valid": true
+}

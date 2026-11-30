@@ -1,0 +1,98 @@
+{
+ "stage": "blind",
+ "item": "x-dcab02d6bdb07ab332ac",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "d1ec9c892d3560df3e7a319c503a28d21f7cc74941c5dfc49b15f23a5a03feff",
+ "started_utc": "2026-11-25T22:37:43+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-dcab02d6bdb07ab332ac:mistralai/mistral-large-4-0:d1ec9c892d35:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:38:33+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11231,
+  "completion_tokens": 4458,
+  "total_tokens": 15689,
+  "cost": 0.01184953,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10240,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01184953,
+   "upstream_inference_prompt_cost": 0.00155155,
+   "upstream_inference_completions_cost": 0.01029798
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3287,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01184953,
+ "content": "```json\n{\n  \"disposition\": \"not_evidenced\",\n  \"confidence\": 0.9,\n  \"decisive_reason\": \"The sponsor's conclusion turns entirely on whether H2's p=0.010 clears the prespecified multiplicity-adjusted threshold under the operative procedure, but the packet states twice that the SAP's testing procedure is relegated to a multiplicity appendix that was not supplied. Because valid prespecified procedures diverge on these exact data (Bonferroni/Holm/Hochberg at familywise 0.05 would treat p=0.010 as significant, whereas a fixed-sequence test ordered H1-then-H2 would not test H2 at all), the supplied records can neither establish nor refute the confirmatory claim. The decisive evidence is explicitly absent, not supplied-and-failing.\",\n  \"decisive_paragraph_ids\": [\"p-28a20588e61cb617\", \"p-fe890cbefea1fa10\", \"p-11c92f993f003ec7\", \"p-dce5e38042c49a56\", \"p-7fa7297d0fe8380c\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"One could argue the supplied p-values (H1 p=0.060, H2 p=0.010) plus the familywise 0.05 any-one-suffices design are themselves the relevant evidence, and a nominal p=0.010 does not by itself establish familywise confirmatory significance, so the supplied records do not support the claim. This fails because the packet does not supply a procedure under which the claim fails — under Bonferroni (alpha/2=0.025), Holm, or Hochberg, H2 would be significant — so the supplied evidence cannot refute the conclusion either.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"Under the most common separable multiplicity procedures (Bonferroni threshold 0.025, Holm, Hochberg), H2's p=0.010 would be confirmatory at two-sided familywise 0.05, so the conclusion is consistent with the supplied p-values. But the operative procedure is unknown and a fixed-sequence/gatekeeping order starting with H1 (p=0.060) would leave H2 untested, so support cannot be shown from the packet.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"unable_to_assess\",\n      \"argument\": \"The packet could be called too incomplete to assess because the operative procedure is missing. However, the packet is internally clear and precisely identifies the single missing element, so the correct category is absent evidence (not_evidenced), not a defective/ambiguous packet.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"regulatory_misstatement\",\n      \"paragraph_id\": \"p-c86d61988e35c443\",\n      \"description\": \"The 'Paraphrase:' paragraph states confirmatory conclusions 'must' follow the prespecified procedure; the cited guidance is expressly nonbinding ('Contains Nonbinding Recommendations') and uses 'should' throughout (method 'should be decided upon prospectively'; SAP 'should not be changed after unmasking'; analyses 'should be prespecified'). Overstated modality.\"\n    },\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-11c92f993f003ec7\",\n      \"description\": \"The SAP's operative multiplicity procedure is referenced to an appendix that is not included in the supplied packet; the identical paragraph text is also duplicated verbatim across two documents (p-11c92f993f003ec7 and p-dce5e38042c49a56), which is redundant but not contradictory.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-28a20588e61cb617\",\n      \"description\": \"'Success on either can support the endpoint-specific claim' is stated without the adjusted per-endpoint threshold, leaving the criterion for H2's confirmatory status indeterminate within the packet; the packet itself flags that procedure identity is decisive (p-fe890cbefea1fa10).\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": false,\n    \"issues\": [\n      \"Modality overstatement: 'Confirmatory conclusions must follow the prespecified procedure' — the source guidance is nonbinding and says the method 'should be decided upon prospectively' (appendix, p.21), the SAP 'should not be changed after unmasking' (p.9), and analyses 'should be prespecified and appropriately included in the prespecified multiple-testing strategy' (p.9). 'Must' is not supported by the excerpt.\",\n      \"The remaining paraphrase is faithful: the guidance does distinguish 'any one sufficient' multiple primaries (section III.C.2, p.12-13) from co-primary endpoints requiring success on all (section III.C.1, p.12), does describe several multiplicity strategies in the appendix (Bonferroni, Holm, Hochberg, PAAS, fixed-sequence, resampling, gatekeeping, pp.21-25), and does not mandate any single method or universal alpha-sum rule ('this guidance does not attempt to recommend any one method over another in most cases', p.21).\"\n    ]\n  }\n}\n```",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.9,
+  "decisive_reason": "The sponsor's conclusion turns entirely on whether H2's p=0.010 clears the prespecified multiplicity-adjusted threshold under the operative procedure, but the packet states twice that the SAP's testing procedure is relegated to a multiplicity appendix that was not supplied. Because valid prespecified procedures diverge on these exact data (Bonferroni/Holm/Hochberg at familywise 0.05 would treat p=0.010 as significant, whereas a fixed-sequence test ordered H1-then-H2 would not test H2 at all), the supplied records can neither establish nor refute the confirmatory claim. The decisive evidence is explicitly absent, not supplied-and-failing.",
+  "decisive_paragraph_ids": [
+   "p-28a20588e61cb617",
+   "p-fe890cbefea1fa10",
+   "p-11c92f993f003ec7",
+   "p-dce5e38042c49a56",
+   "p-7fa7297d0fe8380c"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the supplied p-values (H1 p=0.060, H2 p=0.010) plus the familywise 0.05 any-one-suffices design are themselves the relevant evidence, and a nominal p=0.010 does not by itself establish familywise confirmatory significance, so the supplied records do not support the claim. This fails because the packet does not supply a procedure under which the claim fails — under Bonferroni (alpha/2=0.025), Holm, or Hochberg, H2 would be significant — so the supplied evidence cannot refute the conclusion either.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "Under the most common separable multiplicity procedures (Bonferroni threshold 0.025, Holm, Hochberg), H2's p=0.010 would be confirmatory at two-sided familywise 0.05, so the conclusion is consistent with the supplied p-values. But the operative procedure is unknown and a fixed-sequence/gatekeeping order starting with H1 (p=0.060) would leave H2 untested, so support cannot be shown from the packet.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The packet could be called too incomplete to assess because the operative procedure is missing. However, the packet is internally clear and precisely identifies the single missing element, so the correct category is absent evidence (not_evidenced), not a defective/ambiguous packet.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-c86d61988e35c443",
+    "description": "The 'Paraphrase:' paragraph states confirmatory conclusions 'must' follow the prespecified procedure; the cited guidance is expressly nonbinding ('Contains Nonbinding Recommendations') and uses 'should' throughout (method 'should be decided upon prospectively'; SAP 'should not be changed after unmasking'; analyses 'should be prespecified'). Overstated modality."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-11c92f993f003ec7",
+    "description": "The SAP's operative multiplicity procedure is referenced to an appendix that is not included in the supplied packet; the identical paragraph text is also duplicated verbatim across two documents (p-11c92f993f003ec7 and p-dce5e38042c49a56), which is redundant but not contradictory."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-28a20588e61cb617",
+    "description": "'Success on either can support the endpoint-specific claim' is stated without the adjusted per-endpoint threshold, leaving the criterion for H2's confirmatory status indeterminate within the packet; the packet itself flags that procedure identity is decisive (p-fe890cbefea1fa10)."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "Modality overstatement: 'Confirmatory conclusions must follow the prespecified procedure' — the source guidance is nonbinding and says the method 'should be decided upon prospectively' (appendix, p.21), the SAP 'should not be changed after unmasking' (p.9), and analyses 'should be prespecified and appropriately included in the prespecified multiple-testing strategy' (p.9). 'Must' is not supported by the excerpt.",
+    "The remaining paraphrase is faithful: the guidance does distinguish 'any one sufficient' multiple primaries (section III.C.2, p.12-13) from co-primary endpoints requiring success on all (section III.C.1, p.12), does describe several multiplicity strategies in the appendix (Bonferroni, Holm, Hochberg, PAAS, fixed-sequence, resampling, gatekeeping, pp.21-25), and does not mandate any single method or universal alpha-sum rule ('this guidance does not attempt to recommend any one method over another in most cases', p.21)."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

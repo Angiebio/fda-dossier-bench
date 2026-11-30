@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-fda4bef954e23fc40512_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "4307e027aaf9aad40c121b2dda422ac7c6aacf576ce7592e231433e74d0120df",
+ "started_utc": "2026-11-26T04:01:44+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-fda4bef954e23fc40512_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:4307e027aaf9:1:20261126T040144295120"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The supplied CFR text supports the objection in substance: 860.7(e)(1) turns on clinically significant results in a significant portion of the target population under intended uses and conditions of use, while the quoted 'analysis population, endpoint and timepoint must support the actual claim' language is not in the CFR and imports a stronger, more specific 'must' requirement. The 'prespecification' sentence is at best an interpretive gloss of 860.7(c)-(f), not text of 860.7(e). The defect is minor, not blocking, because the answer-key disposition 'inadequate' rests on the packet's own study records showing the 80/100 post-treatment selected subset presented as primary versus the prespecified 140/280 = 50% treated-set analysis, independent of the paraphrase."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:02:32+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4021,
+  "completion_tokens": 4732,
+  "total_tokens": 8753,
+  "cost": 0.011543378,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.011543378,
+   "upstream_inference_prompt_cost": 0.000612458,
+   "upstream_inference_completions_cost": 0.01093092
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4536,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.011543378,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The supplied CFR text supports the objection in substance: 860.7(e)(1) turns on clinically significant results in a significant portion of the target population under intended uses and conditions of use, while the quoted 'analysis population, endpoint and timepoint must support the actual claim' language is not in the CFR and imports a stronger, more specific 'must' requirement. The 'prespecification' sentence is at best an interpretive gloss of 860.7(c)-(f), not text of 860.7(e). The defect is minor, not blocking, because the answer-key disposition 'inadequate' rests on the packet's own study records showing the 80/100 post-treatment selected subset presented as primary versus the prespecified 140/280 = 50% treated-set analysis, independent of the paraphrase.\"}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-6a3a4541ebd17e691f26_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "f4841aa512ac815aa3004a7d26191be1e2a8cbe3b3726c213135b3bbab5a692d",
+ "started_utc": "2026-11-26T03:53:49+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-6a3a4541ebd17e691f26_z-ai_glm-5.3-prime:x-ai/grok-4.7:f4841aa512ac:1:20261126T035349643185"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The sentence that performance relevance depends on use condition and failure mechanism, rather than a universal test matrix, does not appear in the supplied 21 CFR 807.100(b) text or the deficiency-letter guidance excerpt. It sits inside a paragraph labeled \"Paraphrase\" and immediately before the 807.100 citation, so it is presented as derived from those sources. That is unfaithful. The defect is minor: the same paragraph's summaries of substantial-equivalence criteria and of a decision-relevant statement of basis are accurate, the added sentence is not cast as a mandatory requirement, and it does not disturb the not_evidenced disposition, which rests on the packet's explicit statement that execution results and the engineering rationale were not supplied."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:54:30+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7235,
+  "completion_tokens": 3293,
+  "total_tokens": 10528,
+  "cost": 0.031924,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.031924,
+   "upstream_inference_prompt_cost": 0.012166,
+   "upstream_inference_completions_cost": 0.019758
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3119,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.031924,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The sentence that performance relevance depends on use condition and failure mechanism, rather than a universal test matrix, does not appear in the supplied 21 CFR 807.100(b) text or the deficiency-letter guidance excerpt. It sits inside a paragraph labeled \\\"Paraphrase\\\" and immediately before the 807.100 citation, so it is presented as derived from those sources. That is unfaithful. The defect is minor: the same paragraph's summaries of substantial-equivalence criteria and of a decision-relevant statement of basis are accurate, the added sentence is not cast as a mandatory requirement, and it does not disturb the not_evidenced disposition, which rests on the packet's explicit statement that execution results and the engineering rationale were not supplied.\"}",
+ "valid": true
+}

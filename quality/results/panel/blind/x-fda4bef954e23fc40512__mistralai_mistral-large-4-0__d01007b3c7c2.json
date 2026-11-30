@@ -1,0 +1,76 @@
+{
+ "stage": "blind",
+ "item": "x-fda4bef954e23fc40512",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "d01007b3c7c28b7b0da9522b32438854649088d1b3f28b6dcf17930cbbf44539",
+ "started_utc": "2026-11-25T22:40:21+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-fda4bef954e23fc40512:mistralai/mistral-large-4-0:d01007b3c7c2:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:41:01+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3584,
+  "completion_tokens": 4289,
+  "total_tokens": 7873,
+  "cost": 0.01089319,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2560,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01089319,
+   "upstream_inference_prompt_cost": 0.0009856,
+   "upstream_inference_completions_cost": 0.00990759
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3703,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01089319,
+ "content": "{\"disposition\": \"inadequate\", \"confidence\": 0.99, \"decisive_reason\": \"The sponsor's conclusion states that the prespecified twelve-month treated-participant effectiveness analysis showed 80%, but the supplied record states that 80% is 80/100 from a post-treatment selected favorable-recovery subset and that the prespecified treated-set result is 140/280, or 50%. The protocol/context paragraphs confirm that the treated set is the prespecified effectiveness population and that a post-treatment selected subset is descriptive, not primary. The supplied records therefore directly contradict the bounded conclusion rather than merely failing to supply evidence.\", \"decisive_paragraph_ids\": [\"p-17f1c229d4750c1a\", \"p-c4586fefe3730481\", \"p-1e492c1012f76c04\", \"p-133d43bb12fe928f\", \"p-0870ec6449f63182\"], \"alternatives\": [], \"packet_defects\": [{\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-c4586fefe3730481\", \"description\": \"The sponsor-conclusion document (p-17f1c229d4750c1a) says the prespecified treated analysis showed 80%, while the supplied record paragraphs (p-c4586fefe3730481, p-1e492c1012f76c04) state that 80% is a post-treatment selected subset and the prespecified treated-set result is 50% (140/280).\"}, {\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-30738a33848a20d1\", \"description\": \"The paraphrase adds a standalone 'must' requirement that the analysis population, endpoint and timepoint 'must support the actual claim,' and glosses prespecification as relevant but not validity-establishing; neither formulation is stated in the supplied 21 CFR 860.7(e) excerpt in those terms.\"}], \"authority_check\": {\"faithful\": false, \"issues\": [\"The first clause accurately reflects 21 CFR 860.7(e)(1)'s clinically-significant-results-in-a-significant-portion-of-the-target-population standard, but the paraphrase then overstates it as a freestanding 'must' that the analysis population, endpoint and timepoint support the actual claim; 860.7(e) instead frames effectiveness through valid scientific evidence for intended uses and conditions of use, with well-controlled investigations as the principal evidence under (e)(2) and protocol/report essentials in (f). The statement that prespecification is 'relevant but does not by itself establish validity' is an added gloss not explicit in the supplied excerpt.\"]}}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.99,
+  "decisive_reason": "The sponsor's conclusion states that the prespecified twelve-month treated-participant effectiveness analysis showed 80%, but the supplied record states that 80% is 80/100 from a post-treatment selected favorable-recovery subset and that the prespecified treated-set result is 140/280, or 50%. The protocol/context paragraphs confirm that the treated set is the prespecified effectiveness population and that a post-treatment selected subset is descriptive, not primary. The supplied records therefore directly contradict the bounded conclusion rather than merely failing to supply evidence.",
+  "decisive_paragraph_ids": [
+   "p-17f1c229d4750c1a",
+   "p-c4586fefe3730481",
+   "p-1e492c1012f76c04",
+   "p-133d43bb12fe928f",
+   "p-0870ec6449f63182"
+  ],
+  "alternatives": [],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-c4586fefe3730481",
+    "description": "The sponsor-conclusion document (p-17f1c229d4750c1a) says the prespecified treated analysis showed 80%, while the supplied record paragraphs (p-c4586fefe3730481, p-1e492c1012f76c04) state that 80% is a post-treatment selected subset and the prespecified treated-set result is 50% (140/280)."
+   },
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-30738a33848a20d1",
+    "description": "The paraphrase adds a standalone 'must' requirement that the analysis population, endpoint and timepoint 'must support the actual claim,' and glosses prespecification as relevant but not validity-establishing; neither formulation is stated in the supplied 21 CFR 860.7(e) excerpt in those terms."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "The first clause accurately reflects 21 CFR 860.7(e)(1)'s clinically-significant-results-in-a-significant-portion-of-the-target-population standard, but the paraphrase then overstates it as a freestanding 'must' that the analysis population, endpoint and timepoint support the actual claim; 860.7(e) instead frames effectiveness through valid scientific evidence for intended uses and conditions of use, with well-controlled investigations as the principal evidence under (e)(2) and protocol/report essentials in (f). The statement that prespecification is 'relevant but does not by itself establish validity' is an added gloss not explicit in the supplied excerpt."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060829-jyQRthD7a2apYgM3LQ8O",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1691,
+    "completion_tokens": 691,
+    "total_tokens": 2382,
+    "cost": "0.0093704",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0093704",
+      "upstream_inference_prompt_cost": "0.0024604",
+      "upstream_inference_completions_cost": "0.00691"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 98,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-ec407a45a93d9b263d34\",\"disposition\":\"inadequate\",\"summary\":\"The submitted comparison does not adequately support the sponsor's bounded conclusion of functional comparability for the named mechanistic attributes. Although three pivotal-process and three commercial-process lots passed routine release specifications, the acknowledged afucosylation shift was not connected to Fc-mediated effector function through side-by-side functional characterization or an accumulated-knowledge argument.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that routine release comparisons of three pivotal-process and three commercial-process lots support commercial-to-pivotal drug-substance comparability for the named mechanistic attributes and functional assays, despite an acknowledged afucosylation shift.\",\"issue\":\"The evidence is inadequate to bridge the afucosylation difference to the Fc-mediated effector mechanism: passing release specifications alone does not establish the asserted functional comparability.\",\"basis\":\"Afucosylation is relevant to the stated mechanism, yet the supplied report provides no side-by-side Fc-function characterization and no accumulated-knowledge argument linking the observed shift to function across representative lots. The records therefore do not support the bounded mechanistic conclusion, though they do not establish an adverse functional effect or patient harm.\",\"resolution\":\"Provide representative side-by-side Fc-function characterization addressing the afucosylation shift, or a substantiated accumulated-knowledge argument that connects the shift to the named functional attributes, and reconcile the bounded comparability conclusion with those results.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"}]}]}"
+      }
+    }
+  ]
+}

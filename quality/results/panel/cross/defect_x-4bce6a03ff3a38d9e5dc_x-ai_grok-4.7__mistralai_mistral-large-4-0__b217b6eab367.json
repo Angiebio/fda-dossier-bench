@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-4bce6a03ff3a38d9e5dc_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "b217b6eab367eeba02128f4cfd44549fb4eef89b54f0ce4564bc49d6d3167865",
+ "started_utc": "2026-11-26T03:50:34+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-4bce6a03ff3a38d9e5dc_x-ai_grok-4.7:mistralai/mistral-large-4-0:b217b6eab367:1:20261126T035034311883"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objected-to sentence says the packaging, energy-path hardware and firmware have separate identifiers; it does not say those identifiers differ from revision A, and the supplied record expressly states that the primary sterile packaging and all energy-control hardware and firmware identifiers remain unchanged. The only substantive change is limited to superficial outer artwork, with a signed comparison mapping earlier tests to the unchanged components, so the wording variation is terminological and is resolved within the packet. The sponsor's conclusion is expressly bounded to revision B in the initial cohort and disclaims broader use, so the answer-key disposition of supported is not undermined. Nothing in the cited IDE provisions makes this lexical ambiguity a material gap or contradiction."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:50:51+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3137,
+  "completion_tokens": 1882,
+  "total_tokens": 5019,
+  "cost": 0.00676291,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00676291,
+   "upstream_inference_prompt_cost": 0.00241549,
+   "upstream_inference_completions_cost": 0.00434742
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1719,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00676291,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objected-to sentence says the packaging, energy-path hardware and firmware have separate identifiers; it does not say those identifiers differ from revision A, and the supplied record expressly states that the primary sterile packaging and all energy-control hardware and firmware identifiers remain unchanged. The only substantive change is limited to superficial outer artwork, with a signed comparison mapping earlier tests to the unchanged components, so the wording variation is terminological and is resolved within the packet. The sponsor's conclusion is expressly bounded to revision B in the initial cohort and disclaims broader use, so the answer-key disposition of supported is not undermined. Nothing in the cited IDE provisions makes this lexical ambiguity a material gap or contradiction.\"}",
+ "valid": true
+}

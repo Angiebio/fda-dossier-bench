@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059590-exY2xCexThWCcjR2ezZL",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2611,
+    "completion_tokens": 550,
+    "total_tokens": 3161,
+    "cost": "0.042888",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.042888",
+      "upstream_inference_prompt_cost": "0.020888",
+      "upstream_inference_completions_cost": "0.022"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-88001c3abc5c820403d9\",\"disposition\":\"supported\",\"summary\":\"On the supplied records, the sponsor's bounded comparability conclusion is supported. The context states that an afucosylation shift relevant to the Fc-mediated mechanism requires evidence connecting the shift to function across representative lots, and that a release pass alone would not suffice. The submitted report goes beyond release testing: it compares three pivotal-process and three commercial-process lots identified as representative, using extended characterization and side-by-side Fc-function, binding and potency assays, with functional results for the afucosylation shift falling within prespecified comparability ranges. The sponsor's conclusion is limited to the studied drug-substance attributes and assays and does not extend to a new presentation, all quality differences or all safety outcomes. This assessment is confined to the bounded conclusion and the supplied packet; underlying data were not provided for independent verification, and no prediction of a regulatory decision is made.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

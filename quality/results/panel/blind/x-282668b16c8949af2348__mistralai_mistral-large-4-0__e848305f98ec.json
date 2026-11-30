@@ -1,0 +1,87 @@
+{
+ "stage": "blind",
+ "item": "x-282668b16c8949af2348",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "e848305f98ec805918060ba4fe52d0e8020e06663686e22858e6fda8bb0baa61",
+ "started_utc": "2026-11-25T22:26:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-282668b16c8949af2348:mistralai/mistral-large-4-0:e848305f98ec:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:27:42+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11239,
+  "completion_tokens": 7887,
+  "total_tokens": 19126,
+  "cost": 0.026873,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.026873,
+   "upstream_inference_prompt_cost": 0.00865403,
+   "upstream_inference_completions_cost": 0.01821897
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6888,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.026873,
+ "content": "```json\n{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.92,\n  \"decisive_reason\": \"The operative prespecified SAP is a fixed sequence testing H1 first at two-sided alpha 0.05, and H1's p=0.060 fails that gate. Under the FDA 2022 multiple-endpoints guidance's fixed-sequence method, once an early test in the sequence fails, the remaining endpoints cannot be declared statistically significant regardless of how small their nominal p-values are (the guidance's own example: first endpoint p=0.59, second p=0.001, yet the second is not significant), and ignoring the failed gate 'recreates the multiplicity problem.' The supplied records therefore affirmatively contradict the sponsor's conclusion that H2 is confirmatory under the operative procedure: H2's nominal p=0.010 confers no confirmatory status once the prespecified gate breaks.\",\n  \"decisive_paragraph_ids\": [\"p-28a20588e61cb617\", \"p-11c92f993f003ec7\", \"p-dce5e38042c49a56\", \"p-7fa7297d0fe8380c\", \"p-fe890cbefea1fa10\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"If p-28a20588e61cb617 ('Success on either can support the endpoint-specific claim') were the operative design — an any-one-suffices primary family — then H2's p=0.010 would clear a Bonferroni split (alpha/2=0.025) or the first Holm step, supporting an H2-specific confirmatory claim. This reading is weak because three paragraphs, including the sponsor's own conclusion document, identify the fixed-sequence SAP as operative, and the sponsor's conclusion is expressly bounded to 'the operative prespecified procedure.'\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"unable_to_assess\",\n      \"argument\": \"The packet describes the design both as any-one-suffices (p-28a20588e61cb617) and as a fixed-sequence gate (p-11c92f993f003ec7, p-dce5e38042c49a56), so one could argue the operative procedure is ambiguous. This is weak because the 'operative SAP' fixed-sequence description appears consistently in the submitted record, the study-context paragraph, and the sponsor conclusion document, and the sponsor's own conclusion rests on that procedure.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"internal_inconsistency\",\n      \"paragraph_id\": \"p-28a20588e61cb617\",\n      \"description\": \"States 'Success on either can support the endpoint-specific claim,' describing an any-one-suffices primary family (which under the guidance would require family-level Type I error control), which contradicts the fixed-sequence SAP stated for the same trial in p-11c92f993f003ec7 and p-dce5e38042c49a56 (H2 confirmatory-testable only after H1 succeeds). The two descriptions cannot both be the operative procedure.\"\n    },\n    {\n      \"type\": \"internal_inconsistency\",\n      \"paragraph_id\": \"p-7fa7297d0fe8380c\",\n      \"description\": \"Within the sponsor-conclusion document itself, the H2 confirmatory claim (p-7fa7297d0fe8380c) sits alongside p-dce5e38042c49a56, which records that the prespecified fixed-sequence gate failed on H1 — the conclusion contradicts the record supplied in the same document.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": false,\n    \"issues\": [\n      \"Modality overstated in p-c86d61988e35c443: 'Confirmatory conclusions must follow the prespecified procedure' upgrades the guidance's 'should' — the source says the multiplicity method 'should be decided upon prospectively' (appendix, p.21) and the SAP 'should not be changed after unmasking' (p.9); 'requires' appears only for the fixed-sequence method's prospective-specification and stopping rule (pp.23-24). The paraphrase's other claims (distinction between any-one-suffices primary endpoints and co-primary endpoints; several described multiplicity strategies; no universal alpha-sum rule, since Bonferroni sums alphas while PAAS uses a product equation and fixed-sequence uses no alpha splitting) are consistent with the supplied excerpts.\"\n    ]\n  }\n}\n```",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.92,
+  "decisive_reason": "The operative prespecified SAP is a fixed sequence testing H1 first at two-sided alpha 0.05, and H1's p=0.060 fails that gate. Under the FDA 2022 multiple-endpoints guidance's fixed-sequence method, once an early test in the sequence fails, the remaining endpoints cannot be declared statistically significant regardless of how small their nominal p-values are (the guidance's own example: first endpoint p=0.59, second p=0.001, yet the second is not significant), and ignoring the failed gate 'recreates the multiplicity problem.' The supplied records therefore affirmatively contradict the sponsor's conclusion that H2 is confirmatory under the operative procedure: H2's nominal p=0.010 confers no confirmatory status once the prespecified gate breaks.",
+  "decisive_paragraph_ids": [
+   "p-28a20588e61cb617",
+   "p-11c92f993f003ec7",
+   "p-dce5e38042c49a56",
+   "p-7fa7297d0fe8380c",
+   "p-fe890cbefea1fa10"
+  ],
+  "alternatives": [
+   {
+    "disposition": "supported",
+    "argument": "If p-28a20588e61cb617 ('Success on either can support the endpoint-specific claim') were the operative design — an any-one-suffices primary family — then H2's p=0.010 would clear a Bonferroni split (alpha/2=0.025) or the first Holm step, supporting an H2-specific confirmatory claim. This reading is weak because three paragraphs, including the sponsor's own conclusion document, identify the fixed-sequence SAP as operative, and the sponsor's conclusion is expressly bounded to 'the operative prespecified procedure.'",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The packet describes the design both as any-one-suffices (p-28a20588e61cb617) and as a fixed-sequence gate (p-11c92f993f003ec7, p-dce5e38042c49a56), so one could argue the operative procedure is ambiguous. This is weak because the 'operative SAP' fixed-sequence description appears consistently in the submitted record, the study-context paragraph, and the sponsor conclusion document, and the sponsor's own conclusion rests on that procedure.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-28a20588e61cb617",
+    "description": "States 'Success on either can support the endpoint-specific claim,' describing an any-one-suffices primary family (which under the guidance would require family-level Type I error control), which contradicts the fixed-sequence SAP stated for the same trial in p-11c92f993f003ec7 and p-dce5e38042c49a56 (H2 confirmatory-testable only after H1 succeeds). The two descriptions cannot both be the operative procedure."
+   },
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-7fa7297d0fe8380c",
+    "description": "Within the sponsor-conclusion document itself, the H2 confirmatory claim (p-7fa7297d0fe8380c) sits alongside p-dce5e38042c49a56, which records that the prespecified fixed-sequence gate failed on H1 — the conclusion contradicts the record supplied in the same document."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "Modality overstated in p-c86d61988e35c443: 'Confirmatory conclusions must follow the prespecified procedure' upgrades the guidance's 'should' — the source says the multiplicity method 'should be decided upon prospectively' (appendix, p.21) and the SAP 'should not be changed after unmasking' (p.9); 'requires' appears only for the fixed-sequence method's prospective-specification and stopping rule (pp.23-24). The paraphrase's other claims (distinction between any-one-suffices primary endpoints and co-primary endpoints; several described multiplicity strategies; no universal alpha-sum rule, since Bonferroni sums alphas while PAAS uses a product equation and fixed-sequence uses no alpha splitting) are consistent with the supplied excerpts."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

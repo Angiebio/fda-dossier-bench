@@ -1,0 +1,24 @@
+{
+  "total_usd_strictly_below": "90",
+  "covers": "All FDA Dossier Bench inference spend: authoring, judges (this panel), smoke checks, evaluation and retries.",
+  "source": "AGENTS.md line 95 ('Existing authorization: strictly below USD 50 total; operational stop USD 45'), from Angela N. Johnson's 16-18 Nov 2026 authorization. Raised to strictly below USD 90 on 25 Nov 2026 (history).",
+  "note_25nov2026": "On 25 Nov 2026 Angela created the capped fda-bench key with a USD 120 provider limit and asked for a quality gate that does not depend on her time. A key limit is not a written authorization, so this file stays at 50 until she raises it. Under 50 the panel may spend only what the six-model run's worst-case commitment leaves.",
+  "history": [
+    {
+      "date": "2026-11-25",
+      "change": "panel_stages_authorized = [blind] (deviation 1); total unchanged at strictly below USD 50"
+    },
+    {
+      "date": "2026-11-25",
+      "change": "total raised from strictly below USD 50 to strictly below USD 90; panel stages audit, judge, cross authorized",
+      "her_words": "Go for it",
+      "in_reply_to": "Flame's message asking her to reply 'raise it to under $90' to run the audit with planted errors, the judging, the cross-examination, repairs and their re-review, then the six-model run (remaining review estimated USD 14-18)."
+    }
+  ],
+  "panel_stages_authorized": [
+    "blind",
+    "audit",
+    "judge",
+    "cross"
+  ]
+}

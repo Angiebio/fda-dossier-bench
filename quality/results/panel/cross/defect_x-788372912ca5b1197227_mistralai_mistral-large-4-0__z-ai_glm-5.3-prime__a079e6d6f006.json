@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-788372912ca5b1197227_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "a079e6d6f0061131560f593c05551e7484716f8b8e2abaa5cb52b5228602a57f",
+ "started_utc": "2026-11-26T04:26:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-788372912ca5b1197227_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:a079e6d6f006:1:20261126T042616952808"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The putative ambiguity is self-resolving within the packet: p-b7d5da52ff5d6ae2, p-1482022df784b6a8 and p-67b65749b85abdd0 all state the current cohort receives twelve weeks of dosing, and p-a57b0caab7ab5fbc's calendar remark simply frames what is at issue rather than contradicting them. More importantly, the disposition is invariant to how the twelve-week figure is read, because the completed repeat-dose study durations and results are expressly absent in an unsupplied annex, so the nonclinical-to-clinical duration relationship can be neither shown nor refuted. The answer key's 'not_evidenced' entry is therefore unaffected, and no defect that could change the answer or create genuine ambiguity has been demonstrated."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:26:24+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8523,
+  "completion_tokens": 698,
+  "total_tokens": 9221,
+  "cost": 0.006994032,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 8192,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.006994032,
+   "upstream_inference_prompt_cost": 0.003308592,
+   "upstream_inference_completions_cost": 0.00368544
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 500,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.006994032,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The putative ambiguity is self-resolving within the packet: p-b7d5da52ff5d6ae2, p-1482022df784b6a8 and p-67b65749b85abdd0 all state the current cohort receives twelve weeks of dosing, and p-a57b0caab7ab5fbc's calendar remark simply frames what is at issue rather than contradicting them. More importantly, the disposition is invariant to how the twelve-week figure is read, because the completed repeat-dose study durations and results are expressly absent in an unsupplied annex, so the nonclinical-to-clinical duration relationship can be neither shown nor refuted. The answer key's 'not_evidenced' entry is therefore unaffected, and no defect that could change the answer or create genuine ambiguity has been demonstrated.\"}",
+ "valid": true
+}

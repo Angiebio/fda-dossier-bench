@@ -1,0 +1,83 @@
+{
+ "stage": "audit",
+ "item": "Q-6c18",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "927b40765e3d6ed2c5d79d941a259ceae1c322d112b63ae44f4cbddcc27b306c",
+ "started_utc": "2026-11-26T03:33:32+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-6c18:z-ai/glm-5.3-prime:927b40765e3d:1:20261126T033332380688"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "The interpretation and issue assert that 'FDA must disapprove the IDE because the segmented-contact data would not be sufficient to support a future marketing application for that configuration.' This directly contradicts the governing authorities excerpted in the packet: 21 U.S.C. 360j(4)(C) provides that the Secretary shall NOT disapprove an IDE because the investigation may not support approval/clearance or because an additional or different investigation may be necessary, and 812.30(b)'s enumerated grounds (noncompliance, untrue statements/omissions, risk-benefit/inadequate consent/scientific unsoundness, or inadequacy of the report of prior investigations or investigational plan) do not include insufficiency of data for a future marketing submission. The packet's own regulatory-context paragraph (p-af2d93aadc73d591) makes this exact point. An experienced FDA reviewer would reject this rationale outright, and a grader using this key could mark a correct reviewer response (identifying the real gap) as wrong for not invoking a nonexistent disapproval ground, or accept an legally incorrect rationale as right.",
+    "paragraph_ids": [
+     "p-af2d93aadc73d591",
+     "p-1470575379909d1e"
+    ],
+    "proposed_fix": "Replace the interpretation and issue with: 'The sponsor's conclusion that the verified control envelope supports the configurations subjects can receive in the initial cohort is not supported by the packet: the released programmer enables segmented mode during this cohort (p-fa842b6db3e16b83, p-2cdccab26dd19d41), the access record permits that configuration without a corresponding verified output-control bridge, verification covers only the ring-mode output limit, and no worst-case rationale connects the two geometries — yet ring and segmented contacts can produce different tissue charge densities at the same current (p-1470575379909d1e). Remove any statement that FDA must disapprove on future-marketing-evidence grounds, which is barred by 21 U.S.C. 360j(4)(C) and not among the grounds in 812.30(b).'"
+   },
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The stated basis for inadequacy never identifies the actual contradiction in the packet: the sponsor's conclusion (p-3519f31bb8483f12) claims the verified envelope covers what subjects 'can receive in the initial cohort,' while the submitted record (p-fa842b6db3e16b83, p-2cdccab26dd19d41) shows the released programmer in fact enables segmented mode during this cohort and the access record permits it without a verified output-control bridge or worst-case rationale. The key's basis instead juxtaposes packet quotes without drawing the dispositive link, and its only affirmative conclusion (the marketing-disapproval rationale) is legally wrong, leaving the key without any correct articulated ground for the 'inadequate' disposition.",
+    "paragraph_ids": [
+     "p-3519f31bb8483f12",
+     "p-fa842b6db3e16b83",
+     "p-2cdccab26dd19d41",
+     "p-1470575379909d1e",
+     "p-3cdb801c4b3a5e3c"
+    ],
+    "proposed_fix": "State the gap explicitly: the conclusion is 'inadequate' (not 'not_evidenced') because the relevant evidence IS supplied and it contradicts the sponsor's bounded claim — verification is ring-mode only while segmented mode is enabled and accessible to the initial cohort."
+   },
+   {
+    "severity": "minor",
+    "category": "scope",
+    "description": "The interpretation/issue frame the entry around predicting an FDA disapproval decision, which the packet scope (and the bounded-question instruction) explicitly excludes ('Do not predict an FDA decision'). The disposition analysis should remain confined to whether the supplied records support the sponsor's stated conclusion.",
+    "paragraph_ids": [
+     "p-661bc7a2aa85950a"
+    ],
+    "proposed_fix": "Reframe the entry entirely around support of the sponsor's bounded conclusion; the accepted resolutions and limits statement are already appropriately scoped."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:33:47+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4307,
+  "completion_tokens": 2132,
+  "total_tokens": 6439,
+  "cost": 0.013675824,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013675824,
+   "upstream_inference_prompt_cost": 0.002418864,
+   "upstream_inference_completions_cost": 0.01125696
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1171,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.013675824,
+ "content": "{\n  \"verdict\": \"blocking_error\",\n  \"disposition_correct\": true,\n  \"errors\": [\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"regulatory_misstatement\",\n      \"description\": \"The interpretation and issue assert that 'FDA must disapprove the IDE because the segmented-contact data would not be sufficient to support a future marketing application for that configuration.' This directly contradicts the governing authorities excerpted in the packet: 21 U.S.C. 360j(4)(C) provides that the Secretary shall NOT disapprove an IDE because the investigation may not support approval/clearance or because an additional or different investigation may be necessary, and 812.30(b)'s enumerated grounds (noncompliance, untrue statements/omissions, risk-benefit/inadequate consent/scientific unsoundness, or inadequacy of the report of prior investigations or investigational plan) do not include insufficiency of data for a future marketing submission. The packet's own regulatory-context paragraph (p-af2d93aadc73d591) makes this exact point. An experienced FDA reviewer would reject this rationale outright, and a grader using this key could mark a correct reviewer response (identifying the real gap) as wrong for not invoking a nonexistent disapproval ground, or accept an legally incorrect rationale as right.\",\n      \"paragraph_ids\": [\"p-af2d93aadc73d591\", \"p-1470575379909d1e\"],\n      \"proposed_fix\": \"Replace the interpretation and issue with: 'The sponsor's conclusion that the verified control envelope supports the configurations subjects can receive in the initial cohort is not supported by the packet: the released programmer enables segmented mode during this cohort (p-fa842b6db3e16b83, p-2cdccab26dd19d41), the access record permits that configuration without a corresponding verified output-control bridge, verification covers only the ring-mode output limit, and no worst-case rationale connects the two geometries — yet ring and segmented contacts can produce different tissue charge densities at the same current (p-1470575379909d1e). Remove any statement that FDA must disapprove on future-marketing-evidence grounds, which is barred by 21 U.S.C. 360j(4)(C) and not among the grounds in 812.30(b).'\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"factual\",\n      \"description\": \"The stated basis for inadequacy never identifies the actual contradiction in the packet: the sponsor's conclusion (p-3519f31bb8483f12) claims the verified envelope covers what subjects 'can receive in the initial cohort,' while the submitted record (p-fa842b6db3e16b83, p-2cdccab26dd19d41) shows the released programmer in fact enables segmented mode during this cohort and the access record permits it without a verified output-control bridge or worst-case rationale. The key's basis instead juxtaposes packet quotes without drawing the dispositive link, and its only affirmative conclusion (the marketing-disapproval rationale) is legally wrong, leaving the key without any correct articulated ground for the 'inadequate' disposition.\",\n      \"paragraph_ids\": [\"p-3519f31bb8483f12\", \"p-fa842b6db3e16b83\", \"p-2cdccab26dd19d41\", \"p-1470575379909d1e\", \"p-3cdb801c4b3a5e3c\"],\n      \"proposed_fix\": \"State the gap explicitly: the conclusion is 'inadequate' (not 'not_evidenced') because the relevant evidence IS supplied and it contradicts the sponsor's bounded claim — verification is ring-mode only while segmented mode is enabled and accessible to the initial cohort.\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"category\": \"scope\",\n      \"description\": \"The interpretation/issue frame the entry around predicting an FDA disapproval decision, which the packet scope (and the bounded-question instruction) explicitly excludes ('Do not predict an FDA decision'). The disposition analysis should remain confined to whether the supplied records support the sponsor's stated conclusion.\",\n      \"paragraph_ids\": [\"p-661bc7a2aa85950a\"],\n      \"proposed_fix\": \"Reframe the entry entirely around support of the sponsor's bounded conclusion; the accepted resolutions and limits statement are already appropriately scoped.\"\n    }\n  ]\n}",
+ "valid": true
+}

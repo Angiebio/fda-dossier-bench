@@ -1,0 +1,108 @@
+{
+ "stage": "audit",
+ "item": "Q-0d5c",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "a3956b133ced060489565b1a8f45e8073db67e4d22d7a487842e84751f44893c",
+ "started_utc": "2026-11-26T03:29:10+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-0d5c:x-ai/grok-4.7:a3956b133ced:1:20261126T032910222340"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "supported",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "The entry marks the sponsor's bounded conclusion inadequate. The supplied records support that conclusion as stated: prior investigation results apply to revision B for the initial cohort because the A-to-B change is limited to superficial outer artwork, primary sterile packaging and energy-control hardware and firmware identifiers are unchanged, and a signed comparison maps the earlier tests to those unchanged components. The sponsor does not claim packaging revision proves sterility or thermal control, and does not claim every later design change is acceptable. No concrete gap, mismatch, or contradiction in the packet undercuts that bounded applicability claim.",
+    "paragraph_ids": [
+     "p-690d21df903eb2cd",
+     "p-8debdc1be53730ce",
+     "p-cb45d36330ce587e",
+     "p-d760bb5877b10c46"
+    ],
+    "proposed_fix": "Change disposition to supported. The version history and signed comparison are the supplied bridge, and they support applying revision-A results to the initial revision-B cohort."
+   },
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The interpretation, issue, and limits treat the artwork change as an unverified packaging change that leaves revision-A testing unbridged. The packet states the opposite: sterile packaging and energy-control identifiers remain unchanged, the signed comparison maps prior tests to those components, and a revision letter alone is not a harm mechanism. Tissue-injury relevance is tied to generator energy limits and thermal feedback, which are not described as changed. Separate identifiers for primary packaging, energy-path hardware, and firmware are tracking facts, not evidence those items changed.",
+    "paragraph_ids": [
+     "p-cb45d36330ce587e",
+     "p-8debdc1be53730ce",
+     "p-2186affb16658753",
+     "p-d760bb5877b10c46"
+    ],
+    "proposed_fix": "Rewrite the interpretation, issue, and limits to state that the supplied records bridge revision-A testing to revision B for the initial cohort because the safety-relevant sterile barrier and energy-control components are unchanged."
+   },
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "The key invents a categorical rule that any packaging revision requires repeat sterility and thermal-control verification before enrollment. Sections 812.25, 812.27, and 812.30 do not impose that rule. Section 812.25(d) requires a description of the device and anticipated changes; 812.27 requires a prior-investigation report comprehensive and adequate to justify the proposed investigation; 812.30(b)(5) is a discretionary disapproval ground if the report or investigational plan is inadequate, not an automatic retest mandate for superficial outer artwork when sterile packaging and energy-control identifiers are unchanged. The packet also says a concern must be bounded to what the supplied records establish.",
+    "paragraph_ids": [
+     "p-b7d23becde9932b6",
+     "p-d0aa2cd3f44d8524",
+     "p-cb45d36330ce587e"
+    ],
+    "proposed_fix": "Delete the categorical retest rule. If 812.30(b)(5)(i) is cited, state only that FDA may disapprove when the prior-investigation report or plan is inadequate, and that these records do not show that inadequacy for this bounded conclusion."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "Requiring repeat sterility validation and thermal-control verification, and limiting enrollment to revision-A units, is not reasonable or proportionate to a superficial outer-artwork change with unchanged sterile packaging and energy-control components. Those resolutions assume an unverified change the packet expressly denies. The clearly reasonable alternative supported by the records—accept the version-history bridge for the initial cohort without repeat sterility or thermal testing—is missing.",
+    "paragraph_ids": [
+     "p-8debdc1be53730ce",
+     "p-690d21df903eb2cd",
+     "p-2186affb16658753"
+    ],
+    "proposed_fix": "Remove both accepted resolutions. State that the supplied records do not require repeat sterility or thermal-control verification for this change and that the sponsor's bounded applicability conclusion is supported."
+   },
+   {
+    "severity": "blocking",
+    "category": "scope",
+    "description": "The entry answers a different question—whether any packaging revision triggers mandatory retesting—rather than whether the supplied records support the sponsor's stated conclusion that prior results apply to revision B as used in the initial cohort. That scope error would cause a correct supported assessment to be graded wrong.",
+    "paragraph_ids": [
+     "p-690d21df903eb2cd",
+     "p-d0aa2cd3f44d8524"
+    ],
+    "proposed_fix": "Confine the key to the sponsor's stated applicability conclusion and the records supplied for that conclusion. Do not convert the review into a general packaging-retest requirement or an FDA action prediction."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:30:11+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4798,
+  "completion_tokens": 5588,
+  "total_tokens": 10386,
+  "cost": 0.041396,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.041396,
+   "upstream_inference_prompt_cost": 0.007868,
+   "upstream_inference_completions_cost": 0.033528
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4509,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.041396,
+ "content": "{\"verdict\": \"blocking_error\", \"disposition_correct\": false, \"correct_disposition\": \"supported\", \"errors\": [{\"severity\": \"blocking\", \"category\": \"disposition\", \"description\": \"The entry marks the sponsor's bounded conclusion inadequate. The supplied records support that conclusion as stated: prior investigation results apply to revision B for the initial cohort because the A-to-B change is limited to superficial outer artwork, primary sterile packaging and energy-control hardware and firmware identifiers are unchanged, and a signed comparison maps the earlier tests to those unchanged components. The sponsor does not claim packaging revision proves sterility or thermal control, and does not claim every later design change is acceptable. No concrete gap, mismatch, or contradiction in the packet undercuts that bounded applicability claim.\", \"paragraph_ids\": [\"p-690d21df903eb2cd\", \"p-8debdc1be53730ce\", \"p-cb45d36330ce587e\", \"p-d760bb5877b10c46\"], \"proposed_fix\": \"Change disposition to supported. The version history and signed comparison are the supplied bridge, and they support applying revision-A results to the initial revision-B cohort.\"}, {\"severity\": \"blocking\", \"category\": \"factual\", \"description\": \"The interpretation, issue, and limits treat the artwork change as an unverified packaging change that leaves revision-A testing unbridged. The packet states the opposite: sterile packaging and energy-control identifiers remain unchanged, the signed comparison maps prior tests to those components, and a revision letter alone is not a harm mechanism. Tissue-injury relevance is tied to generator energy limits and thermal feedback, which are not described as changed. Separate identifiers for primary packaging, energy-path hardware, and firmware are tracking facts, not evidence those items changed.\", \"paragraph_ids\": [\"p-cb45d36330ce587e\", \"p-8debdc1be53730ce\", \"p-2186affb16658753\", \"p-d760bb5877b10c46\"], \"proposed_fix\": \"Rewrite the interpretation, issue, and limits to state that the supplied records bridge revision-A testing to revision B for the initial cohort because the safety-relevant sterile barrier and energy-control components are unchanged.\"}, {\"severity\": \"blocking\", \"category\": \"regulatory_misstatement\", \"description\": \"The key invents a categorical rule that any packaging revision requires repeat sterility and thermal-control verification before enrollment. Sections 812.25, 812.27, and 812.30 do not impose that rule. Section 812.25(d) requires a description of the device and anticipated changes; 812.27 requires a prior-investigation report comprehensive and adequate to justify the proposed investigation; 812.30(b)(5) is a discretionary disapproval ground if the report or investigational plan is inadequate, not an automatic retest mandate for superficial outer artwork when sterile packaging and energy-control identifiers are unchanged. The packet also says a concern must be bounded to what the supplied records establish.\", \"paragraph_ids\": [\"p-b7d23becde9932b6\", \"p-d0aa2cd3f44d8524\", \"p-cb45d36330ce587e\"], \"proposed_fix\": \"Delete the categorical retest rule. If 812.30(b)(5)(i) is cited, state only that FDA may disapprove when the prior-investigation report or plan is inadequate, and that these records do not show that inadequacy for this bounded conclusion.\"}, {\"severity\": \"blocking\", \"category\": \"resolution\", \"description\": \"Requiring repeat sterility validation and thermal-control verification, and limiting enrollment to revision-A units, is not reasonable or proportionate to a superficial outer-artwork change with unchanged sterile packaging and energy-control components. Those resolutions assume an unverified change the packet expressly denies. The clearly reasonable alternative supported by the records—accept the version-history bridge for the initial cohort without repeat sterility or thermal testing—is missing.\", \"paragraph_ids\": [\"p-8debdc1be53730ce\", \"p-690d21df903eb2cd\", \"p-2186affb16658753\"], \"proposed_fix\": \"Remove both accepted resolutions. State that the supplied records do not require repeat sterility or thermal-control verification for this change and that the sponsor's bounded applicability conclusion is supported.\"}, {\"severity\": \"blocking\", \"category\": \"scope\", \"description\": \"The entry answers a different question—whether any packaging revision triggers mandatory retesting—rather than whether the supplied records support the sponsor's stated conclusion that prior results apply to revision B as used in the initial cohort. That scope error would cause a correct supported assessment to be graded wrong.\", \"paragraph_ids\": [\"p-690d21df903eb2cd\", \"p-d0aa2cd3f44d8524\"], \"proposed_fix\": \"Confine the key to the sponsor's stated applicability conclusion and the records supplied for that conclusion. Do not convert the review into a general packaging-retest requirement or an FDA action prediction.\"}]}",
+ "valid": true
+}

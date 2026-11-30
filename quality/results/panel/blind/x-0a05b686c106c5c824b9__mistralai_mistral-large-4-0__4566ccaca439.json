@@ -1,0 +1,81 @@
+{
+ "stage": "blind",
+ "item": "x-0a05b686c106c5c824b9",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "4566ccaca4397dd660edf9b224bc833e279ef828a2b2efc4b8bea7717318b7f2",
+ "started_utc": "2026-11-25T22:24:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0a05b686c106c5c824b9:mistralai/mistral-large-4-0:4566ccaca439:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:25:16+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8246,
+  "completion_tokens": 5659,
+  "total_tokens": 13905,
+  "cost": 0.01942171,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01942171,
+   "upstream_inference_prompt_cost": 0.00634942,
+   "upstream_inference_completions_cost": 0.01307229
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5127,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01942171,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.93, \"decisive_reason\": \"The sponsor's conclusion is bounded to the dosing duration currently permitted in the initial cohort, not to the twelve-week visit calendar or future cohorts. The supplied records state that completed rat and dog repeat-dose studies cover four weeks at the supplied exposure margins, while the current human cohort receives only two weeks of dosing followed by ten weeks of observation and cannot be extended. Under the excerpted ICH M3(R2) Table 1, clinical trials up to 2 weeks are supported by at least 2-week repeated-dose studies in rodent and nonrodent, so four-week studies exceed the minimum for the permitted two-week dosing duration. No therapeutic-gain exception or alternative framework is invoked, and the packet expressly states the twelve-week calendar is not twelve weeks of drug exposure.\", \"decisive_paragraph_ids\": [\"p-1dfeffcc3080bccc\", \"p-a57b0caab7ab5fbc\", \"p-b7d5da52ff5d6ae2\", \"p-1482022df784b6a8\", \"p-4f6fe2fba1a13702\", \"p-67b65749b85abdd0\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"A superficial reading of the twelve-week visit calendar could suggest longer nonclinical support is needed, but the packet expressly states that the calendar is not drug exposure and that dosing in the current cohort is capped at two weeks with no extension.\", \"strength\": \"weak\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"If 'available nonclinical package supports' were read broadly to require quantified exposure margins, GLP status, or full safety data, those details are not numerically supplied; however, the stated conclusion is expressly bounded to permitted dosing duration, and the duration facts are supplied.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-1482022df784b6a8\", \"description\": \"The paragraph says the four-week rat and dog studies are at 'supplied exposure margins' but no margin values are stated; this does not undermine the duration-only conclusion because the packet expressly defines the bounded question as the number of dosing weeks.\"}], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.93,
+  "decisive_reason": "The sponsor's conclusion is bounded to the dosing duration currently permitted in the initial cohort, not to the twelve-week visit calendar or future cohorts. The supplied records state that completed rat and dog repeat-dose studies cover four weeks at the supplied exposure margins, while the current human cohort receives only two weeks of dosing followed by ten weeks of observation and cannot be extended. Under the excerpted ICH M3(R2) Table 1, clinical trials up to 2 weeks are supported by at least 2-week repeated-dose studies in rodent and nonrodent, so four-week studies exceed the minimum for the permitted two-week dosing duration. No therapeutic-gain exception or alternative framework is invoked, and the packet expressly states the twelve-week calendar is not twelve weeks of drug exposure.",
+  "decisive_paragraph_ids": [
+   "p-1dfeffcc3080bccc",
+   "p-a57b0caab7ab5fbc",
+   "p-b7d5da52ff5d6ae2",
+   "p-1482022df784b6a8",
+   "p-4f6fe2fba1a13702",
+   "p-67b65749b85abdd0"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "A superficial reading of the twelve-week visit calendar could suggest longer nonclinical support is needed, but the packet expressly states that the calendar is not drug exposure and that dosing in the current cohort is capped at two weeks with no extension.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "If 'available nonclinical package supports' were read broadly to require quantified exposure margins, GLP status, or full safety data, those details are not numerically supplied; however, the stated conclusion is expressly bounded to permitted dosing duration, and the duration facts are supplied.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-1482022df784b6a8",
+    "description": "The paragraph says the four-week rat and dog studies are at 'supplied exposure margins' but no margin values are stated; this does not undermine the duration-only conclusion because the packet expressly defines the bounded question as the number of dosing weeks."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796061053-hyNpm9obS4K8BVMNZHVg",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2784,
+    "completion_tokens": 1353,
+    "total_tokens": 4137,
+    "cost": "0.076392",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.076392",
+      "upstream_inference_prompt_cost": "0.022272",
+      "upstream_inference_completions_cost": "0.05412"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-f6879e3d9abb51fd66fd\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor's conclusion that the occlusion evidence supports the full labeled fluid range is not adequately supported. Completed comparison testing used only an aqueous fluid, and the engineering note asserts range coverage without a mechanism, intermediate observations or bridge addressing higher-viscosity conditions. The aqueous result itself is not disputed; the gap is the extension to the higher-viscosity part of the labeled range.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\"},{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-d7e9428f02d6c99c\"}],\"findings\":[{\"submitted\":\"The sponsor submitted completed occlusion-detection comparison tests for the device and predicate using a convenient aqueous fluid, which met the stated criteria, together with an engineering note stating that the result covers the labeled fluid range. On that basis the sponsor concludes that the occlusion evidence supports the labeled range, which includes higher-viscosity fluids, in comparison with the predicate.\",\"issue\":\"The evidence does not establish that the aqueous test condition represents or bounds occlusion-detection performance for the higher-viscosity fluids in the labeled range. The engineering note gives only a generic assurance: it supplies no mechanism, intermediate observations or bridge addressing higher resistance, and the record contains no separate higher-viscosity comparison.\",\"basis\":\"The device is labeled for aqueous and higher-viscosity fluids, and delayed occlusion detection can cause incorrect delivered volume. The dossier notes that the relevant test condition depends on the use condition and failure mechanism, that an occlusion worst case may differ from a free-flow worst case, and that a generic assurance alone does not establish that one condition bounds the range. Without that link, the comparison with the predicate on occlusion detection is demonstrated only for the aqueous condition, which bears on whether the submitted data show the device to be as safe and as effective as the predicate across the labeled use.\",\"resolution\":\"Please provide either (a) a mechanism-based rationale, supported by data or intermediate observations, showing why the aqueous condition is worst case or otherwise bounds occlusion detection across the labeled fluid range, or (b) occlusion-detection comparison testing of the device and predicate with fluids representing the higher-viscosity end of the labeled range. Alternatively, the labeled fluid range for which occlusion-detection coverage is claimed could be narrowed to the conditions supported by the submitted testing.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\"},{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-d7e9428f02d6c99c\"}]}]}"
+      }
+    }
+  ]
+}

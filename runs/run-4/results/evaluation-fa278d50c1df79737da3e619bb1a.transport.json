@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057408-Cw1dBIk5LfEge0WlNLpj",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1740,
+    "completion_tokens": 787,
+    "total_tokens": 2527,
+    "cost": "0.0104284",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0104284",
+      "upstream_inference_prompt_cost": "0.0025584",
+      "upstream_inference_completions_cost": "0.00787"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 142,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-282668b16c8949af2348\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor’s conclusion that H2 demonstrated a confirmatory statistically significant effect is not supported by the operative fixed-sequence procedure. H1 had to succeed before confirmatory testing of H2 was permitted, but H1 yielded p=0.060 and therefore failed the gate. H2’s nominal p=0.010 cannot independently establish confirmatory significance under that procedure. This does not establish that the drug has no effect on H2.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"},{\"document_id\":\"d-96e64760a354ba36\",\"paragraph_id\":\"p-c86d61988e35c443\"}],\"findings\":[{\"submitted\":\"The sponsor claims confirmatory statistical significance for H2 under the prespecified procedure based on its nominal p=0.010, while not claiming H1 positive.\",\"issue\":\"The claim bypasses the failed prespecified gate: H1 p=0.060 did not succeed at the two-sided 0.05 familywise level, so the fixed sequence did not permit confirmatory testing of H2.\",\"basis\":\"The operative SAP, fixed before unblinding, required H1 success before H2 could be tested confirmatorily. A nominal p-value alone does not authorize a confirmatory claim, and the submitted record provides no alternative prespecified multiplicity procedure supporting H2.\",\"resolution\":\"Withdraw or revise the conclusion so that H2 is described only as a nominal, nonconfirmatory result under the operative procedure. Do not characterize H2 as confirmatorily significant unless a valid prospectively specified basis permitting that claim is supplied; do not interpret the failed H1 gate as evidence of no H2 effect.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"},{\"document_id\":\"d-96e64760a354ba36\",\"paragraph_id\":\"p-c86d61988e35c443\"}]}]}"
+      }
+    }
+  ]
+}

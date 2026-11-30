@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058900-qUKDSiBpIJEZCS0i4OQd",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1716,
+    "completion_tokens": 1058,
+    "total_tokens": 2774,
+    "cost": "0.00558201",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00558201",
+      "upstream_inference_prompt_cost": "0.00105906",
+      "upstream_inference_completions_cost": "0.00452295"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 249,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-525de2f0a5aff3961c38\",\"disposition\":\"supported\",\"summary\":\"The bounded conclusion is supported by the supplied records. The sponsor claims that the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response and proposes it as primary effectiveness support rather than a descriptive subset result (d-9e08123cd3b70b40, p-17f1c229d4750c1a). The submitted record reports 224 responders among 280 treated participants at twelve months, or 80 percent, under the prespecified analysis and outcome-handling rule, with the safety table separately covering all 300 attempted procedures and subject disposition accounting for the differing sets (d-a29454f1ae463893, p-1e492c1012f76c04; repeated at d-9e08123cd3b70b40, p-c4586fefe3730481). The arithmetic matches the named claim (224/280 = 80 percent). The study context prespecifies safety as all 300 attempted procedures and effectiveness as the 280 treated participants at twelve months, with different denominators serving different prespecified purposes (d-593e508a99d1cb87, p-0870ec6449f63182), and defines the primary endpoint as the twelve-month responder proportion in the treated analysis set with outcome handling fixed before unblinding and any later recovery-selected subset labeled descriptive (d-593e508a99d1cb87, p-133d43bb12fe928f). The cited figure therefore comes from the analysis population, endpoint and timepoint the claim names, is not borrowed from a post-treatment outcome-selected subgroup, and the differing safety denominator is expected rather than a silent substitution. Consistent with the authority paraphrase that effectiveness evidence should come from the named analysis population, endpoint and timepoint (d-278bdd84cd9fe64b, p-30738a33848a20d1), the bounded conclusion is witnessed as stated. This assessment is limited to the supplied packet and does not address overall application completeness, the sufficiency of the evidence for an approval decision, or any prediction of an FDA outcome.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-c4586fefe3730481\"},{\"document_id\":\"d-278bdd84cd9fe64b\",\"paragraph_id\":\"p-30738a33848a20d1\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

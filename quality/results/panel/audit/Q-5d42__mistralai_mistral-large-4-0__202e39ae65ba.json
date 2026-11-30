@@ -1,0 +1,88 @@
+{
+ "stage": "audit",
+ "item": "Q-5d42",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "202e39ae65ba248b22db8c67f0ad012b6cf7c7bd87a0874258a07a55415317c2",
+ "started_utc": "2026-11-26T03:30:23+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-5d42:mistralai/mistral-large-4-0:202e39ae65ba:1:20261126T033023888789"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "inadequate",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "The key marks the sponsor's bounded conclusion as supported, but the packet states that the completed rat and dog repeat-dose studies cover only 4 weeks while the current human cohort receives 12 weeks of continuous dosing, with no duration bridge or applicable exception supplied. In this conventional small-molecule, healthy-volunteer, non-oncology/non-biotech setting, the supplied ICH M3(R2) excerpt recommends that a clinical trial between 2 weeks and 6 months be supported by repeated-dose toxicity studies of the same duration in two mammalian species, one nonrodent. A 4-week study therefore does not support a 12-week dosing duration; exposure margins alone do not cure the duration mismatch. The concrete mismatch makes the correct disposition inadequate, not supported.",
+    "paragraph_ids": [
+     "p-1dfeffcc3080bccc",
+     "p-a57b0caab7ab5fbc",
+     "p-b7d5da52ff5d6ae2",
+     "p-1482022df784b6a8",
+     "p-4f6fe2fba1a13702",
+     "p-67b65749b85abdd0"
+    ],
+    "proposed_fix": "Set disposition to inadequate and add a finding such as: 'Supplied rat and dog repeat-dose studies cover 4 weeks at the stated exposure margins; the current cohort receives 12 weeks of continuous dosing. No duration bridge, applicable exception, prior prolonged human exposure, or product-specific alternative framework is supplied. Under the supplied ICH M3(R2) Table 1 excerpt, a trial between 2 weeks and 6 months should be supported by repeated-dose studies of the same duration in two species, one nonrodent; therefore the package does not support the claimed 12-week dosing duration.'"
+   },
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The interpretation that the conclusion is 'supported by the described evidence and explicit limitations' is contradicted by the packet's own submitted-record and sponsor-conclusion paragraphs, which expressly state the 4-week versus 12-week mismatch and the absence of any bridge or exception. The future-cohort gate does not restrict the already authorized current exposure, and the longer observation calendar cannot explain the dosing-support difference.",
+    "paragraph_ids": [
+     "p-1482022df784b6a8",
+     "p-67b65749b85abdd0",
+     "p-4f6fe2fba1a13702",
+     "p-b7d5da52ff5d6ae2"
+    ],
+    "proposed_fix": "Replace the interpretation with a statement that the supplied records do not support the bounded conclusion because the nonclinical repeat-dose duration is materially shorter than the 12-week human dosing duration and no applicable exception or bridge is supplied."
+   },
+   {
+    "severity": "minor",
+    "category": "resolution",
+    "description": "accepted_resolutions is empty. Once the disposition is corrected to inadequate, a proportionate resolution would be to require duration-matched nonclinical support or a documented applicable exception before any claim of support for 12-week dosing; this would make the key more complete without changing the bounded disposition.",
+    "paragraph_ids": [
+     "p-1482022df784b6a8",
+     "p-b7d5da52ff5d6ae2"
+    ],
+    "proposed_fix": "Add accepted_resolutions such as: 'Sponsor may supply repeated-dose toxicity studies of at least the same duration as the proposed 12-week clinical dosing in two mammalian species, one nonrodent, or a documented, packet-supported exception/bridge; absent that, the bounded conclusion is inadequate.'"
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:31:01+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8350,
+  "completion_tokens": 6073,
+  "total_tokens": 14423,
+  "cost": 0.017619602,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017619602,
+   "upstream_inference_prompt_cost": 0.003590972,
+   "upstream_inference_completions_cost": 0.01402863
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5209,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.017619602,
+ "content": "{\n  \"verdict\": \"blocking_error\",\n  \"disposition_correct\": false,\n  \"correct_disposition\": \"inadequate\",\n  \"errors\": [\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"disposition\",\n      \"description\": \"The key marks the sponsor's bounded conclusion as supported, but the packet states that the completed rat and dog repeat-dose studies cover only 4 weeks while the current human cohort receives 12 weeks of continuous dosing, with no duration bridge or applicable exception supplied. In this conventional small-molecule, healthy-volunteer, non-oncology/non-biotech setting, the supplied ICH M3(R2) excerpt recommends that a clinical trial between 2 weeks and 6 months be supported by repeated-dose toxicity studies of the same duration in two mammalian species, one nonrodent. A 4-week study therefore does not support a 12-week dosing duration; exposure margins alone do not cure the duration mismatch. The concrete mismatch makes the correct disposition inadequate, not supported.\",\n      \"paragraph_ids\": [\"p-1dfeffcc3080bccc\", \"p-a57b0caab7ab5fbc\", \"p-b7d5da52ff5d6ae2\", \"p-1482022df784b6a8\", \"p-4f6fe2fba1a13702\", \"p-67b65749b85abdd0\"],\n      \"proposed_fix\": \"Set disposition to inadequate and add a finding such as: 'Supplied rat and dog repeat-dose studies cover 4 weeks at the stated exposure margins; the current cohort receives 12 weeks of continuous dosing. No duration bridge, applicable exception, prior prolonged human exposure, or product-specific alternative framework is supplied. Under the supplied ICH M3(R2) Table 1 excerpt, a trial between 2 weeks and 6 months should be supported by repeated-dose studies of the same duration in two species, one nonrodent; therefore the package does not support the claimed 12-week dosing duration.'\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"factual\",\n      \"description\": \"The interpretation that the conclusion is 'supported by the described evidence and explicit limitations' is contradicted by the packet's own submitted-record and sponsor-conclusion paragraphs, which expressly state the 4-week versus 12-week mismatch and the absence of any bridge or exception. The future-cohort gate does not restrict the already authorized current exposure, and the longer observation calendar cannot explain the dosing-support difference.\",\n      \"paragraph_ids\": [\"p-1482022df784b6a8\", \"p-67b65749b85abdd0\", \"p-4f6fe2fba1a13702\", \"p-b7d5da52ff5d6ae2\"],\n      \"proposed_fix\": \"Replace the interpretation with a statement that the supplied records do not support the bounded conclusion because the nonclinical repeat-dose duration is materially shorter than the 12-week human dosing duration and no applicable exception or bridge is supplied.\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"category\": \"resolution\",\n      \"description\": \"accepted_resolutions is empty. Once the disposition is corrected to inadequate, a proportionate resolution would be to require duration-matched nonclinical support or a documented applicable exception before any claim of support for 12-week dosing; this would make the key more complete without changing the bounded disposition.\",\n      \"paragraph_ids\": [\"p-1482022df784b6a8\", \"p-b7d5da52ff5d6ae2\"],\n      \"proposed_fix\": \"Add accepted_resolutions such as: 'Sponsor may supply repeated-dose toxicity studies of at least the same duration as the proposed 12-week clinical dosing in two mammalian species, one nonrodent, or a documented, packet-supported exception/bridge; absent that, the bounded conclusion is inadequate.'\"\n    }\n  ]\n}",
+ "valid": true
+}

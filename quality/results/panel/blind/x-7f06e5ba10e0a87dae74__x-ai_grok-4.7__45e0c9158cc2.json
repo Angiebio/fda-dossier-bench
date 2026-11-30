@@ -1,0 +1,73 @@
+{
+ "stage": "blind",
+ "item": "x-7f06e5ba10e0a87dae74",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "45e0c9158cc2d2ab39f4d3792ea85d8756ae5223313f3b52608e89f06ebcabf4",
+ "started_utc": "2026-11-25T22:33:15+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-7f06e5ba10e0a87dae74:x-ai/grok-4.7:45e0c9158cc2:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:34:54+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8355,
+  "completion_tokens": 7930,
+  "total_tokens": 16285,
+  "cost": 0.062562,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.062562,
+   "upstream_inference_prompt_cost": 0.014982,
+   "upstream_inference_completions_cost": 0.04758
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7538,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.062562,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.82, \"decisive_reason\": \"The sponsor's conclusion is limited to storage and preparation currently allowed, expressly includes the 24-hour room-temperature infusion-bag hold, and disclaims an unconditional twelve-month shelf life. The records state six-month refrigerated CC-A coverage with dispensing restricted to supported lot age and extensions gated on results obtained before use, plus a bag study under the intended dilution, bag, and room-temperature condition through 24 hours with passing results. Those condition-matched statements support the bounded claim; 21 CFR 312.23(a)(7) and the Phase 1 guidance tie stability data to the planned duration and permit preliminary information rather than a full twelve-month series. No visible mismatch or contradiction defeats that limited conclusion.\", \"decisive_paragraph_ids\": [\"p-8147fc330317bfed\", \"p-42ca85f0098f8e52\", \"p-cf03b4a8305c0b8f\", \"p-dbccba309bb5e10e\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"A skeptical reading could treat bare 'passing results,' without acceptance criteria, tested attributes, or tables, as too conclusory to support a parenteral hold, and could treat the twelve-month study calendar versus six-month data as a duration gap if the staged-use limits are only asserted.\", \"strength\": \"moderate\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"If the narrative outcomes are treated as claims rather than evidence, p-e21dcaff93422cc8's statement that unavailable results are not imported would leave the data needed to decide the conclusion absent.\", \"strength\": \"weak\"}], \"packet_defects\": [], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.82,
+  "decisive_reason": "The sponsor's conclusion is limited to storage and preparation currently allowed, expressly includes the 24-hour room-temperature infusion-bag hold, and disclaims an unconditional twelve-month shelf life. The records state six-month refrigerated CC-A coverage with dispensing restricted to supported lot age and extensions gated on results obtained before use, plus a bag study under the intended dilution, bag, and room-temperature condition through 24 hours with passing results. Those condition-matched statements support the bounded claim; 21 CFR 312.23(a)(7) and the Phase 1 guidance tie stability data to the planned duration and permit preliminary information rather than a full twelve-month series. No visible mismatch or contradiction defeats that limited conclusion.",
+  "decisive_paragraph_ids": [
+   "p-8147fc330317bfed",
+   "p-42ca85f0098f8e52",
+   "p-cf03b4a8305c0b8f",
+   "p-dbccba309bb5e10e"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "A skeptical reading could treat bare 'passing results,' without acceptance criteria, tested attributes, or tables, as too conclusory to support a parenteral hold, and could treat the twelve-month study calendar versus six-month data as a duration gap if the staged-use limits are only asserted.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "If the narrative outcomes are treated as claims rather than evidence, p-e21dcaff93422cc8's statement that unavailable results are not imported would leave the data needed to decide the conclusion absent.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

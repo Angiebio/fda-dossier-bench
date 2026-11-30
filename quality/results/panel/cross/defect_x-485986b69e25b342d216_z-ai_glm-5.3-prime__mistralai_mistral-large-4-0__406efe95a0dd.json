@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-485986b69e25b342d216_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "406efe95a0dd6f3f14b0c20f96fb0502137166a7d9200543eccc7764a2781930",
+ "started_utc": "2026-11-26T04:25:14+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-485986b69e25b342d216_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:406efe95a0dd:1:20261126T042514900324"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The sponsor's conclusion is a single bounded claim: the 5 mL preparation will deliver the 50 mg free-base protocol dose (which is within the 55 mg free-base support ceiling). Its truth turns entirely on the stock-strength basis, which the packet twice states was not supplied: if 10 mg/mL is free base, 5 mL delivers 50 mg free base and the claim holds; if 10 mg/mL is salt mass, 5 mL delivers 50 mg salt = 40 mg free base, so the protocol dose is not delivered even though the ceiling is met. Because the decisive datum is explicitly absent and the outcome differs under the two possible bases, support can be neither shown nor refuted, which is exactly not_evidenced. The objection's observation that the ceiling sub-part holds under either basis does not make the conclusion internally ambiguous or the packet unassessable, because the operative assertion is delivery of the protocol dose, not merely staying under the ceiling; the missing element is precisely identified, so this is absent evidence, not a packet defect warranting unable_to_assess."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:25:50+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11805,
+  "completion_tokens": 2552,
+  "total_tokens": 14357,
+  "cost": 0.007179018,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11264,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.007179018,
+   "upstream_inference_prompt_cost": 0.001283898,
+   "upstream_inference_completions_cost": 0.00589512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2297,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.007179018,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The sponsor's conclusion is a single bounded claim: the 5 mL preparation will deliver the 50 mg free-base protocol dose (which is within the 55 mg free-base support ceiling). Its truth turns entirely on the stock-strength basis, which the packet twice states was not supplied: if 10 mg/mL is free base, 5 mL delivers 50 mg free base and the claim holds; if 10 mg/mL is salt mass, 5 mL delivers 50 mg salt = 40 mg free base, so the protocol dose is not delivered even though the ceiling is met. Because the decisive datum is explicitly absent and the outcome differs under the two possible bases, support can be neither shown nor refuted, which is exactly not_evidenced. The objection's observation that the ceiling sub-part holds under either basis does not make the conclusion internally ambiguous or the packet unassessable, because the operative assertion is delivery of the protocol dose, not merely staying under the ceiling; the missing element is precisely identified, so this is absent evidence, not a packet defect warranting unable_to_assess.\"}",
+ "valid": true
+}

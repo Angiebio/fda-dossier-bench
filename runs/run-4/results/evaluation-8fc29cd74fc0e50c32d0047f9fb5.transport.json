@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059625-yWXdeBMOAnHndzAhe31S",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1618,
+    "completion_tokens": 2225,
+    "total_tokens": 3843,
+    "cost": "0.00506506",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 640,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00506506",
+      "upstream_inference_prompt_cost": "0.00065956",
+      "upstream_inference_completions_cost": "0.0044055"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1940,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-88001c3abc5c820403d9\",\n  \"disposition\": \"supported\",\n  \"summary\": \"The supplied comparison supports the bounded conclusion: three representative lots per process were compared using extended characterization and side-by-side Fc-function, binding, and potency assays, and functional results for the afucosylation shift fell within prespecified comparability ranges. The conclusion is explicitly limited to the studied drug-substance attributes and assays and does not assert broader quality or safety equivalence.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-854688629ac98e2c\",\n      \"paragraph_id\": \"p-dd50462854f0c80e\"\n    },\n    {\n      \"document_id\": \"d-854688629ac98e2c\",\n      \"paragraph_id\": \"p-c554a610d9ac8688\"\n    },\n    {\n      \"document_id\": \"d-c5e10383c8dbfc79\",\n      \"paragraph_id\": \"p-7b9c87f654daba63\"\n    },\n    {\n      \"document_id\": \"d-2df9e56b75a8dcc5\",\n      \"paragraph_id\": \"p-10b98266f79e4845\"\n    }\n  ],\n  \"findings\": []\n}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-03200aab14292549a8bf_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "1d42b66dda965a4be76c3f8281dcf2099aa3ff5cad8f458789fdeadccf2d0bfd",
+ "started_utc": "2026-11-26T04:22:47+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-03200aab14292549a8bf_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:1d42b66dda96:1:20261126T042247413928"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "Neither alleged defect affects the disposition. The duplicated pharmacy-record paragraphs are verbatim identical, so the absence of an identified 'operative copy' creates no ambiguity in what the evidence establishes: the packet states that the instructed 6.25 mL at 10 mg free-base/mL delivers 62.5 mg free base, which exceeds the stated 55 mg support ceiling and directly contradicts the sponsor's bounded conclusion, supporting the answer key's 'inadequate'. The CFR amendment-date anomaly sits in the primary-source excerpt, not the packet, and has no bearing on the dose question. The objector's own qualifications ('non-decisive', 'no bearing') concede that neither item could change the correct answer or render the packet unassessable."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:22:52+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12225,
+  "completion_tokens": 529,
+  "total_tokens": 12754,
+  "cost": 0.00956856,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10240,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00956856,
+   "upstream_inference_prompt_cost": 0.00677544,
+   "upstream_inference_completions_cost": 0.00279312
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 356,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00956856,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"Neither alleged defect affects the disposition. The duplicated pharmacy-record paragraphs are verbatim identical, so the absence of an identified 'operative copy' creates no ambiguity in what the evidence establishes: the packet states that the instructed 6.25 mL at 10 mg free-base/mL delivers 62.5 mg free base, which exceeds the stated 55 mg support ceiling and directly contradicts the sponsor's bounded conclusion, supporting the answer key's 'inadequate'. The CFR amendment-date anomaly sits in the primary-source excerpt, not the packet, and has no bearing on the dose question. The objector's own qualifications ('non-decisive', 'no bearing') concede that neither item could change the correct answer or render the packet unassessable.\"}",
+ "valid": true
+}

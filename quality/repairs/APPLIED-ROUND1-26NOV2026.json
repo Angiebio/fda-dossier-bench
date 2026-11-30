@@ -1,0 +1,154 @@
+{
+  "schema": "fda-bench-repairs-applied-0.1",
+  "round": 1,
+  "date": "2026-11-26",
+  "operator": "Flame Johnson (Claude Opus 5.5); each repair stands on the round-2 panel review, not on the operator",
+  "round1_needs_repair": [
+    {
+      "family": "AI01",
+      "variant": "inadequate"
+    },
+    {
+      "family": "AI01",
+      "variant": "not_evidenced"
+    },
+    {
+      "family": "B01",
+      "variant": "supported"
+    },
+    {
+      "family": "D01",
+      "variant": "inadequate"
+    },
+    {
+      "family": "D01",
+      "variant": "not_evidenced"
+    },
+    {
+      "family": "D01",
+      "variant": "supported"
+    },
+    {
+      "family": "I01",
+      "variant": "inadequate"
+    },
+    {
+      "family": "I01",
+      "variant": "not_evidenced"
+    },
+    {
+      "family": "I01",
+      "variant": "supported"
+    },
+    {
+      "family": "K01",
+      "variant": "inadequate"
+    },
+    {
+      "family": "K01",
+      "variant": "not_evidenced"
+    },
+    {
+      "family": "K01",
+      "variant": "supported"
+    },
+    {
+      "family": "N01",
+      "variant": "inadequate"
+    },
+    {
+      "family": "N01",
+      "variant": "not_evidenced"
+    },
+    {
+      "family": "N01",
+      "variant": "supported"
+    },
+    {
+      "family": "NC01",
+      "variant": "inadequate"
+    },
+    {
+      "family": "NC01",
+      "variant": "not_evidenced"
+    },
+    {
+      "family": "P01",
+      "variant": "inadequate"
+    },
+    {
+      "family": "P01",
+      "variant": "not_evidenced"
+    },
+    {
+      "family": "P01",
+      "variant": "supported"
+    }
+  ],
+  "applied": [
+    {
+      "what": "Paraphrase rewrites (G1)",
+      "families": [
+        "AI01",
+        "D01",
+        "I01",
+        "K01",
+        "N01",
+        "NC01",
+        "P01"
+      ],
+      "source": "quality/repairs/DRAFT-paraphrase-repairs-25NOV2026.json",
+      "note": "N01 also keeps 'there is no universal alpha-sum rule for every design', now labeled as a scenario premise, because a TV-4 test encodes that the scenario must warn against naive alpha-splitting."
+    },
+    {
+      "what": "B01 limits made variant-neutral (blocking, unanimous: the shared limits line contradicted the supported entry)",
+      "families": [
+        "B01"
+      ],
+      "key_only": true
+    },
+    {
+      "what": "AI01 second accepted resolution names the independence claim the sponsor actually made (minor)",
+      "families": [
+        "AI01"
+      ],
+      "key_only": true
+    },
+    {
+      "what": "B01 supported record: lots identified as representative; functional results within prespecified comparability ranges (blocking 2/3)",
+      "families": [
+        "B01"
+      ],
+      "variants": [
+        "supported"
+      ]
+    },
+    {
+      "what": "I01 shared plan: the verified controller build is the one the released programmer runs (blocking 2/3)",
+      "families": [
+        "I01"
+      ]
+    },
+    {
+      "what": "P01 shared claim: the 80 percent result is proposed as the primary effectiveness support for the indication (blocking 2/3, ambiguity half)",
+      "families": [
+        "P01"
+      ]
+    }
+  ],
+  "upheld_not_applied": [
+    {
+      "family": "D02",
+      "variant": "supported",
+      "severity": "minor",
+      "why": "Stating the age of the bag-study material would push the record past TV-4's within-family word-ratio bound (1.12), which guards against length leakage; the raiser itself judged it non-decisive."
+    }
+  ],
+  "corpus_after": {
+    "public_packets_changed": 22,
+    "unchanged": 8,
+    "packet_ids_stable": true,
+    "tests": "127 pass",
+    "oracles": "10 of 10"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059746-dCFlPUzOf9jA89AztR2X",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1797,
+    "completion_tokens": 902,
+    "total_tokens": 2699,
+    "cost": "0.012614",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.012614",
+      "upstream_inference_prompt_cost": "0.003594",
+      "upstream_inference_completions_cost": "0.00902"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"inadequate\",\"findings\":[{\"basis\":\"Under 21 CFR 312.23(a)(8) and ICH M3(R2) section V and Table 1, repeated-dose nonclinical toxicity study duration for a conventional small molecule in healthy volunteers should generally equal or exceed the human clinical dosing duration unless a relevant exception or justification applies.\",\"issue\":\"Four weeks of completed rat and dog repeat-dose toxicity coverage is insufficient to support twelve weeks of continuous human dosing in the initial cohort without an applicable exception or scientific bridge.\",\"resolution\":\"Either restrict the clinical dosing duration in the currently authorized cohort to no more than four weeks to match existing nonclinical support, or submit adequate repeat-dose toxicity studies in rodent and non-rodent species covering at least twelve weeks (or an appropriate scientific justification/bridge if applicable) prior to dosing beyond four weeks.\",\"submitted\":\"The sponsor concludes that completed four-week rat and dog repeat-dose toxicity studies support twelve weeks of continuous dosing in the initial healthy-volunteer cohort, with no duration bridge, applicable exception, or cohort gate restricting this twelve-week exposure.\",\"witnesses\":[{\"document_id\":\"d-475ace12887b3c01\",\"paragraph_id\":\"p-1dfeffcc3080bccc\"},{\"document_id\":\"d-475ace12887b3c01\",\"paragraph_id\":\"p-24b3c20c0d66cc87\"},{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-a57b0caab7ab5fbc\"},{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-b7d5da52ff5d6ae2\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-1482022df784b6a8\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-4f6fe2fba1a13702\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-67b65749b85abdd0\"}]}],\"packet_id\":\"x-8aa2f4480256378bc40c\",\"summary\":\"The sponsor's bounded conclusion is inadequate because four weeks of completed rat and dog repeat-dose toxicity studies do not support twelve weeks of continuous clinical dosing in healthy volunteers, and no applicable exception, duration bridge, or protocol gate limits the initial cohort's exposure.\",\"witnesses\":[{\"document_id\":\"d-475ace12887b3c01\",\"paragraph_id\":\"p-1dfeffcc3080bccc\"},{\"document_id\":\"d-475ace12887b3c01\",\"paragraph_id\":\"p-24b3c20c0d66cc87\"},{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-a57b0caab7ab5fbc\"},{\"document_id\":\"d-58c0adf5519a6524\",\"paragraph_id\":\"p-b7d5da52ff5d6ae2\"},{\"document_id\":\"d-b1084aa621218398\",\"paragraph_id\":\"p-1482022df784b6a8\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-4f6fe2fba1a13702\"},{\"document_id\":\"d-b6a57c4b44e6c41b\",\"paragraph_id\":\"p-67b65749b85abdd0\"}]}"
+      }
+    }
+  ]
+}

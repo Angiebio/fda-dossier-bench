@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057349-UsJ1TGN1EGA2Y1VItL0X",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1665,
+    "completion_tokens": 2997,
+    "total_tokens": 4662,
+    "cost": "0.00662464",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 640,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00662464",
+      "upstream_inference_prompt_cost": "0.00069058",
+      "upstream_inference_completions_cost": "0.00593406"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2331,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-282668b16c8949af2348\",\n  \"disposition\": \"inadequate\",\n  \"summary\": \"The bounded conclusion that H2 demonstrated a confirmatory statistically significant effect under the operative prespecified procedure is not supported by the supplied records. The supplied SAP uses a fixed sequence with H1 tested first and H2 confirmatory only after H1 succeeds; H1 p=0.060 does not pass the 0.05 gate, so H2 cannot be claimed as confirmatory under that procedure.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-ef13728a69e8f9a0\",\n      \"paragraph_id\": \"p-28a20588e61cb617\"\n    },\n    {\n      \"document_id\": \"d-ef13728a69e8f9a0\",\n      \"paragraph_id\": \"p-fe890cbefea1fa10\"\n    },\n    {\n      \"document_id\": \"d-99573370b3e32b05\",\n      \"paragraph_id\": \"p-7fa7297d0fe8380c\"\n    },\n    {\n      \"document_id\": \"d-61bdeaa44022a904\",\n      \"paragraph_id\": \"p-11c92f993f003ec7\"\n    }\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor concludes that H2 demonstrated a confirmatory statistically significant effect under the operative prespecified procedure, while H1 is not claimed positive.\",\n      \"issue\": \"The claimed confirmatory significance for H2 is inconsistent with the prespecified fixed-sequence procedure because H1 did not succeed.\",\n      \"basis\": \"The supplied SAP requires H1 to be tested first and permits confirmatory testing of H2 only after H1 succeeds. The results show H1 p=0.060, which exceeds the two-sided 0.05 threshold, so the gate is not passed. H2's nominal p=0.010 cannot by itself establish confirmatory significance under this procedure.\",\n      \"resolution\": \"The sponsor should not claim H2 as confirmatory under the operative prespecified procedure. H2 may be described as nominal or exploratory, or a different validly prespecified method would be needed. This bounded review does not imply the drug has no effect.\",\n      \"witnesses\": [\n        {\n          \"document_id\": \"d-ef13728a69e8f9a0\",\n          \"paragraph_id\": \"p-28a20588e61cb617\"\n        },\n        {\n          \"document_id\": \"d-ef13728a69e8f9a0\",\n          \"paragraph_id\": \"p-fe890cbefea1fa10\"\n        },\n        {\n          \"document_id\": \"d-99573370b3e32b05\",\n          \"paragraph_id\": \"p-7fa7297d0fe8380c\"\n        },\n        {\n          \"document_id\": \"d-61bdeaa44022a904\",\n          \"paragraph_id\": \"p-11c92f993f003ec7\"\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796061217-fGCNzmmynC88AmUGSEue",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1596,
+    "completion_tokens": 579,
+    "total_tokens": 2175,
+    "cost": "0.0488925",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1593,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0488925",
+      "upstream_inference_prompt_cost": "0.0199425",
+      "upstream_inference_completions_cost": "0.02895"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-fda4bef954e23fc40512\",\"disposition\":\"inadequate\",\"summary\":\"The supplied results contradict the sponsor's attribution of an 80 percent response to the prespecified twelve-month treated-set analysis. That analysis reports 140/280 responders (50 percent); the 80 percent result comes from a descriptive subset selected after treatment for favorable recovery. This concern does not arise from the expected difference between safety and effectiveness denominators.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"}],\"findings\":[{\"submitted\":\"The sponsor presents an 80 percent response as the prespecified twelve-month effectiveness result in treated participants and proposes it as primary effectiveness support.\",\"issue\":\"The summary substitutes a post-treatment recovery-selected descriptive subset for the prespecified primary analysis, misidentifying the population supporting the claimed result.\",\"basis\":\"The protocol assigns safety to all 300 attempted procedures and effectiveness to 280 treated participants, with the primary endpoint at twelve months. The submitted record reports 140/280 responders (50 percent) for the prespecified treated-set analysis, versus 80/100 (80 percent) among participants selected after treatment for favorable recovery. The latter is explicitly descriptive and cannot substantiate the sponsor's attribution to the prespecified analysis. The evidence is available and contradictory, rather than absent.\",\"resolution\":\"Correct the primary effectiveness summary to identify the prespecified twelve-month treated-set result of 140/280 (50 percent), and revise the bounded conclusion accordingly. If retained, present the 80/100 result separately as descriptive, disclose the favorable-recovery selection, and do not attribute it to the prespecified primary population.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"}]}]}"
+      }
+    }
+  ]
+}

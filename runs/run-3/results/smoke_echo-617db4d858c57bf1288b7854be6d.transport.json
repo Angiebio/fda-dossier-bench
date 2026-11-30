@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796054874-Jgfd35G0amqYJ1wmHp6Z",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 39,
+    "completion_tokens": 55,
+    "total_tokens": 94,
+    "cost": "0.00013464",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00013464",
+      "upstream_inference_prompt_cost": "0.00002574",
+      "upstream_inference_completions_cost": "0.0001089"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 49,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"ok\":true}"
+      }
+    }
+  ]
+}

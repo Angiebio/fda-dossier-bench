@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-2b74df5406dc4887c538_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "70fcffb38761ebaf6ff1fc56feb4b876c6ced7d376dfbd59a7b522cd221bf4c7",
+ "started_utc": "2026-11-26T03:46:41+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-2b74df5406dc4887c538_x-ai_grok-4.7:mistralai/mistral-large-4-0:70fcffb38761:1:20261126T034641336774"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is correct that the packet paraphrase is not verbatim: IMDRF N88 principle 4 says external validation is \"proportionate to risk\" (not \"context and risk\") and uses operative language that training/test sets are maintained \"appropriately independent\" with patient, site, and data-acquisition dependence \"addressed to assure independence.\" The sources also confirm the paraphrase does not convert this into a \"must\"; they are guiding principles. Severity is minor because the answer-key \"inadequate\" disposition does not rest on that paraphrase or on a binding site-separation rule; it rests on the supplied record of an image-level split with 30 patients also in development and no patient-disjoint confirmatory test, which contradicts the sponsor's own independence claim."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:49:39+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10680,
+  "completion_tokens": 12565,
+  "total_tokens": 23245,
+  "cost": 0.0274113,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10240,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0274113,
+   "upstream_inference_prompt_cost": 0.0010248,
+   "upstream_inference_completions_cost": 0.0263865
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12377,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0274113,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is correct that the packet paraphrase is not verbatim: IMDRF N88 principle 4 says external validation is \\\"proportionate to risk\\\" (not \\\"context and risk\\\") and uses operative language that training/test sets are maintained \\\"appropriately independent\\\" with patient, site, and data-acquisition dependence \\\"addressed to assure independence.\\\" The sources also confirm the paraphrase does not convert this into a \\\"must\\\"; they are guiding principles. Severity is minor because the answer-key \\\"inadequate\\\" disposition does not rest on that paraphrase or on a binding site-separation rule; it rests on the supplied record of an image-level split with 30 patients also in development and no patient-disjoint confirmatory test, which contradicts the sponsor's own independence claim.\"}",
+ "valid": true
+}

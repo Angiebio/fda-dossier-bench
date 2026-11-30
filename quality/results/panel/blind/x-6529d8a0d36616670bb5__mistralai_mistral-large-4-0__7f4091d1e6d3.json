@@ -1,0 +1,99 @@
+{
+ "stage": "blind",
+ "item": "x-6529d8a0d36616670bb5",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "7f4091d1e6d34b33b8c824af4f20e6315e79e3e587af2840b9a428b231c8b82a",
+ "started_utc": "2026-11-25T22:32:01+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-6529d8a0d36616670bb5:mistralai/mistral-large-4-0:7f4091d1e6d3:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:33:33+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3908,
+  "completion_tokens": 9150,
+  "total_tokens": 13058,
+  "cost": 0.022016764,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3072,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.022016764,
+   "upstream_inference_prompt_cost": 0.000880264,
+   "upstream_inference_completions_cost": 0.0211365
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8104,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.022016764,
+ "content": "{\"disposition\": \"not_evidenced\", \"confidence\": 0.9, \"decisive_reason\": \"The sponsor's conclusion (p-3519f31bb8483f12) rests on a 'verified control envelope' bounding the configurations subjects can receive in the initial cohort, but the packet expressly states that the access-control annex defining mode permissions 'was not supplied' and that there is 'no verified lockout result or enabled-mode list from which the initial exposure envelope can be established' (p-2cdccab26dd19d41, duplicated at p-fb30a59ccef64ee6). The only verification actually supplied is the ring-contact output limit in the clinical controller build (p-3cdb801c4b3a5e3c), and the packet states that references do not import unavailable results (p-fa842b6db3e16b83). Because the evidence needed to decide the conclusion is explicitly absent, support can be neither shown nor refuted from the supplied records.\", \"decisive_paragraph_ids\": [\"p-3519f31bb8483f12\", \"p-2cdccab26dd19d41\", \"p-fb30a59ccef64ee6\", \"p-3cdb801c4b3a5e3c\", \"p-fa842b6db3e16b83\", \"p-1470575379909d1e\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"The only verification supplied covers the ring-contact output limit, while the conclusion extends to 'the configurations subjects can receive' generally; the mismatch between the verified scope and the claimed envelope is concretely visible in the packet, so one could argue the supplied evidence is inadequate rather than absent.\", \"strength\": \"moderate\"}, {\"disposition\": \"supported\", \"argument\": \"Ring-mode output verification passed in the clinical controller build and the proposal does not demand the segmented configuration for the initial cohort, so if only ring modes are enabled the verified envelope could cover the initial cohort; but the enabled-mode list is absent, so this cannot be confirmed from the packet.\", \"strength\": \"weak\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"The packet is sparse and synthetic, but it is internally explicit about what is and is not supplied, so the bounded question remains assessable.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-fb30a59ccef64ee6\", \"description\": \"Verbatim duplicate of p-2cdccab26dd19d41 placed inside the 'Sponsor conclusion' document, where it sits alongside p-3519f31bb8483f12's claim that the verified envelope supports receivable configurations; the two paragraphs in the same document are in tension (the conclusion asserts verified support while the duplicated paragraph states no verified lockout result or enabled-mode list exists from which the initial exposure envelope can be established).\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-3519f31bb8483f12\", \"description\": \"'Verified control envelope' is undefined; the records identify only the ring-contact output limit as verified (p-3cdb801c4b3a5e3c), leaving unclear whether mode-permission lockout or non-ring configurations are part of the 'verified' envelope the conclusion invokes.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-af2d93aadc73d591\", \"description\": \"The 'Sources:' line lists only the eCFR links for 21 CFR 812.25 and 812.30 (omitting even the 812.27 link it mentions), while the marketing-evidence clause in the same paragraph is grounded in 21 U.S.C. 360j(4)(C), which is supplied among the primary sources but absent from the citation list.\"}], \"authority_check\": {\"faithful\": true, \"issues\": [\"The clause 'a future marketing-evidence concern is not automatically a reason to reject an investigation' faithfully reflects 21 U.S.C. 360j(4)(C) ('the Secretary shall not disapprove an application... because...') with no overstated modality, but that statutory source is omitted from the paragraph's 'Sources:' line, which cites only eCFR 812.25/812.30, creating attribution ambiguity; 812.27 is mentioned but not linked.\", \"No invented requirement: 21 CFR 812.25 (investigational plan incl. risk analysis at (c)), 812.27 (report of prior investigations), and the 812.30(b)(4)-(5) risk/plan disapproval grounds are accurately summarized; 'not automatically a reason to reject' does not overstate the categorical 'shall not disapprove because' (if anything it understates it).\"]}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.9,
+  "decisive_reason": "The sponsor's conclusion (p-3519f31bb8483f12) rests on a 'verified control envelope' bounding the configurations subjects can receive in the initial cohort, but the packet expressly states that the access-control annex defining mode permissions 'was not supplied' and that there is 'no verified lockout result or enabled-mode list from which the initial exposure envelope can be established' (p-2cdccab26dd19d41, duplicated at p-fb30a59ccef64ee6). The only verification actually supplied is the ring-contact output limit in the clinical controller build (p-3cdb801c4b3a5e3c), and the packet states that references do not import unavailable results (p-fa842b6db3e16b83). Because the evidence needed to decide the conclusion is explicitly absent, support can be neither shown nor refuted from the supplied records.",
+  "decisive_paragraph_ids": [
+   "p-3519f31bb8483f12",
+   "p-2cdccab26dd19d41",
+   "p-fb30a59ccef64ee6",
+   "p-3cdb801c4b3a5e3c",
+   "p-fa842b6db3e16b83",
+   "p-1470575379909d1e"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The only verification supplied covers the ring-contact output limit, while the conclusion extends to 'the configurations subjects can receive' generally; the mismatch between the verified scope and the claimed envelope is concretely visible in the packet, so one could argue the supplied evidence is inadequate rather than absent.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "Ring-mode output verification passed in the clinical controller build and the proposal does not demand the segmented configuration for the initial cohort, so if only ring modes are enabled the verified envelope could cover the initial cohort; but the enabled-mode list is absent, so this cannot be confirmed from the packet.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The packet is sparse and synthetic, but it is internally explicit about what is and is not supplied, so the bounded question remains assessable.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-fb30a59ccef64ee6",
+    "description": "Verbatim duplicate of p-2cdccab26dd19d41 placed inside the 'Sponsor conclusion' document, where it sits alongside p-3519f31bb8483f12's claim that the verified envelope supports receivable configurations; the two paragraphs in the same document are in tension (the conclusion asserts verified support while the duplicated paragraph states no verified lockout result or enabled-mode list exists from which the initial exposure envelope can be established)."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-3519f31bb8483f12",
+    "description": "'Verified control envelope' is undefined; the records identify only the ring-contact output limit as verified (p-3cdb801c4b3a5e3c), leaving unclear whether mode-permission lockout or non-ring configurations are part of the 'verified' envelope the conclusion invokes."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-af2d93aadc73d591",
+    "description": "The 'Sources:' line lists only the eCFR links for 21 CFR 812.25 and 812.30 (omitting even the 812.27 link it mentions), while the marketing-evidence clause in the same paragraph is grounded in 21 U.S.C. 360j(4)(C), which is supplied among the primary sources but absent from the citation list."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The clause 'a future marketing-evidence concern is not automatically a reason to reject an investigation' faithfully reflects 21 U.S.C. 360j(4)(C) ('the Secretary shall not disapprove an application... because...') with no overstated modality, but that statutory source is omitted from the paragraph's 'Sources:' line, which cites only eCFR 812.25/812.30, creating attribution ambiguity; 812.27 is mentioned but not linked.",
+    "No invented requirement: 21 CFR 812.25 (investigational plan incl. risk analysis at (c)), 812.27 (report of prior investigations), and the 812.30(b)(4)-(5) risk/plan disapproval grounds are accurately summarized; 'not automatically a reason to reject' does not overstate the categorical 'shall not disapprove because' (if anything it understates it)."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

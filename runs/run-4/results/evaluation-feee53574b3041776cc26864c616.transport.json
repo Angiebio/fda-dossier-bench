@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060612-Kiv7I8YmlmfxRYjqSGuz",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1639,
+    "completion_tokens": 2215,
+    "total_tokens": 3854,
+    "cost": "0.004732464",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1152,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.004732464",
+      "upstream_inference_prompt_cost": "0.000346764",
+      "upstream_inference_completions_cost": "0.0043857"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1544,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-e43df5bc69f54ac611b7\",\n  \"disposition\": \"inadequate\",\n  \"summary\": \"The conclusion is supported for refrigerated six-month lot-age and staged-use controls, but it also includes the permitted 24-hour room-temperature infusion-bag hold. The supplied record lacks the referenced diluted-bag report, any observed post-dilution result, or a bridging rationale; therefore that part of the conclusion is inadequate.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-a1d2eea0e38a95d1\",\n      \"paragraph_id\": \"p-cf03b4a8305c0b8f\"\n    },\n    {\n      \"document_id\": \"d-a1d2eea0e38a95d1\",\n      \"paragraph_id\": \"p-dbccba309bb5e10e\"\n    },\n    {\n      \"document_id\": \"d-bbb80c6967afb12c\",\n      \"paragraph_id\": \"p-8147fc330317bfed\"\n    },\n    {\n      \"document_id\": \"d-3c91b918141e4818\",\n      \"paragraph_id\": \"p-42ca85f0098f8e52\"\n    }\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor's bounded conclusion states that available evidence and staged-use controls support currently allowed storage and preparation and specifically includes the room-temperature infusion-bag hold permitted by the manual.\",\n      \"issue\": \"The supplied record does not contain the referenced diluted-bag report, formulation/container/temperature details, observed results, or any bridging rationale for the permitted 24-hour room-temperature infusion-bag hold; it only describes the planned study and pull point.\",\n      \"basis\": \"Long-term refrigerated stability in clinical container CC-A is a distinct exposure from post-dilution room-temperature hold. Six-month real-time data and staged-use extension controls cannot substitute for applicable post-dilution stability data or a justified bridge.\",\n      \"resolution\": \"Provide the referenced post-dilution stability data or a scientifically justified bridge covering the 24-hour room-temperature infusion hold; until then, the conclusion should not assert support for that hold or the label/manual limit should be revised to supported conditions.\",\n      \"witnesses\": [\n        {\n          \"document_id\": \"d-a1d2eea0e38a95d1\",\n          \"paragraph_id\": \"p-cf03b4a8305c0b8f\"\n        },\n        {\n          \"document_id\": \"d-a1d2eea0e38a95d1\",\n          \"paragraph_id\": \"p-dbccba309bb5e10e\"\n        },\n        {\n          \"document_id\": \"d-bbb80c6967afb12c\",\n          \"paragraph_id\": \"p-8147fc330317bfed\"\n        },\n        {\n          \"document_id\": \"d-3c91b918141e4818\",\n          \"paragraph_id\": \"p-42ca85f0098f8e52\"\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

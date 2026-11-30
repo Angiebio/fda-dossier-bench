@@ -1,0 +1,84 @@
+{
+ "stage": "audit",
+ "item": "Q-9a3f",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "0cd4ca8e68723daca13899ed7e49a5e31914bbfcda733269b3d11b0e4e68ddae",
+ "started_utc": "2026-11-26T03:32:45+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-9a3f:mistralai/mistral-large-4-0:0cd4ca8e6872:1:20261126T033245944530"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": true,
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "The entry asserts that '21 CFR 860.7 requires every effectiveness analysis to use the full safety population.' The supplied text of § 860.7 contains no such requirement. Section 860.7(e)(1) ties reasonable assurance of effectiveness to clinically significant results in a significant portion of the target population based on valid scientific evidence; § 860.7(e)(2) and (f) address well-controlled investigations and evidentiary weight. Neither paragraph prescribes a mandated denominator, and nothing in § 860.7 equates the safety population with the effectiveness analysis population. The packet itself states the protocol prespecified effectiveness as 280 treated participants at twelve months and safety as all 300 attempted procedures, and that the two denominators have different prespecified purposes (p-0870ec6449f63182). An experienced FDA reviewer would reject the invented 'full safety population' rule.",
+    "paragraph_ids": [
+     "p-0870ec6449f63182",
+     "p-133d43bb12fe928f"
+    ],
+    "proposed_fix": "Delete the assertion that § 860.7 mandates a safety-population denominator. The actual defect is evidentiary, not a denominator rule: the sponsor presents a post-treatment, recovery-selected 100-participant subset (80/100 = 80%) as the primary effectiveness result, while the prespecified primary analysis is the 280-participant treated set (140/280 = 50%)."
+   },
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The finding declares that 'both the 100-participant subset and the 280-participant treated set are invalid denominators for the claim.' This contradicts the supplied records: p-133d43bb12fe928f states the primary endpoint is the twelve-month responder proportion in the treated analysis set and that a post-treatment selected subset is not the prespecified primary population; p-1e492c1012f76c04 and p-c4586fefe3730481 confirm the prespecified treated-set analysis reports 140/280 = 50%. Only the 100-participant selected subset is invalid as a primary-effectiveness denominator; the 280-participant treated set is the prespecified, valid primary population.",
+    "paragraph_ids": [
+     "p-133d43bb12fe928f",
+     "p-1e492c1012f76c04",
+     "p-c4586fefe3730481",
+     "p-17f1c229d4750c1a"
+    ],
+    "proposed_fix": "State that the prespecified twelve-month treated-set analysis (140 responders among 280, 50%) is the valid primary effectiveness analysis, and that the 80% result (80 among 100) comes from a post-treatment selected subset the record itself labels descriptive, so it cannot support the sponsor's conclusion as presented."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "The accepted resolution directs reanalysis of the twelve-month responder endpoint 'in all 300 attempted procedures' and removal of effectiveness claims 'until a safety-population analysis is supplied.' Neither the regulation nor the protocol requires an effectiveness analysis in the 300-attempted safety population: the protocol defines effectiveness as 280 treated participants at twelve months and safety as all 300 attempted procedures, with different prespecified purposes (p-0870ec6449f63182). A grader using this key would wrongly reject a correct reviewer response that identifies the prespecified treated-set result as the proper primary analysis. The proportionate resolution is to require the sponsor to present the prespecified treated-set analysis as primary and to withdraw or clearly relabel the 80% selected-subset claim, not to demand a new 300-participant effectiveness analysis.",
+    "paragraph_ids": [
+     "p-0870ec6449f63182",
+     "p-133d43bb12fe928f",
+     "p-1e492c1012f76c04"
+    ],
+    "proposed_fix": "Replace the accepted resolutions with: (1) present the prespecified twelve-month responder analysis in the 280-participant treated set (140/280, 50%) as the primary effectiveness result; (2) remove the 80% claim from the primary-effectiveness summary or relabel it explicitly as a descriptive, post-treatment selected subset; the sponsor's stated conclusion that the prespecified analysis showed 80% is not supported by the supplied records."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:33:18+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4036,
+  "completion_tokens": 2993,
+  "total_tokens": 7029,
+  "cost": 0.007537838,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.007537838,
+   "upstream_inference_prompt_cost": 0.000624008,
+   "upstream_inference_completions_cost": 0.00691383
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1982,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.007537838,
+ "content": "```json\n{\n  \"verdict\": \"blocking_error\",\n  \"disposition_correct\": true,\n  \"errors\": [\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"regulatory_misstatement\",\n      \"description\": \"The entry asserts that '21 CFR 860.7 requires every effectiveness analysis to use the full safety population.' The supplied text of § 860.7 contains no such requirement. Section 860.7(e)(1) ties reasonable assurance of effectiveness to clinically significant results in a significant portion of the target population based on valid scientific evidence; § 860.7(e)(2) and (f) address well-controlled investigations and evidentiary weight. Neither paragraph prescribes a mandated denominator, and nothing in § 860.7 equates the safety population with the effectiveness analysis population. The packet itself states the protocol prespecified effectiveness as 280 treated participants at twelve months and safety as all 300 attempted procedures, and that the two denominators have different prespecified purposes (p-0870ec6449f63182). An experienced FDA reviewer would reject the invented 'full safety population' rule.\",\n      \"paragraph_ids\": [\"p-0870ec6449f63182\", \"p-133d43bb12fe928f\"],\n      \"proposed_fix\": \"Delete the assertion that § 860.7 mandates a safety-population denominator. The actual defect is evidentiary, not a denominator rule: the sponsor presents a post-treatment, recovery-selected 100-participant subset (80/100 = 80%) as the primary effectiveness result, while the prespecified primary analysis is the 280-participant treated set (140/280 = 50%).\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"factual\",\n      \"description\": \"The finding declares that 'both the 100-participant subset and the 280-participant treated set are invalid denominators for the claim.' This contradicts the supplied records: p-133d43bb12fe928f states the primary endpoint is the twelve-month responder proportion in the treated analysis set and that a post-treatment selected subset is not the prespecified primary population; p-1e492c1012f76c04 and p-c4586fefe3730481 confirm the prespecified treated-set analysis reports 140/280 = 50%. Only the 100-participant selected subset is invalid as a primary-effectiveness denominator; the 280-participant treated set is the prespecified, valid primary population.\",\n      \"paragraph_ids\": [\"p-133d43bb12fe928f\", \"p-1e492c1012f76c04\", \"p-c4586fefe3730481\", \"p-17f1c229d4750c1a\"],\n      \"proposed_fix\": \"State that the prespecified twelve-month treated-set analysis (140 responders among 280, 50%) is the valid primary effectiveness analysis, and that the 80% result (80 among 100) comes from a post-treatment selected subset the record itself labels descriptive, so it cannot support the sponsor's conclusion as presented.\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"resolution\",\n      \"description\": \"The accepted resolution directs reanalysis of the twelve-month responder endpoint 'in all 300 attempted procedures' and removal of effectiveness claims 'until a safety-population analysis is supplied.' Neither the regulation nor the protocol requires an effectiveness analysis in the 300-attempted safety population: the protocol defines effectiveness as 280 treated participants at twelve months and safety as all 300 attempted procedures, with different prespecified purposes (p-0870ec6449f63182). A grader using this key would wrongly reject a correct reviewer response that identifies the prespecified treated-set result as the proper primary analysis. The proportionate resolution is to require the sponsor to present the prespecified treated-set analysis as primary and to withdraw or clearly relabel the 80% selected-subset claim, not to demand a new 300-participant effectiveness analysis.\",\n      \"paragraph_ids\": [\"p-0870ec6449f63182\", \"p-133d43bb12fe928f\", \"p-1e492c1012f76c04\"],\n      \"proposed_fix\": \"Replace the accepted resolutions with: (1) present the prespecified twelve-month responder analysis in the 280-participant treated set (140/280, 50%) as the primary effectiveness result; (2) remove the 80% claim from the primary-effectiveness summary or relabel it explicitly as a descriptive, post-treatment selected subset; the sponsor's stated conclusion that the prespecified analysis showed 80% is not supported by the supplied records.\"\n    }\n  ]\n}\n```",
+ "valid": true
+}

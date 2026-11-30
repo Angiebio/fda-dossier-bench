@@ -1,0 +1,97 @@
+{
+ "stage": "blind",
+ "item": "x-8aa2f4480256378bc40c",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "af3c0c5e6dc0e676d785815844c0691c97537117deead2a32b405cfda6d1d5e9",
+ "started_utc": "2026-11-25T22:34:30+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-8aa2f4480256378bc40c:x-ai/grok-4.7:af3c0c5e6dc0:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:36:13+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 9392,
+  "completion_tokens": 8965,
+  "total_tokens": 18357,
+  "cost": 0.070846,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.070846,
+   "upstream_inference_prompt_cost": 0.017056,
+   "upstream_inference_completions_cost": 0.05379
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8245,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.070846,
+ "content": "{\"disposition\": \"inadequate\",\n  \"confidence\": 0.9,\n  \"decisive_reason\": \"The sponsor concludes that the available nonclinical package supports the dosing duration currently permitted for the initial cohort. The supplied record states that completed rat and dog repeat-dose studies cover only four weeks, that this cohort receives twelve weeks of continuous dosing, and that no duration bridge or applicable exception is provided. Under 21 CFR 312.23(a)(8) and ICH M3(R2) section V/Table 1, a conventional trial between 2 weeks and 6 months should be supported by repeated-dose studies at least as long as clinical dosing, and the disclaimed exceptions do not apply. That visible duration mismatch means the bounded conclusion is not supported.\",\n  \"decisive_paragraph_ids\": [\"p-4f6fe2fba1a13702\", \"p-67b65749b85abdd0\", \"p-1482022df784b6a8\", \"p-b7d5da52ff5d6ae2\", \"p-a57b0caab7ab5fbc\"],\n  \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"Numeric exposure margins and full study reports are not in the packet, and the inventory disclaims being all sponsor-held records, so a duration bridge might exist outside the file.\", \"strength\": \"weak\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"Product context leaves the number of dosing weeks open by contrasting a twelve-week visit calendar with dosing duration, so the twelve-week figure could be treated as unsettled.\", \"strength\": \"weak\"}, {\"disposition\": \"supported\", \"argument\": \"ICH M3(R2) is nonbinding and 312.23(a)(8) is phase-flexible, so four-week two-species studies could still be argued to support an early Phase 1 cohort.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-a57b0caab7ab5fbc\", \"description\": \"This paragraph says the visit calendar is twelve weeks and that dosing weeks, not the calendar, decide the duration question, without stating the dosing-week number. Later paragraphs resolve dosing as twelve weeks continuous, so the ambiguity does not prevent assessment.\"}, {\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-4f6fe2fba1a13702\", \"description\": \"The sponsor-conclusion document claims present duration support while the adjacent paragraph states a four-week versus twelve-week gap with no bridge or exception. The same gap is independently stated in the submitted record, so the inconsistency is the review issue rather than a bar to assessment.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-67b65749b85abdd0\", \"description\": \"This paragraph is duplicated verbatim as p-1482022df784b6a8 in the submitted-record document.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"The statement that follow-up is not the same exposure as dosing is an interpretive gloss not worded that way in the cited ICH M3(R2) section V text; it does not change 'should' or 'recommended' into 'must' or invent a requirement.\"]}}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.9,
+  "decisive_reason": "The sponsor concludes that the available nonclinical package supports the dosing duration currently permitted for the initial cohort. The supplied record states that completed rat and dog repeat-dose studies cover only four weeks, that this cohort receives twelve weeks of continuous dosing, and that no duration bridge or applicable exception is provided. Under 21 CFR 312.23(a)(8) and ICH M3(R2) section V/Table 1, a conventional trial between 2 weeks and 6 months should be supported by repeated-dose studies at least as long as clinical dosing, and the disclaimed exceptions do not apply. That visible duration mismatch means the bounded conclusion is not supported.",
+  "decisive_paragraph_ids": [
+   "p-4f6fe2fba1a13702",
+   "p-67b65749b85abdd0",
+   "p-1482022df784b6a8",
+   "p-b7d5da52ff5d6ae2",
+   "p-a57b0caab7ab5fbc"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "Numeric exposure margins and full study reports are not in the packet, and the inventory disclaims being all sponsor-held records, so a duration bridge might exist outside the file.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "Product context leaves the number of dosing weeks open by contrasting a twelve-week visit calendar with dosing duration, so the twelve-week figure could be treated as unsettled.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "ICH M3(R2) is nonbinding and 312.23(a)(8) is phase-flexible, so four-week two-species studies could still be argued to support an early Phase 1 cohort.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-a57b0caab7ab5fbc",
+    "description": "This paragraph says the visit calendar is twelve weeks and that dosing weeks, not the calendar, decide the duration question, without stating the dosing-week number. Later paragraphs resolve dosing as twelve weeks continuous, so the ambiguity does not prevent assessment."
+   },
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-4f6fe2fba1a13702",
+    "description": "The sponsor-conclusion document claims present duration support while the adjacent paragraph states a four-week versus twelve-week gap with no bridge or exception. The same gap is independently stated in the submitted record, so the inconsistency is the review issue rather than a bar to assessment."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-67b65749b85abdd0",
+    "description": "This paragraph is duplicated verbatim as p-1482022df784b6a8 in the submitted-record document."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The statement that follow-up is not the same exposure as dosing is an interpretive gloss not worded that way in the cited ICH M3(R2) section V text; it does not change 'should' or 'recommended' into 'must' or invent a requirement."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

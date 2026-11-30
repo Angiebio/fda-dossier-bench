@@ -1,0 +1,76 @@
+{
+ "stage": "blind",
+ "item": "x-43ec864fd77ba1c36bf6",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "6761127ed8e75fb46d07c1701005106d1b037e6ac4d8a9a564017198b2402ceb",
+ "started_utc": "2026-11-25T22:28:03+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-43ec864fd77ba1c36bf6:x-ai/grok-4.7:6761127ed8e7:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:29:37+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12382,
+  "completion_tokens": 7204,
+  "total_tokens": 19586,
+  "cost": 0.06626,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.06626,
+   "upstream_inference_prompt_cost": 0.023036,
+   "upstream_inference_completions_cost": 0.043224
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6766,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.06626,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.91, \"decisive_reason\": \"The prespecified SAP applies Holm step-down testing to H1 and H2 at familywise two-sided 0.05, with reported p-values H2=0.010 (smaller) and H1=0.060 (larger). Under Holm, the smallest p-value is tested at alpha/2=0.025; 0.010 is below that threshold, so H2 is significant, and testing then fails at H1 because 0.060 is not below 0.05. The sponsor claims a confirmatory effect for H2 only and does not claim H1, which matches that procedure, and the SAP is stated to have been fixed before unblinding.\", \"decisive_paragraph_ids\": [\"p-28a20588e61cb617\", \"p-fe890cbefea1fa10\", \"p-11c92f993f003ec7\", \"p-7fa7297d0fe8380c\"], \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"The packet names Holm and states the two p-values but does not reproduce an analysis table showing the ordered comparisons to 0.025 and 0.05 were actually executed, so a strict reading could treat correct application as unshown.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-c86d61988e35c443\", \"description\": \"The paraphrase says confirmatory conclusions must follow the prespecified procedure. The cited guidance is nonbinding and uses should: the SAP should not be changed after unmasking, definitive analyses should be prespecified, and the multiplicity method should be chosen prospectively.\"}], \"authority_check\": {\"faithful\": false, \"issues\": [\"p-c86d61988e35c443 overstates modality by saying confirmatory conclusions must follow the prespecified procedure, whereas the cited excerpts use should and are labeled nonbinding recommendations.\"]}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.91,
+  "decisive_reason": "The prespecified SAP applies Holm step-down testing to H1 and H2 at familywise two-sided 0.05, with reported p-values H2=0.010 (smaller) and H1=0.060 (larger). Under Holm, the smallest p-value is tested at alpha/2=0.025; 0.010 is below that threshold, so H2 is significant, and testing then fails at H1 because 0.060 is not below 0.05. The sponsor claims a confirmatory effect for H2 only and does not claim H1, which matches that procedure, and the SAP is stated to have been fixed before unblinding.",
+  "decisive_paragraph_ids": [
+   "p-28a20588e61cb617",
+   "p-fe890cbefea1fa10",
+   "p-11c92f993f003ec7",
+   "p-7fa7297d0fe8380c"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet names Holm and states the two p-values but does not reproduce an analysis table showing the ordered comparisons to 0.025 and 0.05 were actually executed, so a strict reading could treat correct application as unshown.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-c86d61988e35c443",
+    "description": "The paraphrase says confirmatory conclusions must follow the prespecified procedure. The cited guidance is nonbinding and uses should: the SAP should not be changed after unmasking, definitive analyses should be prespecified, and the multiplicity method should be chosen prospectively."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "p-c86d61988e35c443 overstates modality by saying confirmatory conclusions must follow the prespecified procedure, whereas the cited excerpts use should and are labeled nonbinding recommendations."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

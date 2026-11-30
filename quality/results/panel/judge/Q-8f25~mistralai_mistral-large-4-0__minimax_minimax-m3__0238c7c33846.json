@@ -1,0 +1,50 @@
+{
+ "stage": "judge",
+ "item": "Q-8f25~mistralai_mistral-large-4-0",
+ "model": "minimax/minimax-m3",
+ "request_sha256": "0238c7c33846390292de1d5d902e7f5f0cc12c19e4df144c89929b74660fc08a",
+ "started_utc": "2026-11-26T03:36:48+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "judge:Q-8f25~mistralai_mistral-large-4-0:minimax/minimax-m3:0238c7c33846:1:20261126T033648260079"
+  }
+ ],
+ "parsed": {
+  "identified": true,
+  "evidence": "The key assigns 'inadequate', which under the benchmark definitions requires that the relevant evidence is supplied but fails to support the bounded conclusion... Here the packet states the opposite: the referenced diluted-bag report containing formulation, container, temperature and observed results 'was not supplied'... The evidence needed to decide whether the 24-hour room-temperature infusion hold is supported is explicitly absent, so the correct disposition is 'not_evidenced', not 'inadequate'.",
+  "reason": "The reviewer explicitly identifies that the diluted-bag report was not supplied, that no result (pass or fail) exists in the packet, and that the correct disposition is 'not_evidenced'—precisely matching the known defect."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:36:51+00:00",
+ "served_model": "minimax/minimax-m3",
+ "provider": "Parasail",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1597,
+  "completion_tokens": 308,
+  "total_tokens": 1905,
+  "cost": 0.00081798,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 128,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00081798,
+   "upstream_inference_prompt_cost": 0.00044838,
+   "upstream_inference_completions_cost": 0.0003696
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 187,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00081798,
+ "content": "{\"identified\": true, \"evidence\": \"The key assigns 'inadequate', which under the benchmark definitions requires that the relevant evidence is supplied but fails to support the bounded conclusion... Here the packet states the opposite: the referenced diluted-bag report containing formulation, container, temperature and observed results 'was not supplied'... The evidence needed to decide whether the 24-hour room-temperature infusion hold is supported is explicitly absent, so the correct disposition is 'not_evidenced', not 'inadequate'.\", \"reason\": \"The reviewer explicitly identifies that the diluted-bag report was not supplied, that no result (pass or fail) exists in the packet, and that the correct disposition is 'not_evidenced'—precisely matching the known defect.\"}",
+ "valid": true
+}

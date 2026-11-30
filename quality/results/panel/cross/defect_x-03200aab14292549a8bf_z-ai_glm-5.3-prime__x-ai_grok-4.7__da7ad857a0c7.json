@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-03200aab14292549a8bf_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "da7ad857a0c7b1dc28bb46d8e4b791cad53741130df038c18911cf9bf083d4b7",
+ "started_utc": "2026-11-26T03:41:58+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-03200aab14292549a8bf_z-ai_glm-5.3-prime:x-ai/grok-4.7:da7ad857a0c7:1:20261126T034158417493"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The mismatch between the sponsor's claim that the instructions stay within the 55 mg free-base ceiling and the packet's consistent arithmetic that 6.25 mL delivers 62.5 mg free base is the concrete contradiction that supports an inadequate disposition, not a defect that prevents assessment. Duplicating that arithmetic under Submitted record and Sponsor conclusion does not change the result, because both copies state the same facts and both refute the explicitly identified sponsor claim. The labeled paraphrase is background and is not the basis of the dose finding, so blended provenance there does not make the bounded conclusion ambiguous."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:42:41+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 13071,
+  "completion_tokens": 3806,
+  "total_tokens": 16877,
+  "cost": 0.04725,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04725,
+   "upstream_inference_prompt_cost": 0.024414,
+   "upstream_inference_completions_cost": 0.022836
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3666,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.04725,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The mismatch between the sponsor's claim that the instructions stay within the 55 mg free-base ceiling and the packet's consistent arithmetic that 6.25 mL delivers 62.5 mg free base is the concrete contradiction that supports an inadequate disposition, not a defect that prevents assessment. Duplicating that arithmetic under Submitted record and Sponsor conclusion does not change the result, because both copies state the same facts and both refute the explicitly identified sponsor claim. The labeled paraphrase is background and is not the basis of the dose finding, so blended provenance there does not make the bounded conclusion ambiguous.\"}",
+ "valid": true
+}

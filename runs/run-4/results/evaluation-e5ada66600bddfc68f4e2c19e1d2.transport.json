@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060304-ZsZrm1FN0q4nNrUf2sUA",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1666,
+    "completion_tokens": 1955,
+    "total_tokens": 3621,
+    "cost": "0.009345435",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1024,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.009345435",
+      "upstream_inference_prompt_cost": "0.00098781",
+      "upstream_inference_completions_cost": "0.008357625"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 522,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-d820bde61dc02c43eab6\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor's bounded conclusion is that the supplied comparison establishes commercial-to-pivotal drug-substance comparability for the named mechanistic attributes and functional assays. The context establishes that this is an original 351(a) BLA for a therapeutic antibody with Fc-mediated effector activity after a site transfer, that post-change lots show an afucosylation shift relevant to that mechanism, and that the conclusion therefore requires evidence linking the shift to function across representative lots rather than a release pass. The only supplied evidence passage states that three pivotal-process and three commercial-process lots were compared and that the study met its criteria, while the characterization and functional-assay report is referenced but not supplied and no attribute-specific results or justification for the afucosylation shift are available. On this record the asserted mechanistic/functional bridge is unsupported by any supplied result: the claim rests on an unsupplied report and an unquantified assertion of criteria met. The concern is consolidated into one finding; this is a bounded evidence assessment, not a prediction of an FDA decision or an inference of patient harm.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-d484cf59f51f374d\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-11829472d0bafd0f\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the supplied three-pivotal versus three-commercial lot comparison supports commercial-to-pivotal drug-substance comparability for the named mechanistic attributes and functional assays, expressly bounded to those attributes and not to all quality differences, a new presentation, or all safety outcomes.\",\"issue\":\"The conclusion is not evidenced in the supplied packet: no attribute-specific characterization or functional-assay results are provided, the referenced report is absent, and the afucosylation shift that the product context identifies as mechanism-relevant is neither quantified nor connected to Fc-mediated effector function across the compared lots.\",\"basis\":\"Product and study context (p-dd50462854f0c80e, p-c554a610d9ac8688) fixes the scope as an antibody with Fc-mediated effector activity after a site transfer and states that the bounded conclusion requires evidence connecting the observed afucosylation shift to function across representative lots, with a release pass insufficient to establish that bridge. The only evidence passage (Submitted record p-10b98266f79e4845, repeated verbatim at Sponsor conclusion p-d484cf59f51f374d) reports only lot counts and that criteria were met, states the characterization and functional-assay report is referenced but not supplied, and states that no attribute-specific results or justification for the afucosylation shift are available. The inventory paragraph (p-11829472d0bafd0f) confirms references do not import unavailable results, and the regulatory context (p-0c5c19582da77b84) notes release specifications alone generally do not resolve a process change. The sponsor's conclusion paragraph (p-7b9c87f654daba63) therefore asserts a functional bridge that no supplied passage witnesses.\",\"resolution\":\"Either supply the referenced characterization and functional-assay report with attribute-specific data for the named attributes across all three pivotal-process and three commercial-process lots (including afucosylation levels and the corresponding Fc-mediated functional readouts), the pre-specified comparability acceptance criteria and how they were met, lot representativeness for the commercial process, and a mechanism-based justification of the observed afucosylation shift; or narrow the conclusion to what the supplied records establish (that a three-versus-three lot comparison was performed and reported as meeting criteria) and explicitly defer the comparability claim for the mechanistic and functional attributes pending those results. A measured difference need not be treated as an adverse effect, and no clinical-safety or approval outcome should be inferred from this finding.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-d484cf59f51f374d\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-11829472d0bafd0f\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-9fc90565b67c75ea\"}]}]}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+ "stage": "blind",
+ "item": "x-0c1d60bc57b7f77afdea",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "57218d762c39359d0cbe0200109e4e5c436b45d830bd566fefd7382eebff15b5",
+ "started_utc": "2026-11-25T22:25:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0c1d60bc57b7f77afdea:z-ai/glm-5.3-prime:57218d762c39:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:25:34+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3903,
+  "completion_tokens": 2522,
+  "total_tokens": 6425,
+  "cost": 0.019185072,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.019185072,
+   "upstream_inference_prompt_cost": 0.005868912,
+   "upstream_inference_completions_cost": 0.01331616
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1535,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.019185072,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.82,\n  \"decisive_reason\": \"The sponsor's conclusion is bounded to the initial cohort only, and the supplied records supply the full evidentiary chain for that bounded claim: the released programmer blocks segmented mode during this cohort (p-2cdccab26dd19d41/p-fb30a59ccef64ee6), a completed access-control challenge confirms neither clinician nor subject controls can bypass the block, and ring-mode output verification covers every mode currently enabled, with the unverified segmented configuration not demanded for the initial cohort (p-3cdb801c4b3a5e3c, p-1470575379909d1e). Nothing in the packet contradicts the conclusion, and the conclusion itself expressly disclaims later-segmented readiness and marketing readiness. The remaining soft spots (identity of the 'clinical controller build' vs the 'released programmer,' and absence of underlying test data) do not create a visible gap or contradiction in what was supplied.\",\n  \"decisive_paragraph_ids\": [\"p-2cdccab26dd19d41\", \"p-fb30a59ccef64ee6\", \"p-3cdb801c4b3a5e3c\", \"p-1470575379909d1e\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"The output-limit verification was performed on the 'clinical controller build' while the access-control and blocking claims concern the 'released programmer'; the packet never states these are the same build, so the verified envelope and the deployed envelope may not coincide, leaving a concrete mismatch in the exposure claim.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"The packet asserts that verification 'covers every mode currently enabled' and that the access-control challenge 'confirms' no bypass, but supplies no test protocols, results, or scope; assertions without underlying data do not demonstrate coverage of every enabled configuration.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"Evidence needed (actual verification records, build identity, access-control test details) is absent, so support can be neither shown nor refuted.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-fb30a59ccef64ee6\",\n      \"description\": \"p-fb30a59ccef64ee6 is verbatim identical to p-2cdccab26dd19d41; the duplication adds no independent evidence and inflates the apparent record.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-3cdb801c4b3a5e3c\",\n      \"description\": \"Verification is attributed to the 'clinical controller build' while the blocking claim is attributed to the 'released programmer'; the packet never establishes that the verified build is the released/deployed one, creating an unresolved identity ambiguity.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-af2d93aadc73d591\",\n      \"description\": \"The paraphrase's statement that a future marketing-evidence concern is 'not automatically a reason to reject' an investigation is supported by the supplied 21 USC 360j(4)(C) excerpt, but that source is not among the URLs cited in the paraphrase paragraph, which cites only 812.25 and 812.30; the attribution is incomplete.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"The paraphrase correctly states that 812.30(b)(4) and (b)(5)(i) contain investigation-specific risk, prior-investigation and investigational-plan grounds; no modality is overstated (the paraphrase's 'not automatically a reason' is actually weaker than the statute's 'shall not disapprove' in 360j(4)(C)).\",\n      \"The marketing-evidence limitation is drawn from 21 USC 360j(4)(C), which is supplied as a primary-source excerpt but omitted from the paraphrase's cited URLs; this is an incomplete citation rather than an invented requirement or overstated claim.\",\n      \"812.27 is described only generally ('prior investigations') in the paraphrase, which is consistent with, though much thinner than, the supplied excerpt; no misstatement results.\"\n    ]\n  }\n}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.82,
+  "decisive_reason": "The sponsor's conclusion is bounded to the initial cohort only, and the supplied records supply the full evidentiary chain for that bounded claim: the released programmer blocks segmented mode during this cohort (p-2cdccab26dd19d41/p-fb30a59ccef64ee6), a completed access-control challenge confirms neither clinician nor subject controls can bypass the block, and ring-mode output verification covers every mode currently enabled, with the unverified segmented configuration not demanded for the initial cohort (p-3cdb801c4b3a5e3c, p-1470575379909d1e). Nothing in the packet contradicts the conclusion, and the conclusion itself expressly disclaims later-segmented readiness and marketing readiness. The remaining soft spots (identity of the 'clinical controller build' vs the 'released programmer,' and absence of underlying test data) do not create a visible gap or contradiction in what was supplied.",
+  "decisive_paragraph_ids": [
+   "p-2cdccab26dd19d41",
+   "p-fb30a59ccef64ee6",
+   "p-3cdb801c4b3a5e3c",
+   "p-1470575379909d1e"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The output-limit verification was performed on the 'clinical controller build' while the access-control and blocking claims concern the 'released programmer'; the packet never states these are the same build, so the verified envelope and the deployed envelope may not coincide, leaving a concrete mismatch in the exposure claim.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "inadequate",
+    "argument": "The packet asserts that verification 'covers every mode currently enabled' and that the access-control challenge 'confirms' no bypass, but supplies no test protocols, results, or scope; assertions without underlying data do not demonstrate coverage of every enabled configuration.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "Evidence needed (actual verification records, build identity, access-control test details) is absent, so support can be neither shown nor refuted.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-fb30a59ccef64ee6",
+    "description": "p-fb30a59ccef64ee6 is verbatim identical to p-2cdccab26dd19d41; the duplication adds no independent evidence and inflates the apparent record."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-3cdb801c4b3a5e3c",
+    "description": "Verification is attributed to the 'clinical controller build' while the blocking claim is attributed to the 'released programmer'; the packet never establishes that the verified build is the released/deployed one, creating an unresolved identity ambiguity."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-af2d93aadc73d591",
+    "description": "The paraphrase's statement that a future marketing-evidence concern is 'not automatically a reason to reject' an investigation is supported by the supplied 21 USC 360j(4)(C) excerpt, but that source is not among the URLs cited in the paraphrase paragraph, which cites only 812.25 and 812.30; the attribution is incomplete."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase correctly states that 812.30(b)(4) and (b)(5)(i) contain investigation-specific risk, prior-investigation and investigational-plan grounds; no modality is overstated (the paraphrase's 'not automatically a reason' is actually weaker than the statute's 'shall not disapprove' in 360j(4)(C)).",
+    "The marketing-evidence limitation is drawn from 21 USC 360j(4)(C), which is supplied as a primary-source excerpt but omitted from the paraphrase's cited URLs; this is an incomplete citation rather than an invented requirement or overstated claim.",
+    "812.27 is described only generally ('prior investigations') in the paraphrase, which is consistent with, though much thinner than, the supplied excerpt; no misstatement results."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

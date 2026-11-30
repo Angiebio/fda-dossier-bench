@@ -1,0 +1,81 @@
+{
+ "stage": "blind",
+ "item": "x-96021027f3f3f8e88077",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "079f91a53e286af475fc228dc6b97b58e4c35ab2f5779d7bc65b724d9df6636f",
+ "started_utc": "2026-11-26T04:13:32+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-96021027f3f3f8e88077:mistralai/mistral-large-4-0:079f91a53e28:1:20261126T041332244120"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.95,
+  "decisive_reason": "The supplied records state a 50 mg free-base protocol dose, a 55 mg free-base support ceiling for this cohort, a product-specific conversion of 1 mg salt = 0.8 mg free base, and a stock concentration of 12.5 mg salt/mL (equivalent to 10 mg free base/mL). The preparation arithmetic is internally consistent and fully verifiable from the packet: 50 mg base / 0.8 = 62.5 mg salt; 62.5 mg / 12.5 mg salt per mL = 5 mL; 5 mL x 10 mg free base per mL = 50 mg free base, exactly the protocol dose and within the 55 mg ceiling (the free-base route, 50 / 10 = 5 mL, gives the same volume). The concentration basis used in the volume calculation (salt mass) is explicitly identified in the records, resolving the only flagged ambiguity, and the conclusion is expressly prospective and bounded to the stated ceiling, so the supplied records support it as stated.",
+  "decisive_paragraph_ids": [
+   "p-07c1189cb39bdf36",
+   "p-9bcacb4bc9149e60",
+   "p-a22c4ca09094119d",
+   "p-be38704094090880",
+   "p-d58ba923ed564853",
+   "p-44c7cbf09c6687f1"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The underlying dose-rationale/toxicology record behind the 55 mg free-base ceiling (cf. 21 CFR 312.23(a)(8)) is not itself among the four supplied documents; only the statement that the supplied rationale supports 55 mg is supplied. This reading is weak because the sponsor's conclusion is expressly bounded to the 'stated' support ceiling, which is stated in p-07c1189cb39bdf36, and the inventory (p-44c7cbf09c6687f1) disclaims importing unavailable results.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the packet relies on asserted conversion and stock-concentration values without primary analytical records verifying the stock, so actual delivery is not demonstrated. This is weak because the bounded claim is prospective ('following the preparation instructions'), the records explicitly identify the stock as 12.5 mg salt/mL = 10 mg base/mL, and the arithmetic is consistent under either the salt-mass or free-base route.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-be38704094090880",
+    "description": "Verbatim duplication of the stock-concentration/preparation-math paragraph (p-a22c4ca09094119d) inside the 'Sponsor conclusion' document; redundant but fully consistent, creating no ambiguity, internal inconsistency, or factual misstatement."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:14:49+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11571,
+  "completion_tokens": 12892,
+  "total_tokens": 24463,
+  "cost": 0.02839914,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.02839914,
+   "upstream_inference_prompt_cost": 0.00132594,
+   "upstream_inference_completions_cost": 0.0270732
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12182,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.02839914,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.95,\n  \"decisive_reason\": \"The supplied records state a 50 mg free-base protocol dose, a 55 mg free-base support ceiling for this cohort, a product-specific conversion of 1 mg salt = 0.8 mg free base, and a stock concentration of 12.5 mg salt/mL (equivalent to 10 mg free base/mL). The preparation arithmetic is internally consistent and fully verifiable from the packet: 50 mg base / 0.8 = 62.5 mg salt; 62.5 mg / 12.5 mg salt per mL = 5 mL; 5 mL x 10 mg free base per mL = 50 mg free base, exactly the protocol dose and within the 55 mg ceiling (the free-base route, 50 / 10 = 5 mL, gives the same volume). The concentration basis used in the volume calculation (salt mass) is explicitly identified in the records, resolving the only flagged ambiguity, and the conclusion is expressly prospective and bounded to the stated ceiling, so the supplied records support it as stated.\",\n  \"decisive_paragraph_ids\": [\"p-07c1189cb39bdf36\", \"p-9bcacb4bc9149e60\", \"p-a22c4ca09094119d\", \"p-be38704094090880\", \"p-d58ba923ed564853\", \"p-44c7cbf09c6687f1\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"The underlying dose-rationale/toxicology record behind the 55 mg free-base ceiling (cf. 21 CFR 312.23(a)(8)) is not itself among the four supplied documents; only the statement that the supplied rationale supports 55 mg is supplied. This reading is weak because the sponsor's conclusion is expressly bounded to the 'stated' support ceiling, which is stated in p-07c1189cb39bdf36, and the inventory (p-44c7cbf09c6687f1) disclaims importing unavailable results.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"One could argue the packet relies on asserted conversion and stock-concentration values without primary analytical records verifying the stock, so actual delivery is not demonstrated. This is weak because the bounded claim is prospective ('following the preparation instructions'), the records explicitly identify the stock as 12.5 mg salt/mL = 10 mg base/mL, and the arithmetic is consistent under either the salt-mass or free-base route.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-be38704094090880\",\n      \"description\": \"Verbatim duplication of the stock-concentration/preparation-math paragraph (p-a22c4ca09094119d) inside the 'Sponsor conclusion' document; redundant but fully consistent, creating no ambiguity, internal inconsistency, or factual misstatement.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}",
+ "valid": true
+}

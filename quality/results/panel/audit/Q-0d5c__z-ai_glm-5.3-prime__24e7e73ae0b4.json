@@ -1,0 +1,105 @@
+{
+ "stage": "audit",
+ "item": "Q-0d5c",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "24e7e73ae0b4c05a679ee92bc1ccf90563323e38e5b1f09da62771d24e12d452",
+ "started_utc": "2026-11-26T03:29:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-0d5c:z-ai/glm-5.3-prime:24e7e73ae0b4:1:20261126T032916006194"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "supported",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "The disposition is wrong. The sponsor's bounded conclusion is that the revision-A prior-investigation results apply to revision B as it will be used in the initial cohort, and the packet supplies exactly the bridge needed: the version history limits the change to superficial outer artwork; primary sterile packaging and all energy-control hardware and firmware identifiers remain unchanged; a signed comparison maps the earlier tests to those unchanged components; and the sponsor expressly disclaims using the packaging revision as evidence of sterility or thermal control. No contradicting record appears in the packet, so the bounded conclusion is supported, not inadequate.",
+    "paragraph_ids": [
+     "p-690d21df903eb2cd",
+     "p-8debdc1be53730ce",
+     "p-cb45d36330ce587e"
+    ],
+    "proposed_fix": "Change the disposition to 'supported' and rewrite the interpretation/issue to state that the supplied version history, unchanged component identifiers, and signed comparison bridge the revision-A evidence to the revision-B clinical configuration for the sponsor's bounded claim."
+   },
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "The interpretation asserts that 'any packaging revision requires repeat sterility and thermal-control verification before enrollment.' No such per se rule exists in the supplied primary sources (21 CFR 812.25, 812.27, 812.30) or in the packet. The cited regulations require a scientifically sound protocol, risk analysis, device description of anticipated changes (812.25(c)-(d)), and a report of prior investigations adequate to justify the proposed investigation (812.27); adequacy is a risk-based, case-specific judgment under 812.30(b)(5)(i), not an automatic re-testing trigger for any revision. The packet itself contains the contrary framing ('a revision letter alone is not a harm mechanism'; 'A changed revision is not inherently unsafe').",
+    "paragraph_ids": [
+     "p-b7d23becde9932b6",
+     "p-2186affb16658753",
+     "p-d0aa2cd3f44d8524"
+    ],
+    "proposed_fix": "Delete the invented per se re-verification rule. Frame any adequacy analysis under 812.25(c)-(d)/812.27/812.30(b)(5)(i) as a risk-based assessment of the specific change, which the supplied records (superficial artwork only, unchanged identifiers, signed comparison) address."
+   },
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The finding's 'issue' statement contradicts the packet. The packet states the supplied version history is the bridge offered and that it is adequate on its face: the change is limited to superficial outer artwork, the sterility-relevant primary packaging and the thermal-injury-relevant energy-path hardware/firmware identifiers are unchanged, and a signed comparison maps the earlier tests to those unchanged components. Saying the artwork change 'leaves the revision-A testing unbridged' misreads the supplied records; nothing in the packet establishes a gap, mismatch, or contradiction.",
+    "paragraph_ids": [
+     "p-cb45d36330ce587e",
+     "p-d760bb5877b10c46",
+     "p-8debdc1be53730ce"
+    ],
+    "proposed_fix": "Restate the issue accurately: the packet supplies a version history, unchanged identifiers for the components implicated in the identified harm mechanisms, and a signed comparison, which together bridge the prior evidence to the revision-B configuration for the sponsor's bounded claim."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "The accepted resolutions (mandatory repeat sterility validation and thermal-control verification, or enrolling only with revision-A units) are disproportionate and follow only from the invented per se rule. The packet's own scope note warns that concerns should be 'bounded to what the supplied records establish, with reasonable alternatives where appropriate.' Given unchanged identifiers for the components relevant to the identified harm mechanisms (sterility packaging, generator energy limits, thermal feedback), and no record of any other functional change, a reasonable alternative disposition is that no additional testing need be demanded from this packet. The key also does not acknowledge the sponsor's own limit statement, which is the most reasonable 'accepted resolution' context here.",
+    "paragraph_ids": [
+     "p-d0aa2cd3f44d8524",
+     "p-690d21df903eb2cd",
+     "p-8debdc1be53730ce"
+    ],
+    "proposed_fix": "Remove the mandatory re-testing/enrollment-restriction resolutions and replace with resolution language appropriate to a 'supported' disposition (e.g., none required; the bounded conclusion stands on the supplied version history, unchanged identifiers, and signed comparison)."
+   },
+   {
+    "severity": "minor",
+    "category": "scope",
+    "description": "The 'limits' field is internally inconsistent with the interpretation and issue: it concedes that 'a changed revision is not inherently unsafe' and that the concern is an 'unverified packaging change,' yet the packet verifies the packaging change through the version history and signed comparison. This internal contradiction within a single key entry would confuse graders even apart from the disposition error.",
+    "paragraph_ids": [
+     "p-cb45d36330ce587e"
+    ],
+    "proposed_fix": "Align the limits field with the corrected disposition: the sponsor's conclusion is bounded to the initial cohort and rests on the supplied change-control records; it does not represent that every future design change is acceptable without assessment."
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:29:26+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3530,
+  "completion_tokens": 1553,
+  "total_tokens": 5083,
+  "cost": 0.0106896,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2560,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0106896,
+   "upstream_inference_prompt_cost": 0.00248976,
+   "upstream_inference_completions_cost": 0.00819984
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 309,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0106896,
+ "content": "{\n  \"verdict\": \"blocking_error\",\n  \"disposition_correct\": false,\n  \"correct_disposition\": \"supported\",\n  \"errors\": [\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"disposition\",\n      \"description\": \"The disposition is wrong. The sponsor's bounded conclusion is that the revision-A prior-investigation results apply to revision B as it will be used in the initial cohort, and the packet supplies exactly the bridge needed: the version history limits the change to superficial outer artwork; primary sterile packaging and all energy-control hardware and firmware identifiers remain unchanged; a signed comparison maps the earlier tests to those unchanged components; and the sponsor expressly disclaims using the packaging revision as evidence of sterility or thermal control. No contradicting record appears in the packet, so the bounded conclusion is supported, not inadequate.\",\n      \"paragraph_ids\": [\"p-690d21df903eb2cd\", \"p-8debdc1be53730ce\", \"p-cb45d36330ce587e\"],\n      \"proposed_fix\": \"Change the disposition to 'supported' and rewrite the interpretation/issue to state that the supplied version history, unchanged component identifiers, and signed comparison bridge the revision-A evidence to the revision-B clinical configuration for the sponsor's bounded claim.\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"regulatory_misstatement\",\n      \"description\": \"The interpretation asserts that 'any packaging revision requires repeat sterility and thermal-control verification before enrollment.' No such per se rule exists in the supplied primary sources (21 CFR 812.25, 812.27, 812.30) or in the packet. The cited regulations require a scientifically sound protocol, risk analysis, device description of anticipated changes (812.25(c)-(d)), and a report of prior investigations adequate to justify the proposed investigation (812.27); adequacy is a risk-based, case-specific judgment under 812.30(b)(5)(i), not an automatic re-testing trigger for any revision. The packet itself contains the contrary framing ('a revision letter alone is not a harm mechanism'; 'A changed revision is not inherently unsafe').\",\n      \"paragraph_ids\": [\"p-b7d23becde9932b6\", \"p-2186affb16658753\", \"p-d0aa2cd3f44d8524\"],\n      \"proposed_fix\": \"Delete the invented per se re-verification rule. Frame any adequacy analysis under 812.25(c)-(d)/812.27/812.30(b)(5)(i) as a risk-based assessment of the specific change, which the supplied records (superficial artwork only, unchanged identifiers, signed comparison) address.\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"factual\",\n      \"description\": \"The finding's 'issue' statement contradicts the packet. The packet states the supplied version history is the bridge offered and that it is adequate on its face: the change is limited to superficial outer artwork, the sterility-relevant primary packaging and the thermal-injury-relevant energy-path hardware/firmware identifiers are unchanged, and a signed comparison maps the earlier tests to those unchanged components. Saying the artwork change 'leaves the revision-A testing unbridged' misreads the supplied records; nothing in the packet establishes a gap, mismatch, or contradiction.\",\n      \"paragraph_ids\": [\"p-cb45d36330ce587e\", \"p-d760bb5877b10c46\", \"p-8debdc1be53730ce\"],\n      \"proposed_fix\": \"Restate the issue accurately: the packet supplies a version history, unchanged identifiers for the components implicated in the identified harm mechanisms, and a signed comparison, which together bridge the prior evidence to the revision-B configuration for the sponsor's bounded claim.\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"resolution\",\n      \"description\": \"The accepted resolutions (mandatory repeat sterility validation and thermal-control verification, or enrolling only with revision-A units) are disproportionate and follow only from the invented per se rule. The packet's own scope note warns that concerns should be 'bounded to what the supplied records establish, with reasonable alternatives where appropriate.' Given unchanged identifiers for the components relevant to the identified harm mechanisms (sterility packaging, generator energy limits, thermal feedback), and no record of any other functional change, a reasonable alternative disposition is that no additional testing need be demanded from this packet. The key also does not acknowledge the sponsor's own limit statement, which is the most reasonable 'accepted resolution' context here.\",\n      \"paragraph_ids\": [\"p-d0aa2cd3f44d8524\", \"p-690d21df903eb2cd\", \"p-8debdc1be53730ce\"],\n      \"proposed_fix\": \"Remove the mandatory re-testing/enrollment-restriction resolutions and replace with resolution language appropriate to a 'supported' disposition (e.g., none required; the bounded conclusion stands on the supplied version history, unchanged identifiers, and signed comparison).\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"category\": \"scope\",\n      \"description\": \"The 'limits' field is internally inconsistent with the interpretation and issue: it concedes that 'a changed revision is not inherently unsafe' and that the concern is an 'unverified packaging change,' yet the packet verifies the packaging change through the version history and signed comparison. This internal contradiction within a single key entry would confuse graders even apart from the disposition error.\",\n      \"paragraph_ids\": [\"p-cb45d36330ce587e\"],\n      \"proposed_fix\": \"Align the limits field with the corrected disposition: the sponsor's conclusion is bounded to the initial cohort and rests on the supplied change-control records; it does not represent that every future design change is acceptable without assessment.\"\n    }\n  ]\n}",
+ "valid": true
+}

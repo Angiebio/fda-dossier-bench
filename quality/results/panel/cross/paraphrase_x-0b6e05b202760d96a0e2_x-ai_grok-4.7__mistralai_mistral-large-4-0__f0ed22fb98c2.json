@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-0b6e05b202760d96a0e2_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "f0ed22fb98c27f31a92968de22d8e432a63a3f7f6b6989473eb0cbd43f83cc2e",
+ "started_utc": "2026-11-26T03:43:02+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-0b6e05b202760d96a0e2_x-ai_grok-4.7:mistralai/mistral-large-4-0:f0ed22fb98c2:1:20261126T034302728776"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is correct that p-d7e9428f02d6c99c adds a principle not stated in the supplied 21 CFR 807.100(b) or deficiency-letter guidance: performance relevance turning on use condition/failure mechanism rather than any universal test matrix. The second compression is fair and does not inflate “should” to “must.” This does not block the answer key, because the bounded sponsor conclusion rests on the supplied record describing endpoint comparison tests plus the mechanism/range rationale, not on the paraphrase alone."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:43:46+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5629,
+  "completion_tokens": 4106,
+  "total_tokens": 9735,
+  "cost": 0.0125629,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0125629,
+   "upstream_inference_prompt_cost": 0.0039403,
+   "upstream_inference_completions_cost": 0.0086226
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3968,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0125629,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is correct that p-d7e9428f02d6c99c adds a principle not stated in the supplied 21 CFR 807.100(b) or deficiency-letter guidance: performance relevance turning on use condition/failure mechanism rather than any universal test matrix. The second compression is fair and does not inflate “should” to “must.” This does not block the answer key, because the bounded sponsor conclusion rests on the supplied record describing endpoint comparison tests plus the mechanism/range rationale, not on the paraphrase alone.\"}",
+ "valid": true
+}

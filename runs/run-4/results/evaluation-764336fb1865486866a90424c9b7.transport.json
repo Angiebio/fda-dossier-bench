@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057662-Lur8XQdA6EVEL1VNiKqz",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1770,
+    "completion_tokens": 1454,
+    "total_tokens": 3224,
+    "cost": "0.01808",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.01808",
+      "upstream_inference_prompt_cost": "0.00354",
+      "upstream_inference_completions_cost": "0.01454"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 476,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"inadequate\",\"findings\":[{\"basis\":\"Stability information must be scientifically relevant and appropriate to the planned clinical handling conditions that subjects will actually receive. Long-term lot storage and post-dilution room-temperature holding are distinct exposures, so neither refrigerated vial data without a bridge nor the ongoing long-term stability gate establishes stability in a diluted infusion bag at room temperature.\",\"issue\":\"The submitted stability data are inadequate to support the permitted 24-hour room-temperature hold for the prepared, diluted clinical infusion bag because the 24-hour study evaluated only undiluted material in a sealed glass vial under refrigeration and no container, dilution, or temperature bridge is provided.\",\"resolution\":\"Provide stability and compatibility data demonstrating that the diluted product in the clinical infusion bag remains acceptable throughout the proposed 24-hour room-temperature hold, provide a scientifically justified bridge from existing data to the diluted room-temperature bag condition, or revise the clinical handling instructions to restrict post-dilution holding to conditions and durations supported by data.\",\"submitted\":\"The sponsor concludes that available evidence and staged-use lot-age controls support currently permitted storage and preparation, specifically including holding a prepared diluted infusion bag at room temperature for up to 24 hours, relying on six-month refrigerated real-time data with lot-age gating and a 24-hour study of undiluted material in a refrigerated sealed glass vial.\",\"witnesses\":[{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-1523eb4b2b8fffa2\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-2a6246ae4a61b905\"}]}],\"packet_id\":\"x-37eccc92239f06068eb6\",\"summary\":\"The sponsor's bounded conclusion is inadequate because, although staged-use gating addresses long-term refrigerated lot age, the presently permitted 24-hour room-temperature hold for a diluted clinical infusion bag is unsupported: the only 24-hour study tested undiluted drug in a refrigerated sealed glass vial, and no container, dilution, or temperature bridge is supplied.\",\"witnesses\":[{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-1523eb4b2b8fffa2\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-2a6246ae4a61b905\"}]}"
+      }
+    }
+  ]
+}

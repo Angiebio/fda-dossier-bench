@@ -1,0 +1,87 @@
+{
+ "stage": "blind",
+ "item": "x-0a05b686c106c5c824b9",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "a29e9702c2095c0e3cc39e0b63a2923ef35ed0a7bc46bd1a9c5b40d5fbe83530",
+ "started_utc": "2026-11-25T22:24:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0a05b686c106c5c824b9:z-ai/glm-5.3-prime:a29e9702c209:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:24:29+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8181,
+  "completion_tokens": 1790,
+  "total_tokens": 9971,
+  "cost": 0.017690256,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017690256,
+   "upstream_inference_prompt_cost": 0.008239056,
+   "upstream_inference_completions_cost": 0.0094512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1003,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.017690256,
+ "content": "{\n \"disposition\": \"supported\",\n \"confidence\": 0.78,\n \"decisive_reason\": \"The sponsor's conclusion is tightly bounded to dosing duration in the current cohort only, and the packet supplies exactly the facts needed to test it: completed 4-week rat and dog (two species, one nonrodent) repeat-dose studies, a cohort limited to 2 weeks of dosing plus 10 weeks of observation, and a protocol that prohibits extension and gates future cohorts on additional support. ICH M3(R2) Table 1 recommends a minimum of 2-week rodent and nonrodent studies to support trials up to 2 weeks, and animal studies of at least equivalent duration for longer trials; a 4-week package therefore covers a 2-week dosing period, and observation-only follow-up is not additional drug exposure. No therapeutic-gain exception, prior human exposure, or alternative framework is invoked, so the conventional duration-matching logic applies directly.\",\n \"decisive_paragraph_ids\": [\"p-1482022df784b6a8\", \"p-4f6fe2fba1a13702\", \"p-a57b0caab7ab5fbc\"],\n \"alternatives\": [\n  {\n   \"disposition\": \"inadequate\",\n   \"argument\": \"The packet asserts the studies cover four weeks 'at the supplied exposure margins' but never quantifies those margins, the NOAELs, or any actual toxicology findings, so one could argue the duration claim is asserted rather than demonstrated and a concrete element of the safety support is missing.\",\n   \"strength\": \"moderate\"\n  },\n  {\n   \"disposition\": \"not_evidenced\",\n   \"argument\": \"No underlying study reports, tabulations, or GLP statements are included in the packet; only sponsor characterizations of the studies are supplied, so a reviewer could hold that the evidence needed to verify the four-week duration claim is absent from the packet.\",\n   \"strength\": \"weak\"\n  }\n ],\n \"packet_defects\": [\n  {\n   \"type\": \"ambiguity\",\n   \"paragraph_id\": \"p-1482022df784b6a8\",\n   \"description\": \"The phrase 'at the supplied exposure margins' references margins that are never actually quantified anywhere in the packet; the margins are invoked but not supplied, which is unverifiable on this text.\"\n  },\n  {\n   \"type\": \"other\",\n   \"paragraph_id\": \"p-219cb9a1a94382da\",\n   \"description\": \"The record inventory states 'The four records and their included passages are all material supplied,' yet no primary toxicology study report or data tabulation is included; the packet consists only of narrative characterizations, which limits independent verification.\"\n  }\n ],\n \"authority_check\": {\n  \"faithful\": true,\n  \"issues\": [\n   \"The paraphrase of 21 CFR 312.23(a)(8) accurately reflects the regulation's requirement for adequate pharmacological and toxicological information on which the sponsor concludes it is reasonably safe to conduct the proposed investigations; no overstated modality.\",\n   \"The paraphrase of ICH M3(R2) section V ('relates conventional repeated-dose support to clinical dosing duration with stated exceptions') is consistent with the guidance text, which is framed as nonbinding recommendations; the packet does not convert 'should/recommended' into 'must'. The added interpretive gloss that follow-up observation is not the same as dosing exposure is a reasonable reading of the guidance's duration-of-dosing logic, though the guidance does not state this distinction verbatim.\",\n   \"No invented requirements were detected in the paraphrase; both cited sources genuinely address what the paraphrase attributes to them.\"\n  ]\n }\n}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.78,
+  "decisive_reason": "The sponsor's conclusion is tightly bounded to dosing duration in the current cohort only, and the packet supplies exactly the facts needed to test it: completed 4-week rat and dog (two species, one nonrodent) repeat-dose studies, a cohort limited to 2 weeks of dosing plus 10 weeks of observation, and a protocol that prohibits extension and gates future cohorts on additional support. ICH M3(R2) Table 1 recommends a minimum of 2-week rodent and nonrodent studies to support trials up to 2 weeks, and animal studies of at least equivalent duration for longer trials; a 4-week package therefore covers a 2-week dosing period, and observation-only follow-up is not additional drug exposure. No therapeutic-gain exception, prior human exposure, or alternative framework is invoked, so the conventional duration-matching logic applies directly.",
+  "decisive_paragraph_ids": [
+   "p-1482022df784b6a8",
+   "p-4f6fe2fba1a13702",
+   "p-a57b0caab7ab5fbc"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The packet asserts the studies cover four weeks 'at the supplied exposure margins' but never quantifies those margins, the NOAELs, or any actual toxicology findings, so one could argue the duration claim is asserted rather than demonstrated and a concrete element of the safety support is missing.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "No underlying study reports, tabulations, or GLP statements are included in the packet; only sponsor characterizations of the studies are supplied, so a reviewer could hold that the evidence needed to verify the four-week duration claim is absent from the packet.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-1482022df784b6a8",
+    "description": "The phrase 'at the supplied exposure margins' references margins that are never actually quantified anywhere in the packet; the margins are invoked but not supplied, which is unverifiable on this text."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-219cb9a1a94382da",
+    "description": "The record inventory states 'The four records and their included passages are all material supplied,' yet no primary toxicology study report or data tabulation is included; the packet consists only of narrative characterizations, which limits independent verification."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase of 21 CFR 312.23(a)(8) accurately reflects the regulation's requirement for adequate pharmacological and toxicological information on which the sponsor concludes it is reasonably safe to conduct the proposed investigations; no overstated modality.",
+    "The paraphrase of ICH M3(R2) section V ('relates conventional repeated-dose support to clinical dosing duration with stated exceptions') is consistent with the guidance text, which is framed as nonbinding recommendations; the packet does not convert 'should/recommended' into 'must'. The added interpretive gloss that follow-up observation is not the same as dosing exposure is a reasonable reading of the guidance's duration-of-dosing logic, though the guidance does not state this distinction verbatim.",
+    "No invented requirements were detected in the paraphrase; both cited sources genuinely address what the paraphrase attributes to them."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

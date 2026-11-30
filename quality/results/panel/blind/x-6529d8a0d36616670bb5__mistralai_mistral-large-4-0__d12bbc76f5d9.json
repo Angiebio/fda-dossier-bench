@@ -1,0 +1,95 @@
+{
+ "stage": "blind",
+ "item": "x-6529d8a0d36616670bb5",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "d12bbc76f5d99026e636d4b51b230833169f353364e3ee2eaf0ab86e7ab6417f",
+ "started_utc": "2026-11-26T04:11:59+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-6529d8a0d36616670bb5:mistralai/mistral-large-4-0:d12bbc76f5d9:1:20261126T041159165959"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.85,
+  "decisive_reason": "The sponsor's conclusion (p-3519f31bb8483f12) asserts that the verified control envelope supports all configurations subjects can receive in the initial cohort, but the only verification supplied is the ring-contact output limit (p-3cdb801c4b3a5e3c). The packet twice states (p-2cdccab26dd19d41, p-fb30a59ccef64ee6) that the access-control annex with the enabled-mode list and any verified lockout result was not supplied and that the initial exposure envelope cannot be established from the packet, and p-fa842b6db3e16b83 confirms references do not import unavailable results. Because the set of enabled modes is unknown, support for the conclusion can be neither shown nor refuted from the supplied records — the decisive evidence is explicitly absent.",
+  "decisive_paragraph_ids": [
+   "p-3519f31bb8483f12",
+   "p-3cdb801c4b3a5e3c",
+   "p-2cdccab26dd19d41",
+   "p-fb30a59ccef64ee6",
+   "p-fa842b6db3e16b83"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the supplied records affirmatively show a mismatch: the only verified control is the ring-mode output limit, while the conclusion spans 'the configurations' (plural) subjects can receive, and segmented contacts (different charge density, unverified) may be among the enabled modes. This is a visible gap between verified scope and claimed scope. However, because the enabled-mode list is absent, the records do not establish that any unverified configuration is actually enabled, so they neither confirm nor refute coverage — which is the not_evidenced pattern.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "The ring-contact output limit passed verification in the clinical controller build run by the released programmer, the initial cohort is restricted to clinician-enabled modes, and the proposal does not demand the segmented configuration for the initial cohort; if only ring mode is enabled, the conclusion would hold. But the packet does not supply the enabled-mode list, so this support cannot be established from the supplied records.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The repeated verbatim passage across two documents and the dangling annex reference could be seen as making the packet too defective to assess. In fact the packet is explicit about what was and was not supplied, so the absence itself is assessable evidence.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-3519f31bb8483f12",
+    "description": "The term 'verified control envelope' is undefined; the conclusion's coverage claim cannot be mapped onto the ring-only verification without knowing whether it means the ring output limit alone or a full programmer mode lockout, and the enabled-mode list that would resolve this is not supplied."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-2cdccab26dd19d41",
+    "description": "Cross-reference to an access-control annex that was not supplied (dangling reference); the same passage is duplicated verbatim at p-fb30a59ccef64ee6 inside the sponsor-conclusion document, creating redundancy without adding evidence."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-3cdb801c4b3a5e3c",
+    "description": "States the first cohort 'may use only modes enabled by the clinician programmer' while simultaneously noting segmented verification is only scheduled; whether segmented mode is enabled in the initial cohort is left unresolved because the permissions annex is missing, leaving the exposure envelope undefined."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:12:38+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4036,
+  "completion_tokens": 4467,
+  "total_tokens": 8503,
+  "cost": 0.011297594,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3072,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.011297594,
+   "upstream_inference_prompt_cost": 0.000978824,
+   "upstream_inference_completions_cost": 0.01031877
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3609,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.011297594,
+ "content": "{\"disposition\": \"not_evidenced\", \"confidence\": 0.85, \"decisive_reason\": \"The sponsor's conclusion (p-3519f31bb8483f12) asserts that the verified control envelope supports all configurations subjects can receive in the initial cohort, but the only verification supplied is the ring-contact output limit (p-3cdb801c4b3a5e3c). The packet twice states (p-2cdccab26dd19d41, p-fb30a59ccef64ee6) that the access-control annex with the enabled-mode list and any verified lockout result was not supplied and that the initial exposure envelope cannot be established from the packet, and p-fa842b6db3e16b83 confirms references do not import unavailable results. Because the set of enabled modes is unknown, support for the conclusion can be neither shown nor refuted from the supplied records — the decisive evidence is explicitly absent.\", \"decisive_paragraph_ids\": [\"p-3519f31bb8483f12\", \"p-3cdb801c4b3a5e3c\", \"p-2cdccab26dd19d41\", \"p-fb30a59ccef64ee6\", \"p-fa842b6db3e16b83\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"One could argue the supplied records affirmatively show a mismatch: the only verified control is the ring-mode output limit, while the conclusion spans 'the configurations' (plural) subjects can receive, and segmented contacts (different charge density, unverified) may be among the enabled modes. This is a visible gap between verified scope and claimed scope. However, because the enabled-mode list is absent, the records do not establish that any unverified configuration is actually enabled, so they neither confirm nor refute coverage — which is the not_evidenced pattern.\", \"strength\": \"moderate\"}, {\"disposition\": \"supported\", \"argument\": \"The ring-contact output limit passed verification in the clinical controller build run by the released programmer, the initial cohort is restricted to clinician-enabled modes, and the proposal does not demand the segmented configuration for the initial cohort; if only ring mode is enabled, the conclusion would hold. But the packet does not supply the enabled-mode list, so this support cannot be established from the supplied records.\", \"strength\": \"weak\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"The repeated verbatim passage across two documents and the dangling annex reference could be seen as making the packet too defective to assess. In fact the packet is explicit about what was and was not supplied, so the absence itself is assessable evidence.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-3519f31bb8483f12\", \"description\": \"The term 'verified control envelope' is undefined; the conclusion's coverage claim cannot be mapped onto the ring-only verification without knowing whether it means the ring output limit alone or a full programmer mode lockout, and the enabled-mode list that would resolve this is not supplied.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-2cdccab26dd19d41\", \"description\": \"Cross-reference to an access-control annex that was not supplied (dangling reference); the same passage is duplicated verbatim at p-fb30a59ccef64ee6 inside the sponsor-conclusion document, creating redundancy without adding evidence.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-3cdb801c4b3a5e3c\", \"description\": \"States the first cohort 'may use only modes enabled by the clinician programmer' while simultaneously noting segmented verification is only scheduled; whether segmented mode is enabled in the initial cohort is left unresolved because the permissions annex is missing, leaving the exposure envelope undefined.\"}], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-caf22d532390e4c515e8_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "c7f0d78bec749d381acbccbc1e292a3246130a2d8e8f19779f518d699a42cc89",
+ "started_utc": "2026-11-26T03:57:05+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-caf22d532390e4c515e8_x-ai_grok-4.7:mistralai/mistral-large-4-0:c7f0d78bec74:1:20261126T035705782527"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is factually correct: IMDRF N88 principle 4 states external validation is “proportionate to risk,” not “context and risk,” and the supplied FDA GMLP page only points to the IMDRF document rather than quoting principle 4. The paraphrase also properly keeps the principle nonbinding. This citation-fidelity defect does not change the answer key, because “not_evidenced” rests on the explicitly missing data-lineage annex and the packet’s own statement that independence cannot be established from the held-out label."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:57:33+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10613,
+  "completion_tokens": 1905,
+  "total_tokens": 12518,
+  "cost": 0.00547624,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10240,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00547624,
+   "upstream_inference_prompt_cost": 0.00107569,
+   "upstream_inference_completions_cost": 0.00440055
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1763,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00547624,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is factually correct: IMDRF N88 principle 4 states external validation is “proportionate to risk,” not “context and risk,” and the supplied FDA GMLP page only points to the IMDRF document rather than quoting principle 4. The paraphrase also properly keeps the principle nonbinding. This citation-fidelity defect does not change the answer key, because “not_evidenced” rests on the explicitly missing data-lineage annex and the packet’s own statement that independence cannot be established from the held-out label.\"}",
+ "valid": true
+}

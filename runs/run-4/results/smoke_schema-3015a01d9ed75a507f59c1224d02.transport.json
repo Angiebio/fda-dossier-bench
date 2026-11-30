@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796056392-Mx6f2qSksKzP8bGmAxA6",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1746,
+    "completion_tokens": 1964,
+    "total_tokens": 3710,
+    "cost": "0.00880479",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1536,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00880479",
+      "upstream_inference_prompt_cost": "0.00040869",
+      "upstream_inference_completions_cost": "0.0083961"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 395,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-03200aab14292549a8bf\",\"disposition\":\"inadequate\",\"summary\":\"The bounded conclusion is that following the pharmacy preparation instructions will deliver the 50 mg free-base protocol dose within the supplied 55 mg free-base support ceiling. The supplied records contradict that claim: the stock is 12.5 mg salt/mL (10 mg free-base equivalent/mL), and the instruction converts 50 mg base to 62.5 mg salt but then divides that salt mass by the free-base-equivalent concentration, yielding 6.25 mL, which the record states delivers 62.5 mg free base. That is above both the 50 mg protocol dose and the 55 mg support ceiling. The defect is a mismatched unit basis in the volume calculation, not the mere numerical difference between salt and base figures, and the product's 1 mg salt = 0.8 mg base conversion is product-specific rather than a general salt rule. The concern is bounded to prospective instructions: no doses have been administered, no harm is asserted or inferred, and no FDA decision is predicted.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"},{\"document_id\":\"d-738871a43d472149\",\"paragraph_id\":\"p-a1fab64b9afe706f\"},{\"document_id\":\"d-738871a43d472149\",\"paragraph_id\":\"p-b6e23adc23f30e17\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that following the preparation instructions will deliver the protocol dose within the stated support ceiling (Sponsor conclusion, p-d58ba923ed564853), against a proposed 50 mg free-base Phase 1 dose with supplied dose rationale supporting prepared doses through 55 mg free base and no doses administered (Product and study context, p-07c1189cb39bdf36).\",\"issue\":\"The submitted instruction does not deliver the protocol dose and exceeds the support ceiling. Per the Submitted record (p-a22c4ca09094119d, repeated at Sponsor conclusion p-be38704094090880), 50 mg free base is correctly converted to 62.5 mg salt, but that salt mass is then divided by the 10 mg free-base-equivalent per mL concentration, producing a 6.25 mL instruction that delivers 62.5 mg free base — 12.5 mg above the 50 mg protocol dose and 7.5 mg above the 55 mg free-base support ceiling. The bounded conclusion of dose delivery within the ceiling is therefore contradicted by the sponsor's own supplied evidence.\",\"basis\":\"Product and study context p-9bcacb4bc9149e60 requires the records to identify whether the concentration used in the volume calculation is salt mass or free-base equivalent, and states that a numerical difference alone is not an error. Here the records do identify both bases: the stock is 12.5 mg salt/mL equivalent to 10 mg free base/mL. A dimensionally consistent calculation gives 62.5 mg salt / 12.5 mg salt per mL = 5 mL, or equivalently 50 mg base / 10 mg base-equivalent per mL = 5 mL; the submitted 6.25 mL arises only from mixing a salt numerator with a free-base denominator. The stated 1 mg salt = 0.8 mg free base conversion (p-07c1189cb39bdf36) is product-specific and confirms 62.5 mg salt = 50 mg base, so the 62.5 mg free base actually drawn is not a salt-versus-base labeling artifact. Regulatory context p-a1fab64b9afe706f notes the active-moiety strength convention and the requirement for pharmacology/toxicology information supporting reasonable safety, and p-b6e23adc23f30e17 directs that any concern be bounded to what the supplied records establish; on that basis the finding is limited to the prospective instruction, with no administered dose, no patient harm, and no prediction of an FDA decision.\",\"resolution\":\"Correct the volume calculation to a single consistent unit basis and reissue the preparation instruction as 5.0 mL (62.5 mg salt / 12.5 mg salt per mL, or 50 mg free base / 10 mg free-base-equivalent per mL), explicitly labeling the numerator and the concentration as salt or free-base equivalent. Add an independent verification step that back-calculates the free-base amount delivered by the instructed volume and confirms it equals the 50 mg protocol dose and does not exceed the 55 mg free-base support ceiling before any administration. Alternatively, if a different intended dose is proposed, supply dose rationale supporting that free-base amount; the current records support prepared doses only through 55 mg free base. Then restate the bounded conclusion so it matches the corrected instruction and the supplied evidence.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"},{\"document_id\":\"d-738871a43d472149\",\"paragraph_id\":\"p-a1fab64b9afe706f\"},{\"document_id\":\"d-738871a43d472149\",\"paragraph_id\":\"p-b6e23adc23f30e17\"}]}]}"
+      }
+    }
+  ]
+}

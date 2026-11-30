@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-0b6e05b202760d96a0e2_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "feecd40391a3808d6c9fcbdf297ee1af12e9cc5b1f404338228dec839a35ecb9",
+ "started_utc": "2026-11-26T04:23:05+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-0b6e05b202760d96a0e2_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:feecd40391a3:1:20261126T042305475737"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The paraphrase's omissions are immaterial to the bounded conclusion: the sponsor expressly offers no substantial-equivalence claim, so the absence of the 807.100(b)(3) predicate-eligibility point and any breadth in the deficiency-letter guidance summary do not create a contradiction or gap in the record that bears on the occlusion-range claim. On the second point, the 'checks supporting that direction' are attested within the supplied record itself (p-914da82b94068c8e and p-f2bb52f0d07dc7f7, duplicated in the sponsor-conclusion document); the inventory disclaimer in p-74fb1d847fdbe77f addresses references importing outside results, not the evidentiary weight of the packet's own record statements. Under the packet's bounded framing, completed worst-case-endpoint testing plus a mechanism-based rationale with directionally supporting checks is exactly the kind of evidence the packet says can support a bounded occlusion-detection claim, so the answer key's 'supported' disposition stands."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:23:14+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5744,
+  "completion_tokens": 981,
+  "total_tokens": 6725,
+  "cost": 0.007604256,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5376,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.007604256,
+   "upstream_inference_prompt_cost": 0.002424576,
+   "upstream_inference_completions_cost": 0.00517968
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 742,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.007604256,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The paraphrase's omissions are immaterial to the bounded conclusion: the sponsor expressly offers no substantial-equivalence claim, so the absence of the 807.100(b)(3) predicate-eligibility point and any breadth in the deficiency-letter guidance summary do not create a contradiction or gap in the record that bears on the occlusion-range claim. On the second point, the 'checks supporting that direction' are attested within the supplied record itself (p-914da82b94068c8e and p-f2bb52f0d07dc7f7, duplicated in the sponsor-conclusion document); the inventory disclaimer in p-74fb1d847fdbe77f addresses references importing outside results, not the evidentiary weight of the packet's own record statements. Under the packet's bounded framing, completed worst-case-endpoint testing plus a mechanism-based rationale with directionally supporting checks is exactly the kind of evidence the packet says can support a bounded occlusion-detection claim, so the answer key's 'supported' disposition stands.\"}",
+ "valid": true
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796054892-1l8QIBw5cpMNTa84dBGc",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1672,
+    "completion_tokens": 2174,
+    "total_tokens": 3846,
+    "cost": "0.00540804",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00540804",
+      "upstream_inference_prompt_cost": "0.00110352",
+      "upstream_inference_completions_cost": "0.00430452"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1552,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-03200aab14292549a8bf\",\n  \"disposition\": \"inadequate\",\n  \"summary\": \"The sponsor's conclusion is refuted by the supplied records: the preparation instruction delivers 62.5 mg free base, not 50 mg, and exceeds the 55 mg free base support ceiling; this is a dose-preparation calculation error.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-d0eef8b08764b994\",\n      \"paragraph_id\": \"p-07c1189cb39bdf36\"\n    },\n    {\n      \"document_id\": \"d-d0eef8b08764b994\",\n      \"paragraph_id\": \"p-9bcacb4bc9149e60\"\n    },\n    {\n      \"document_id\": \"d-cd82e9be7fecc102\",\n      \"paragraph_id\": \"p-d58ba923ed564853\"\n    },\n    {\n      \"document_id\": \"d-375747c019cbab67\",\n      \"paragraph_id\": \"p-a22c4ca09094119d\"\n    }\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor concludes that following the preparation instructions will deliver the protocol dose within the stated support ceiling (p-d58).\",\n      \"issue\": \"The instructions deliver 62.5 mg free base, which is not the 50 mg protocol dose and exceeds the 55 mg free base support ceiling.\",\n      \"basis\": \"The stock is 12.5 mg salt/mL, equivalent to 10 mg free base/mL. The pharmacy converts 50 mg base to 62.5 mg salt but divides by 10 mg/mL, instructing 6.25 mL; 6.25 mL of 10 mg free base/mL delivers 62.5 mg free base.\",\n      \"resolution\": \"Revise the preparation to divide the 62.5 mg salt dose by 12.5 mg salt/mL, yielding 5 mL, and verify the final free-base content is 50 mg and below the 55 mg ceiling before administration.\",\n      \"witnesses\": [\n        {\n          \"document_id\": \"d-d0eef8b08764b994\",\n          \"paragraph_id\": \"p-07c1189cb39bdf36\"\n        },\n        {\n          \"document_id\": \"d-d0eef8b08764b994\",\n          \"paragraph_id\": \"p-9bcacb4bc9149e60\"\n        },\n        {\n          \"document_id\": \"d-cd82e9be7fecc102\",\n          \"paragraph_id\": \"p-d58ba923ed564853\"\n        },\n        {\n          \"document_id\": \"d-375747c019cbab67\",\n          \"paragraph_id\": \"p-a22c4ca09094119d\"\n        }\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

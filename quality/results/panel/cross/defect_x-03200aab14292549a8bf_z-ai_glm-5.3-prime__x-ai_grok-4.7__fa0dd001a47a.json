@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-03200aab14292549a8bf_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "fa0dd001a47a125d44400eef82615b4f92c4eec574acfe771164f961d1915549",
+ "started_utc": "2026-11-26T04:22:47+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-03200aab14292549a8bf_z-ai_glm-5.3-prime:x-ai/grok-4.7:fa0dd001a47a:1:20261126T042247414978"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The caveat in p-9bcacb4bc9149e60 only warns that a salt-versus-free-base numerical difference is not itself an error until the concentration basis is identified. The submitted record and the sponsor-conclusion document identify that basis explicitly: 50 mg free base is converted to 62.5 mg salt and then divided by the 10 mg/mL free-base-equivalent concentration, and the packet states that 6.25 mL delivers 62.5 mg free base. That amount exceeds both the 50 mg protocol dose and the 55 mg support ceiling, so the sponsor's claim is contradicted and the inadequate disposition is unchanged. The caveat is consistent with that unit-mismatch finding and does not make the packet ambiguous or muddy the answer key in any material way."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:23:10+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 13006,
+  "completion_tokens": 3086,
+  "total_tokens": 16092,
+  "cost": 0.042416,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1408,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.042416,
+   "upstream_inference_prompt_cost": 0.0239,
+   "upstream_inference_completions_cost": 0.018516
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2898,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.042416,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The caveat in p-9bcacb4bc9149e60 only warns that a salt-versus-free-base numerical difference is not itself an error until the concentration basis is identified. The submitted record and the sponsor-conclusion document identify that basis explicitly: 50 mg free base is converted to 62.5 mg salt and then divided by the 10 mg/mL free-base-equivalent concentration, and the packet states that 6.25 mL delivers 62.5 mg free base. That amount exceeds both the 50 mg protocol dose and the 55 mg support ceiling, so the sponsor's claim is contradicted and the inadequate disposition is unchanged. The caveat is consistent with that unit-mismatch finding and does not make the packet ambiguous or muddy the answer key in any material way.\"}",
+ "valid": true
+}

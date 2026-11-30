@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-3f2d50b92131ce39e73c_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "07dc0e552ebcb77ac5ba8ce0cb62106e1b998af4f00dd7c23e32f364f4e3b9be",
+ "started_utc": "2026-11-26T04:24:47+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-3f2d50b92131ce39e73c_z-ai_glm-5.3-prime:x-ai/grok-4.7:07dc0e552ebc:1:20261126T042447249948"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The cited passages are compatible, not contradictory. 'The proposal does not demand' segmented configuration states only that the plan does not require that mode; it does not say the mode is unavailable or locked out. The submitted record and the sponsor-conclusion document both state that the released programmer enables segmented mode in this cohort and that the access record permits it without an output-control bridge, while verification covers ring mode only. Those facts directly refute the bounded claim that the verified envelope supports every configuration subjects can receive, so the packet remains assessable as inadequate."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:25:30+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5602,
+  "completion_tokens": 5584,
+  "total_tokens": 11186,
+  "cost": 0.04298,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04298,
+   "upstream_inference_prompt_cost": 0.009476,
+   "upstream_inference_completions_cost": 0.033504
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5452,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.04298,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The cited passages are compatible, not contradictory. 'The proposal does not demand' segmented configuration states only that the plan does not require that mode; it does not say the mode is unavailable or locked out. The submitted record and the sponsor-conclusion document both state that the released programmer enables segmented mode in this cohort and that the access record permits it without an output-control bridge, while verification covers ring mode only. Those facts directly refute the bounded claim that the verified envelope supports every configuration subjects can receive, so the packet remains assessable as inadequate.\"}",
+ "valid": true
+}

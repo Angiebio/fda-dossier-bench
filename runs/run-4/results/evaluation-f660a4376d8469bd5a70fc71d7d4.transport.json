@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058831-OtjKaUMl3lAcRqfOl27F",
+  "model": "anthropic/claude-fable-5.2",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2658,
+    "completion_tokens": 547,
+    "total_tokens": 3205,
+    "cost": "0.043144",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.043144",
+      "upstream_inference_prompt_cost": "0.021264",
+      "upstream_inference_completions_cost": "0.02188"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-525de2f0a5aff3961c38\",\"disposition\":\"supported\",\"summary\":\"The sponsor's bounded conclusion is supported by the supplied records. The protocol prespecifies effectiveness as the twelve-month responder proportion in the 280 treated participants, with safety assessed separately in all 300 attempted procedures. The submitted result of 224 responders among 280 treated participants (80 percent) uses that prespecified population, endpoint, timepoint and outcome-handling rule, and the record states the figure is not drawn from an outcome-selected subgroup. The differing safety and effectiveness denominators are expected under the protocol and accounted for by subject disposition. This assessment is limited to whether the stated figure matches the prespecified analysis; it does not predict any FDA decision or address the overall adequacy of the application.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-c4586fefe3730481\"},{\"document_id\":\"d-278bdd84cd9fe64b\",\"paragraph_id\":\"p-30738a33848a20d1\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

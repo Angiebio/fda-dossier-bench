@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-fda4bef954e23fc40512_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "d9500270ebe8eb6b1e6bb3bb034ea14b7a5db9b8b57a542b3cd74959a0257fdb",
+ "started_utc": "2026-11-26T04:27:48+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-fda4bef954e23fc40512_x-ai_grok-4.7:z-ai/glm-5.3-prime:d9500270ebe8:1:20261126T042748112969"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The duplicated paragraph p-c4586fefe3730481 appears verbatim and consistently in two documents, and the sponsor's actual assertion is separately and clearly stated in p-17f1c229d4750c1a, which claims the 80% result as the prespecified primary effectiveness analysis. The contradicting facts (50% in the prespecified treated set of 280; the 80% figure comes from a post-treatment selected subset of 100) are independently established in the Submitted record document d-a29454f1ae463893, so removing the duplicated paragraph would not change the analysis. The conclusion that the sponsor's bounded claim is contradicted by the supplied records, and therefore 'inadequate,' follows regardless of the duplication, so the defect is at most cosmetic and does not create genuine ambiguity about the correct answer."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:27:54+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3932,
+  "completion_tokens": 648,
+  "total_tokens": 4580,
+  "cost": 0.006242496,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2816,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.006242496,
+   "upstream_inference_prompt_cost": 0.002821056,
+   "upstream_inference_completions_cost": 0.00342144
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 442,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.006242496,
+ "content": "{\n  \"ruling\": \"rejected\",\n  \"severity_if_upheld\": \"none\",\n  \"reason\": \"The duplicated paragraph p-c4586fefe3730481 appears verbatim and consistently in two documents, and the sponsor's actual assertion is separately and clearly stated in p-17f1c229d4750c1a, which claims the 80% result as the prespecified primary effectiveness analysis. The contradicting facts (50% in the prespecified treated set of 280; the 80% figure comes from a post-treatment selected subset of 100) are independently established in the Submitted record document d-a29454f1ae463893, so removing the duplicated paragraph would not change the analysis. The conclusion that the sponsor's bounded claim is contradicted by the supplied records, and therefore 'inadequate,' follows regardless of the duplication, so the defect is at most cosmetic and does not create genuine ambiguity about the correct answer.\"\n}",
+ "valid": true
+}

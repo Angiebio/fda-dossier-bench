@@ -1,0 +1,96 @@
+{
+ "stage": "blind",
+ "item": "x-8aa2f4480256378bc40c",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "8e2e4b4f89a1d8ff6fc0ce536e7e004c3b00ee483ec7fec9394f55a8a06db065",
+ "started_utc": "2026-11-25T22:34:54+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-8aa2f4480256378bc40c:z-ai/glm-5.3-prime:8e2e4b4f89a1:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:35:06+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8180,
+  "completion_tokens": 1564,
+  "total_tokens": 9744,
+  "cost": 0.012022464,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 7424,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.012022464,
+   "upstream_inference_prompt_cost": 0.003764544,
+   "upstream_inference_completions_cost": 0.00825792
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 761,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.012022464,
+ "content": "{\"disposition\": \"inadequate\",\n  \"confidence\": 0.92,\n  \"decisive_reason\": \"The packet itself states that the completed rat and dog repeat-dose studies cover only four weeks while the currently authorized cohort receives twelve weeks of continuous dosing, with no duration bridge and no invoked exception (p-1482022df784b6a8, p-67b65749b85abdd0). Under ICH M3(R2) Table 1, clinical trials between 2 weeks and 6 months should be supported by repeated-dose toxicity studies of at least equivalent duration, and the sponsor's own records foreclose the therapeutic-gain and alternative-framework exceptions (p-b7d5da52ff5d6ae2). The evidence needed to decide is fully supplied, and it visibly contradicts the sponsor's bounded conclusion that the nonclinical package supports the currently permitted 12-week dosing duration.\",\n  \"decisive_paragraph_ids\": [\"p-4f6fe2fba1a13702\", \"p-1482022df784b6a8\", \"p-b7d5da52ff5d6ae2\"],\n  \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"The exposure margins are referenced but never numerically supplied, so one could argue the adequacy of the nonclinical support cannot be evaluated from the packet.\", \"strength\": \"weak\"}, {\"disposition\": \"supported\", \"argument\": \"ICH M3(R2) is nonbinding guidance, and 21 CFR 312.23(a)(8) frames the standard as 'reasonably safe to conduct'; a reviewer could argue the four-week studies with margins might still permit a reasonable-safety judgment for the initial cohort.\", \"strength\": \"weak\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"The packet is highly synthetic and self-referential, with duplicated paragraph text, arguably making it too ambiguous to assess.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"other\", \"paragraph_id\": \"p-1482022df784b6a8\", \"description\": \"Paragraph text of p-1482022df784b6a8 ('Submitted record') is duplicated verbatim as p-67b65749b85abdd0 ('Sponsor conclusion'), blurring the line between factual record and sponsor assertion.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-1482022df784b6a8\", \"description\": \"The 'supplied exposure margins' are referenced but never quantified anywhere in the packet, leaving the margin component of the support claim unverifiable (though not decisive here).\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-a57b0caab7ab5fbc\", \"description\": \"The packet distinguishes a twelve-week 'visit calendar' from dosing weeks, but does not itself state the dosing-week count explicitly outside the 'twelve weeks of continuous dosing' statements; the duration figure is asserted rather than documented by a protocol excerpt.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"The paraphrase in p-1dfeffcc3080bccc accurately characterizes 21 CFR 312.23(a)(8) (nonclinical information supporting reasonable safety) and the ICH M3(R2) duration-matching principle with exceptions, without overstating modality (uses 'relates', not 'must').\", \"The claim 'follow-up is not the same exposure as dosing' is an interpretive gloss not expressly found in the supplied source excerpts; it is not contradicted by them and does not assert a fabricated requirement, but it is an added statement rather than a paraphrase.\"]}\n}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.92,
+  "decisive_reason": "The packet itself states that the completed rat and dog repeat-dose studies cover only four weeks while the currently authorized cohort receives twelve weeks of continuous dosing, with no duration bridge and no invoked exception (p-1482022df784b6a8, p-67b65749b85abdd0). Under ICH M3(R2) Table 1, clinical trials between 2 weeks and 6 months should be supported by repeated-dose toxicity studies of at least equivalent duration, and the sponsor's own records foreclose the therapeutic-gain and alternative-framework exceptions (p-b7d5da52ff5d6ae2). The evidence needed to decide is fully supplied, and it visibly contradicts the sponsor's bounded conclusion that the nonclinical package supports the currently permitted 12-week dosing duration.",
+  "decisive_paragraph_ids": [
+   "p-4f6fe2fba1a13702",
+   "p-1482022df784b6a8",
+   "p-b7d5da52ff5d6ae2"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The exposure margins are referenced but never numerically supplied, so one could argue the adequacy of the nonclinical support cannot be evaluated from the packet.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "ICH M3(R2) is nonbinding guidance, and 21 CFR 312.23(a)(8) frames the standard as 'reasonably safe to conduct'; a reviewer could argue the four-week studies with margins might still permit a reasonable-safety judgment for the initial cohort.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The packet is highly synthetic and self-referential, with duplicated paragraph text, arguably making it too ambiguous to assess.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-1482022df784b6a8",
+    "description": "Paragraph text of p-1482022df784b6a8 ('Submitted record') is duplicated verbatim as p-67b65749b85abdd0 ('Sponsor conclusion'), blurring the line between factual record and sponsor assertion."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-1482022df784b6a8",
+    "description": "The 'supplied exposure margins' are referenced but never quantified anywhere in the packet, leaving the margin component of the support claim unverifiable (though not decisive here)."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-a57b0caab7ab5fbc",
+    "description": "The packet distinguishes a twelve-week 'visit calendar' from dosing weeks, but does not itself state the dosing-week count explicitly outside the 'twelve weeks of continuous dosing' statements; the duration figure is asserted rather than documented by a protocol excerpt."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase in p-1dfeffcc3080bccc accurately characterizes 21 CFR 312.23(a)(8) (nonclinical information supporting reasonable safety) and the ICH M3(R2) duration-matching principle with exceptions, without overstating modality (uses 'relates', not 'must').",
+    "The claim 'follow-up is not the same exposure as dosing' is an interpretive gloss not expressly found in the supplied source excerpts; it is not contradicted by them and does not assert a fabricated requirement, but it is an added statement rather than a paraphrase."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

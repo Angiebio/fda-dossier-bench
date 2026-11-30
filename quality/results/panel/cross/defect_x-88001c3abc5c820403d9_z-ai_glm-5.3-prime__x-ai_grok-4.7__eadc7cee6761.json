@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-88001c3abc5c820403d9_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "eadc7cee676158349a9356d8e68542768f064899393084368eb184915d2716e0",
+ "started_utc": "2026-11-26T03:55:12+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-88001c3abc5c820403d9_z-ai_glm-5.3-prime:x-ai/grok-4.7:eadc7cee6761:1:20261126T035512147640"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "Paragraph p-10b98266f79e4845 is clear, not ambiguous: it stipulates a three-versus-three lot comparison, extended characterization, side-by-side Fc-function, binding, and potency assays, and no meaningful functional difference against prespecified ranges, limited to the studied drug-substance attributes. The sponsor's conclusion does not exceed that stipulated record or its stated limits, and ICH Q5E does not require identical attributes or raw lot tables before a bounded analytical and functional bridge can be treated as supported. In this fictional packet the narrative is the supplied record, so the lack of numbers does not make the finding unverifiable in a way that changes the disposition or renders the packet unable to assess."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:56:57+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12794,
+  "completion_tokens": 8482,
+  "total_tokens": 21276,
+  "cost": 0.074752,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.074752,
+   "upstream_inference_prompt_cost": 0.02386,
+   "upstream_inference_completions_cost": 0.050892
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 8312,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.074752,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"Paragraph p-10b98266f79e4845 is clear, not ambiguous: it stipulates a three-versus-three lot comparison, extended characterization, side-by-side Fc-function, binding, and potency assays, and no meaningful functional difference against prespecified ranges, limited to the studied drug-substance attributes. The sponsor's conclusion does not exceed that stipulated record or its stated limits, and ICH Q5E does not require identical attributes or raw lot tables before a bounded analytical and functional bridge can be treated as supported. In this fictional packet the narrative is the supplied record, so the lack of numbers does not make the finding unverifiable in a way that changes the disposition or renders the packet unable to assess.\"}",
+ "valid": true
+}

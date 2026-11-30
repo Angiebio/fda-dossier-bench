@@ -1,0 +1,50 @@
+{
+ "stage": "audit",
+ "item": "K-03200aab",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "3c7053e4620d934bd8aa90e44b2b49b4db35f54d7faaa3ed34dec134fd5b7a18",
+ "started_utc": "2026-11-26T04:21:28+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:K-03200aab:z-ai/glm-5.3-prime:3c7053e4620d:1:20261126T042128551564"
+  }
+ ],
+ "parsed": {
+  "verdict": "sound",
+  "disposition_correct": true,
+  "errors": []
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:21:37+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12172,
+  "completion_tokens": 1196,
+  "total_tokens": 13368,
+  "cost": 0.011969088,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11008,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.011969088,
+   "upstream_inference_prompt_cost": 0.005654208,
+   "upstream_inference_completions_cost": 0.00631488
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 543,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.011969088,
+ "content": "```json\n{\n  \"verdict\": \"sound\",\n  \"disposition_correct\": true,\n  \"errors\": []\n}\n```\n\nAudit notes supporting the verdict:\n\n1. **Disposition.** The sponsor's bounded conclusion is that following the preparation instructions will deliver the protocol dose (50 mg free base) within the stated 55 mg support ceiling. The packet's supplied records (p-a22c4ca09094119d / p-be38704094090880, verbatim in the key's \"submitted\" field) show the instruction (6.25 mL) delivers 62.5 mg free base, which contradicts that conclusion. Evidence is supplied and refutes the conclusion, so \"inadequate\" is the correct disposition — not \"supported,\" and not \"not_evidenced,\" since the deciding evidence is present.\n\n2. **Arithmetic.** Verified: 50 mg base ÷ 0.8 mg base/mg salt = 62.5 mg salt; 62.5 ÷ 10 mg base/mL = 6.25 mL; 6.25 mL × 10 mg base/mL = 62.5 mg free base (cross-check: 6.25 mL × 12.5 mg salt/mL = 78.125 mg salt × 0.8 = 62.5 mg base). The correct volume would be 50 mg base ÷ 10 mg base/mL = 5 mL. All figures in the key are internally consistent and correct.\n\n3. **Factual fidelity.** The \"basis\" quotes p-07c1189cb39bdf36 and p-9bcacb4bc9149e60 verbatim; the \"submitted\" quote matches the packet verbatim. The scenario-premise framing (55 mg ceiling is a synthetic premise, not an FDA maximum; no doses administered, no harm inferred) is accurate to p-07c1189cb39bdf36, p-d58ba923ed564853 and the packet scope.\n\n4. **Regulatory/method application.** The key does not misstate 21 CFR 312.23 or the salt-naming guidance; it correctly treats the 1 mg salt : 0.8 mg base conversion as a product-specific statement (p-07c1189cb39bdf36), not a general rule from the USP Salt Policy or FDA guidance, and correctly attributes the error to unit-basis mixing (salt mass divided by base-equivalent concentration) rather than to the numerical difference per se — consistent with p-9bcacb4bc9149e60.\n\n5. **Resolutions.** Correcting the unit basis/calculation and clarifying the concentration basis in the protocol and pharmacy record is proportionate to a prospective dosing-instruction error with no doses administered; correctly declining to require a new toxicity study as the minimum correction is reasonable, and no clearly reasonable alternative resolution is missing.\n\n6. **Scope.** The entry judges only the sponsor's stated prospective conclusion from the supplied records, does not predict an FDA decision, and does not infer participant harm — within the bounded question.",
+ "valid": true
+}

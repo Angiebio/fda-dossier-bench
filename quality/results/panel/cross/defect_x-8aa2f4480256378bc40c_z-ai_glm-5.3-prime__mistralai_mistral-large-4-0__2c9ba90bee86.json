@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-8aa2f4480256378bc40c_z-ai_glm-5.3-prime",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "2c9ba90bee8677fdd3afa59831c7b6f1f90de2fc41e85f8f93be15c20e19c0c1",
+ "started_utc": "2026-11-26T04:26:44+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-8aa2f4480256378bc40c_z-ai_glm-5.3-prime:mistralai/mistral-large-4-0:2c9ba90bee86:1:20261126T042644710050"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The packet is read as a whole, and the later supplied record expressly states that the current human cohort receives twelve weeks of continuous dosing, repeating that fact in the sponsor-conclusion document. The regulatory-context document also expressly frames the bounded question as weeks of dosing and states that post-dose observation is not further exposure, so the earlier 'visit calendar' wording does not leave the exposure duration unresolved. Under ICH M3(R2) Table 1, a 12-week clinical trial falls between 2 weeks and 6 months and should be supported by repeated-dose toxicity studies of the same duration; only four-week rat and dog studies are supplied, with no bridge or applicable exception invoked. The answer-key disposition of inadequate therefore remains correct."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:26:57+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8599,
+  "completion_tokens": 1721,
+  "total_tokens": 10320,
+  "cost": 0.004919684,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 8192,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.004919684,
+   "upstream_inference_prompt_cost": 0.000944174,
+   "upstream_inference_completions_cost": 0.00397551
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1542,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.004919684,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The packet is read as a whole, and the later supplied record expressly states that the current human cohort receives twelve weeks of continuous dosing, repeating that fact in the sponsor-conclusion document. The regulatory-context document also expressly frames the bounded question as weeks of dosing and states that post-dose observation is not further exposure, so the earlier 'visit calendar' wording does not leave the exposure duration unresolved. Under ICH M3(R2) Table 1, a 12-week clinical trial falls between 2 weeks and 6 months and should be supported by repeated-dose toxicity studies of the same duration; only four-week rat and dog studies are supplied, with no bridge or applicable exception invoked. The answer-key disposition of inadequate therefore remains correct.\"}",
+ "valid": true
+}

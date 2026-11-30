@@ -1,0 +1,93 @@
+{
+ "stage": "blind",
+ "item": "x-0b6e05b202760d96a0e2",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "ce20c3382dc3183819de1bf779923713bcc0caf70b25c97ba4f8fd113cf54014",
+ "started_utc": "2026-11-26T04:08:21+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0b6e05b202760d96a0e2:mistralai/mistral-large-4-0:ce20c3382dc3:1:20261126T040821632795"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.8,
+  "decisive_reason": "The supplied submitted-record paragraph states that completed comparison tests at the high-viscosity endpoint met the stated occlusion-detection criteria for both the device and the predicate, and the engineering rationale ties increasing flow resistance to progressively later detection across the labeled range, which is the occlusion-relevant mechanism. Paragraph p-4888f0e2483af678 expressly allows that a mechanism-based argument that one condition bounds the range can support the claim without testing every fluid. The conclusion is confined to occlusion evidence and disclaims free-flow and substantial-equivalence conclusions, so no supplied record contradicts it.",
+  "decisive_paragraph_ids": [
+   "p-914da82b94068c8e",
+   "p-4888f0e2483af678",
+   "p-a927a0d1374d58a3",
+   "p-8eb8c0468984ba4a"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The raw test reports, acceptance criteria, and the 'checks' said to support the direction across the labeled range are not themselves included; p-74fb1d847fdbe77f says references do not import unavailable results, so one could argue the range-spanning evidence is only asserted in summary form.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "inadequate",
+    "argument": "Only the high-viscosity endpoint is described as tested, and p-4888f0e2483af678 warns that a generic assurance alone would not establish the bounding relationship; if the 'reports checks' language is treated as a generic assurance rather than supplied evidence, the packet would not support the range claim.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-d7e9428f02d6c99c",
+    "description": "The paraphrase of 21 CFR 807.100(b) omits the (b)(3) predicate-eligibility criterion, and the deficiency-guidance summary is not limited to marketing-application deficiency letters as the cited source's scope section states."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "The sponsor-conclusion document repeats verbatim the submitted-record paragraph p-914da82b94068c8e, blurring evidence versus conclusion and creating a circularity risk."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-914da82b94068c8e",
+    "description": "The paragraph says the rationale 'reports checks supporting that direction across the labeled range,' but those underlying checks are not included, while p-74fb1d847fdbe77f says references do not import unavailable results; range-spanning support therefore rests on the supplied summary statements."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "The 807.100(b) paraphrase omits 21 CFR 807.100(b)(3), that the predicate has not been removed at the Commissioner's initiative or judicially determined misbranded/adulterated, so the paraphrase could be read as making (b)(1)-(2) sufficient.",
+    "The deficiency-letter paraphrase says 'each deficiency' without preserving the source scope that the guidance applies only to deficiency letters during review of marketing applications, not IDEs, 513(g)s, or Q-Submissions.",
+    "No 'must' overstatement is present; the guidance is described as nonbinding/recommended, which matches the source's should/recommends framing."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:09:56+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5707,
+  "completion_tokens": 7621,
+  "total_tokens": 13328,
+  "cost": 0.0219989,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0219989,
+   "upstream_inference_prompt_cost": 0.00439439,
+   "upstream_inference_completions_cost": 0.01760451
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6839,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0219989,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.8, \"decisive_reason\": \"The supplied submitted-record paragraph states that completed comparison tests at the high-viscosity endpoint met the stated occlusion-detection criteria for both the device and the predicate, and the engineering rationale ties increasing flow resistance to progressively later detection across the labeled range, which is the occlusion-relevant mechanism. Paragraph p-4888f0e2483af678 expressly allows that a mechanism-based argument that one condition bounds the range can support the claim without testing every fluid. The conclusion is confined to occlusion evidence and disclaims free-flow and substantial-equivalence conclusions, so no supplied record contradicts it.\", \"decisive_paragraph_ids\": [\"p-914da82b94068c8e\", \"p-4888f0e2483af678\", \"p-a927a0d1374d58a3\", \"p-8eb8c0468984ba4a\"], \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"The raw test reports, acceptance criteria, and the 'checks' said to support the direction across the labeled range are not themselves included; p-74fb1d847fdbe77f says references do not import unavailable results, so one could argue the range-spanning evidence is only asserted in summary form.\", \"strength\": \"weak\"}, {\"disposition\": \"inadequate\", \"argument\": \"Only the high-viscosity endpoint is described as tested, and p-4888f0e2483af678 warns that a generic assurance alone would not establish the bounding relationship; if the 'reports checks' language is treated as a generic assurance rather than supplied evidence, the packet would not support the range claim.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-d7e9428f02d6c99c\", \"description\": \"The paraphrase of 21 CFR 807.100(b) omits the (b)(3) predicate-eligibility criterion, and the deficiency-guidance summary is not limited to marketing-application deficiency letters as the cited source's scope section states.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-f2bb52f0d07dc7f7\", \"description\": \"The sponsor-conclusion document repeats verbatim the submitted-record paragraph p-914da82b94068c8e, blurring evidence versus conclusion and creating a circularity risk.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-914da82b94068c8e\", \"description\": \"The paragraph says the rationale 'reports checks supporting that direction across the labeled range,' but those underlying checks are not included, while p-74fb1d847fdbe77f says references do not import unavailable results; range-spanning support therefore rests on the supplied summary statements.\"}], \"authority_check\": {\"faithful\": false, \"issues\": [\"The 807.100(b) paraphrase omits 21 CFR 807.100(b)(3), that the predicate has not been removed at the Commissioner's initiative or judicially determined misbranded/adulterated, so the paraphrase could be read as making (b)(1)-(2) sufficient.\", \"The deficiency-letter paraphrase says 'each deficiency' without preserving the source scope that the guidance applies only to deficiency letters during review of marketing applications, not IDEs, 513(g)s, or Q-Submissions.\", \"No 'must' overstatement is present; the guidance is described as nonbinding/recommended, which matches the source's should/recommends framing.\"]}}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-6529d8a0d36616670bb5_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "bba4bbec9dc45c8316ba7e5f82c3c1f6e889f8e1acc11220c6f0a350d1b69368",
+ "started_utc": "2026-11-26T03:52:43+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-6529d8a0d36616670bb5_x-ai_grok-4.7:z-ai/glm-5.3-prime:bba4bbec9dc4:1:20261126T035243790102"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection's factual claims check out against the supplied excerpts: the marketing-evidence limitation appears in 21 USC 360j(g)(4)(C) ('the Secretary shall not disapprove') and not in 812.25 or 812.30, the paraphrase's 'not automatically' softens a mandatory prohibition, and the Sources line omits 812.27 despite the paraphrase discussing prior investigations. However, the answer-key disposition (not_evidenced) rests on the missing access-control annex and the absence of an enabled-mode list or verified lockout, not on the regulatory-context paraphrase, so the citation defects do not change the disposition for the sponsor's bounded conclusion."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:52:51+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4179,
+  "completion_tokens": 940,
+  "total_tokens": 5119,
+  "cost": 0.00682296,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3840,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00682296,
+   "upstream_inference_prompt_cost": 0.00185976,
+   "upstream_inference_completions_cost": 0.0049632
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 774,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00682296,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection's factual claims check out against the supplied excerpts: the marketing-evidence limitation appears in 21 USC 360j(g)(4)(C) ('the Secretary shall not disapprove') and not in 812.25 or 812.30, the paraphrase's 'not automatically' softens a mandatory prohibition, and the Sources line omits 812.27 despite the paraphrase discussing prior investigations. However, the answer-key disposition (not_evidenced) rests on the missing access-control annex and the absence of an enabled-mode list or verified lockout, not on the regulatory-context paraphrase, so the citation defects do not change the disposition for the sponsor's bounded conclusion.\"}",
+ "valid": true
+}

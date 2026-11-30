@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060363-FAuj3XxKeFn86bHNMXpM",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1618,
+    "completion_tokens": 654,
+    "total_tokens": 2272,
+    "cost": "0.0529175",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1615,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0529175",
+      "upstream_inference_prompt_cost": "0.0202175",
+      "upstream_inference_completions_cost": "0.0327"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 89,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-dcab02d6bdb07ab332ac\",\"disposition\":\"not_evidenced\",\"summary\":\"The supplied records do not establish H2's confirmatory significance under the operative prespecified procedure. H2 has p=0.010, but the SAP refers to an unavailable multiplicity appendix. Without that procedure, the claim cannot be verified; this does not establish that H2 failed or that the drug has no effect.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"}],\"findings\":[{\"submitted\":\"The sponsor claims confirmatory significance for H2 only, with H1 p=0.060 and H2 p=0.010. The prespecified SAP identifies both endpoints and a two-sided familywise level of 0.05 but refers the testing procedure to an appendix not supplied.\",\"issue\":\"The evidence needed to verify H2's confirmatory significance under the operative prespecified procedure is unavailable.\",\"basis\":\"Success on either endpoint can support an endpoint-specific claim, so the applicable multiplicity procedure matters. H2's nominal p-value alone does not establish permission for a confirmatory claim. The supplied records neither identify the operative testing procedure nor justify substituting another method; they therefore establish an evidentiary gap, not a demonstrated statistical failure.\",\"resolution\":\"Provide the operative prespecified multiplicity appendix and demonstrate application of its testing rules to H1 and H2. Pending that evidence, qualify the confirmatory conclusion as unverified by the supplied packet rather than treating H2's nominal result as established confirmatory significance.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"}]}]}"
+      }
+    }
+  ]
+}

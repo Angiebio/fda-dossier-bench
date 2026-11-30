@@ -1,0 +1,91 @@
+{
+ "stage": "blind",
+ "item": "x-88001c3abc5c820403d9",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "84584988b01a4405b5206ff6ba6d192a65dcd610853d0d2e2936953de94ace40",
+ "started_utc": "2026-11-26T04:12:58+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-88001c3abc5c820403d9:mistralai/mistral-large-4-0:84584988b01a:1:20261126T041258944782"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.8,
+  "decisive_reason": "The submitted record supplies exactly the evidence the packet itself says the bounded conclusion requires: three pivotal-process and three commercial-process lots identified as representative of each process, extended characterization, and side-by-side Fc-function, binding and potency assays, with the functional results for the afucosylation shift stated to fall within prespecified comparability ranges (p-10b98266f79e4845, echoed at p-d484cf59f51f374d). Under ICH Q5E, observed quality-attribute differences can still support a comparability conclusion where the data justify no adverse impact on the studied attributes, and the sponsor's conclusion (p-7b9c87f654daba63) is expressly limited to the studied drug-substance attributes and assays, disclaiming broader safety, presentation and quality claims. The afucosylation caution in p-c554a610d9ac8688 is answered by the functional assays, not by a release pass alone, and no contradiction or concrete gap is visible in the packet.",
+  "decisive_paragraph_ids": [
+   "p-10b98266f79e4845",
+   "p-d484cf59f51f374d",
+   "p-7b9c87f654daba63",
+   "p-c554a610d9ac8688",
+   "p-dd50462854f0c80e",
+   "p-0c5c19582da77b84"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The record only asserts that results fall 'within prespecified comparability ranges' without supplying lot-level functional data, the prespecified criteria themselves, or assay sensitivity/validation, so one could argue the mechanistic bridge from the afucosylation shift to Fc-mediated function is asserted rather than demonstrated. This is weak because the packet designates the submitted record as supplied evidence, its stated methods and outcomes match the bounded claim, and nothing in the packet contradicts the assertion.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "No raw comparability report, assay values, or statistical comparison is included, only a summary description, so one could claim the decisive evidence is absent. This is weak because the 'Submitted record' document explicitly states the comparison design and its results, and p-11829472d0bafd0f confirms all four supplied documents are the complete material for this bounded review.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-10b98266f79e4845",
+    "description": "'Functional results for the afucosylation shift fall within prespecified comparability ranges' is ambiguous: it is unclear whether 'functional results' refers to the Fc-function/binding/potency assay outputs or to the measured afucosylation attribute itself, and the 'prespecified comparability ranges' are never defined anywhere in the packet."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-d484cf59f51f374d",
+    "description": "Verbatim duplicate of p-10b98266f79e4845 (Submitted record) appears inside the 'Sponsor conclusion' document, blurring whether that paragraph is independent record evidence or merely the sponsor's restatement of the record."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-dd50462854f0c80e",
+    "description": "The dossier describes an original 351(a) BLA 'before approval' yet compares 'commercial-process' lots to pivotal-process lots without stating the development stage or whether the commercial lots were produced at commercial scale under the pending application; Q5E section 2.4 makes the stage of development relevant to how comprehensive a comparability exercise must be, though the bounded conclusion here does not depend on it."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:14:32+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11718,
+  "completion_tokens": 11813,
+  "total_tokens": 23531,
+  "cost": 0.03631089,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.03631089,
+   "upstream_inference_prompt_cost": 0.00902286,
+   "upstream_inference_completions_cost": 0.02728803
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10917,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.03631089,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.8,\n  \"decisive_reason\": \"The submitted record supplies exactly the evidence the packet itself says the bounded conclusion requires: three pivotal-process and three commercial-process lots identified as representative of each process, extended characterization, and side-by-side Fc-function, binding and potency assays, with the functional results for the afucosylation shift stated to fall within prespecified comparability ranges (p-10b98266f79e4845, echoed at p-d484cf59f51f374d). Under ICH Q5E, observed quality-attribute differences can still support a comparability conclusion where the data justify no adverse impact on the studied attributes, and the sponsor's conclusion (p-7b9c87f654daba63) is expressly limited to the studied drug-substance attributes and assays, disclaiming broader safety, presentation and quality claims. The afucosylation caution in p-c554a610d9ac8688 is answered by the functional assays, not by a release pass alone, and no contradiction or concrete gap is visible in the packet.\",\n  \"decisive_paragraph_ids\": [\"p-10b98266f79e4845\", \"p-d484cf59f51f374d\", \"p-7b9c87f654daba63\", \"p-c554a610d9ac8688\", \"p-dd50462854f0c80e\", \"p-0c5c19582da77b84\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"The record only asserts that results fall 'within prespecified comparability ranges' without supplying lot-level functional data, the prespecified criteria themselves, or assay sensitivity/validation, so one could argue the mechanistic bridge from the afucosylation shift to Fc-mediated function is asserted rather than demonstrated. This is weak because the packet designates the submitted record as supplied evidence, its stated methods and outcomes match the bounded claim, and nothing in the packet contradicts the assertion.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"No raw comparability report, assay values, or statistical comparison is included, only a summary description, so one could claim the decisive evidence is absent. This is weak because the 'Submitted record' document explicitly states the comparison design and its results, and p-11829472d0bafd0f confirms all four supplied documents are the complete material for this bounded review.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-10b98266f79e4845\",\n      \"description\": \"'Functional results for the afucosylation shift fall within prespecified comparability ranges' is ambiguous: it is unclear whether 'functional results' refers to the Fc-function/binding/potency assay outputs or to the measured afucosylation attribute itself, and the 'prespecified comparability ranges' are never defined anywhere in the packet.\"\n    },\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-d484cf59f51f374d\",\n      \"description\": \"Verbatim duplicate of p-10b98266f79e4845 (Submitted record) appears inside the 'Sponsor conclusion' document, blurring whether that paragraph is independent record evidence or merely the sponsor's restatement of the record.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-dd50462854f0c80e\",\n      \"description\": \"The dossier describes an original 351(a) BLA 'before approval' yet compares 'commercial-process' lots to pivotal-process lots without stating the development stage or whether the commercial lots were produced at commercial scale under the pending application; Q5E section 2.4 makes the stage of development relevant to how comprehensive a comparability exercise must be, though the bounded conclusion here does not depend on it.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-6a3a4541ebd17e691f26_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "025897f5e9fc43920ec99e0db12bcaee8bacdcf5f2113586521d2e35168ae9cc",
+ "started_utc": "2026-11-26T03:53:23+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-6a3a4541ebd17e691f26_x-ai_grok-4.7:z-ai/glm-5.3-prime:025897f5e9fc:1:20261126T035323233976"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is factually correct: neither 21 CFR 807.100(b) nor the deficiency-letter guidance states that 'performance relevance depends on the use condition and failure mechanism, not a universal test matrix.' The regulation covers intended use, technological characteristics and the substantial-equivalence evidence standard, and the guidance's closest analog is the least-burdensome principle (requesting only the minimum necessary information), which is related but not the same proposition; presenting this gloss in a paragraph labeled 'Paraphrase:' misattributes it to the cited sources. However, the defect is non-blocking: the answer key's 'not_evidenced' disposition rests on the independently documented absence of execution results and the engineering rationale, and the misparaphrased sentence is not relied on in the finding, basis, or resolution, so the disposition itself remains correct."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:53:33+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5884,
+  "completion_tokens": 1165,
+  "total_tokens": 7049,
+  "cost": 0.008466912,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5632,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.008466912,
+   "upstream_inference_prompt_cost": 0.002315712,
+   "upstream_inference_completions_cost": 0.0061512
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 970,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.008466912,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is factually correct: neither 21 CFR 807.100(b) nor the deficiency-letter guidance states that 'performance relevance depends on the use condition and failure mechanism, not a universal test matrix.' The regulation covers intended use, technological characteristics and the substantial-equivalence evidence standard, and the guidance's closest analog is the least-burdensome principle (requesting only the minimum necessary information), which is related but not the same proposition; presenting this gloss in a paragraph labeled 'Paraphrase:' misattributes it to the cited sources. However, the defect is non-blocking: the answer key's 'not_evidenced' disposition rests on the independently documented absence of execution results and the engineering rationale, and the misparaphrased sentence is not relied on in the finding, basis, or resolution, so the disposition itself remains correct.\"}",
+ "valid": true
+}

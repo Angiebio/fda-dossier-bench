@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-0c1d60bc57b7f77afdea_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "2e0942b9511001cb52216576439cf8d1cfddc9cd1047d18d85435df2a126322f",
+ "started_utc": "2026-11-26T03:44:02+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-0c1d60bc57b7f77afdea_x-ai_grok-4.7:mistralai/mistral-large-4-0:2e0942b95110:1:20261126T034402375883"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The objection is correct on the text: the cited 812.25/812.30 excerpts do not state a marketing-evidence carve-out, and 812.30(b) is only a 'may' list of investigation-specific grounds; the categorical 'shall not disapprove' language for clearance/approval-data reasons appears in 21 USC 360j(g)(4)(C), while the paraphrase also names 812.27 but its source line cites only 812.25/812.30. That is a real fidelity/citation defect, so 'not automatically' is weaker than the statutory modality and is miscited to the CFR sections. It is not blocking, however, because the answer-key disposition addresses the sponsor's bounded technical conclusion, not the authority paragraph. The supplied records still show segmented mode blocked, a completed access-control challenge, ring-mode verification covering every enabled mode, and no reliance on the later segmented study, so the 'supported' disposition stands."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:45:01+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3965,
+  "completion_tokens": 5874,
+  "total_tokens": 9839,
+  "cost": 0.01285298,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3584,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01285298,
+   "upstream_inference_prompt_cost": 0.00051758,
+   "upstream_inference_completions_cost": 0.0123354
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5643,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01285298,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The objection is correct on the text: the cited 812.25/812.30 excerpts do not state a marketing-evidence carve-out, and 812.30(b) is only a 'may' list of investigation-specific grounds; the categorical 'shall not disapprove' language for clearance/approval-data reasons appears in 21 USC 360j(g)(4)(C), while the paraphrase also names 812.27 but its source line cites only 812.25/812.30. That is a real fidelity/citation defect, so 'not automatically' is weaker than the statutory modality and is miscited to the CFR sections. It is not blocking, however, because the answer-key disposition addresses the sponsor's bounded technical conclusion, not the authority paragraph. The supplied records still show segmented mode blocked, a completed access-control challenge, ring-mode verification covering every enabled mode, and no reliance on the later segmented study, so the 'supported' disposition stands.\"}",
+ "valid": true
+}

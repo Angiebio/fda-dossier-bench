@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057987-IHmzZHmC6u1zAHTG3pNY",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1772,
+    "completion_tokens": 824,
+    "total_tokens": 2596,
+    "cost": "0.0108624",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0108624",
+      "upstream_inference_prompt_cost": "0.0026224",
+      "upstream_inference_completions_cost": "0.00824"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 210,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-3f2d50b92131ce39e73c\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor’s bounded conclusion is not established for all configurations available in the initial cohort. Ring-contact output-limit verification passed in the clinical controller build, but the released programmer also enables segmented mode, for which verification remains scheduled and no output-control bridge or worst-case rationale linking the two geometries is supplied. This finding concerns the evidence gap, not an inference of actual patient harm or a prediction of an FDA decision.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-fb30a59ccef64ee6\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the verified control envelope supports the configurations subjects can receive in the initial cohort.\",\"issue\":\"The packet verifies only the ring-contact output limit even though the released programmer enables segmented mode during that cohort. The segmented study remains scheduled, and neither an output-control bridge nor a worst-case rationale connecting the contact geometries is provided.\",\"basis\":\"Ring and segmented contacts can create different tissue charge densities at the same current, and the sponsor identifies the output limit as the barrier against excessive charge. Consequently, ring-mode verification alone does not establish the control envelope for the additionally enabled segmented configuration.\",\"resolution\":\"Before relying on the conclusion for all initially available configurations, either prevent segmented-mode access in the released programmer for this cohort or supply applicable segmented-mode output-limit verification, or a substantiated bridging or worst-case rationale demonstrating that the verified ring-mode control adequately bounds segmented-mode use.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-fb30a59ccef64ee6\"}]}]}"
+      }
+    }
+  ]
+}

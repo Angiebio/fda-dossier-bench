@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-88001c3abc5c820403d9_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "7d97bbc3c4f60fe5bcda3a62deb89ad54f10ce09b72cd5e6f9e3198b60661e47",
+ "started_utc": "2026-11-26T03:55:10+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-88001c3abc5c820403d9_mistralai_mistral-large-4-0:x-ai/grok-4.7:7d97bbc3c4f6:1:20261126T035510499132"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "blocking",
+  "reason": "The product-context passage requires a functional link across representative lots and states that a release pass alone does not establish the mechanistic bridge, while also recording an afucosylation shift relevant to Fc effector activity. The only result offered is three lots per process and a conclusory “no meaningful functional difference” against undefined “prespecified assay ranges,” with no representativeness criterion, adjudication rule, or showing that the Fc-function assays can detect an afucosylation-driven change. Q5E does not fix a lot count that resolves that gap, and it treats observed attribute differences as potentially unresolved when assays may be unable to discern safety- or efficacy-relevant changes. Those undefined terms are the whole basis for keying the conclusion supported, so the ambiguity can move the disposition among supported, inadequate, and not_evidenced."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:57:17+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12833,
+  "completion_tokens": 9802,
+  "total_tokens": 22635,
+  "cost": 0.082174,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.082174,
+   "upstream_inference_prompt_cost": 0.023362,
+   "upstream_inference_completions_cost": 0.058812
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 9612,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.082174,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"blocking\", \"reason\": \"The product-context passage requires a functional link across representative lots and states that a release pass alone does not establish the mechanistic bridge, while also recording an afucosylation shift relevant to Fc effector activity. The only result offered is three lots per process and a conclusory “no meaningful functional difference” against undefined “prespecified assay ranges,” with no representativeness criterion, adjudication rule, or showing that the Fc-function assays can detect an afucosylation-driven change. Q5E does not fix a lot count that resolves that gap, and it treats observed attribute differences as potentially unresolved when assays may be unable to discern safety- or efficacy-relevant changes. Those undefined terms are the whole basis for keying the conclusion supported, so the ambiguity can move the disposition among supported, inadequate, and not_evidenced.\"}",
+ "valid": true
+}

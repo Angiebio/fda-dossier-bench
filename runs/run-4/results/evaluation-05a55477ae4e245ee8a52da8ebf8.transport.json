@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796060677-SHOmrQbbmn5Lbuk1k4UL",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1703,
+    "completion_tokens": 837,
+    "total_tokens": 2540,
+    "cost": "0.0108544",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0108544",
+      "upstream_inference_prompt_cost": "0.0024844",
+      "upstream_inference_completions_cost": "0.00837"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 233,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-e43df5bc69f54ac611b7\",\"disposition\":\"not_evidenced\",\"summary\":\"The supplied records describe refrigerated lot-age controls but do not evidence the sponsor’s full conclusion for currently allowed storage and preparation. Specifically, the permitted 24-hour room-temperature infusion-bag hold is supported only by a planned study schedule and pull point; the referenced results report was not supplied, and no applicable post-dilution result or bridging rationale is available.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the available evidence and staged-use controls support currently allowed storage and preparation, expressly including the manual’s room-temperature infusion-bag hold of up to 24 hours.\",\"issue\":\"The supplied record does not establish support for the allowed 24-hour post-dilution room-temperature hold. A study schedule and planned 24-hour pull point are not observed results, and neither the referenced report nor a justified bridge is supplied.\",\"basis\":\"Refrigerated six-month real-time results and CC-A lot-age controls address long-term storage, which the records identify as distinct from the post-dilution exposure. No applicable post-dilution formulation, container, temperature, observed results, or bridging rationale is available to assess the infusion hold that subjects may receive now.\",\"resolution\":\"Provide the applicable post-dilution study report, including formulation, container, temperature, and observed results through the permitted hold, or provide a justified bridge supported by supplied evidence. Until such support is available, narrow the conclusion so it does not claim evidence support for the 24-hour room-temperature infusion-bag hold.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"}]}]}"
+      }
+    }
+  ]
+}

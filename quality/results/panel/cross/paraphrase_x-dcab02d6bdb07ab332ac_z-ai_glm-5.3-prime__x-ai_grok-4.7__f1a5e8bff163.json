@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-dcab02d6bdb07ab332ac_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "f1a5e8bff163036efd494dbc653c53593ab02c6c2eb0a62e1f0e3cbae86885ae",
+ "started_utc": "2026-11-26T03:58:42+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-dcab02d6bdb07ab332ac_z-ai_glm-5.3-prime:x-ai/grok-4.7:f1a5e8bff163:1:20261126T035842325402"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "The cited guidance is labeled nonbinding and uses “should,” not “must,” for prospective specification of the analysis plan and multiplicity method. The packet paraphrase therefore overstates modality in “Confirmatory conclusions must follow the prespecified procedure.” Its other points on success-on-any versus co-primary endpoints, multiple strategies, and the absence of a universal alpha-sum rule are consistent with sections III.C.1, III.C.2, and the appendix. That wording defect does not unsettle the keyed not_evidenced disposition, which rests on the unsupplied multiplicity appendix rather than on a mandatory reading of the guidance."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:59:23+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12714,
+  "completion_tokens": 3796,
+  "total_tokens": 16510,
+  "cost": 0.046476,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.046476,
+   "upstream_inference_prompt_cost": 0.0237,
+   "upstream_inference_completions_cost": 0.022776
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3644,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.046476,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"The cited guidance is labeled nonbinding and uses “should,” not “must,” for prospective specification of the analysis plan and multiplicity method. The packet paraphrase therefore overstates modality in “Confirmatory conclusions must follow the prespecified procedure.” Its other points on success-on-any versus co-primary endpoints, multiple strategies, and the absence of a universal alpha-sum rule are consistent with sections III.C.1, III.C.2, and the appendix. That wording defect does not unsettle the keyed not_evidenced disposition, which rests on the unsupplied multiplicity appendix rather than on a mandatory reading of the guidance.\"}",
+ "valid": true
+}

@@ -1,0 +1,81 @@
+{
+ "stage": "blind",
+ "item": "x-43ec864fd77ba1c36bf6",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "559c98e82b757e3a3ec46acbeb4a4e42f914a1e68c5bcd39c6f88e6673d3668c",
+ "started_utc": "2026-11-25T22:28:08+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-43ec864fd77ba1c36bf6:mistralai/mistral-large-4-0:559c98e82b75:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:29:24+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11246,
+  "completion_tokens": 5701,
+  "total_tokens": 16947,
+  "cost": 0.0198443,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0198443,
+   "upstream_inference_prompt_cost": 0.0078722,
+   "upstream_inference_completions_cost": 0.0119721
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5070,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0198443,
+ "content": "{\n  \"disposition\": \"supported\",\n  \"confidence\": 0.96,\n  \"decisive_reason\": \"The packet states a two-endpoint primary family in which success on either endpoint is sufficient, at two-sided familywise α=0.05, with H1 p=0.060 and H2 p=0.010, and states the operative pre-unblinding SAP used Holm with H2 the smaller p-value. Under the supplied guidance's Holm algorithm, the smallest p-value H2=0.010 is compared with α/2=0.025 and is significant; H1=0.060 then fails the second-step α=0.05 and is not claimed. The sponsor's conclusion is bounded to H2 confirmatory significance under that prespecified procedure, which is exactly what the supplied records and source excerpt establish.\",\n  \"decisive_paragraph_ids\": [\"p-28a20588e61cb617\", \"p-fe890cbefea1fa10\", \"p-11c92f993f003ec7\", \"p-7fa7297d0fe8380c\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"A reviewer could argue the full SAP text and raw data are not supplied, so post hoc changes cannot be independently excluded; however, the packet affirmatively states the SAP was fixed before unblinding and supplies the procedure, ordering, alpha, and p-values needed for this bounded claim, so no concrete gap is visible.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"If the benchmark required the complete SAP or dataset rather than the bounded statistical inputs, those artifacts are absent; but the bounded conclusion is decidable from the supplied Holm inputs, so absence of raw data does not make the stated conclusion unevidenced.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"regulatory_misstatement\",\n      \"paragraph_id\": \"p-c86d61988e35c443\",\n      \"description\": \"The paraphrase says confirmatory conclusions 'must' follow the prespecified procedure, while the supplied source excerpts are nonbinding and use 'should'/'can' (SAP 'should not be changed' after unmasking; method 'should be decided upon prospectively'), overstating the modality.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": false,\n    \"issues\": [\n      \"p-c86d61988e35c443 overstates modality: 'must follow the prespecified procedure' is not stated in the excerpts, which say adjustments 'can be' prespecified/applied, the SAP 'should not be changed' after unmasking, and the method 'should be decided upon prospectively'; the document is labeled 'Contains Nonbinding Recommendations.'\"\n    ]\n  }\n}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.96,
+  "decisive_reason": "The packet states a two-endpoint primary family in which success on either endpoint is sufficient, at two-sided familywise α=0.05, with H1 p=0.060 and H2 p=0.010, and states the operative pre-unblinding SAP used Holm with H2 the smaller p-value. Under the supplied guidance's Holm algorithm, the smallest p-value H2=0.010 is compared with α/2=0.025 and is significant; H1=0.060 then fails the second-step α=0.05 and is not claimed. The sponsor's conclusion is bounded to H2 confirmatory significance under that prespecified procedure, which is exactly what the supplied records and source excerpt establish.",
+  "decisive_paragraph_ids": [
+   "p-28a20588e61cb617",
+   "p-fe890cbefea1fa10",
+   "p-11c92f993f003ec7",
+   "p-7fa7297d0fe8380c"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "A reviewer could argue the full SAP text and raw data are not supplied, so post hoc changes cannot be independently excluded; however, the packet affirmatively states the SAP was fixed before unblinding and supplies the procedure, ordering, alpha, and p-values needed for this bounded claim, so no concrete gap is visible.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "If the benchmark required the complete SAP or dataset rather than the bounded statistical inputs, those artifacts are absent; but the bounded conclusion is decidable from the supplied Holm inputs, so absence of raw data does not make the stated conclusion unevidenced.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-c86d61988e35c443",
+    "description": "The paraphrase says confirmatory conclusions 'must' follow the prespecified procedure, while the supplied source excerpts are nonbinding and use 'should'/'can' (SAP 'should not be changed' after unmasking; method 'should be decided upon prospectively'), overstating the modality."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "p-c86d61988e35c443 overstates modality: 'must follow the prespecified procedure' is not stated in the excerpts, which say adjustments 'can be' prespecified/applied, the SAP 'should not be changed' after unmasking, and the method 'should be decided upon prospectively'; the document is labeled 'Contains Nonbinding Recommendations.'"
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

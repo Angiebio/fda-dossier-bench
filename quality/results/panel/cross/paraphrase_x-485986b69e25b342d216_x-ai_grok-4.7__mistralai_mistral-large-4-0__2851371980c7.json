@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-485986b69e25b342d216_x-ai_grok-4.7",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "2851371980c7ce6a922e45a7723d40aeaafb399d4f1ee153fe64eeb9aed4f65e",
+ "started_utc": "2026-11-26T03:50:02+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-485986b69e25b342d216_x-ai_grok-4.7:mistralai/mistral-large-4-0:2851371980c7:1:20261126T035002902072"
+  }
+ ],
+ "parsed": {
+  "ruling": "upheld",
+  "severity_if_upheld": "minor",
+  "reason": "FDA-87247 expressly says guidance is nonbinding and that 'should' means recommended, not required; its equivalency-statement language concerns name/strength and labeling of prescription drug products, not a requirement that an IND pharmacy stock declare salt versus free-base basis. The 21 CFR 312.23 clause is only a fair high-level summary. The answer-key disposition still stands because the packet expressly states the stock's concentration basis/product reference was not supplied, so this is a paraphrase infidelity rather than a disposition-changing error."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:50:46+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11772,
+  "completion_tokens": 3746,
+  "total_tokens": 15518,
+  "cost": 0.009911748,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11264,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.009911748,
+   "upstream_inference_prompt_cost": 0.001258488,
+   "upstream_inference_completions_cost": 0.00865326
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3609,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.009911748,
+ "content": "{\"ruling\": \"upheld\", \"severity_if_upheld\": \"minor\", \"reason\": \"FDA-87247 expressly says guidance is nonbinding and that 'should' means recommended, not required; its equivalency-statement language concerns name/strength and labeling of prescription drug products, not a requirement that an IND pharmacy stock declare salt versus free-base basis. The 21 CFR 312.23 clause is only a fair high-level summary. The answer-key disposition still stands because the packet expressly states the stock's concentration basis/product reference was not supplied, so this is a paraphrase infidelity rather than a disposition-changing error.\"}",
+ "valid": true
+}

@@ -1,0 +1,81 @@
+{
+ "stage": "blind",
+ "item": "x-43ec864fd77ba1c36bf6",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "7b87c23a1f88f5a68a0ebb5b88c07826ea1932546b10bdc446814409f72a6b48",
+ "started_utc": "2026-11-26T04:10:46+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-43ec864fd77ba1c36bf6:z-ai/glm-5.3-prime:7b87c23a1f88:1:20261126T041046856648"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.93,
+  "decisive_reason": "The packet establishes a prespecified SAP (fixed before unblinding) using Holm's step-down procedure for two endpoints at familywise two-sided 0.05, with H1 p=0.060 and H2 p=0.010 (H2 the smaller p-value). Under Holm, the smallest p-value is tested at alpha/2 = 0.025, and H2's p=0.010 clears that threshold, while H1 (0.060 vs 0.05) fails and the sequence breaks. The sponsor claims confirmatory significance for H2 only, does not claim H1, and does not overstate the result, which is exactly what the operative prespecified procedure yields.",
+  "decisive_paragraph_ids": [
+   "p-28a20588e61cb617",
+   "p-fe890cbefea1fa10",
+   "p-11c92f993f003ec7",
+   "p-7fa7297d0fe8380c"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "One could argue the packet supplies only summaries rather than the SAP document itself, so the Holm calculation cannot be independently verified from primary records.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue the packet never shows the actual alpha allocation or the ordered test results, only narrative assertions about them.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-dce5e38042c49a56",
+    "description": "This paragraph duplicates p-11c92f993f003ec7 verbatim across two documents (Submitted record and Sponsor conclusion), creating redundancy but no contradiction."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase says co-primary endpoints 'must all succeed'; the source frames this as a design feature (a drug will not be considered effective without an effect on each), which is a fair characterization rather than an overstated modal requirement. The paraphrase correctly uses 'recommends' for the prospective method selection and the no-post-unmasking-change rule, matching the guidance's 'should' language and its nonbinding status, and explicitly labels the alpha-sum sentence as scenario premise rather than source text."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:11:01+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11377,
+  "completion_tokens": 1817,
+  "total_tokens": 13194,
+  "cost": 0.014256432,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.014256432,
+   "upstream_inference_prompt_cost": 0.004662672,
+   "upstream_inference_completions_cost": 0.00959376
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1295,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.014256432,
+ "content": "{\n \"disposition\": \"supported\",\n \"confidence\": 0.93,\n \"decisive_reason\": \"The packet establishes a prespecified SAP (fixed before unblinding) using Holm's step-down procedure for two endpoints at familywise two-sided 0.05, with H1 p=0.060 and H2 p=0.010 (H2 the smaller p-value). Under Holm, the smallest p-value is tested at alpha/2 = 0.025, and H2's p=0.010 clears that threshold, while H1 (0.060 vs 0.05) fails and the sequence breaks. The sponsor claims confirmatory significance for H2 only, does not claim H1, and does not overstate the result, which is exactly what the operative prespecified procedure yields.\",\n \"decisive_paragraph_ids\": [\"p-28a20588e61cb617\", \"p-fe890cbefea1fa10\", \"p-11c92f993f003ec7\", \"p-7fa7297d0fe8380c\"],\n \"alternatives\": [\n  {\"disposition\": \"inadequate\", \"argument\": \"One could argue the packet supplies only summaries rather than the SAP document itself, so the Holm calculation cannot be independently verified from primary records.\", \"strength\": \"weak\"},\n  {\"disposition\": \"not_evidenced\", \"argument\": \"One could argue the packet never shows the actual alpha allocation or the ordered test results, only narrative assertions about them.\", \"strength\": \"weak\"}\n ],\n \"packet_defects\": [\n  {\"type\": \"other\", \"paragraph_id\": \"p-dce5e38042c49a56\", \"description\": \"This paragraph duplicates p-11c92f993f003ec7 verbatim across two documents (Submitted record and Sponsor conclusion), creating redundancy but no contradiction.\"}\n ],\n \"authority_check\": {\"faithful\": true, \"issues\": [\"The paraphrase says co-primary endpoints 'must all succeed'; the source frames this as a design feature (a drug will not be considered effective without an effect on each), which is a fair characterization rather than an overstated modal requirement. The paraphrase correctly uses 'recommends' for the prospective method selection and the no-post-unmasking-change rule, matching the guidance's 'should' language and its nonbinding status, and explicitly labels the alpha-sum sentence as scenario premise rather than source text.\"]}\n}",
+ "valid": true
+}

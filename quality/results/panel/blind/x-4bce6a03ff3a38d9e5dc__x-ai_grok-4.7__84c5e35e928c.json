@@ -1,0 +1,81 @@
+{
+ "stage": "blind",
+ "item": "x-4bce6a03ff3a38d9e5dc",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "84c5e35e928cee9f9521b444b6affbf32dc44bfeb0df220b90d9c0bf731f81a1",
+ "started_utc": "2026-11-25T22:29:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-4bce6a03ff3a38d9e5dc:x-ai/grok-4.7:84c5e35e928c:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:30:59+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4402,
+  "completion_tokens": 8226,
+  "total_tokens": 12628,
+  "cost": 0.056432,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.056432,
+   "upstream_inference_prompt_cost": 0.007076,
+   "upstream_inference_completions_cost": 0.049356
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7678,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.056432,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.81, \"decisive_reason\": \"The bounded conclusion is only that revision-A prior results apply to revision B for the initial cohort, not that historical evidence independently clears every later design change. The submitted version history limits the A-to-B difference to superficial outer artwork, states that primary sterile packaging and energy-control hardware and firmware identifiers are unchanged, and describes a signed comparison mapping the earlier tests to those components. That is the only configuration bridge the product context says is offered, and it supports applicability as stated; the note that a revision letter alone is not a harm mechanism does not contradict that bridge.\", \"decisive_paragraph_ids\": [\"p-690d21df903eb2cd\", \"p-cb45d36330ce587e\", \"p-d760bb5877b10c46\", \"p-2186affb16658753\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"Product context speaks of primary packaging and energy-path hardware, while the version history confirms only primary sterile packaging and energy-control hardware and firmware. A skeptical reader could treat that wording slip as an unbridged, tissue-injury-relevant component and find the applicability claim incompletely supported.\", \"strength\": \"weak\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"The signed comparison and underlying bench and animal reports are characterized rather than reproduced, and the inventory states that the packet is not all sponsor-held work, so a reader could say the facts needed to verify applicability are absent.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-d760bb5877b10c46\", \"description\": \"Primary packaging, energy-path hardware and firmware each have separate identifiers can be misread as those identifiers differing from revision A, and the terms do not match the later phrases primary sterile packaging and energy-control hardware in p-cb45d36330ce587e and p-8debdc1be53730ce. The artwork-only limit still covers the change, so this is ambiguity rather than a contradiction.\"}], \"authority_check\": {\"faithful\": true, \"issues\": [\"The paraphrase slightly broadens 812.30(b)(5)(i), which concerns inadequacy of the report of prior investigations or the investigational plan, into adequacy of the investigation and prior-evidence package. Modality is not overstated: can matter tracks may, and no requirement is invented. The Sources line cites 812.25 and 812.27 but not 812.30.\"]}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.81,
+  "decisive_reason": "The bounded conclusion is only that revision-A prior results apply to revision B for the initial cohort, not that historical evidence independently clears every later design change. The submitted version history limits the A-to-B difference to superficial outer artwork, states that primary sterile packaging and energy-control hardware and firmware identifiers are unchanged, and describes a signed comparison mapping the earlier tests to those components. That is the only configuration bridge the product context says is offered, and it supports applicability as stated; the note that a revision letter alone is not a harm mechanism does not contradict that bridge.",
+  "decisive_paragraph_ids": [
+   "p-690d21df903eb2cd",
+   "p-cb45d36330ce587e",
+   "p-d760bb5877b10c46",
+   "p-2186affb16658753"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "Product context speaks of primary packaging and energy-path hardware, while the version history confirms only primary sterile packaging and energy-control hardware and firmware. A skeptical reader could treat that wording slip as an unbridged, tissue-injury-relevant component and find the applicability claim incompletely supported.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The signed comparison and underlying bench and animal reports are characterized rather than reproduced, and the inventory states that the packet is not all sponsor-held work, so a reader could say the facts needed to verify applicability are absent.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-d760bb5877b10c46",
+    "description": "Primary packaging, energy-path hardware and firmware each have separate identifiers can be misread as those identifiers differing from revision A, and the terms do not match the later phrases primary sterile packaging and energy-control hardware in p-cb45d36330ce587e and p-8debdc1be53730ce. The artwork-only limit still covers the change, so this is ambiguity rather than a contradiction."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase slightly broadens 812.30(b)(5)(i), which concerns inadequacy of the report of prior investigations or the investigational plan, into adequacy of the investigation and prior-evidence package. Modality is not overstated: can matter tracks may, and no requirement is invented. The Sources line cites 812.25 and 812.27 but not 812.30."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

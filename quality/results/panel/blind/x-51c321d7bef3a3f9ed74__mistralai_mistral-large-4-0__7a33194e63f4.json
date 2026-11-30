@@ -1,0 +1,88 @@
+{
+ "stage": "blind",
+ "item": "x-51c321d7bef3a3f9ed74",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "7a33194e63f47fc019ee5d0a5f5b507dee2d08bad1f375cdc9ca6979a27db5d3",
+ "started_utc": "2026-11-25T22:29:37+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-51c321d7bef3a3f9ed74:mistralai/mistral-large-4-0:7a33194e63f4:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:30:33+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3143,
+  "completion_tokens": 5862,
+  "total_tokens": 9005,
+  "cost": 0.01418725,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2560,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01418725,
+   "upstream_inference_prompt_cost": 0.00064603,
+   "upstream_inference_completions_cost": 0.01354122
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5003,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01418725,
+ "content": "```json\n{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.9,\n  \"decisive_reason\": \"The packet itself states that the only bridge from revision A to revision B is the version history's bare assertion that the change has 'no safety impact,' with no affected-test mapping or repeat energy-control results, and that 'the earlier tested limit is not shown to bound the clinical limit.' Because the change is in the generator's power-limit firmware — a parameter the packet expressly ties to tissue injury — the supplied records affirmatively show a concrete mismatch: the revision-A results are not demonstrated to apply to the revision-B clinical configuration. Under 21 CFR 812.27(a) the report of prior investigations must be comprehensive and adequate to justify the proposed investigation, so the sponsor's bounded conclusion is not supported by the supplied evidence.\",\n  \"decisive_paragraph_ids\": [\"p-2186affb16658753\", \"p-d760bb5877b10c46\", \"p-cb45d36330ce587e\", \"p-8debdc1be53730ce\", \"p-690d21df903eb2cd\", \"p-b7d23becde9932b6\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"One could argue the decisive bridging evidence (affected-test mapping and repeat energy-control results at the revision-B clinical limit) is explicitly absent, so support can neither be shown nor refuted. This is weak because the packet does not merely stay silent — it affirmatively states that the earlier tested limit is not shown to bound the clinical limit, making the gap a visible mismatch in the supplied records (the 'inadequate' criterion) rather than an unknown.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"One might cite the unchanged primary sterile packaging, the absence of new enrollment, and the sponsor's 'no safety impact' assertion. This fails because the firmware change alters the power limit — the very parameter the packet links to tissue injury — and the packet supplies no data bounding the clinical limit, so the supplied records do not carry the conclusion.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-8debdc1be53730ce\",\n      \"description\": \"The gap-analysis text ('The version history changes the generator's power-limit firmware...') appears verbatim in both the 'Submitted record' document (p-cb45d36330ce587e) and the 'Sponsor conclusion' document (p-8debdc1be53730ce). Placing reviewer-style gap analysis inside the sponsor's conclusion document blurs provenance: it is unclear whether this paragraph is the sponsor's own statement or packet commentary, and the duplication is unexplained.\"\n    },\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-b7d23becde9932b6\",\n      \"description\": \"The 'Paraphrase:' paragraph is accurate but omits the operative adequacy standard in 21 CFR 812.27(a) — that the report of prior investigations must be 'comprehensive and adequate to justify the proposed investigation' — which is the provision most directly governing this bounded question. Omission, not misstatement.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"No overstated modality or invented requirement: 812.25(d) is correctly characterized as covering device description and anticipated changes; 812.27 as covering prior investigations; and 812.30(b)(5)(i) is correctly hedged with 'can matter,' consistent with the source's permissive 'may disapprove.' Minor note: the paraphrase omits but does not contradict 812.27(a)'s 'comprehensive and adequate to justify the proposed investigation' standard.\"\n    ]\n  }\n}\n```",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.9,
+  "decisive_reason": "The packet itself states that the only bridge from revision A to revision B is the version history's bare assertion that the change has 'no safety impact,' with no affected-test mapping or repeat energy-control results, and that 'the earlier tested limit is not shown to bound the clinical limit.' Because the change is in the generator's power-limit firmware — a parameter the packet expressly ties to tissue injury — the supplied records affirmatively show a concrete mismatch: the revision-A results are not demonstrated to apply to the revision-B clinical configuration. Under 21 CFR 812.27(a) the report of prior investigations must be comprehensive and adequate to justify the proposed investigation, so the sponsor's bounded conclusion is not supported by the supplied evidence.",
+  "decisive_paragraph_ids": [
+   "p-2186affb16658753",
+   "p-d760bb5877b10c46",
+   "p-cb45d36330ce587e",
+   "p-8debdc1be53730ce",
+   "p-690d21df903eb2cd",
+   "p-b7d23becde9932b6"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue the decisive bridging evidence (affected-test mapping and repeat energy-control results at the revision-B clinical limit) is explicitly absent, so support can neither be shown nor refuted. This is weak because the packet does not merely stay silent — it affirmatively states that the earlier tested limit is not shown to bound the clinical limit, making the gap a visible mismatch in the supplied records (the 'inadequate' criterion) rather than an unknown.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "One might cite the unchanged primary sterile packaging, the absence of new enrollment, and the sponsor's 'no safety impact' assertion. This fails because the firmware change alters the power limit — the very parameter the packet links to tissue injury — and the packet supplies no data bounding the clinical limit, so the supplied records do not carry the conclusion.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-8debdc1be53730ce",
+    "description": "The gap-analysis text ('The version history changes the generator's power-limit firmware...') appears verbatim in both the 'Submitted record' document (p-cb45d36330ce587e) and the 'Sponsor conclusion' document (p-8debdc1be53730ce). Placing reviewer-style gap analysis inside the sponsor's conclusion document blurs provenance: it is unclear whether this paragraph is the sponsor's own statement or packet commentary, and the duplication is unexplained."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-b7d23becde9932b6",
+    "description": "The 'Paraphrase:' paragraph is accurate but omits the operative adequacy standard in 21 CFR 812.27(a) — that the report of prior investigations must be 'comprehensive and adequate to justify the proposed investigation' — which is the provision most directly governing this bounded question. Omission, not misstatement."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "No overstated modality or invented requirement: 812.25(d) is correctly characterized as covering device description and anticipated changes; 812.27 as covering prior investigations; and 812.30(b)(5)(i) is correctly hedged with 'can matter,' consistent with the source's permissive 'may disapprove.' Minor note: the paraphrase omits but does not contradict 812.27(a)'s 'comprehensive and adequate to justify the proposed investigation' standard."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

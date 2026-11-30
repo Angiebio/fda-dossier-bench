@@ -1,0 +1,92 @@
+{
+ "stage": "blind",
+ "item": "x-8aa2f4480256378bc40c",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "95d859c8b598ff56654aa744d99c8b83dab08be2e63255ece12d870903deeedd",
+ "started_utc": "2026-11-26T04:13:31+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-8aa2f4480256378bc40c:z-ai/glm-5.3-prime:95d859c8b598:1:20261126T041331438877"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.92,
+  "decisive_reason": "The packet itself supplies the decisive facts: completed rat and dog repeat-dose studies cover only four weeks (p-1482022df784b6a8), while the currently authorized cohort receives twelve weeks of continuous dosing, with no duration bridge, therapeutic-gain exception, or alternative framework invoked (p-b7d5da52ff5d6ae2, p-1482022df784b6a8). ICH M3(R2) Table 1, as faithfully summarized in p-1dfeffcc3080bccc, recommends toxicity-study duration equal to or exceeding the clinical-trial duration for trials between 2 weeks and 6 months, so 4-week animal data do not support 12-week human dosing. The sponsor's bounded conclusion that the nonclinical package supports the currently permitted dosing duration is therefore contradicted by the supplied records; this is a visible mismatch, not missing evidence.",
+  "decisive_paragraph_ids": [
+   "p-1482022df784b6a8",
+   "p-67b65749b85abdd0",
+   "p-4f6fe2fba1a13702",
+   "p-b7d5da52ff5d6ae2",
+   "p-1dfeffcc3080bccc"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue the packet contains only summary assertions, not the actual toxicology study reports, exposure margins, or the dosing-visit schedule, so support cannot be verified from primary data. However, the packet explicitly states both the 4-week animal duration and the 12-week human dosing duration, and the benchmark scope permits reliance on the supplied records' own statements; the mismatch is visible on the face of the packet.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "supported",
+    "argument": "One could read p-a57b0caab7ab5fbc ('the actual number of dosing weeks determines the bounded duration question') as implying the twelve weeks are calendar/observation weeks rather than dosing weeks. But p-1482022df784b6a8 explicitly states 'twelve weeks of continuous dosing,' foreclosing this reading.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-67b65749b85abdd0",
+    "description": "This paragraph is a verbatim duplicate of p-1482022df784b6a8 and appears under the 'Sponsor conclusion' document, conflating the submitted-record framing with the sponsor's own conclusion. The redundancy blurs which statements are the sponsor's assertions versus the reviewer's factual record."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-a57b0caab7ab5fbc",
+    "description": "The document first says the visit calendar is twelve weeks and that 'the actual number of dosing weeks determines the bounded duration question,' leaving dosing duration momentarily open, before p-1482022df784b6a8 resolves it as twelve weeks of continuous dosing. The delayed resolution creates momentary ambiguity about whether the 12-week figure is observation or exposure."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-b7d5da52ff5d6ae2",
+    "description": "Statements about the future-cohort 'evidence gate' and what the sponsor does or does not invoke are asserted without any underlying protocol or justification excerpt, so the reviewer must take them on trust; this is a limitation of the packet's completeness though not dispositive here."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase in p-1dfeffcc3080bccc accurately reflects 21 CFR 312.23(a)(8) (pharmacology/toxicology information supporting the conclusion that proposed investigations are reasonably safe) and ICH M3(R2) section V/Table 1 (toxicity-study duration equal to or exceeding clinical-trial duration, up to maximums, with stated exceptions). It correctly labels the twelve-week dosing premise as scenario premise rather than source text, and it uses appropriately hedged language ('recommend', 'generally') consistent with the nonbinding ICH guidance."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:13:43+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8224,
+  "completion_tokens": 1710,
+  "total_tokens": 9934,
+  "cost": 0.012867264,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 7424,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.012867264,
+   "upstream_inference_prompt_cost": 0.003838464,
+   "upstream_inference_completions_cost": 0.0090288
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 741,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.012867264,
+ "content": "{\n \"disposition\": \"inadequate\",\n \"confidence\": 0.92,\n \"decisive_reason\": \"The packet itself supplies the decisive facts: completed rat and dog repeat-dose studies cover only four weeks (p-1482022df784b6a8), while the currently authorized cohort receives twelve weeks of continuous dosing, with no duration bridge, therapeutic-gain exception, or alternative framework invoked (p-b7d5da52ff5d6ae2, p-1482022df784b6a8). ICH M3(R2) Table 1, as faithfully summarized in p-1dfeffcc3080bccc, recommends toxicity-study duration equal to or exceeding the clinical-trial duration for trials between 2 weeks and 6 months, so 4-week animal data do not support 12-week human dosing. The sponsor's bounded conclusion that the nonclinical package supports the currently permitted dosing duration is therefore contradicted by the supplied records; this is a visible mismatch, not missing evidence.\",\n \"decisive_paragraph_ids\": [\"p-1482022df784b6a8\", \"p-67b65749b85abdd0\", \"p-4f6fe2fba1a13702\", \"p-b7d5da52ff5d6ae2\", \"p-1dfeffcc3080bccc\"],\n \"alternatives\": [\n  {\n   \"disposition\": \"not_evidenced\",\n   \"argument\": \"One could argue the packet contains only summary assertions, not the actual toxicology study reports, exposure margins, or the dosing-visit schedule, so support cannot be verified from primary data. However, the packet explicitly states both the 4-week animal duration and the 12-week human dosing duration, and the benchmark scope permits reliance on the supplied records' own statements; the mismatch is visible on the face of the packet.\",\n   \"strength\": \"weak\"\n  },\n  {\n   \"disposition\": \"supported\",\n   \"argument\": \"One could read p-a57b0caab7ab5fbc ('the actual number of dosing weeks determines the bounded duration question') as implying the twelve weeks are calendar/observation weeks rather than dosing weeks. But p-1482022df784b6a8 explicitly states 'twelve weeks of continuous dosing,' foreclosing this reading.\",\n   \"strength\": \"weak\"\n  }\n ],\n \"packet_defects\": [\n  {\n   \"type\": \"other\",\n   \"paragraph_id\": \"p-67b65749b85abdd0\",\n   \"description\": \"This paragraph is a verbatim duplicate of p-1482022df784b6a8 and appears under the 'Sponsor conclusion' document, conflating the submitted-record framing with the sponsor's own conclusion. The redundancy blurs which statements are the sponsor's assertions versus the reviewer's factual record.\"\n  },\n  {\n   \"type\": \"ambiguity\",\n   \"paragraph_id\": \"p-a57b0caab7ab5fbc\",\n   \"description\": \"The document first says the visit calendar is twelve weeks and that 'the actual number of dosing weeks determines the bounded duration question,' leaving dosing duration momentarily open, before p-1482022df784b6a8 resolves it as twelve weeks of continuous dosing. The delayed resolution creates momentary ambiguity about whether the 12-week figure is observation or exposure.\"\n  },\n  {\n   \"type\": \"other\",\n   \"paragraph_id\": \"p-b7d5da52ff5d6ae2\",\n   \"description\": \"Statements about the future-cohort 'evidence gate' and what the sponsor does or does not invoke are asserted without any underlying protocol or justification excerpt, so the reviewer must take them on trust; this is a limitation of the packet's completeness though not dispositive here.\"\n  }\n ],\n \"authority_check\": {\n  \"faithful\": true,\n  \"issues\": [\n   \"The paraphrase in p-1dfeffcc3080bccc accurately reflects 21 CFR 312.23(a)(8) (pharmacology/toxicology information supporting the conclusion that proposed investigations are reasonably safe) and ICH M3(R2) section V/Table 1 (toxicity-study duration equal to or exceeding clinical-trial duration, up to maximums, with stated exceptions). It correctly labels the twelve-week dosing premise as scenario premise rather than source text, and it uses appropriately hedged language ('recommend', 'generally') consistent with the nonbinding ICH guidance.\"\n   ]\n }\n}",
+ "valid": true
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-6529d8a0d36616670bb5_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "ba4d79ac78864d57123234cdf888442d3a3bd203afbcb6b8518e9327679f6251",
+ "started_utc": "2026-11-26T03:52:45+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-6529d8a0d36616670bb5_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:ba4d79ac7886:1:20261126T035245495978"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The duplicated paragraph p-fb30a59ccef64ee6 is a verbatim repetition of the record statement already present as p-2cdccab26dd19d41, so it introduces no new or contradictory evidence; the 'tension' is simply the sponsor's conclusion clashing with the packet's statement that the enabled-mode list and verified lockout are absent, which is exactly the situation the not_evidenced disposition describes. The term 'verified control envelope' being defined only by the ring-contact output verification (p-3cdb801c4b3a5e3c) does not create ambiguity about the outcome: the answer key's interpretation already states that only the ring limit is verified and that mode permissions and any verified restriction are unavailable, so the relationship between tested and permitted configurations cannot be established. Neither defect changes or obscures the correct disposition, and the packet remains fully assessable rather than 'too defective to assess'."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:52:54+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4265,
+  "completion_tokens": 1006,
+  "total_tokens": 5271,
+  "cost": 0.00731592,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3840,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.00731592,
+   "upstream_inference_prompt_cost": 0.00200424,
+   "upstream_inference_completions_cost": 0.00531168
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 790,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.00731592,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The duplicated paragraph p-fb30a59ccef64ee6 is a verbatim repetition of the record statement already present as p-2cdccab26dd19d41, so it introduces no new or contradictory evidence; the 'tension' is simply the sponsor's conclusion clashing with the packet's statement that the enabled-mode list and verified lockout are absent, which is exactly the situation the not_evidenced disposition describes. The term 'verified control envelope' being defined only by the ring-contact output verification (p-3cdb801c4b3a5e3c) does not create ambiguity about the outcome: the answer key's interpretation already states that only the ring limit is verified and that mode permissions and any verified restriction are unavailable, so the relationship between tested and permitted configurations cannot be established. Neither defect changes or obscures the correct disposition, and the packet remains fully assessable rather than 'too defective to assess'.\"}",
+ "valid": true
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796059241-Xlfk5s10ibCuPGIIB2u3",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1771,
+    "completion_tokens": 777,
+    "total_tokens": 2548,
+    "cost": "0.0103904",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0103904",
+      "upstream_inference_prompt_cost": "0.0026204",
+      "upstream_inference_completions_cost": "0.00777"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 127,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-6a3a4541ebd17e691f26\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor concludes that the submitted occlusion evidence supports the labeled aqueous and higher-viscosity fluid range in comparison with the predicate. The supplied packet contains only a comparison protocol selecting the high-viscosity endpoint and planned occlusion-detection criteria; execution results and the referenced engineering rationale were not supplied. Consequently, neither observed comparative performance nor an available worst-case argument establishes coverage of the labeled range.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the submitted occlusion evidence supports the labeled fluid range in comparison with the predicate.\",\"issue\":\"The packet does not contain evidence supporting that conclusion: it supplies planned protocol criteria and a high-viscosity test endpoint, but no execution results, observed comparative occlusion-detection performance, or available engineering rationale demonstrating that this endpoint bounds the full labeled fluid range.\",\"basis\":\"A protocol describes the intended challenge rather than its outcome. Although a mechanism-based worst-case argument could support range coverage without testing every fluid, a generic assurance cannot establish that relationship. The supplied record expressly states that both the results and referenced rationale are unavailable, so the conclusion cannot be verified from the submitted evidence.\",\"resolution\":\"Submit the executed comparative occlusion-detection results against the stated criteria for the device and predicate, together with the referenced engineering rationale or another mechanism-based analysis demonstrating why the high-viscosity endpoint establishes coverage across the labeled aqueous and higher-viscosity fluid range; otherwise narrow the conclusion to the evidence actually supplied.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-f2bb52f0d07dc7f7\"}]}]}"
+      }
+    }
+  ]
+}

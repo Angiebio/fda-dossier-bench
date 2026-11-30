@@ -1,0 +1,88 @@
+{
+ "stage": "blind",
+ "item": "x-525de2f0a5aff3961c38",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "00e554509ade92c8d4429270c47dd28d9ff907fe4093ad65f8e771417bbe5ba2",
+ "started_utc": "2026-11-25T22:30:59+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-525de2f0a5aff3961c38:x-ai/grok-4.7:00e554509ade:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:32:38+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4846,
+  "completion_tokens": 8588,
+  "total_tokens": 13434,
+  "cost": 0.059492,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.059492,
+   "upstream_inference_prompt_cost": 0.007964,
+   "upstream_inference_completions_cost": 0.051528
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7865,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.059492,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.76, \"decisive_reason\": \"The sponsor's bounded conclusion is that the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response and that this figure, rather than an outcome-selected subset, is what is offered in support of the indication. The protocol defines effectiveness as the 280 treated participants at twelve months and the primary endpoint as the twelve-month responder proportion in that set, and the submitted result is 224/280 under that prespecified rule, with disposition accounting for the separate safety denominator of 300. Those records match the conclusion as stated; a full reasonable-assurance finding under 21 CFR 860.7 is outside this bounded question.\", \"decisive_paragraph_ids\": [\"p-17f1c229d4750c1a\", \"p-0870ec6449f63182\", \"p-133d43bb12fe928f\", \"p-1e492c1012f76c04\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"If 'support for the indication' is read as a claim that the 80 percent result establishes effectiveness under 21 CFR 860.7(e)-(f), the packet shows only a single-arm treated-set proportion. It supplies no control comparison, no statement that 80 percent is clinically significant, and no success criterion, so that broader claim would not be supported.\", \"strength\": \"moderate\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"The proposed indication wording and any performance goal are not in the packet, so one could argue it is impossible to confirm that the analysis population, endpoint, and timepoint match the actual claim. That reading is weak because the conclusion as stated is about analysis identity versus a selected subset, and those facts are supplied.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-30738a33848a20d1\", \"description\": \"The paraphrase invents a 'must' rule that analysis population, endpoint, and timepoint support the actual claim, and adds that prespecification does not by itself establish validity. Neither formulation appears in 21 CFR 860.7(e); (e)(1) requires clinically significant results in a significant portion of the target population based on valid scientific evidence for the intended uses and conditions of use.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-17f1c229d4750c1a\", \"description\": \"'Support for the indication' is not tied to a quoted indication or success criterion, so the outer bound of the conclusion is slightly unclear. The 'rather than' clause is specific enough to assess the analysis-identity claim.\"}], \"authority_check\": {\"faithful\": false, \"issues\": [\"Paraphrase uses 'must' for a requirement that analysis population, endpoint, and timepoint support the actual claim; 21 CFR 860.7(e) does not state that rule.\", \"Paraphrase adds that prespecification is relevant but does not by itself establish validity; that principle is not in the cited section.\", \"The fair core (effectiveness related to clinically significant results in the target population) omits 'significant portion of' the target population, valid scientific evidence, intended uses and conditions of use, and (e)(2)'s principal reliance on well-controlled investigations.\"]}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.76,
+  "decisive_reason": "The sponsor's bounded conclusion is that the prespecified twelve-month effectiveness analysis in treated participants showed an 80 percent response and that this figure, rather than an outcome-selected subset, is what is offered in support of the indication. The protocol defines effectiveness as the 280 treated participants at twelve months and the primary endpoint as the twelve-month responder proportion in that set, and the submitted result is 224/280 under that prespecified rule, with disposition accounting for the separate safety denominator of 300. Those records match the conclusion as stated; a full reasonable-assurance finding under 21 CFR 860.7 is outside this bounded question.",
+  "decisive_paragraph_ids": [
+   "p-17f1c229d4750c1a",
+   "p-0870ec6449f63182",
+   "p-133d43bb12fe928f",
+   "p-1e492c1012f76c04"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "If 'support for the indication' is read as a claim that the 80 percent result establishes effectiveness under 21 CFR 860.7(e)-(f), the packet shows only a single-arm treated-set proportion. It supplies no control comparison, no statement that 80 percent is clinically significant, and no success criterion, so that broader claim would not be supported.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The proposed indication wording and any performance goal are not in the packet, so one could argue it is impossible to confirm that the analysis population, endpoint, and timepoint match the actual claim. That reading is weak because the conclusion as stated is about analysis identity versus a selected subset, and those facts are supplied.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-30738a33848a20d1",
+    "description": "The paraphrase invents a 'must' rule that analysis population, endpoint, and timepoint support the actual claim, and adds that prespecification does not by itself establish validity. Neither formulation appears in 21 CFR 860.7(e); (e)(1) requires clinically significant results in a significant portion of the target population based on valid scientific evidence for the intended uses and conditions of use."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-17f1c229d4750c1a",
+    "description": "'Support for the indication' is not tied to a quoted indication or success criterion, so the outer bound of the conclusion is slightly unclear. The 'rather than' clause is specific enough to assess the analysis-identity claim."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "Paraphrase uses 'must' for a requirement that analysis population, endpoint, and timepoint support the actual claim; 21 CFR 860.7(e) does not state that rule.",
+    "Paraphrase adds that prespecification is relevant but does not by itself establish validity; that principle is not in the cited section.",
+    "The fair core (effectiveness related to clinically significant results in the target population) omits 'significant portion of' the target population, valid scientific evidence, intended uses and conditions of use, and (e)(2)'s principal reliance on well-controlled investigations."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

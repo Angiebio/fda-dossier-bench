@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+# Primary-source texts are re-fetched by quality/fetch_sources.py and checked against
+# quality/sources/receipts.json; they are not redistributed here.
+quality/sources/raw/
+quality/sources/text/

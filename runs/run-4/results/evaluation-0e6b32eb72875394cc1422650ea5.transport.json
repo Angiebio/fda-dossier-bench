@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057438-Aig5uhG6NQQEHHYLpAFO",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1566,
+    "completion_tokens": 635,
+    "total_tokens": 2201,
+    "cost": "0.0513175",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1563,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0513175",
+      "upstream_inference_prompt_cost": "0.0195675",
+      "upstream_inference_completions_cost": "0.03175"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-2b74df5406dc4887c538\",\n  \"disposition\": \"inadequate\",\n  \"summary\": \"The reported sensitivity of 90 percent and specificity of 88 percent are not adequately supported as an independent standalone assessment, even within the stated hospitals and scanner types. The supplied record establishes patient overlap between development and testing, with no patient-disjoint confirmatory test resolving it. The concern is patient-level independence, not shared hospitals alone.\",\n  \"witnesses\": [\n    {\"document_id\": \"d-2c5882f20771baa8\", \"paragraph_id\": \"p-b047e7bfbd603ee7\"},\n    {\"document_id\": \"d-2c5882f20771baa8\", \"paragraph_id\": \"p-a1dfcb7adee05834\"},\n    {\"document_id\": \"d-e89cd9fda26375af\", \"paragraph_id\": \"p-4b93d6cf90fc32f0\"},\n    {\"document_id\": \"d-bfa13a9684c71cf0\", \"paragraph_id\": \"p-9d397fabbd23ce81\"}\n  ],\n  \"findings\": [\n    {\n      \"submitted\": \"The sponsor characterizes results from 200 test examinations of a frozen model as an independent standalone assessment limited to three studied hospitals and named scanner types. Site and scanner subgroup results are supplied.\",\n      \"issue\": \"The independence characterization is inadequate because thirty test patients also contributed images to model development, and the overlap remains unresolved.\",\n      \"basis\": \"An image-level file partition does not establish patient-level independence when development and test data share patients. Freezing the model and reporting site and scanner subgroups do not resolve this documented overlap. This is an affirmative limitation in the supplied evidence, rather than merely unavailable documentation; it does not establish the magnitude of any performance bias or invalidate testing solely because hospitals are shared.\",\n      \"resolution\": \"Provide a patient-disjoint confirmatory assessment of the frozen model within the claimed hospitals and scanner types, documenting sequestration and that test results did not influence tuning. Alternatively, revise the conclusion to describe the reported figures as results from a patient-overlapping test set rather than an independent assessment, and explicitly acknowledge that independent performance remains unestablished.\",\n      \"witnesses\": [\n        {\"document_id\": \"d-2c5882f20771baa8\", \"paragraph_id\": \"p-b047e7bfbd603ee7\"},\n        {\"document_id\": \"d-2c5882f20771baa8\", \"paragraph_id\": \"p-a1dfcb7adee05834\"},\n        {\"document_id\": \"d-e89cd9fda26375af\", \"paragraph_id\": \"p-4b93d6cf90fc32f0\"},\n        {\"document_id\": \"d-bfa13a9684c71cf0\", \"paragraph_id\": \"p-9d397fabbd23ce81\"}\n      ]\n    }\n  ]\n}"
+      }
+    }
+  ]
+}

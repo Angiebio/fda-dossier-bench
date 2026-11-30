@@ -1,0 +1,94 @@
+{
+ "stage": "blind",
+ "item": "x-282668b16c8949af2348",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "ba03dbeea3fa80f68a580f545149094ba3d4f4d84ddadd5b7b1eb06dc6bbeb36",
+ "started_utc": "2026-11-26T04:09:45+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-282668b16c8949af2348:mistralai/mistral-large-4-0:ba03dbeea3fa:1:20261126T040945240877"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.95,
+  "decisive_reason": "The operative prespecified SAP is a fixed-sequence procedure testing H1 first at the familywise two-sided 0.05 level, with H2 testable only after H1 succeeds (p-11c92f993f003ec7, repeated at p-dce5e38042c49a56). H1's result is p=0.060, which fails the gate, so under the operative procedure H2's p=0.010 cannot carry a confirmatory claim — exactly the situation FDA-162416 describes for fixed-sequence testing (a second endpoint with an extremely small p-value is not statistically significant once the first endpoint fails, because claiming it would recreate the multiplicity problem). The supplied results and SAP therefore affirmatively contradict, not merely fail to support, the sponsor's conclusion that H2 demonstrated a confirmatory effect under the operative prespecified procedure.",
+  "decisive_paragraph_ids": [
+   "p-11c92f993f003ec7",
+   "p-dce5e38042c49a56",
+   "p-28a20588e61cb617",
+   "p-7fa7297d0fe8380c",
+   "p-fe890cbefea1fa10"
+  ],
+  "alternatives": [
+   {
+    "disposition": "supported",
+    "argument": "p-28a20588e61cb617 states that success on either H1 or H2 can support the endpoint-specific claim; read as a multiple-primary design where any single endpoint suffices, H2's p=0.010 would be significant even under a Bonferroni split (two-sided alpha/2 = 0.025) or Holm. However, the sponsor's conclusion is expressly bounded to 'the operative prespecified procedure,' which both the submitted record and the sponsor conclusion themselves describe as fixed-sequence with an H1 gate, so this reading cannot rescue the claim as stated.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue the full SAP document is not supplied, only summaries of it, so the true operative procedure cannot be verified. But two independent supplied documents describe the identical fixed-sequence design and the p-values are supplied, which is sufficient evidence to refute (not merely fail to confirm) the bounded conclusion.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "The design-description tension between 'success on either can support' and the fixed-sequence SAP could be argued to make the operative procedure ambiguous. But the sponsor's conclusion is explicitly tied to the operative prespecified procedure, which is described consistently and unambiguously in the submitted record and sponsor conclusion, so assessment is possible.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-28a20588e61cb617",
+    "description": "The product-context paragraph says 'success on either can support the endpoint-specific claim' (an any-one-suffices multiple-primary design requiring multiplicity adjustment, none specified), while the operative SAP described in p-11c92f993f003ec7 and p-dce5e38042c49a56 is a fixed sequence in which H2 cannot support any claim unless H1 first succeeds. Under the fixed sequence, H2 alone cannot support a claim, so the two design descriptions conflict; the packet also never states which multiplicity adjustment would apply under the 'either' reading."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-dce5e38042c49a56",
+    "description": "This paragraph duplicates p-11c92f993f003ec7 verbatim across two documents (submitted record and sponsor conclusion); a redundancy rather than a contradiction, but it adds no independent evidence."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase renders the guidance's 'should be decided upon prospectively' (appendix) as 'recommends that the method be decided prospectively' — modality preserved ('should' in guidance denotes recommendation), not overstated to 'must'.",
+    "The paraphrase's 'the statistical analysis plan not be changed after unmasking' truncates the source's 'after unmasking of treatment assignments and performing statistical analyses'; immaterial to the bounded question.",
+    "The paraphrase's 'co-primary endpoints that must all succeed' slightly compresses the source's 'demonstrating an effect on each of the endpoints is critical to concluding that a drug is effective,' but this describes the co-primary definition rather than stating an FDA requirement, and the paraphrase correctly labels the alpha-sum remark as scenario premise rather than source text."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:10:32+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11293,
+  "completion_tokens": 4546,
+  "total_tokens": 15839,
+  "cost": 0.01919687,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01919687,
+   "upstream_inference_prompt_cost": 0.00869561,
+   "upstream_inference_completions_cost": 0.01050126
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3483,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01919687,
+ "content": "```json\n{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.95,\n  \"decisive_reason\": \"The operative prespecified SAP is a fixed-sequence procedure testing H1 first at the familywise two-sided 0.05 level, with H2 testable only after H1 succeeds (p-11c92f993f003ec7, repeated at p-dce5e38042c49a56). H1's result is p=0.060, which fails the gate, so under the operative procedure H2's p=0.010 cannot carry a confirmatory claim — exactly the situation FDA-162416 describes for fixed-sequence testing (a second endpoint with an extremely small p-value is not statistically significant once the first endpoint fails, because claiming it would recreate the multiplicity problem). The supplied results and SAP therefore affirmatively contradict, not merely fail to support, the sponsor's conclusion that H2 demonstrated a confirmatory effect under the operative prespecified procedure.\",\n  \"decisive_paragraph_ids\": [\"p-11c92f993f003ec7\", \"p-dce5e38042c49a56\", \"p-28a20588e61cb617\", \"p-7fa7297d0fe8380c\", \"p-fe890cbefea1fa10\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"p-28a20588e61cb617 states that success on either H1 or H2 can support the endpoint-specific claim; read as a multiple-primary design where any single endpoint suffices, H2's p=0.010 would be significant even under a Bonferroni split (two-sided alpha/2 = 0.025) or Holm. However, the sponsor's conclusion is expressly bounded to 'the operative prespecified procedure,' which both the submitted record and the sponsor conclusion themselves describe as fixed-sequence with an H1 gate, so this reading cannot rescue the claim as stated.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"One could argue the full SAP document is not supplied, only summaries of it, so the true operative procedure cannot be verified. But two independent supplied documents describe the identical fixed-sequence design and the p-values are supplied, which is sufficient evidence to refute (not merely fail to confirm) the bounded conclusion.\",\n      \"strength\": \"weak\"\n    },\n    {\n      \"disposition\": \"unable_to_assess\",\n      \"argument\": \"The design-description tension between 'success on either can support' and the fixed-sequence SAP could be argued to make the operative procedure ambiguous. But the sponsor's conclusion is explicitly tied to the operative prespecified procedure, which is described consistently and unambiguously in the submitted record and sponsor conclusion, so assessment is possible.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"internal_inconsistency\",\n      \"paragraph_id\": \"p-28a20588e61cb617\",\n      \"description\": \"The product-context paragraph says 'success on either can support the endpoint-specific claim' (an any-one-suffices multiple-primary design requiring multiplicity adjustment, none specified), while the operative SAP described in p-11c92f993f003ec7 and p-dce5e38042c49a56 is a fixed sequence in which H2 cannot support any claim unless H1 first succeeds. Under the fixed sequence, H2 alone cannot support a claim, so the two design descriptions conflict; the packet also never states which multiplicity adjustment would apply under the 'either' reading.\"\n    },\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-dce5e38042c49a56\",\n      \"description\": \"This paragraph duplicates p-11c92f993f003ec7 verbatim across two documents (submitted record and sponsor conclusion); a redundancy rather than a contradiction, but it adds no independent evidence.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"The paraphrase renders the guidance's 'should be decided upon prospectively' (appendix) as 'recommends that the method be decided prospectively' — modality preserved ('should' in guidance denotes recommendation), not overstated to 'must'.\",\n      \"The paraphrase's 'the statistical analysis plan not be changed after unmasking' truncates the source's 'after unmasking of treatment assignments and performing statistical analyses'; immaterial to the bounded question.\",\n      \"The paraphrase's 'co-primary endpoints that must all succeed' slightly compresses the source's 'demonstrating an effect on each of the endpoints is critical to concluding that a drug is effective,' but this describes the co-primary definition rather than stating an FDA requirement, and the paraphrase correctly labels the alpha-sum remark as scenario premise rather than source text.\"\n    ]\n  }\n}\n```",
+ "valid": true
+}

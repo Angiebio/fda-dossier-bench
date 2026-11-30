@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796054946-kw0ptFTaIZRbFC6IVoyz",
+  "model": "qwen/qwen4-max",
+  "provider": "Alibaba",
+  "usage": {
+    "prompt_tokens": 1746,
+    "completion_tokens": 1975,
+    "total_tokens": 3721,
+    "cost": "0.010931175",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.010931175",
+      "upstream_inference_prompt_cost": "0.00248805",
+      "upstream_inference_completions_cost": "0.008443125"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 521,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-03200aab14292549a8bf\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor's bounded conclusion is that following the supplied pharmacy preparation instructions will deliver the 50 mg free-base protocol dose within the stated 55 mg free-base support ceiling. The supplied record contradicts that claim on its own terms. The stock is labeled 12.5 mg salt/mL, equivalent to 10 mg free base/mL (0.8 mg base per 1 mg salt). The pharmacy correctly converts 50 mg free base to 62.5 mg salt but then divides that salt mass by the free-base-equivalent concentration (10 mg/mL), yielding 6.25 mL. At 10 mg free base/mL, 6.25 mL delivers 62.5 mg free base, not 50 mg, and exceeds the 55 mg free-base ceiling supported for this cohort. A unit-consistent calculation (50 mg base ÷ 10 mg base/mL, or 62.5 mg salt ÷ 12.5 mg salt/mL) gives 5.0 mL. The mismatch is a mixed-unit division, not the mere numerical difference between salt and base expressions that the study context warns against treating as error. No doses have been administered, so the defect is in prospective instructions; no actual harm or FDA decision is inferred. Because the record affirmatively establishes the wrong delivered amount rather than merely omitting support, the conclusion is inadequate as written.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"},{\"document_id\":\"d-738871a43d472149\",\"paragraph_id\":\"p-b6e23adc23f30e17\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that following the preparation instructions will deliver the protocol dose within the stated support ceiling, and submits the instruction '6.25 mL' derived by converting 50 mg free base to 62.5 mg salt and dividing by 10 mg free-base-equivalent per mL from a stock labeled 12.5 mg salt/mL (10 mg free base/mL).\",\"issue\":\"The volume instruction mixes units: a salt mass is divided by a free-base-equivalent concentration. The resulting 6.25 mL delivers 62.5 mg free base, which is neither the 50 mg free-base protocol dose nor within the 55 mg free-base support ceiling, so the bounded conclusion that the instructions deliver the protocol dose within the ceiling is contradicted by the supplied record.\",\"basis\":\"Product and study context fixes the cohort dose at 50 mg free base with support through 55 mg free base and the product-specific conversion of 1 mg salt to 0.8 mg free base, and requires the concentration basis used in the volume calculation to be identified; it also states that a numerical difference alone is not an error. The submitted evidence passage (repeated verbatim in the sponsor conclusion) states the stock as 12.5 mg salt/mL equivalent to 10 mg free base/mL and states that the 6.25 mL instruction delivers 62.5 mg free base. Multiplying 6.25 mL by 10 mg free base/mL confirms 62.5 mg free base, 12.5 mg above the protocol dose and 7.5 mg above the ceiling. Unit-consistent arithmetic gives 5.0 mL (50 ÷ 10, or 62.5 ÷ 12.5). The defect is therefore an identified mixed-unit calculation, not a salt-versus-base labeling difference, and the regulatory context directs that the concern be bounded to what the supplied records establish.\",\"resolution\":\"Before any administration, correct the preparation instruction to a unit-consistent calculation and reissue it as 5.0 mL of the 12.5 mg salt/mL (10 mg free base/mL) stock, documenting each step with explicit unit labels (50 mg free base ÷ 10 mg free base/mL = 5.0 mL; equivalently 62.5 mg salt ÷ 12.5 mg salt/mL = 5.0 mL). Add an independent double-check that recomputes the delivered free-base amount from the final volume and concentration and verifies it against both the 50 mg protocol dose and the 55 mg free-base support ceiling, and state the concentration basis (salt mass versus free-base equivalent) wherever a volume is calculated. Then restate the bounded conclusion so it is supported by the corrected instruction. Alternatively, if a different volume is intended, supply a revised calculation showing the concentration basis and the resulting free-base amount at or below 55 mg. Because no doses have been administered, this is a correction to prospective instructions; no dosing outcome or harm is asserted.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"},{\"document_id\":\"d-738871a43d472149\",\"paragraph_id\":\"p-b6e23adc23f30e17\"}]}]}"
+      }
+    }
+  ]
+}

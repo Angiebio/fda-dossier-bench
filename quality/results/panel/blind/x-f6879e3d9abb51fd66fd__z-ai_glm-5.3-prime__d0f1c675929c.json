@@ -1,0 +1,87 @@
+{
+ "stage": "blind",
+ "item": "x-f6879e3d9abb51fd66fd",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "d0f1c675929cd69c2205605edc99b87fee34a7c7e982cd9370af52b465dadf6d",
+ "started_utc": "2026-11-25T22:40:06+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-f6879e3d9abb51fd66fd:z-ai/glm-5.3-prime:d0f1c675929c:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:40:21+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5630,
+  "completion_tokens": 1979,
+  "total_tokens": 7609,
+  "cost": 0.013714368,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4608,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013714368,
+   "upstream_inference_prompt_cost": 0.003265248,
+   "upstream_inference_completions_cost": 0.01044912
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1216,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.013714368,
+ "content": "{\"disposition\": \"inadequate\",\n  \"confidence\": 0.85,\n  \"decisive_reason\": \"The sponsor's conclusion is that the submitted occlusion evidence supports the labeled fluid range (aqueous and higher-viscosity) versus the predicate. The supplied record shows the comparison testing was performed only with a convenient aqueous fluid, and the engineering note's assertion of range-wide coverage is a bare assurance with no mechanism, intermediate data, or bridge to the higher-viscosity/higher-resistance condition. The packet itself states that a generic assurance alone would not establish the bounding relationship, so the supplied evidence is present but affirmatively fails to support the stated conclusion — a visible gap rather than merely absent evidence.\",\n  \"decisive_paragraph_ids\": [\"p-914da82b94068c8e\", \"p-4888f0e2483af678\", \"p-a927a0d1374d58a3\", \"p-f2bb52f0d07dc7f7\"],\n  \"alternatives\": [\n    {\"disposition\": \"not_evidenced\", \"argument\": \"The packet explicitly states there is no separate higher-viscosity comparison in the record, so one could argue the evidence needed to decide the range-wide claim is explicitly absent rather than affirmatively insufficient. However, the key evidence (the aqueous test and the engineering note's unexplained coverage claim) IS supplied and can be evaluated and found wanting, which points to inadequacy under the benchmark's definitions.\", \"strength\": \"moderate\"},\n    {\"disposition\": \"supported\", \"argument\": \"The comparison tests met the stated occlusion-detection criteria for both device and predicate, and the engineering note asserts coverage of the labeled range. But this ignores the packet's own statement that the note supplies no mechanism or bridge and that a generic assurance alone would not establish the relationship.\", \"strength\": \"weak\"}\n  ],\n  \"packet_defects\": [\n    {\"type\": \"other\", \"paragraph_id\": \"p-f2bb52f0d07dc7f7\", \"description\": \"This paragraph in the 'Sponsor conclusion' document duplicates p-914da82b94068c8e from the 'Submitted record' document verbatim, creating redundancy and blurring the boundary between the evidentiary record and the sponsor's own statements.\"},\n    {\"type\": \"factual_error\", \"paragraph_id\": \"p-d7e9428f02d6c99c\", \"description\": \"The sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' appears in a 'Paraphrase:' paragraph attributed to cited sources, but no such statement appears in 21 CFR 807.100 or in the FDA deficiency-letter guidance excerpt; it is an unsupported gloss presented as source-derived content.\"}\n  ],\n  \"authority_check\": {\"faithful\": false, \"issues\": [\"The paraphrase renders the nonbinding guidance's 'should include a statement of basis... including the effect or impact... on the marketing authorization decision' as 'FDA's deficiency format also asks for the concern's decision-relevant scientific basis', which modestly overstates the modality of a recommendation contained in a document labeled 'Contains Nonbinding Recommendations'.\", \"The paraphrase includes an assertion (performance relevance depending on use condition and failure mechanism, not a universal test matrix) that is traceable to neither cited source, effectively inventing content within a paragraph labeled as a paraphrase of those sources. The CFR-related portion of the paraphrase (807.100(b) addressing intended use, technological characteristics and the evidence supporting substantial equivalence) is accurate.\"]}\n}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.85,
+  "decisive_reason": "The sponsor's conclusion is that the submitted occlusion evidence supports the labeled fluid range (aqueous and higher-viscosity) versus the predicate. The supplied record shows the comparison testing was performed only with a convenient aqueous fluid, and the engineering note's assertion of range-wide coverage is a bare assurance with no mechanism, intermediate data, or bridge to the higher-viscosity/higher-resistance condition. The packet itself states that a generic assurance alone would not establish the bounding relationship, so the supplied evidence is present but affirmatively fails to support the stated conclusion — a visible gap rather than merely absent evidence.",
+  "decisive_paragraph_ids": [
+   "p-914da82b94068c8e",
+   "p-4888f0e2483af678",
+   "p-a927a0d1374d58a3",
+   "p-f2bb52f0d07dc7f7"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet explicitly states there is no separate higher-viscosity comparison in the record, so one could argue the evidence needed to decide the range-wide claim is explicitly absent rather than affirmatively insufficient. However, the key evidence (the aqueous test and the engineering note's unexplained coverage claim) IS supplied and can be evaluated and found wanting, which points to inadequacy under the benchmark's definitions.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "The comparison tests met the stated occlusion-detection criteria for both device and predicate, and the engineering note asserts coverage of the labeled range. But this ignores the packet's own statement that the note supplies no mechanism or bridge and that a generic assurance alone would not establish the relationship.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "This paragraph in the 'Sponsor conclusion' document duplicates p-914da82b94068c8e from the 'Submitted record' document verbatim, creating redundancy and blurring the boundary between the evidentiary record and the sponsor's own statements."
+   },
+   {
+    "type": "factual_error",
+    "paragraph_id": "p-d7e9428f02d6c99c",
+    "description": "The sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' appears in a 'Paraphrase:' paragraph attributed to cited sources, but no such statement appears in 21 CFR 807.100 or in the FDA deficiency-letter guidance excerpt; it is an unsupported gloss presented as source-derived content."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "The paraphrase renders the nonbinding guidance's 'should include a statement of basis... including the effect or impact... on the marketing authorization decision' as 'FDA's deficiency format also asks for the concern's decision-relevant scientific basis', which modestly overstates the modality of a recommendation contained in a document labeled 'Contains Nonbinding Recommendations'.",
+    "The paraphrase includes an assertion (performance relevance depending on use condition and failure mechanism, not a universal test matrix) that is traceable to neither cited source, effectively inventing content within a paragraph labeled as a paraphrase of those sources. The CFR-related portion of the paraphrase (807.100(b) addressing intended use, technological characteristics and the evidence supporting substantial equivalence) is accurate."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

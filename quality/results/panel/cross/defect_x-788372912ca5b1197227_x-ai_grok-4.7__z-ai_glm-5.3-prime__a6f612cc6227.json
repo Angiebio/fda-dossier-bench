@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-788372912ca5b1197227_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "a6f612cc6227d758577050830fd0f6c1849272a534b89c231c04137f2febdd05",
+ "started_utc": "2026-11-26T04:26:12+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-788372912ca5b1197227_x-ai_grok-4.7:z-ai/glm-5.3-prime:a6f612cc6227:1:20261126T042612069159"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The ambiguity in p-a57b0caab7ab5fbc is resolved within the packet itself: both p-1482022df784b6a8 and p-67b65749b85abdd0 state that the current human cohort receives twelve weeks of dosing, so the dosing duration is established. The disposition would not change even if it were not, because the decisive fact is the absence of the completed rat and dog repeat-dose durations and results (unsupplied annex), which prevents assessing the sponsor's bounded conclusion under 312.23(a)(8) and ICH M3(R2) regardless of whether the human dosing is 12 weeks or fewer. The objection identifies no defect that alters the not_evidenced disposition or makes the packet unassessable."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:26:16+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8471,
+  "completion_tokens": 477,
+  "total_tokens": 8948,
+  "cost": 0.006771984,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 7424,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.006771984,
+   "upstream_inference_prompt_cost": 0.004253424,
+   "upstream_inference_completions_cost": 0.00251856
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 287,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.006771984,
+ "content": "{\n \"ruling\": \"rejected\",\n \"severity_if_upheld\": \"none\",\n \"reason\": \"The ambiguity in p-a57b0caab7ab5fbc is resolved within the packet itself: both p-1482022df784b6a8 and p-67b65749b85abdd0 state that the current human cohort receives twelve weeks of dosing, so the dosing duration is established. The disposition would not change even if it were not, because the decisive fact is the absence of the completed rat and dog repeat-dose durations and results (unsupplied annex), which prevents assessing the sponsor's bounded conclusion under 312.23(a)(8) and ICH M3(R2) regardless of whether the human dosing is 12 weeks or fewer. The objection identifies no defect that alters the not_evidenced disposition or makes the packet unassessable.\"\n}",
+ "valid": true
+}

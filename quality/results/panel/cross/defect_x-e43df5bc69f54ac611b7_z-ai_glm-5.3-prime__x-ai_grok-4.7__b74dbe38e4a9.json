@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-e43df5bc69f54ac611b7_z-ai_glm-5.3-prime",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "b74dbe38e4a9f925505514a0def7137e6e63a57069b05d43854cb3b8c8a5938e",
+ "started_utc": "2026-11-26T03:59:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-e43df5bc69f54ac611b7_z-ai_glm-5.3-prime:x-ai/grok-4.7:b74dbe38e4a9:1:20261126T035916734959"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The sponsor concludes that available evidence and staged-use controls support currently allowed storage and preparation, and states that this conclusion specifically includes the room-temperature infusion-bag hold. The packet expressly states that observed post-dilution results and any bridging rationale were not supplied, so the evidence needed to decide that support claim is absent. That is not_evidenced, not an unassessable packet. The repeated inventory paragraph is redundant rather than contradictory, and the generic context sentence does not change the bounded conclusion. 'Currently allowed' is limited by the sentence that brings the hold within the support claim; it is not a mere statement of procedural permission."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:00:45+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 8732,
+  "completion_tokens": 6976,
+  "total_tokens": 15708,
+  "cost": 0.057016,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1536,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.057016,
+   "upstream_inference_prompt_cost": 0.01516,
+   "upstream_inference_completions_cost": 0.041856
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6825,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.057016,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The sponsor concludes that available evidence and staged-use controls support currently allowed storage and preparation, and states that this conclusion specifically includes the room-temperature infusion-bag hold. The packet expressly states that observed post-dilution results and any bridging rationale were not supplied, so the evidence needed to decide that support claim is absent. That is not_evidenced, not an unassessable packet. The repeated inventory paragraph is redundant rather than contradictory, and the generic context sentence does not change the bounded conclusion. 'Currently allowed' is limited by the sentence that brings the hold within the support claim; it is not a mere statement of procedural permission.\"}",
+ "valid": true
+}

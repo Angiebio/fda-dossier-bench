@@ -1,0 +1,82 @@
+{
+ "stage": "blind",
+ "item": "x-f342e8ad274460e16cb7",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "1163ed50f4d6359d26d46e607ece21adad1467b6ff43ba600ac7eb2c62aed36f",
+ "started_utc": "2026-11-25T22:39:01+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-f342e8ad274460e16cb7:x-ai/grok-4.7:1163ed50f4d6:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:40:23+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4400,
+  "completion_tokens": 7237,
+  "total_tokens": 11637,
+  "cost": 0.050494,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.050494,
+   "upstream_inference_prompt_cost": 0.007072,
+   "upstream_inference_completions_cost": 0.043422
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6681,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.050494,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.77,\n  \"decisive_reason\": \"The sponsor's bounded claim is that revision-A prior investigation results apply to revision B as used in the initial cohort. The packet shows bench and animal records on revision A, a protocol on revision B, and a version history as the only bridge, but states that the cited configuration annex was not supplied and that affected features and energy-control identifiers cannot be resolved. Because that mapping is explicitly absent, applicability can be neither shown nor refuted from the supplied records, and the packet disclaims any inference from records the sponsor may hold outside this review.\",\n  \"decisive_paragraph_ids\": [\"p-690d21df903eb2cd\", \"p-2186affb16658753\", \"p-d760bb5877b10c46\", \"p-cb45d36330ce587e\", \"p-c467099a5e323c57\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"A revision A versus revision B mismatch is visible, energy limits and thermal feedback are identified as injury-relevant, and the only offered bridge does not resolve the configuration, so the supplied record fails to support an affirmative applicability conclusion and a concrete gap is already on the page.\", \"strength\": \"moderate\"}],\n  \"packet_defects\": [{\"type\": \"ambiguity\", \"paragraph_id\": \"p-8debdc1be53730ce\", \"description\": \"This paragraph is duplicated verbatim from p-cb45d36330ce587e and uses reviewer voice ('for this review,' annex 'not supplied') inside the document titled Sponsor conclusion, so attribution of that passage to the sponsor versus the packet inventory is ambiguous.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-b7d23becde9932b6\", \"description\": \"The Paraphrase discusses 21 CFR 812.30(b)(5)(i) but the Sources line cites only 812.25 and 812.27.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"812.25(d) and 812.27 are fairly summarized without a modality upgrade. 'Can matter under 812.30(b)(5)(i)' matches the regulation's 'may,' but 'adequacy of the investigation and prior-evidence package' slightly broadens the cited ground, which is inadequacy of the report of prior investigations or the investigational plan (within the 'otherwise unreasonable' chapeau), rather than adequacy of the investigation generally. No requirement is invented.\"]}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.77,
+  "decisive_reason": "The sponsor's bounded claim is that revision-A prior investigation results apply to revision B as used in the initial cohort. The packet shows bench and animal records on revision A, a protocol on revision B, and a version history as the only bridge, but states that the cited configuration annex was not supplied and that affected features and energy-control identifiers cannot be resolved. Because that mapping is explicitly absent, applicability can be neither shown nor refuted from the supplied records, and the packet disclaims any inference from records the sponsor may hold outside this review.",
+  "decisive_paragraph_ids": [
+   "p-690d21df903eb2cd",
+   "p-2186affb16658753",
+   "p-d760bb5877b10c46",
+   "p-cb45d36330ce587e",
+   "p-c467099a5e323c57"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "A revision A versus revision B mismatch is visible, energy limits and thermal feedback are identified as injury-relevant, and the only offered bridge does not resolve the configuration, so the supplied record fails to support an affirmative applicability conclusion and a concrete gap is already on the page.",
+    "strength": "moderate"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-8debdc1be53730ce",
+    "description": "This paragraph is duplicated verbatim from p-cb45d36330ce587e and uses reviewer voice ('for this review,' annex 'not supplied') inside the document titled Sponsor conclusion, so attribution of that passage to the sponsor versus the packet inventory is ambiguous."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-b7d23becde9932b6",
+    "description": "The Paraphrase discusses 21 CFR 812.30(b)(5)(i) but the Sources line cites only 812.25 and 812.27."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "812.25(d) and 812.27 are fairly summarized without a modality upgrade. 'Can matter under 812.30(b)(5)(i)' matches the regulation's 'may,' but 'adequacy of the investigation and prior-evidence package' slightly broadens the cited ground, which is inadequacy of the report of prior investigations or the investigational plan (within the 'otherwise unreasonable' chapeau), rather than adequacy of the investigation generally. No requirement is invented."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

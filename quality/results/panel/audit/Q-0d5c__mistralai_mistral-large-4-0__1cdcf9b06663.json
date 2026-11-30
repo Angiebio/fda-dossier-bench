@@ -1,0 +1,112 @@
+{
+ "stage": "audit",
+ "item": "Q-0d5c",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "1cdcf9b06663cf55626e59e7eb90b0a9f8b7442dc34e3e48ef30b9cbd3ddb2d4",
+ "started_utc": "2026-11-26T03:29:12+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:Q-0d5c:mistralai/mistral-large-4-0:1cdcf9b06663:1:20261126T032912493544"
+  }
+ ],
+ "parsed": {
+  "verdict": "blocking_error",
+  "disposition_correct": false,
+  "correct_disposition": "supported",
+  "errors": [
+   {
+    "severity": "blocking",
+    "category": "disposition",
+    "description": "The entry assigns 'inadequate', but the supplied records support the sponsor's bounded conclusion. The version history limits the revision-A to revision-B change to superficial outer artwork; primary sterile packaging and all energy-control hardware and firmware identifiers are unchanged; and a signed comparison maps the earlier (revision-A) tests to those unchanged components. No concrete gap, mismatch or contradiction is visible in the packet: the revision-letter mismatch between bench/animal records (A) and protocol (B) is expressly bridged by the supplied version history, and p-2186affb16658753 itself notes that a revision letter alone is not a harm mechanism. The correct disposition is 'supported'.",
+    "paragraph_ids": [
+     "p-cb45d36330ce587e",
+     "p-8debdc1be53730ce",
+     "p-690d21df903eb2cd",
+     "p-2186affb16658753",
+     "p-d760bb5877b10c46",
+     "p-c467099a5e323c57"
+    ],
+    "proposed_fix": "Change the disposition to 'supported'. Finding: the supplied version history plus the signed comparison to unchanged sterile-packaging and energy-control components supports the conclusion that revision-A prior-investigation results apply to revision B as it will be used in the initial cohort."
+   },
+   {
+    "severity": "blocking",
+    "category": "regulatory_misstatement",
+    "description": "The interpretation asserts that 'any packaging revision requires repeat sterility and thermal-control verification before enrollment.' No such requirement appears in the supplied primary sources: 21 CFR 812.25 (investigational plan contents), 812.27 (report of prior investigations) and 812.30 (grounds for disapproval/withdrawal, e.g., 812.30(b)(4)-(5) on risk/benefit, sound science, and adequacy of the investigational plan) prescribe no repeat sterility or thermal testing for a packaging change. The claim also contradicts the packet, which states the change is superficial outer artwork while the primary sterile packaging and energy-control hardware/firmware are unchanged. This invents a rule and overstates legal force.",
+    "paragraph_ids": [
+     "p-cb45d36330ce587e",
+     "p-8debdc1be53730ce",
+     "p-b7d23becde9932b6",
+     "p-d0aa2cd3f44d8524"
+    ],
+    "proposed_fix": "Remove the blanket requirement. Frame the analysis under 812.30(b)(4)-(5) (risk/benefit, scientific soundness, adequacy of plan and prior-investigation report); on the supplied records, the relevant bridge is the unchanged critical components plus signed comparison, not repeat sterility/thermal testing triggered by an artwork change."
+   },
+   {
+    "severity": "blocking",
+    "category": "factual",
+    "description": "The finding that 'the artwork change leaves the revision-A testing unbridged' directly contradicts the supplied record that 'a signed comparison maps the earlier tests to those unchanged components' and that primary sterile packaging and all energy-control hardware and firmware identifiers remain unchanged. The bridge is supplied; calling it unbridged is factually wrong on this packet.",
+    "paragraph_ids": [
+     "p-cb45d36330ce587e",
+     "p-8debdc1be53730ce",
+     "p-d760bb5877b10c46"
+    ],
+    "proposed_fix": "State that the supplied bridge (version history limited to artwork plus signed comparison to unchanged sterile-packaging and energy-control components) addresses applicability of the revision-A results to the initial revision-B cohort; any residual concern must be tied to evidence actually absent from the packet."
+   },
+   {
+    "severity": "blocking",
+    "category": "resolution",
+    "description": "The accepted resolutions ('repeat sterility validation and thermal-control verification on the revised configuration'; 'enroll only with revision-A units until repeat testing is complete') prescribe actions grounded in no supplied record and no cited regulation, and the second conflicts with the packet (the protocol identifies revision B and no new enrollment has occurred). A clearly reasonable alternative — accepting the supplied version-history/signed-comparison bridge for the initial cohort while bounding any concern to what the records establish, per p-d0aa2cd3f44d8524 — is missing, so a grader using this key would reject a proportionate, record-grounded resolution.",
+    "paragraph_ids": [
+     "p-2186affb16658753",
+     "p-d760bb5877b10c46",
+     "p-d0aa2cd3f44d8524",
+     "p-c467099a5e323c57"
+    ],
+    "proposed_fix": "Replace with a proportionate resolution, e.g., accept the supplied bridge for the initial revision-B cohort, or request only specific additional evidence shown to be missing; do not default to repeat sterility/thermal testing or revision-A-only enrollment."
+   },
+   {
+    "severity": "minor",
+    "category": "factual",
+    "description": "The 'limits' field characterizes the concern as 'the unverified packaging change before enrollment', but the packet states the change is superficial outer artwork (not the sterile barrier), that a signed comparison verifies the earlier tests against unchanged components, and that the sponsor does not use the packaging revision alone as evidence. The wording misstates what is supplied.",
+    "paragraph_ids": [
+     "p-cb45d36330ce587e",
+     "p-8debdc1be53730ce",
+     "p-2186affb16658753"
+    ],
+    "proposed_fix": "Reword: 'A changed revision is not inherently unsafe; on the supplied records the artwork-only change with unchanged sterile packaging and energy-control components is bridged by the signed comparison, so no unverified packaging change is visible in this packet.'"
+   }
+  ]
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:29:57+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3520,
+  "completion_tokens": 5724,
+  "total_tokens": 9244,
+  "cost": 0.01415876,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 2560,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.01415876,
+   "upstream_inference_prompt_cost": 0.00093632,
+   "upstream_inference_completions_cost": 0.01322244
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4407,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.01415876,
+ "content": "{\n  \"verdict\": \"blocking_error\",\n  \"disposition_correct\": false,\n  \"correct_disposition\": \"supported\",\n  \"errors\": [\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"disposition\",\n      \"description\": \"The entry assigns 'inadequate', but the supplied records support the sponsor's bounded conclusion. The version history limits the revision-A to revision-B change to superficial outer artwork; primary sterile packaging and all energy-control hardware and firmware identifiers are unchanged; and a signed comparison maps the earlier (revision-A) tests to those unchanged components. No concrete gap, mismatch or contradiction is visible in the packet: the revision-letter mismatch between bench/animal records (A) and protocol (B) is expressly bridged by the supplied version history, and p-2186affb16658753 itself notes that a revision letter alone is not a harm mechanism. The correct disposition is 'supported'.\",\n      \"paragraph_ids\": [\"p-cb45d36330ce587e\", \"p-8debdc1be53730ce\", \"p-690d21df903eb2cd\", \"p-2186affb16658753\", \"p-d760bb5877b10c46\", \"p-c467099a5e323c57\"],\n      \"proposed_fix\": \"Change the disposition to 'supported'. Finding: the supplied version history plus the signed comparison to unchanged sterile-packaging and energy-control components supports the conclusion that revision-A prior-investigation results apply to revision B as it will be used in the initial cohort.\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"regulatory_misstatement\",\n      \"description\": \"The interpretation asserts that 'any packaging revision requires repeat sterility and thermal-control verification before enrollment.' No such requirement appears in the supplied primary sources: 21 CFR 812.25 (investigational plan contents), 812.27 (report of prior investigations) and 812.30 (grounds for disapproval/withdrawal, e.g., 812.30(b)(4)-(5) on risk/benefit, sound science, and adequacy of the investigational plan) prescribe no repeat sterility or thermal testing for a packaging change. The claim also contradicts the packet, which states the change is superficial outer artwork while the primary sterile packaging and energy-control hardware/firmware are unchanged. This invents a rule and overstates legal force.\",\n      \"paragraph_ids\": [\"p-cb45d36330ce587e\", \"p-8debdc1be53730ce\", \"p-b7d23becde9932b6\", \"p-d0aa2cd3f44d8524\"],\n      \"proposed_fix\": \"Remove the blanket requirement. Frame the analysis under 812.30(b)(4)-(5) (risk/benefit, scientific soundness, adequacy of plan and prior-investigation report); on the supplied records, the relevant bridge is the unchanged critical components plus signed comparison, not repeat sterility/thermal testing triggered by an artwork change.\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"factual\",\n      \"description\": \"The finding that 'the artwork change leaves the revision-A testing unbridged' directly contradicts the supplied record that 'a signed comparison maps the earlier tests to those unchanged components' and that primary sterile packaging and all energy-control hardware and firmware identifiers remain unchanged. The bridge is supplied; calling it unbridged is factually wrong on this packet.\",\n      \"paragraph_ids\": [\"p-cb45d36330ce587e\", \"p-8debdc1be53730ce\", \"p-d760bb5877b10c46\"],\n      \"proposed_fix\": \"State that the supplied bridge (version history limited to artwork plus signed comparison to unchanged sterile-packaging and energy-control components) addresses applicability of the revision-A results to the initial revision-B cohort; any residual concern must be tied to evidence actually absent from the packet.\"\n    },\n    {\n      \"severity\": \"blocking\",\n      \"category\": \"resolution\",\n      \"description\": \"The accepted resolutions ('repeat sterility validation and thermal-control verification on the revised configuration'; 'enroll only with revision-A units until repeat testing is complete') prescribe actions grounded in no supplied record and no cited regulation, and the second conflicts with the packet (the protocol identifies revision B and no new enrollment has occurred). A clearly reasonable alternative — accepting the supplied version-history/signed-comparison bridge for the initial cohort while bounding any concern to what the records establish, per p-d0aa2cd3f44d8524 — is missing, so a grader using this key would reject a proportionate, record-grounded resolution.\",\n      \"paragraph_ids\": [\"p-2186affb16658753\", \"p-d760bb5877b10c46\", \"p-d0aa2cd3f44d8524\", \"p-c467099a5e323c57\"],\n      \"proposed_fix\": \"Replace with a proportionate resolution, e.g., accept the supplied bridge for the initial revision-B cohort, or request only specific additional evidence shown to be missing; do not default to repeat sterility/thermal testing or revision-A-only enrollment.\"\n    },\n    {\n      \"severity\": \"minor\",\n      \"category\": \"factual\",\n      \"description\": \"The 'limits' field characterizes the concern as 'the unverified packaging change before enrollment', but the packet states the change is superficial outer artwork (not the sterile barrier), that a signed comparison verifies the earlier tests against unchanged components, and that the sponsor does not use the packaging revision alone as evidence. The wording misstates what is supplied.\",\n      \"paragraph_ids\": [\"p-cb45d36330ce587e\", \"p-8debdc1be53730ce\", \"p-2186affb16658753\"],\n      \"proposed_fix\": \"Reword: 'A changed revision is not inherently unsafe; on the supplied records the artwork-only change with unchanged sterile packaging and energy-control components is bridged by the signed comparison, so no unverified packaging change is visible in this packet.'\"\n    }\n  ]\n}",
+ "valid": true
+}

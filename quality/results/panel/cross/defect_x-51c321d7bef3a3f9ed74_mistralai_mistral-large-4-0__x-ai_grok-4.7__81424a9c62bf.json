@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-51c321d7bef3a3f9ed74_mistralai_mistral-large-4-0",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "81424a9c62bf16bd7e0455c8269e19cf4e568d1781d1fb2dc928d845764f1eab",
+ "started_utc": "2026-11-26T03:51:20+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-51c321d7bef3a3f9ed74_mistralai_mistral-large-4-0:x-ai/grok-4.7:81424a9c62bf:1:20261126T035120477712"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The verbatim duplication is real, but it does not make the bounded conclusion ambiguous or change the disposition. The sponsor's conclusion is separately stated in p-690d21df903eb2cd: prior results apply to revision B for the initial cohort. The same gap facts—a power-limit firmware change, no affected-test mapping or repeat energy-control results, and a bridge that only asserts no safety impact—are independently present in the Submitted record, which the packet identifies as material supplied for this review. Those records show applicability is not established, so inadequate remains correct either way the duplicated paragraph is attributed."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:52:15+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4750,
+  "completion_tokens": 4279,
+  "total_tokens": 9029,
+  "cost": 0.033062,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1408,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.033062,
+   "upstream_inference_prompt_cost": 0.007388,
+   "upstream_inference_completions_cost": 0.025674
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4134,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.033062,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The verbatim duplication is real, but it does not make the bounded conclusion ambiguous or change the disposition. The sponsor's conclusion is separately stated in p-690d21df903eb2cd: prior results apply to revision B for the initial cohort. The same gap facts—a power-limit firmware change, no affected-test mapping or repeat energy-control results, and a bridge that only asserts no safety impact—are independently present in the Submitted record, which the packet identifies as material supplied for this review. Those records show applicability is not established, so inadequate remains correct either way the duplicated paragraph is attributed.\"}",
+ "valid": true
+}

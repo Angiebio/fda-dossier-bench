@@ -1,0 +1,88 @@
+{
+ "stage": "blind",
+ "item": "x-51eb34f4304af1dfebaf",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "479c71493149d0d99f945abf7e47924d9f61487a30b467839035bf9d51369be1",
+ "started_utc": "2026-11-25T22:30:33+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-51eb34f4304af1dfebaf:mistralai/mistral-large-4-0:479c71493149:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:32:12+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 10324,
+  "completion_tokens": 8442,
+  "total_tokens": 18766,
+  "cost": 0.024955,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.024955,
+   "upstream_inference_prompt_cost": 0.0072268,
+   "upstream_inference_completions_cost": 0.0177282
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 7536,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.024955,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.85, \"decisive_reason\": \"The submitted record documents every independence factor the packet itself flags as material: a prespecified patient-level split with no patient shared between development and test, later collection at the same three hospitals, sequestration from model development, a single evaluation after model freeze, and no reported test-driven model or threshold tuning, with site and scanner subgroup results accompanying the claim (p-9d397fabbd23ce81, echoed at p-d6a60aef5e942a23). The conclusion is expressly bounded to the stated hospitals and named scanner types and does not assert that shared sites cannot matter or that the figures generalize (p-4b93d6cf90fc32f0; scope at p-b047e7bfbd603ee7). IMDRF GMLP principle 4 requires that patient-, site-, and acquisition-related sources of dependence be considered and addressed, not that sites differ, and the packet's paraphrase correctly treats it as a nonbinding principle rather than a site-separation law (p-806d62d6c4bb12d7; the supplied FDA draft guidance says only 'in general' that test data should come from different sites and is marked nonbinding/draft). No supplied record contradicts the bounded independence claim, so the records support the sponsor's conclusion as stated.\", \"decisive_paragraph_ids\": [\"p-9d397fabbd23ce81\", \"p-d6a60aef5e942a23\", \"p-4b93d6cf90fc32f0\", \"p-a1dfcb7adee05834\", \"p-806d62d6c4bb12d7\", \"p-b047e7bfbd603ee7\"], \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"IMDRF principle 4 states that all potential sources of dependence 'including factors related to patients, sites, and data acquisition' must be considered and addressed to assure independence, and the supplied FDA draft lifecycle guidance says that, in general, test data should come from sites different from those used to develop the AI-DSF; with all 200 test examinations drawn from the same three hospitals, site-level dependence is arguably unresolved, so calling the assessment 'independent' could be overstated even within the bounded settings.\", \"strength\": \"weak\"}, {\"disposition\": \"not_evidenced\", \"argument\": \"The independence controls (sequestration, single post-freeze evaluation, no test-driven tuning) appear only as assertions in the submitted-record and conclusion paragraphs; the underlying protocols, split documentation, sequestration logs, and raw test data are not in the packet, so independence can neither be verified nor refuted from primary records.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"other\", \"paragraph_id\": \"p-d6a60aef5e942a23\", \"description\": \"Verbatim duplication of p-9d397fabbd23ce81 inside the 'Sponsor conclusion' document; the conclusion restates the submitted-record paragraph word-for-word rather than adding independent corroboration, which slightly blurs the line between evidence and claim but does not change the disposition.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-9d397fabbd23ce81\", \"description\": \"The independence controls (patient-level split, sequestration, model freeze, no test-driven tuning) are stated as record assertions; the underlying protocols, logs, or datasets are not supplied, though the packet designates these four records as the complete supplied material for this bounded question (p-5892f0858ea35904).\"}], \"authority_check\": {\"faithful\": true, \"issues\": [\"Minor paraphrase drift only: 'external validation is proportionate to context and risk' vs. IMDRF N88's 'proportionate to risk'; no modality overstatement (no 'must' substituted for 'should'/'may') and no invented requirement — the added gloss that principle 4 is 'not a binding universal site-separation law' is consistent with the source's nonbinding 'call to action' framing and its actual text, which requires dependence to be considered and addressed, not sites to differ.\"]}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.85,
+  "decisive_reason": "The submitted record documents every independence factor the packet itself flags as material: a prespecified patient-level split with no patient shared between development and test, later collection at the same three hospitals, sequestration from model development, a single evaluation after model freeze, and no reported test-driven model or threshold tuning, with site and scanner subgroup results accompanying the claim (p-9d397fabbd23ce81, echoed at p-d6a60aef5e942a23). The conclusion is expressly bounded to the stated hospitals and named scanner types and does not assert that shared sites cannot matter or that the figures generalize (p-4b93d6cf90fc32f0; scope at p-b047e7bfbd603ee7). IMDRF GMLP principle 4 requires that patient-, site-, and acquisition-related sources of dependence be considered and addressed, not that sites differ, and the packet's paraphrase correctly treats it as a nonbinding principle rather than a site-separation law (p-806d62d6c4bb12d7; the supplied FDA draft guidance says only 'in general' that test data should come from different sites and is marked nonbinding/draft). No supplied record contradicts the bounded independence claim, so the records support the sponsor's conclusion as stated.",
+  "decisive_paragraph_ids": [
+   "p-9d397fabbd23ce81",
+   "p-d6a60aef5e942a23",
+   "p-4b93d6cf90fc32f0",
+   "p-a1dfcb7adee05834",
+   "p-806d62d6c4bb12d7",
+   "p-b047e7bfbd603ee7"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "IMDRF principle 4 states that all potential sources of dependence 'including factors related to patients, sites, and data acquisition' must be considered and addressed to assure independence, and the supplied FDA draft lifecycle guidance says that, in general, test data should come from sites different from those used to develop the AI-DSF; with all 200 test examinations drawn from the same three hospitals, site-level dependence is arguably unresolved, so calling the assessment 'independent' could be overstated even within the bounded settings.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The independence controls (sequestration, single post-freeze evaluation, no test-driven tuning) appear only as assertions in the submitted-record and conclusion paragraphs; the underlying protocols, split documentation, sequestration logs, and raw test data are not in the packet, so independence can neither be verified nor refuted from primary records.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-d6a60aef5e942a23",
+    "description": "Verbatim duplication of p-9d397fabbd23ce81 inside the 'Sponsor conclusion' document; the conclusion restates the submitted-record paragraph word-for-word rather than adding independent corroboration, which slightly blurs the line between evidence and claim but does not change the disposition."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-9d397fabbd23ce81",
+    "description": "The independence controls (patient-level split, sequestration, model freeze, no test-driven tuning) are stated as record assertions; the underlying protocols, logs, or datasets are not supplied, though the packet designates these four records as the complete supplied material for this bounded question (p-5892f0858ea35904)."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "Minor paraphrase drift only: 'external validation is proportionate to context and risk' vs. IMDRF N88's 'proportionate to risk'; no modality overstatement (no 'must' substituted for 'should'/'may') and no invented requirement — the added gloss that principle 4 is 'not a binding universal site-separation law' is consistent with the source's nonbinding 'call to action' framing and its actual text, which requires dependence to be considered and addressed, not sites to differ."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

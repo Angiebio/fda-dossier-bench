@@ -1,0 +1,50 @@
+{
+ "stage": "audit",
+ "item": "K-0b6e05b2",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "486e87558b05448e99b94a56bf7a8c1c77a18cbf062940e25b21451e867466a7",
+ "started_utc": "2026-11-26T04:20:52+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "audit:K-0b6e05b2:z-ai/glm-5.3-prime:486e87558b05:1:20261126T042052667753"
+  }
+ ],
+ "parsed": {
+  "verdict": "sound",
+  "disposition_correct": true,
+  "errors": []
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:20:58+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5792,
+  "completion_tokens": 559,
+  "total_tokens": 6351,
+  "cost": 0.0058008,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 5120,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0058008,
+   "upstream_inference_prompt_cost": 0.00284928,
+   "upstream_inference_completions_cost": 0.00295152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 538,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0058008,
+ "content": "{\n \"verdict\": \"sound\",\n \"disposition_correct\": true,\n \"errors\": []\n}",
+ "valid": true
+}

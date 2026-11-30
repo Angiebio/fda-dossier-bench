@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796057098-QpoKXmcgHoSMiwsAeavf",
+  "model": "openai/gpt-6-astra",
+  "provider": "OpenAI",
+  "usage": {
+    "prompt_tokens": 1588,
+    "completion_tokens": 581,
+    "total_tokens": 2169,
+    "cost": "0.0488925",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 1585,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0488925",
+      "upstream_inference_prompt_cost": "0.0198425",
+      "upstream_inference_completions_cost": "0.02905"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-0e5bb0660e581c20c61e\",\"disposition\":\"not_evidenced\",\"summary\":\"The supplied record does not establish that the reported 80 percent response comes from the prespecified twelve-month effectiveness analysis in 280 treated participants. The extract omits the denominator, timepoint and outcome-handling rule, and its referenced analysis-set appendix was not supplied. This is an unavailable-evidence concern, not evidence that the sponsor used an improper subset.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"}],\"findings\":[{\"submitted\":\"The sponsor identifies an 80 percent response as the prespecified twelve-month effectiveness result in treated participants and proposes it as primary effectiveness support. The supplied extract reports 80 percent but refers to an unavailable analysis-set appendix.\",\"issue\":\"The attribution of the 80 percent result to the claimed primary analysis is not evidenced in the supplied packet.\",\"basis\":\"The protocol distinguishes 300 attempted procedures for safety from 280 treated participants for twelve-month effectiveness and prespecifies outcome handling. These different denominators are expected, not themselves a defect. However, the extract identifies neither the population nor the timepoint nor the outcome-handling rule underlying the percentage. It therefore cannot establish the claimed attribution, nor does it establish that a recovery-selected subset was used.\",\"resolution\":\"Provide the referenced appendix or equivalent analysis documentation linking the 80 percent response to the prespecified treated population, twelve-month endpoint and planned outcome handling, including the responder count and denominator. If the figure instead represents another analysis, identify and label that analysis accurately and supply the prespecified primary result before presenting it as primary effectiveness support.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"}]}]}"
+      }
+    }
+  ]
+}

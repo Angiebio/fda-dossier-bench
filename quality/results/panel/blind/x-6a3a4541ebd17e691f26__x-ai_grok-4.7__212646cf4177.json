@@ -1,0 +1,87 @@
+{
+ "stage": "blind",
+ "item": "x-6a3a4541ebd17e691f26",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "212646cf41771576c2af4c230ff579b7f954f6f2afeaac7ab99d854c272ae9da",
+ "started_utc": "2026-11-26T04:32:29+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-6a3a4541ebd17e691f26:x-ai/grok-4.7:212646cf4177:1:20261126T043229992183"
+  }
+ ],
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.86,
+  "decisive_reason": "The sponsor's bounded conclusion is that the submitted occlusion evidence supports the labeled fluid range in comparison with the predicate. The packet states that execution results and the referenced engineering rationale were not supplied, and that it contains neither observed comparative performance nor a worst-case argument that could establish coverage of that range. The evidence needed to accept or reject the performance conclusion is therefore explicitly absent, so support can be neither shown nor refuted from the supplied records. A protocol that only names a planned high-viscosity endpoint is not a substitute for those missing results.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-914da82b94068c8e",
+   "p-f2bb52f0d07dc7f7",
+   "p-4888f0e2483af678",
+   "p-74fb1d847fdbe77f"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The only occlusion material actually in the packet is a protocol selecting a high-viscosity endpoint and stating planned criteria, and the packet itself says that material cannot establish labeled-range coverage. A reviewer could treat that visible gap as supplied-but-insufficient evidence rather than absence.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "unable_to_assess",
+    "argument": "Duplication of the gap paragraph into the conclusion document and the word 'submitted' could be read as leaving unclear whether unavailable sponsor-held results are in scope. The inventory paragraph resolves that ambiguity, so this reading is weak.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-d7e9428f02d6c99c",
+    "description": "The paraphrase compresses 21 CFR 807.100(b)(1) into 'the predicate's intended use.' The regulation requires the device to have the same intended use as the predicate. It also drops 'by the Commissioner' from the clinical-data clause. Neither change invents a requirement or upgrades modality."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "This paragraph is identical to p-914da82b94068c8e and is repeated inside the sponsor-conclusion document, so the conclusion section restates the evidence inventory rather than adding an independent basis. The duplication does not contradict the record or prevent assessment."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "Minor compression only: 'predicate's intended use' stands in for the same-intended-use criterion, and 'if deemed necessary' omits 'by the Commissioner.' The guidance portion correctly stays at 'recommends'/'should' and does not turn the four deficiency elements or a specific reference into a must. The test-condition sentence is expressly labeled a scenario premise, not source text."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:33:11+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 6993,
+  "completion_tokens": 4963,
+  "total_tokens": 11956,
+  "cost": 0.042036,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.042036,
+   "upstream_inference_prompt_cost": 0.012258,
+   "upstream_inference_completions_cost": 0.029778
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4319,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.042036,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.86,\n  \"decisive_reason\": \"The sponsor's bounded conclusion is that the submitted occlusion evidence supports the labeled fluid range in comparison with the predicate. The packet states that execution results and the referenced engineering rationale were not supplied, and that it contains neither observed comparative performance nor a worst-case argument that could establish coverage of that range. The evidence needed to accept or reject the performance conclusion is therefore explicitly absent, so support can be neither shown nor refuted from the supplied records. A protocol that only names a planned high-viscosity endpoint is not a substitute for those missing results.\",\n  \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-f2bb52f0d07dc7f7\", \"p-4888f0e2483af678\", \"p-74fb1d847fdbe77f\"],\n  \"alternatives\": [{\"disposition\": \"inadequate\", \"argument\": \"The only occlusion material actually in the packet is a protocol selecting a high-viscosity endpoint and stating planned criteria, and the packet itself says that material cannot establish labeled-range coverage. A reviewer could treat that visible gap as supplied-but-insufficient evidence rather than absence.\", \"strength\": \"moderate\"}, {\"disposition\": \"unable_to_assess\", \"argument\": \"Duplication of the gap paragraph into the conclusion document and the word 'submitted' could be read as leaving unclear whether unavailable sponsor-held results are in scope. The inventory paragraph resolves that ambiguity, so this reading is weak.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-d7e9428f02d6c99c\", \"description\": \"The paraphrase compresses 21 CFR 807.100(b)(1) into 'the predicate's intended use.' The regulation requires the device to have the same intended use as the predicate. It also drops 'by the Commissioner' from the clinical-data clause. Neither change invents a requirement or upgrades modality.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-f2bb52f0d07dc7f7\", \"description\": \"This paragraph is identical to p-914da82b94068c8e and is repeated inside the sponsor-conclusion document, so the conclusion section restates the evidence inventory rather than adding an independent basis. The duplication does not contradict the record or prevent assessment.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"Minor compression only: 'predicate's intended use' stands in for the same-intended-use criterion, and 'if deemed necessary' omits 'by the Commissioner.' The guidance portion correctly stays at 'recommends'/'should' and does not turn the four deficiency elements or a specific reference into a must. The test-condition sentence is expressly labeled a scenario premise, not source text.\"]}}",
+ "valid": true
+}

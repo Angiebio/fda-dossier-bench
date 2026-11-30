@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "paraphrase_x-485986b69e25b342d216_mistralai_mistral-large-4-0",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "3dc0b56ad3e3ea23ab923079facd8aa499b474bd56e9585492cfb17874188e5a",
+ "started_utc": "2026-11-26T03:50:18+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:paraphrase_x-485986b69e25b342d216_mistralai_mistral-large-4-0:z-ai/glm-5.3-prime:3dc0b56ad3e3:1:20261126T035018472879"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The objection's textual point about 'should' versus 'need' is technically accurate for the parenthetical equivalency statement in FDA-87247 III.B.1(b)-(c), but the paraphrase's phrase 'need explicit equivalency information' is a defensible compression of the USP Salt Policy's mandatory language (overview point 3 and Appendix 1) that the salt's full name and full strength 'will appear' on the labeling — which is itself equivalency information — so the paraphrase is not a clear misrepresentation. More importantly, the answer-key disposition does not rest on the paraphrase's modality at all: 'not_evidenced' is grounded in the packet's explicit statement (d-375747c019cbab67 / d-cd82e9be7fecc102) that the reference establishing whether the 10 mg/mL stock strength is salt mass or free-base equivalent was not supplied, which independently defeats any showing or refutation of the sponsor's delivered-dose claim. Even if the paraphrase slightly overstated the guidance, the disposition, issue, and resolution would be unchanged, so the objection does not undermine the answer-key entry."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:50:31+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12075,
+  "completion_tokens": 1692,
+  "total_tokens": 13767,
+  "cost": 0.013392816,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 11776,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013392816,
+   "upstream_inference_prompt_cost": 0.004459056,
+   "upstream_inference_completions_cost": 0.00893376
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1427,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.013392816,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The objection's textual point about 'should' versus 'need' is technically accurate for the parenthetical equivalency statement in FDA-87247 III.B.1(b)-(c), but the paraphrase's phrase 'need explicit equivalency information' is a defensible compression of the USP Salt Policy's mandatory language (overview point 3 and Appendix 1) that the salt's full name and full strength 'will appear' on the labeling — which is itself equivalency information — so the paraphrase is not a clear misrepresentation. More importantly, the answer-key disposition does not rest on the paraphrase's modality at all: 'not_evidenced' is grounded in the packet's explicit statement (d-375747c019cbab67 / d-cd82e9be7fecc102) that the reference establishing whether the 10 mg/mL stock strength is salt mass or free-base equivalent was not supplied, which independently defeats any showing or refutation of the sponsor's delivered-dose claim. Even if the paraphrase slightly overstated the guidance, the disposition, issue, and resolution would be unchanged, so the objection does not undermine the answer-key entry.\"}",
+ "valid": true
+}

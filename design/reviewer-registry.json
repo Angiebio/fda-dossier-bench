@@ -1,0 +1,8 @@
+{
+  "schema_version": "0.3-reviewer-registry",
+  "registry_id": "tv4-registry-pending",
+  "status": "pending_external_verification",
+  "verification_record": null,
+  "study_lead_person_id": null,
+  "reviewers": []
+}

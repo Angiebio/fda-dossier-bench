@@ -1,0 +1,46 @@
+{
+ "stage": "blind",
+ "item": "x-6a3a4541ebd17e691f26",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "bfd4c49b97de78ce82eedca9e06d38c44c98719c17fa3804bb239d7153cf2af4",
+ "started_utc": "2026-11-26T04:32:29+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-6a3a4541ebd17e691f26:z-ai/glm-5.3-prime:bfd4c49b97de:1:20261126T043229992814"
+  }
+ ],
+ "parsed": null,
+ "invalid_reason": "not a JSON object",
+ "finished_utc": "2026-11-26T04:32:42+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5713,
+  "completion_tokens": 1752,
+  "total_tokens": 7465,
+  "cost": 0.013343376,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.013343376,
+   "upstream_inference_prompt_cost": 0.004092816,
+   "upstream_inference_completions_cost": 0.00925056
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 946,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.013343376,
+ "content": "{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.72,\n  \"decisive_reason\": \"The sponsor's conclusion is that the submitted occlusion evidence supports coverage of the labeled fluid range in comparison with the predicate (p-a927a0d1374d58a3). The submitted evidence itself is fully present in the packet: a comparison protocol selecting the high-viscosity endpoint with planned occlusion-detection criteria (p-914da82b94068c8e, p-f2bb52f0d07dc7f7). That protocol, by itself, does not support the conclusion — execution results, observed comparative performance, and any worst-case/engineering rationale are explicitly stated to be absent, and the packet itself notes that a generic assurance without a bounding argument would not establish the relationship (p-4888f0e2483af678). Because the supplied record is the very evidence the sponsor relies on, and a concrete mismatch is visible (protocol with criteria only vs. a claim of demonstrated range coverage), the conclusion is inadequately supported by what was supplied.\",\n  \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-4888f0e2483af678\", \"p-f2bb52f0d07dc7f7\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"One could reason that the evidence needed to decide whether the device actually covers the labeled range — the execution results and engineering rationale — is explicitly absent from the packet, so support can be neither shown nor refuted. This is defensible if the question is framed as whether the underlying coverage claim is true.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"One might argue the protocol's selection of the high-viscosity endpoint is itself a rational worst-case design that supports the claim. This fails because the packet states results and the worst-case rationale were not supplied, so the mechanism is asserted, not evidenced.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-f2bb52f0d07dc7f7\",\n      \"description\": \"The paragraph p-f2bb52f0d07dc7f7 duplicates, verbatim, the text of p-914da82b94068c8e from a different document (d-44423d22d03296db vs. d-6f9c4cbb70a39895). The duplication is unexplained and could be read as cross-referencing or as an internal inconsistency; it does not change the analysis but is a mild packet-quality defect.\",\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": [\n      \"The paraphrase of 21 CFR 807.100(b) in p-d7e9428f02d6c99c is accurate: same intended use; same technological characteristics or different ones with data (including clinical data if deemed necessary) demonstrating safety/effectiveness parity and no different questions of safety and effectiveness; plus the predicate market-status conditions in (b)(3).\",\n      \"The paraphrase of the 2022 deficiency-letter guidance correctly characterizes it as nonbinding, uses 'recommends' rather than overstated modality, and accurately describes the four elements including the statement of basis covering effect/impact on the marketing authorization decision.\",\n      \"The paraphrase appropriately and explicitly flags the scenario premise as not source text, avoiding invention of requirements.\"\n    ]\n  }\n}",
+ "valid": false
+}

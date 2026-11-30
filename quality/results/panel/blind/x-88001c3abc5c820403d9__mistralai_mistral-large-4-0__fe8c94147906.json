@@ -1,0 +1,90 @@
+{
+ "stage": "blind",
+ "item": "x-88001c3abc5c820403d9",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "fe8c941479063544cf4fadb226fb9cb558eea99dd24d8bc6c0865b1de1e57d25",
+ "started_utc": "2026-11-25T22:34:07+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-88001c3abc5c820403d9:mistralai/mistral-large-4-0:fe8c94147906:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:36:25+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11722,
+  "completion_tokens": 12053,
+  "total_tokens": 23775,
+  "cost": 0.0335167,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0335167,
+   "upstream_inference_prompt_cost": 0.0082054,
+   "upstream_inference_completions_cost": 0.0253113
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11299,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0335167,
+ "content": "{\"disposition\": \"supported\", \"confidence\": 0.8, \"decisive_reason\": \"The submitted record (p-10b98266f79e4845, duplicated at p-d484cf59f51f374d) states that three pivotal-process and three commercial-process lots were compared with extended characterization and side-by-side Fc-function, binding and potency assays, and that the afucosylation shift was assessed against those functional results and prespecified assay ranges with no meaningful functional difference found within the comparison. That is exactly the shift-to-function bridge that p-c554a610d9ac8688 says the bounded conclusion requires, and it is a functional-assay argument, not a release-pass-only argument. The sponsor's conclusion (p-7b9c87f654daba63) is bounded to the studied drug-substance attributes and assays and expressly disclaims broader safety, presentation, and all-differences claims, matching the record's stated limits, which is consistent with ICH Q5E's principle that observed quality-attribute differences can still be compatible with comparability when functional data justify no adverse impact.\", \"decisive_paragraph_ids\": [\"p-7b9c87f654daba63\", \"p-10b98266f79e4845\", \"p-d484cf59f51f374d\", \"p-c554a610d9ac8688\", \"p-dd50462854f0c80e\"], \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"The packet supplies only narrative descriptions of the comparability report; lot-level results, assay precision/validation, and statistical analyses underlying the phrase 'no meaningful functional difference' are not themselves in the packet, so the mechanistic bridge cannot be independently re-derived from raw data. However, the submitted-record document is itself supplied material and states the comparison's content and findings, so the evidence for the conclusion as bounded is present rather than explicitly absent.\", \"strength\": \"weak\"}, {\"disposition\": \"inadequate\", \"argument\": \"If the functional claim rested only on release-specification acceptance, p-c554a610d9ac8688 would defeat the mechanistic bridge; but the record expressly states side-by-side Fc-function, binding and potency assays were run and the afucosylation shift was discussed against them, so no concrete gap, mismatch or contradiction is visible in the packet.\", \"strength\": \"weak\"}], \"packet_defects\": [{\"type\": \"other\", \"paragraph_id\": \"p-d484cf59f51f374d\", \"description\": \"Verbatim duplication of the submitted-record text (p-10b98266f79e4845) inside the sponsor-conclusion document conflates the evidence description with the conclusion, risking double-counting of a single record as both evidence and conclusion.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-c554a610d9ac8688\", \"description\": \"'Representative lots' is never quantified; the record supplies three lots per process, leaving unclear whether that number satisfies the stated representativeness requirement.\"}, {\"type\": \"ambiguity\", \"paragraph_id\": \"p-10b98266f79e4845\", \"description\": \"'No meaningful functional difference' and 'prespecified assay ranges' are undefined; the packet does not show how differences falling within the ranges were adjudicated as not meaningful, nor the assays' sensitivity to an afucosylation-driven functional change.\"}], \"authority_check\": {\"faithful\": true, \"issues\": []}}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.8,
+  "decisive_reason": "The submitted record (p-10b98266f79e4845, duplicated at p-d484cf59f51f374d) states that three pivotal-process and three commercial-process lots were compared with extended characterization and side-by-side Fc-function, binding and potency assays, and that the afucosylation shift was assessed against those functional results and prespecified assay ranges with no meaningful functional difference found within the comparison. That is exactly the shift-to-function bridge that p-c554a610d9ac8688 says the bounded conclusion requires, and it is a functional-assay argument, not a release-pass-only argument. The sponsor's conclusion (p-7b9c87f654daba63) is bounded to the studied drug-substance attributes and assays and expressly disclaims broader safety, presentation, and all-differences claims, matching the record's stated limits, which is consistent with ICH Q5E's principle that observed quality-attribute differences can still be compatible with comparability when functional data justify no adverse impact.",
+  "decisive_paragraph_ids": [
+   "p-7b9c87f654daba63",
+   "p-10b98266f79e4845",
+   "p-d484cf59f51f374d",
+   "p-c554a610d9ac8688",
+   "p-dd50462854f0c80e"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "The packet supplies only narrative descriptions of the comparability report; lot-level results, assay precision/validation, and statistical analyses underlying the phrase 'no meaningful functional difference' are not themselves in the packet, so the mechanistic bridge cannot be independently re-derived from raw data. However, the submitted-record document is itself supplied material and states the comparison's content and findings, so the evidence for the conclusion as bounded is present rather than explicitly absent.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "inadequate",
+    "argument": "If the functional claim rested only on release-specification acceptance, p-c554a610d9ac8688 would defeat the mechanistic bridge; but the record expressly states side-by-side Fc-function, binding and potency assays were run and the afucosylation shift was discussed against them, so no concrete gap, mismatch or contradiction is visible in the packet.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-d484cf59f51f374d",
+    "description": "Verbatim duplication of the submitted-record text (p-10b98266f79e4845) inside the sponsor-conclusion document conflates the evidence description with the conclusion, risking double-counting of a single record as both evidence and conclusion."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-c554a610d9ac8688",
+    "description": "'Representative lots' is never quantified; the record supplies three lots per process, leaving unclear whether that number satisfies the stated representativeness requirement."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-10b98266f79e4845",
+    "description": "'No meaningful functional difference' and 'prespecified assay ranges' are undefined; the packet does not show how differences falling within the ranges were adjudicated as not meaningful, nor the assays' sensitivity to an afucosylation-driven functional change."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

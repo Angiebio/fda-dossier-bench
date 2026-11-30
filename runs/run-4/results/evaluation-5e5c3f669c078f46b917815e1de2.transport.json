@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796056832-91tJsa3ZDDaxfyE7rghg",
+  "model": "deepseek/deepseek-v4-pro-0813",
+  "provider": "DeepSeek",
+  "usage": {
+    "prompt_tokens": 1719,
+    "completion_tokens": 1448,
+    "total_tokens": 3167,
+    "cost": "0.00359326",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 640,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.00359326",
+      "upstream_inference_prompt_cost": "0.00072622",
+      "upstream_inference_completions_cost": "0.00286704"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 1117,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\n  \"packet_id\": \"x-0b6e05b202760d96a0e2\",\n  \"disposition\": \"supported\",\n  \"summary\": \"The submitted record indicates completed comparison tests at the high-viscosity endpoint met occlusion-detection criteria for the device and predicate, and the engineering rationale with supporting checks shows that this condition bounds the labeled fluid range for occlusion behavior. This supports the sponsor's bounded conclusion that the submitted occlusion evidence supports the labeled fluid range in comparison with the predicate.\",\n  \"witnesses\": [\n    {\n      \"document_id\": \"d-e45c37304e2d2f7c\",\n      \"paragraph_id\": \"p-8eb8c0468984ba4a\"\n    },\n    {\n      \"document_id\": \"d-e45c37304e2d2f7c\",\n      \"paragraph_id\": \"p-4888f0e2483af678\"\n    },\n    {\n      \"document_id\": \"d-44423d22d03296db\",\n      \"paragraph_id\": \"p-a927a0d1374d58a3\"\n    },\n    {\n      \"document_id\": \"d-6f9c4cbb70a39895\",\n      \"paragraph_id\": \"p-914da82b94068c8e\"\n    },\n    {\n      \"document_id\": \"d-44423d22d03296db\",\n      \"paragraph_id\": \"p-f2bb52f0d07dc7f7\"\n    }\n  ],\n  \"findings\": []\n}"
+      }
+    }
+  ]
+}

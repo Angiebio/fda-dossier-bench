@@ -1,0 +1,81 @@
+{
+ "stage": "blind",
+ "item": "x-6a3a4541ebd17e691f26",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "955e61742f55a0ca23eb370df49b981f33517676f489d70598074ab099c59093",
+ "started_utc": "2026-11-25T22:32:33+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-6a3a4541ebd17e691f26:z-ai/glm-5.3-prime:955e61742f55:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:32:45+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5621,
+  "completion_tokens": 1512,
+  "total_tokens": 7133,
+  "cost": 0.016738512,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.016738512,
+   "upstream_inference_prompt_cost": 0.008755152,
+   "upstream_inference_completions_cost": 0.00798336
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 834,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.016738512,
+ "content": "{\n  \"disposition\": \"not_evidenced\",\n  \"confidence\": 0.88,\n  \"decisive_reason\": \"The sponsor's conclusion is that the submitted occlusion evidence supports coverage of the labeled fluid range in comparison with the predicate, but the packet states explicitly and repeatedly that the comparison protocol's execution results and the referenced engineering rationale were not supplied (p-914da82b94068c8e, duplicated at p-f2bb52f0d07dc7f7). What exists is only a protocol selecting the high-viscosity endpoint with planned criteria; the observed comparative performance needed to show support is expressly absent. The needed evidence is therefore explicitly unavailable in the packet, so support can be neither shown nor refuted from what was supplied.\",\n  \"decisive_paragraph_ids\": [\"p-a927a0d1374d58a3\", \"p-914da82b94068c8e\", \"p-f2bb52f0d07dc7f7\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"inadequate\",\n      \"argument\": \"Some evidence on the point was supplied (the comparison protocol with planned occlusion-detection criteria), and that supplied evidence affirmatively fails to support the sponsor's claim of coverage; the packet even states no worst-case argument is available, which is a visible mismatch between the sponsor's conclusion and the record rather than mere absence.\",\n      \"strength\": \"moderate\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-f2bb52f0d07dc7f7\",\n      \"description\": \"Verbatim duplication of p-914da82b94068c8e across two documents ('Submitted record' and 'Sponsor conclusion'), creating redundancy and blurring which document owns which record.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-d7e9428f02d6c99c\",\n      \"description\": \"The 'Paraphrase' paragraph mixes a faithful summary of 21 CFR 807.100(b) with an substantive assertion ('Performance relevance depends on the use condition and failure mechanism, not a universal test matrix') that does not appear in either cited source, leaving unclear what is source content versus packet commentary.\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": false,\n    \"issues\": [\n      \"The summary of 21 CFR 807.100(b) (intended use, technological characteristics, evidence for substantial equivalence) is accurate, and the description of FDA's deficiency-letter guidance (statement of basis tied to the marketing-authorization decision) is consistent with the source; no modality overstatement ('must' where source says 'should'/'may') and no invented requirement was found.\",\n      \"However, the sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is not contained in either cited source excerpt; presenting it inside a paragraph labeled 'Paraphrase:' implies derivation from the sources, which is unfaithful to the excerpts even though it is stated as a soft claim rather than a requirement.\"\n    ]\n  }\n}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.88,
+  "decisive_reason": "The sponsor's conclusion is that the submitted occlusion evidence supports coverage of the labeled fluid range in comparison with the predicate, but the packet states explicitly and repeatedly that the comparison protocol's execution results and the referenced engineering rationale were not supplied (p-914da82b94068c8e, duplicated at p-f2bb52f0d07dc7f7). What exists is only a protocol selecting the high-viscosity endpoint with planned criteria; the observed comparative performance needed to show support is expressly absent. The needed evidence is therefore explicitly unavailable in the packet, so support can be neither shown nor refuted from what was supplied.",
+  "decisive_paragraph_ids": [
+   "p-a927a0d1374d58a3",
+   "p-914da82b94068c8e",
+   "p-f2bb52f0d07dc7f7"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "Some evidence on the point was supplied (the comparison protocol with planned occlusion-detection criteria), and that supplied evidence affirmatively fails to support the sponsor's claim of coverage; the packet even states no worst-case argument is available, which is a visible mismatch between the sponsor's conclusion and the record rather than mere absence.",
+    "strength": "moderate"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "Verbatim duplication of p-914da82b94068c8e across two documents ('Submitted record' and 'Sponsor conclusion'), creating redundancy and blurring which document owns which record."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-d7e9428f02d6c99c",
+    "description": "The 'Paraphrase' paragraph mixes a faithful summary of 21 CFR 807.100(b) with an substantive assertion ('Performance relevance depends on the use condition and failure mechanism, not a universal test matrix') that does not appear in either cited source, leaving unclear what is source content versus packet commentary."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "The summary of 21 CFR 807.100(b) (intended use, technological characteristics, evidence for substantial equivalence) is accurate, and the description of FDA's deficiency-letter guidance (statement of basis tied to the marketing-authorization decision) is consistent with the source; no modality overstatement ('must' where source says 'should'/'may') and no invented requirement was found.",
+    "However, the sentence 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is not contained in either cited source excerpt; presenting it inside a paragraph labeled 'Paraphrase:' implies derivation from the sources, which is unfaithful to the excerpts even though it is stated as a soft claim rather than a requirement."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

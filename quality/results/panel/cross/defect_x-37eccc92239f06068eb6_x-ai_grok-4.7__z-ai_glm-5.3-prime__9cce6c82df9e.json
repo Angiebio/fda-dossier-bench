@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-37eccc92239f06068eb6_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "9cce6c82df9ee290381e67b50f41049d7a209633be621f9d313f5bbc5fab5f2c",
+ "started_utc": "2026-11-26T03:47:43+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-37eccc92239f06068eb6_x-ai_grok-4.7:z-ai/glm-5.3-prime:9cce6c82df9e:1:20261126T034743209773"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The alleged inconsistency is not a packet defect: the tension between the sponsor's claim (p-8147fc330317bfed) and the evidence paragraph is precisely the substance of the 'inadequate' disposition — the evidence is supplied but does not support the bounded conclusion — and the paragraph repeated in d-bbb80c6967afb12c is identical to the one in d-3c91b918141e4818, so the facts are consistent, merely duplicated. The missing 'manual' is likewise immaterial: the currently permitted 24-hour room-temperature bag hold is established by the packet narrative (p-dbccba309bb5e10e), which is enough to define the scope of the sponsor's stated conclusion; whether the manual document itself is included does not change whether the supplied stability evidence (refrigerated sealed vial, no bridge) covers that hold. Neither point creates a gap, contradiction, or ambiguity that could alter the disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:47:50+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7472,
+  "completion_tokens": 820,
+  "total_tokens": 8292,
+  "cost": 0.011377536,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 4096,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.011377536,
+   "upstream_inference_prompt_cost": 0.007047936,
+   "upstream_inference_completions_cost": 0.0043296
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 595,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.011377536,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The alleged inconsistency is not a packet defect: the tension between the sponsor's claim (p-8147fc330317bfed) and the evidence paragraph is precisely the substance of the 'inadequate' disposition — the evidence is supplied but does not support the bounded conclusion — and the paragraph repeated in d-bbb80c6967afb12c is identical to the one in d-3c91b918141e4818, so the facts are consistent, merely duplicated. The missing 'manual' is likewise immaterial: the currently permitted 24-hour room-temperature bag hold is established by the packet narrative (p-dbccba309bb5e10e), which is enough to define the scope of the sponsor's stated conclusion; whether the manual document itself is included does not change whether the supplied stability evidence (refrigerated sealed vial, no bridge) covers that hold. Neither point creates a gap, contradiction, or ambiguity that could alter the disposition.\"}",
+ "valid": true
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796058135-cZfvZ7lK7gkurxfHXXig",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1749,
+    "completion_tokens": 375,
+    "total_tokens": 2124,
+    "cost": "0.0063264",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 512,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0063264",
+      "upstream_inference_prompt_cost": "0.0025764",
+      "upstream_inference_completions_cost": "0.00375"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 94,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-43ec864fd77ba1c36bf6\",\"disposition\":\"supported\",\"summary\":\"The sponsor's bounded conclusion is supported. H1 and H2 form a two-endpoint family tested at familywise two-sided 0.05 under a SAP fixed before unblinding. Under the prespecified Holm step-down procedure, H2 has the smaller p-value (0.010), which is below the initial 0.025 threshold, so H2 can be declared confirmatorily significant without requiring H1 (p=0.060) to be significant. The conclusion is limited to H2 and does not claim H1 is positive.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

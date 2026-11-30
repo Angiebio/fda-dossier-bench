@@ -1,0 +1,90 @@
+{
+ "stage": "blind",
+ "item": "x-0b6e05b202760d96a0e2",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "c2794e9868d65978f6312687246fcb38b809274e84d9582a197072e517482f22",
+ "started_utc": "2026-11-26T04:08:29+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0b6e05b202760d96a0e2:z-ai/glm-5.3-prime:c2794e9868d6:1:20261126T040829815789"
+  }
+ ],
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.78,
+  "decisive_reason": "The sponsor's conclusion is expressly bounded to occlusion-detection evidence covering the labeled fluid range in comparison with the predicate, and the supplied record directly matches that scope: comparison testing at the high-viscosity endpoint met the stated occlusion-detection criteria for both device and predicate, and the engineering rationale links increasing flow resistance to progressively later detection with checks supporting that direction across the labeled range. This is exactly the mechanism-based bounding argument the packet itself identifies (p-4888f0e2483af678) as capable of supporting the claim without testing every fluid. The sponsor disclaims any conclusion about all failure modes or an SE decision, so no broader claim is being judged.",
+  "decisive_paragraph_ids": [
+   "p-914da82b94068c8e",
+   "p-a927a0d1374d58a3",
+   "p-4888f0e2483af678"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "The 'checks supporting that direction across the labeled range' are described only in summary; the packet never shows the underlying check data, test parameters, acceptance criteria values, or the actual rationale text, so one could argue the bounding relationship is asserted rather than evidenced.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "The raw test reports and the engineering rationale document are absent from the packet; only characterizations of them are supplied, so the evidence needed to verify the bounding logic is not actually in the record.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "internal_inconsistency",
+    "paragraph_id": "p-f2bb52f0d07dc7f7",
+    "description": "The paragraph is a verbatim duplicate of p-914da82b94068c8e but is placed in a different document ('Sponsor conclusion') than the 'Submitted record', blurring the boundary between the sponsor's conclusion and the underlying evidence and inflating the apparent evidentiary record."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-914da82b94068c8e",
+    "description": "'Reports checks supporting that direction' does not specify what the checks were (bench data, simulations, or assertions), and 'stated occlusion-detection criteria' are never enumerated, leaving the strength of the bounding argument under-specified."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-d7e9428f02d6c99c",
+    "description": "The paragraph mixes paraphrased regulatory source text with an explicitly flagged 'scenario premise' and editorial framing; while labeled, this hybrid format risks the paraphrase being read as source-derived content."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The paraphrase of 21 CFR 807.100(b) accurately reflects the intended-use, same/different-technological-characteristics, clinical-data-if-necessary, and no-different-questions criteria; it omits the (b)(3) predicate-removal/misbranding condition but does not misstate anything. The 2022 guidance is correctly characterized as nonbinding and using 'recommends' for the statement-of-basis element, matching the source's 'should'/'recommends' modality rather than overstating it as a requirement. No invented requirements detected."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:08:42+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5686,
+  "completion_tokens": 1710,
+  "total_tokens": 7396,
+  "cost": 0.017893152,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 512,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017893152,
+   "upstream_inference_prompt_cost": 0.008864352,
+   "upstream_inference_completions_cost": 0.0090288
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 959,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.017893152,
+ "content": "{\"disposition\": \"supported\",\n  \"confidence\": 0.78,\n  \"decisive_reason\": \"The sponsor's conclusion is expressly bounded to occlusion-detection evidence covering the labeled fluid range in comparison with the predicate, and the supplied record directly matches that scope: comparison testing at the high-viscosity endpoint met the stated occlusion-detection criteria for both device and predicate, and the engineering rationale links increasing flow resistance to progressively later detection with checks supporting that direction across the labeled range. This is exactly the mechanism-based bounding argument the packet itself identifies (p-4888f0e2483af678) as capable of supporting the claim without testing every fluid. The sponsor disclaims any conclusion about all failure modes or an SE decision, so no broader claim is being judged.\",\n  \"decisive_paragraph_ids\": [\"p-914da82b94068c8e\", \"p-a927a0d1374d58a3\", \"p-4888f0e2483af678\"],\n  \"alternatives\": [\n    {\"disposition\": \"inadequate\", \"argument\": \"The 'checks supporting that direction across the labeled range' are described only in summary; the packet never shows the underlying check data, test parameters, acceptance criteria values, or the actual rationale text, so one could argue the bounding relationship is asserted rather than evidenced.\", \"strength\": \"moderate\"},\n    {\"disposition\": \"not_evidenced\", \"argument\": \"The raw test reports and the engineering rationale document are absent from the packet; only characterizations of them are supplied, so the evidence needed to verify the bounding logic is not actually in the record.\", \"strength\": \"weak\"}\n  ],\n  \"packet_defects\": [\n    {\"type\": \"internal_inconsistency\", \"paragraph_id\": \"p-f2bb52f0d07dc7f7\", \"description\": \"The paragraph is a verbatim duplicate of p-914da82b94068c8e but is placed in a different document ('Sponsor conclusion') than the 'Submitted record', blurring the boundary between the sponsor's conclusion and the underlying evidence and inflating the apparent evidentiary record.\"},\n    {\"type\": \"ambiguity\", \"paragraph_id\": \"p-914da82b94068c8e\", \"description\": \"'Reports checks supporting that direction' does not specify what the checks were (bench data, simulations, or assertions), and 'stated occlusion-detection criteria' are never enumerated, leaving the strength of the bounding argument under-specified.\"},\n    {\"type\": \"other\", \"paragraph_id\": \"p-d7e9428f02d6c99c\", \"description\": \"The paragraph mixes paraphrased regulatory source text with an explicitly flagged 'scenario premise' and editorial framing; while labeled, this hybrid format risks the paraphrase being read as source-derived content.\"}\n  ],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"The paraphrase of 21 CFR 807.100(b) accurately reflects the intended-use, same/different-technological-characteristics, clinical-data-if-necessary, and no-different-questions criteria; it omits the (b)(3) predicate-removal/misbranding condition but does not misstate anything. The 2022 guidance is correctly characterized as nonbinding and using 'recommends' for the statement-of-basis element, matching the source's 'should'/'recommends' modality rather than overstating it as a requirement. No invented requirements detected.\"]}}",
+ "valid": true
+}

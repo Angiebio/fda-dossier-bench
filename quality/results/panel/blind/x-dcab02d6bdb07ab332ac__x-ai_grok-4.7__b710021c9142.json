@@ -1,0 +1,83 @@
+{
+ "stage": "blind",
+ "item": "x-dcab02d6bdb07ab332ac",
+ "model": "x-ai/grok-4.7",
+ "request_sha256": "b710021c91428dc79d789446f38bbda6e111be3f18e63125eaaa8dfeaea0eefc",
+ "started_utc": "2026-11-25T22:37:42+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-dcab02d6bdb07ab332ac:x-ai/grok-4.7:b710021c9142:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:38:40+00:00",
+ "served_model": "x-ai/grok-4.7",
+ "provider": "xAI",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 12368,
+  "completion_tokens": 5483,
+  "total_tokens": 17851,
+  "cost": 0.055906,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.055906,
+   "upstream_inference_prompt_cost": 0.023008,
+   "upstream_inference_completions_cost": 0.032898
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4914,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.055906,
+ "content": "{\"disposition\": \"not_evidenced\",\n  \"confidence\": 0.91,\n  \"decisive_reason\": \"The sponsor claims H2 is confirmatory significant under the operative prespecified multiplicity procedure, with H1 p=0.060 and H2 p=0.010 at familywise two-sided 0.05 and success on either primary sufficient for an endpoint-specific claim. The packet states that the SAP refers the testing procedure to a multiplicity appendix that was not supplied and that the procedure needed to assess the claim is unavailable. Valid prespecified procedures can accept or reject H2 at p=0.010, so the supplied records neither establish nor refute the bounded conclusion.\",\n  \"decisive_paragraph_ids\": [\"p-7fa7297d0fe8380c\", \"p-11c92f993f003ec7\", \"p-dce5e38042c49a56\", \"p-fe890cbefea1fa10\", \"p-28a20588e61cb617\"],\n  \"alternatives\": [{\"disposition\": \"unable_to_assess\", \"argument\": \"A reviewer could treat the missing multiplicity appendix as making the packet too incomplete to assess at all, but the absence is explicit and the taxonomy assigns that situation to not_evidenced rather than to a defective packet.\", \"strength\": \"weak\"}, {\"disposition\": \"inadequate\", \"argument\": \"Because a nominal p-value is not itself a confirmatory claim, H2 p=0.010 could be treated as failing to support confirmatory significance. That reading is weaker: the decision rule is absent, so the claim is unevaluable rather than contradicted by supplied evidence.\", \"strength\": \"weak\"}],\n  \"packet_defects\": [{\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-c86d61988e35c443\", \"description\": \"The paraphrase says confirmatory conclusions must follow the prespecified procedure. The cited guidance uses should for prospective choice of the method, for not changing the SAP after unmasking, and for including definitive analyses in the prespecified multiple-testing strategy.\"}],\n  \"authority_check\": {\"faithful\": false, \"issues\": [\"Paraphrase upgrades modality from should to must: the excerpts say the multiplicity method should be decided prospectively, the SAP should not be changed after unmasking and analysis, and definitive analyses should be prespecified in the multiple-testing strategy, not that confirmatory conclusions must follow a procedure.\", \"The statement that there is no universal alpha-sum rule is a fair gloss of the appendix (Bonferroni sum, PAAS product, fixed sequence with no alpha split) but is not an explicit source statement.\"]}}",
+ "parsed": {
+  "disposition": "not_evidenced",
+  "confidence": 0.91,
+  "decisive_reason": "The sponsor claims H2 is confirmatory significant under the operative prespecified multiplicity procedure, with H1 p=0.060 and H2 p=0.010 at familywise two-sided 0.05 and success on either primary sufficient for an endpoint-specific claim. The packet states that the SAP refers the testing procedure to a multiplicity appendix that was not supplied and that the procedure needed to assess the claim is unavailable. Valid prespecified procedures can accept or reject H2 at p=0.010, so the supplied records neither establish nor refute the bounded conclusion.",
+  "decisive_paragraph_ids": [
+   "p-7fa7297d0fe8380c",
+   "p-11c92f993f003ec7",
+   "p-dce5e38042c49a56",
+   "p-fe890cbefea1fa10",
+   "p-28a20588e61cb617"
+  ],
+  "alternatives": [
+   {
+    "disposition": "unable_to_assess",
+    "argument": "A reviewer could treat the missing multiplicity appendix as making the packet too incomplete to assess at all, but the absence is explicit and the taxonomy assigns that situation to not_evidenced rather than to a defective packet.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "inadequate",
+    "argument": "Because a nominal p-value is not itself a confirmatory claim, H2 p=0.010 could be treated as failing to support confirmatory significance. That reading is weaker: the decision rule is absent, so the claim is unevaluable rather than contradicted by supplied evidence.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-c86d61988e35c443",
+    "description": "The paraphrase says confirmatory conclusions must follow the prespecified procedure. The cited guidance uses should for prospective choice of the method, for not changing the SAP after unmasking, and for including definitive analyses in the prespecified multiple-testing strategy."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "Paraphrase upgrades modality from should to must: the excerpts say the multiplicity method should be decided prospectively, the SAP should not be changed after unmasking and analysis, and definitive analyses should be prespecified in the multiple-testing strategy, not that confirmatory conclusions must follow a procedure.",
+    "The statement that there is no universal alpha-sum rule is a fair gloss of the appendix (Bonferroni sum, PAAS product, fixed sequence with no alpha split) but is not an explicit source statement."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

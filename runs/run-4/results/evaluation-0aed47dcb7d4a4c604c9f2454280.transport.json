@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796056929-Iokv5pr1mizqXOyAwxZ1",
+  "model": "google/gemini-4-carbon",
+  "provider": "Google AI Studio",
+  "usage": {
+    "prompt_tokens": 1872,
+    "completion_tokens": 350,
+    "total_tokens": 2222,
+    "cost": "0.007244",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.007244",
+      "upstream_inference_prompt_cost": "0.003744",
+      "upstream_inference_completions_cost": "0.0035"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"disposition\":\"supported\",\"findings\":[],\"packet_id\":\"x-0c1d60bc57b7f77afdea\",\"summary\":\"The sponsor's bounded conclusion is supported by the supplied records. For the initial cohort, the released clinician programmer blocks unverified segmented-contact modes, and a completed access-control challenge confirms that clinician and subject controls cannot bypass this block. Because the ring-contact output limit—which serves as the barrier against excessive tissue charge—has passed verification in the clinical controller build for every mode currently enabled, the verified control envelope adequately supports the configurations subjects can receive during initial enrollment without relying on deferred segmented-contact verification.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-fb30a59ccef64ee6\"}]}"
+      }
+    }
+  ]
+}

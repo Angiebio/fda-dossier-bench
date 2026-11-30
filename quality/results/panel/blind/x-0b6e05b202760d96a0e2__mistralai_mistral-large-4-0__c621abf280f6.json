@@ -1,0 +1,87 @@
+{
+ "stage": "blind",
+ "item": "x-0b6e05b202760d96a0e2",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "c621abf280f6207445b3c6418005cbbd88294f94ac5af2450fd921cad4499361",
+ "started_utc": "2026-11-25T22:24:16+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-0b6e05b202760d96a0e2:mistralai/mistral-large-4-0:c621abf280f6:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:25:18+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5650,
+  "completion_tokens": 5428,
+  "total_tokens": 11078,
+  "cost": 0.0153538,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.0153538,
+   "upstream_inference_prompt_cost": 0.003955,
+   "upstream_inference_completions_cost": 0.0113988
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 4790,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.0153538,
+ "content": "{\"disposition\": \"supported\",\n  \"confidence\": 0.88,\n  \"decisive_reason\": \"The submitted record states that comparison testing at the high-viscosity endpoint met the stated occlusion-detection criteria for both the device and the predicate, and the engineering rationale ties increasing flow resistance to progressively later detection with checks reported across the labeled range, making that endpoint the bounding occlusion condition. Because the sponsor's conclusion is expressly limited to occlusion evidence and comparison with the predicate—not free-flow behavior or an overall substantial-equivalence decision—the supplied records support it as bounded.\",\n  \"decisive_paragraph_ids\": [\"p-914da82b94068c8e\", \"p-f2bb52f0d07dc7f7\", \"p-a927a0d1374d58a3\", \"p-4888f0e2483af678\"],\n  \"alternatives\": [\n    {\"disposition\": \"inadequate\", \"argument\": \"Only the high-viscosity endpoint was comparison-tested; the across-range 'checks' are asserted rather than shown with data, so if raw check results were required the bounding rationale would be unverified.\", \"strength\": \"weak\"},\n    {\"disposition\": \"not_evidenced\", \"argument\": \"No test data at intermediate viscosities are supplied, but p-4888f0e2483af678 explicitly allows a mechanism-based bounding argument without testing every fluid, and such an argument is supplied, so this is not the best fit.\", \"strength\": \"weak\"}\n  ],\n  \"packet_defects\": [\n    {\"type\": \"regulatory_misstatement\", \"paragraph_id\": \"p-d7e9428f02d6c99c\", \"description\": \"The paraphrase adds an unsupported gloss to 21 CFR 807.100(b): 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is not in the supplied excerpt, and the deficiency guidance's nonbinding 'should' recommendations are compressed into 'asks for'.\"},\n    {\"type\": \"ambiguity\", \"paragraph_id\": \"p-914da82b94068c8e\", \"description\": \"The bounding rationale is asserted through 'reports checks supporting that direction across the labeled range' without identifying those checks, their data, or acceptance criteria; p-8eb8c0468984ba4a also notes no numerical viscosity threshold is imposed. This is not fatal to the bounded conclusion but leaves the strength of the across-range checks unverifiable from the packet alone.\"}\n  ],\n  \"authority_check\": {\"faithful\": false, \"issues\": [\"p-d7e9428f02d6c99c invents a performance-relevance/test-matrix principle not present in the supplied 21 CFR 807.100 excerpt.\", \"p-d7e9428f02d6c99c shifts the deficiency guidance's nonbinding 'should include'/'may cite' framing into 'asks for', a mild modality distortion.\"]}\n}",
+ "parsed": {
+  "disposition": "supported",
+  "confidence": 0.88,
+  "decisive_reason": "The submitted record states that comparison testing at the high-viscosity endpoint met the stated occlusion-detection criteria for both the device and the predicate, and the engineering rationale ties increasing flow resistance to progressively later detection with checks reported across the labeled range, making that endpoint the bounding occlusion condition. Because the sponsor's conclusion is expressly limited to occlusion evidence and comparison with the predicate—not free-flow behavior or an overall substantial-equivalence decision—the supplied records support it as bounded.",
+  "decisive_paragraph_ids": [
+   "p-914da82b94068c8e",
+   "p-f2bb52f0d07dc7f7",
+   "p-a927a0d1374d58a3",
+   "p-4888f0e2483af678"
+  ],
+  "alternatives": [
+   {
+    "disposition": "inadequate",
+    "argument": "Only the high-viscosity endpoint was comparison-tested; the across-range 'checks' are asserted rather than shown with data, so if raw check results were required the bounding rationale would be unverified.",
+    "strength": "weak"
+   },
+   {
+    "disposition": "not_evidenced",
+    "argument": "No test data at intermediate viscosities are supplied, but p-4888f0e2483af678 explicitly allows a mechanism-based bounding argument without testing every fluid, and such an argument is supplied, so this is not the best fit.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "regulatory_misstatement",
+    "paragraph_id": "p-d7e9428f02d6c99c",
+    "description": "The paraphrase adds an unsupported gloss to 21 CFR 807.100(b): 'Performance relevance depends on the use condition and failure mechanism, not a universal test matrix' is not in the supplied excerpt, and the deficiency guidance's nonbinding 'should' recommendations are compressed into 'asks for'."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-914da82b94068c8e",
+    "description": "The bounding rationale is asserted through 'reports checks supporting that direction across the labeled range' without identifying those checks, their data, or acceptance criteria; p-8eb8c0468984ba4a also notes no numerical viscosity threshold is imposed. This is not fatal to the bounded conclusion but leaves the strength of the across-range checks unverifiable from the packet alone."
+   }
+  ],
+  "authority_check": {
+   "faithful": false,
+   "issues": [
+    "p-d7e9428f02d6c99c invents a performance-relevance/test-matrix principle not present in the supplied 21 CFR 807.100 excerpt.",
+    "p-d7e9428f02d6c99c shifts the deficiency guidance's nonbinding 'should include'/'may cite' framing into 'asks for', a mild modality distortion."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

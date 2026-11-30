@@ -1,0 +1,83 @@
+{
+ "stage": "blind",
+ "item": "x-ec407a45a93d9b263d34",
+ "model": "mistralai/mistral-large-4-0",
+ "request_sha256": "d17e2262373aa02c44790b2c48236fc63dbb9e2c4aa255e1ed1368768137c6ea",
+ "started_utc": "2026-11-25T22:38:40+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-ec407a45a93d9b263d34:mistralai/mistral-large-4-0:d17e2262373a:1"
+  }
+ ],
+ "finished_utc": "2026-11-25T22:39:46+00:00",
+ "served_model": "mistralai/mistral-large-4-0",
+ "provider": "Mistral",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 11718,
+  "completion_tokens": 6903,
+  "total_tokens": 18621,
+  "cost": 0.017517654,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 10752,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.017517654,
+   "upstream_inference_prompt_cost": 0.001571724,
+   "upstream_inference_completions_cost": 0.01594593
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6244,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.017517654,
+ "content": "{\"disposition\": \"inadequate\",\n  \"confidence\": 0.88,\n  \"decisive_reason\": \"The sponsor’s conclusion is limited to commercial-to-pivotal drug-substance comparability for the named Fc/effector mechanistic attributes and functional assays, but the supplied comparison is only routine release testing of three lots per process and expressly lacks side-by-side Fc-function characterization or an accumulated-knowledge bridge for the acknowledged afucosylation shift (p-10b98266f79e4845; p-d484cf59f51f374d). That is a concrete mismatch, not a mere absence of extra evidence: ICH Q5E states that specifications alone are generally not adequate to assess a manufacturing-change impact and that observed quality-attribute differences relevant to mechanism must be evaluated and justified. A release pass therefore does not support the asserted mechanistic comparability (p-c554a610d9ac8688).\",\n  \"decisive_paragraph_ids\": [\"p-7b9c87f654daba63\", \"p-dd50462854f0c80e\", \"p-c554a610d9ac8688\", \"p-10b98266f79e4845\", \"p-d484cf59f51f374d\"],\n  \"alternatives\": [{\"disposition\": \"not_evidenced\", \"argument\": \"One could read p-10b98266f79e4845 and p-d484cf59f51f374d as an explicit statement that the decisive Fc-function/accumulated-knowledge evidence is absent, leaving functional comparability neither shown nor refuted. This is weaker here because the same passages supply a concrete release-only comparison and ICH Q5E §2.2.3 makes specifications-alone generally inadequate, so the supplied evidence affirmatively fails to carry the mechanistic conclusion.\", \"strength\": \"moderate\"}],\n  \"packet_defects\": [{\"type\": \"other\", \"paragraph_id\": \"p-d484cf59f51f374d\", \"description\": \"Near-verbatim repetition of the submitted-record paragraph inside the sponsor-conclusion document; substantively consistent but can obscure which document is the primary record.\"}, {\"type\": \"other\", \"paragraph_id\": \"p-0c5c19582da77b84\", \"description\": \"The 'Sources' line cites 21 CFR 601.2 together with Q5E, but the supplied 601.2 excerpt concerns BLA filing and master-file rules and does not support the comparability paraphrase; this is a citation-scope issue rather than a modality error.\"}],\n  \"authority_check\": {\"faithful\": true, \"issues\": [\"The CFR 601.2 link is listed as a source although the excerpt concerns BLA filing/master files, not comparability; it does not alter the Q5E paraphrase.\", \"'generally do not resolve' is a mild strengthening of Q5E’s 'generally not considered adequate to assess,' but it preserves the 'generally' qualifier and does not convert a should/may into a must or invent a new requirement.\"]}\n}",
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.88,
+  "decisive_reason": "The sponsor’s conclusion is limited to commercial-to-pivotal drug-substance comparability for the named Fc/effector mechanistic attributes and functional assays, but the supplied comparison is only routine release testing of three lots per process and expressly lacks side-by-side Fc-function characterization or an accumulated-knowledge bridge for the acknowledged afucosylation shift (p-10b98266f79e4845; p-d484cf59f51f374d). That is a concrete mismatch, not a mere absence of extra evidence: ICH Q5E states that specifications alone are generally not adequate to assess a manufacturing-change impact and that observed quality-attribute differences relevant to mechanism must be evaluated and justified. A release pass therefore does not support the asserted mechanistic comparability (p-c554a610d9ac8688).",
+  "decisive_paragraph_ids": [
+   "p-7b9c87f654daba63",
+   "p-dd50462854f0c80e",
+   "p-c554a610d9ac8688",
+   "p-10b98266f79e4845",
+   "p-d484cf59f51f374d"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could read p-10b98266f79e4845 and p-d484cf59f51f374d as an explicit statement that the decisive Fc-function/accumulated-knowledge evidence is absent, leaving functional comparability neither shown nor refuted. This is weaker here because the same passages supply a concrete release-only comparison and ICH Q5E §2.2.3 makes specifications-alone generally inadequate, so the supplied evidence affirmatively fails to carry the mechanistic conclusion.",
+    "strength": "moderate"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-d484cf59f51f374d",
+    "description": "Near-verbatim repetition of the submitted-record paragraph inside the sponsor-conclusion document; substantively consistent but can obscure which document is the primary record."
+   },
+   {
+    "type": "other",
+    "paragraph_id": "p-0c5c19582da77b84",
+    "description": "The 'Sources' line cites 21 CFR 601.2 together with Q5E, but the supplied 601.2 excerpt concerns BLA filing and master-file rules and does not support the comparability paraphrase; this is a citation-scope issue rather than a modality error."
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": [
+    "The CFR 601.2 link is listed as a source although the excerpt concerns BLA filing/master files, not comparability; it does not alter the Q5E paraphrase.",
+    "'generally do not resolve' is a mild strengthening of Q5E’s 'generally not considered adequate to assess,' but it preserves the 'generally' qualifier and does not convert a should/may into a must or invent a new requirement."
+   ]
+  }
+ },
+ "invalid_reason": null,
+ "valid": true
+}

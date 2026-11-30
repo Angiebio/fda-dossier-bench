@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796055249-uapjQTMrHX8MEqh3ADXL",
+  "model": "moonshotai/kimi-k3.1-pro",
+  "provider": "Moonshot AI",
+  "usage": {
+    "prompt_tokens": 1746,
+    "completion_tokens": 698,
+    "total_tokens": 2444,
+    "cost": "0.0077072",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 1536,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0077072",
+      "upstream_inference_prompt_cost": "0.0007272",
+      "upstream_inference_completions_cost": "0.00698"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 110,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-03200aab14292549a8bf\",\"disposition\":\"inadequate\",\"summary\":\"The submitted calculation contradicts the sponsor's conclusion: 6.25 mL at 10 mg free-base equivalent per mL delivers 62.5 mg free base, exceeding both the 50 mg protocol dose and the 55 mg support ceiling. The correct volume for 50 mg free base is 5 mL, equivalent to 62.5 mg salt.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the prospective preparation instructions will deliver the protocol dose within the stated support ceiling.\",\"issue\":\"The instructions mix salt mass with free-base-equivalent concentration and therefore direct preparation of 6.25 mL, which delivers 62.5 mg free base rather than the intended 50 mg and exceeds the 55 mg support ceiling.\",\"basis\":\"The stock contains 12.5 mg salt per mL, equivalent to 10 mg free base per mL. At that concentration, 6.25 mL × 10 mg free base per mL = 62.5 mg free base. For the protocol dose, 50 mg free base ÷ 10 mg free base per mL = 5 mL, which contains 62.5 mg salt. The calculation concerns the prospective instructions and does not establish administration or patient harm.\",\"resolution\":\"Revise the pharmacy instruction to 5 mL of the stated stock for the 50 mg free-base dose, clearly labeling the concentration basis and showing a consistent salt-to-free-base calculation; verify that the prepared dose remains within the 55 mg free-base support ceiling before use.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"}]}]}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+ "stage": "cross",
+ "item": "defect_x-0b6e05b202760d96a0e2_x-ai_grok-4.7",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "4c7146e6d0f627d8a708a14586d1d6c1fcc4314346a822c983842e2540deda6c",
+ "started_utc": "2026-11-26T03:42:57+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "cross:defect_x-0b6e05b202760d96a0e2_x-ai_grok-4.7:z-ai/glm-5.3-prime:4c7146e6d0f6:1:20261126T034257094412"
+  }
+ ],
+ "parsed": {
+  "ruling": "rejected",
+  "severity_if_upheld": "none",
+  "reason": "The flagged paraphrase in d-13bdc5ae412ac16f is contextual boilerplate, not the evidentiary basis for the sponsor's conclusion, and the conclusion does not rest on any 'universal test matrix' principle drawn from 807.100(b) or the deficiency-letter guidance; the actual 807.100(b)(2)(ii)(B) excerpt permits data, including a reasoned worst-case showing, to establish equivalence. On the alleged ambiguity, the conclusion is bounded to occlusion detection across the labeled fluid range in comparison with the predicate, and the supplied records state that comparison tests at the high-viscosity endpoint met the stated occlusion-detection criteria for both device and predicate, with a mechanism-based rationale and supporting checks across the range; under either reading ('range coverage' or 'comparative performance'), the described evidence supports the claim, and the conclusion expressly disclaims free-flow and other failure modes. Neither defect changes or renders ambiguous the 'supported' disposition."
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T03:43:02+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 5709,
+  "completion_tokens": 647,
+  "total_tokens": 6356,
+  "cost": 0.012663216,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 256,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.012663216,
+   "upstream_inference_prompt_cost": 0.009247056,
+   "upstream_inference_completions_cost": 0.00341616
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 422,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.012663216,
+ "content": "{\"ruling\": \"rejected\", \"severity_if_upheld\": \"none\", \"reason\": \"The flagged paraphrase in d-13bdc5ae412ac16f is contextual boilerplate, not the evidentiary basis for the sponsor's conclusion, and the conclusion does not rest on any 'universal test matrix' principle drawn from 807.100(b) or the deficiency-letter guidance; the actual 807.100(b)(2)(ii)(B) excerpt permits data, including a reasoned worst-case showing, to establish equivalence. On the alleged ambiguity, the conclusion is bounded to occlusion detection across the labeled fluid range in comparison with the predicate, and the supplied records state that comparison tests at the high-viscosity endpoint met the stated occlusion-detection criteria for both device and predicate, with a mechanism-based rationale and supporting checks across the range; under either reading ('range coverage' or 'comparative performance'), the described evidence supports the claim, and the conclusion expressly disclaims free-flow and other failure modes. Neither defect changes or renders ambiguous the 'supported' disposition.\"}",
+ "valid": true
+}

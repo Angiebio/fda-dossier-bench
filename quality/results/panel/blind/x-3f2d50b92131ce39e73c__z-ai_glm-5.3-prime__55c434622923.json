@@ -1,0 +1,84 @@
+{
+ "stage": "blind",
+ "item": "x-3f2d50b92131ce39e73c",
+ "model": "z-ai/glm-5.3-prime",
+ "request_sha256": "55c434622923a4eb53f430c4eb2b088b6d499b144966ccf8ff6fbbf2ec884453",
+ "started_utc": "2026-11-26T04:10:32+00:00",
+ "attempts": [
+  {
+   "attempt": 1,
+   "ok": true,
+   "ledger_id": "blind:x-3f2d50b92131ce39e73c:z-ai/glm-5.3-prime:55c434622923:1:20261126T041032404406"
+  }
+ ],
+ "parsed": {
+  "disposition": "inadequate",
+  "confidence": 0.88,
+  "decisive_reason": "The sponsor's bounded conclusion claims the verified control envelope supports 'the configurations subjects can receive in the initial cohort,' but the packet itself states that the released clinician programmer enables segmented mode during this cohort (p-2cdccab26dd19d41 / p-fb30a59ccef64ee6) while the supplied verification covers only the ring-mode output limit, with segmented-contact verification still scheduled later (p-3cdb801c4b3a5e3c). The packet further states there is no worst-case rationale bridging the two geometries and no corresponding output-control bridge for the enabled segmented configuration. Because the can-receive configuration set demonstrably includes an unverified mode, the supplied records affirmatively contradict, rather than merely fail to support, the sponsor's stated conclusion.",
+  "decisive_paragraph_ids": [
+   "p-3519f31bb8483f12",
+   "p-2cdccab26dd19d41",
+   "p-3cdb801c4b3a5e3c",
+   "p-fb30a59ccef64ee6"
+  ],
+  "alternatives": [
+   {
+    "disposition": "not_evidenced",
+    "argument": "One could argue that the segmented-mode verification results are explicitly absent (scheduled later), so the evidence needed to decide whether the control envelope supports that configuration is unavailable and support can be neither shown nor refuted.",
+    "strength": "moderate"
+   },
+   {
+    "disposition": "supported",
+    "argument": "p-3cdb801c4b3a5e3c states the proposal 'does not demand' the segmented configuration for the initial cohort and that only programmer-enabled modes may be used, so a narrow reading is that the verified ring-mode envelope covers what is actually mandated. However, this ignores the packet's explicit statement that the released programmer enables segmented mode, which makes it a configuration subjects can receive.",
+    "strength": "weak"
+   }
+  ],
+  "packet_defects": [
+   {
+    "type": "other",
+    "paragraph_id": "p-fb30a59ccef64ee6",
+    "description": "The paragraph p-fb30a59ccef64ee6 in the 'Sponsor conclusion' document is a verbatim duplicate of p-2cdccab26dd19d41 from the 'Submitted record' document, placing record-like evidence text inside the conclusion document; this blurs the boundary between sponsor assertions and submitted evidence."
+   },
+   {
+    "type": "ambiguity",
+    "paragraph_id": "p-3cdb801c4b3a5e3c",
+    "description": "The statement 'the proposal does not demand that configuration for the initial cohort' sits in unresolved tension with p-2cdccab26dd19d41's statement that the released programmer enables segmented mode during this cohort; the packet never reconciles 'not demanded' with 'enabled and permitted by the access record.'"
+   }
+  ],
+  "authority_check": {
+   "faithful": true,
+   "issues": []
+  }
+ },
+ "invalid_reason": null,
+ "finished_utc": "2026-11-26T04:10:44+00:00",
+ "served_model": "z-ai/glm-5.3-prime",
+ "provider": "Alibaba",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 4039,
+  "completion_tokens": 1823,
+  "total_tokens": 5862,
+  "cost": 0.011938128,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 3328,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.011938128,
+   "upstream_inference_prompt_cost": 0.002312688,
+   "upstream_inference_completions_cost": 0.00962544
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1144,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ },
+ "cost_usd": 0.011938128,
+ "content": "{\n  \"disposition\": \"inadequate\",\n  \"confidence\": 0.88,\n  \"decisive_reason\": \"The sponsor's bounded conclusion claims the verified control envelope supports 'the configurations subjects can receive in the initial cohort,' but the packet itself states that the released clinician programmer enables segmented mode during this cohort (p-2cdccab26dd19d41 / p-fb30a59ccef64ee6) while the supplied verification covers only the ring-mode output limit, with segmented-contact verification still scheduled later (p-3cdb801c4b3a5e3c). The packet further states there is no worst-case rationale bridging the two geometries and no corresponding output-control bridge for the enabled segmented configuration. Because the can-receive configuration set demonstrably includes an unverified mode, the supplied records affirmatively contradict, rather than merely fail to support, the sponsor's stated conclusion.\",\n  \"decisive_paragraph_ids\": [\"p-3519f31bb8483f12\", \"p-2cdccab26dd19d41\", \"p-3cdb801c4b3a5e3c\", \"p-fb30a59ccef64ee6\"],\n  \"alternatives\": [\n    {\n      \"disposition\": \"not_evidenced\",\n      \"argument\": \"One could argue that the segmented-mode verification results are explicitly absent (scheduled later), so the evidence needed to decide whether the control envelope supports that configuration is unavailable and support can be neither shown nor refuted.\",\n      \"strength\": \"moderate\"\n    },\n    {\n      \"disposition\": \"supported\",\n      \"argument\": \"p-3cdb801c4b3a5e3c states the proposal 'does not demand' the segmented configuration for the initial cohort and that only programmer-enabled modes may be used, so a narrow reading is that the verified ring-mode envelope covers what is actually mandated. However, this ignores the packet's explicit statement that the released programmer enables segmented mode, which makes it a configuration subjects can receive.\",\n      \"strength\": \"weak\"\n    }\n  ],\n  \"packet_defects\": [\n    {\n      \"type\": \"other\",\n      \"paragraph_id\": \"p-fb30a59ccef64ee6\",\n      \"description\": \"The paragraph p-fb30a59ccef64ee6 in the 'Sponsor conclusion' document is a verbatim duplicate of p-2cdccab26dd19d41 from the 'Submitted record' document, placing record-like evidence text inside the conclusion document; this blurs the boundary between sponsor assertions and submitted evidence.\"\n    },\n    {\n      \"type\": \"ambiguity\",\n      \"paragraph_id\": \"p-3cdb801c4b3a5e3c\",\n      \"description\": \"The statement 'the proposal does not demand that configuration for the initial cohort' sits in unresolved tension with p-2cdccab26dd19d41's statement that the released programmer enables segmented mode during this cohort; the packet never reconciles 'not demanded' with 'enabled and permitted by the access record.'\"\n    }\n  ],\n  \"authority_check\": {\n    \"faithful\": true,\n    \"issues\": []\n  }\n}",
+ "valid": true
+}
