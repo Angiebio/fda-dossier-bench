@@ -1,0 +1,10 @@
+{
+  "cap_usd": "8.000000000",
+  "holdback_usd": "1.000000000",
+  "holdback_available_usd": "1.000000000",
+  "exposure_usd": "1.969160000",
+  "settled_usd": "0.969160000",
+  "unsettled_known_charges_usd": "0.000000000",
+  "halted": false,
+  "unresolved_batches": []
+}

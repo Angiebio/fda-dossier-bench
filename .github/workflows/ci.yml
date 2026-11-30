@@ -38,6 +38,8 @@ jobs:
         run: python -B scripts/build_mvp_report.py --check
       - name: Run plan binds the files it names
         run: python -B scripts/run_synthetic_mvp.py check
+      - name: Addendum 1 plan binds the files it names
+        run: python -B scripts/run_addendum.py check
       - name: Computation oracles agree with the answer key
         run: python -B quality/oracles.py
       - name: Tests

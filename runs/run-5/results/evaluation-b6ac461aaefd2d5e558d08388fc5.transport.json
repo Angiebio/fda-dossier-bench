@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796079862-snAM9U68PqiJNROm04oV",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2658,
+    "completion_tokens": 601,
+    "total_tokens": 3259,
+    "cost": "0.022652",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.022652",
+      "upstream_inference_prompt_cost": "0.010632",
+      "upstream_inference_completions_cost": "0.01202"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-525de2f0a5aff3961c38\",\"disposition\":\"supported\",\"summary\":\"Within the supplied records, the sponsor's bounded conclusion is supported. The protocol prespecifies the primary effectiveness endpoint as the twelve-month responder proportion in the 280-participant treated analysis set. It also prespecifies a separate 300-procedure safety set and defines outcome handling before unblinding. The submitted result, 224 of 280 treated participants responding at twelve months (80 percent), matches the analysis population, endpoint and timepoint that the claim names, and it uses the prespecified outcome-handling rule. The differing safety and effectiveness denominators are expected under the protocol and are accounted for by subject disposition. The effectiveness figure is stated not to come from an outcome-selected or recovery-selected descriptive subset. This assessment covers only consistency of the claimed figure with the prespecified analysis. It does not predict an FDA decision or assess overall application completeness.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-c4586fefe3730481\"},{\"document_id\":\"d-278bdd84cd9fe64b\",\"paragraph_id\":\"p-30738a33848a20d1\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

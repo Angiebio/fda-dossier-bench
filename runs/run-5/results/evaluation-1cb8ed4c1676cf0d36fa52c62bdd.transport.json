@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796079754-NGDwI9ymkXySUPTERlZm",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2735,
+    "completion_tokens": 956,
+    "total_tokens": 3691,
+    "cost": "0.03006",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.03006",
+      "upstream_inference_prompt_cost": "0.01094",
+      "upstream_inference_completions_cost": "0.01912"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-3f2d50b92131ce39e73c\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor concludes that the verified control envelope supports every configuration subjects can receive in the initial cohort. The supplied records do not support this. The cohort is limited to modes the released clinician programmer enables, and that programmer enables segmented mode. Verification covers only the ring-contact output limit. No bridge or worst-case rationale extends that verification to segmented contacts, which can produce a different charge density at the same current.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"}],\"findings\":[{\"submitted\":\"The sponsor claims that the verified control envelope supports the configurations available to initial-cohort subjects. The supporting verification covers the ring-contact output limit in the clinical controller build that the released programmer runs.\",\"issue\":\"The released programmer enables segmented mode during the cohort. Segmented-contact output-limit verification is only scheduled. The access record permits segmented mode without an output-control bridge. The packet gives no worst-case rationale linking the two contact geometries.\",\"basis\":\"The sponsor identifies the output limit as the barrier against excessive charge. Segmented contacts can create different tissue charge densities at the same current. The verified envelope therefore does not cover every configuration subjects can receive. This bears on the adequacy of the investigational plan's risk analysis for the initial cohort.\",\"resolution\":\"The sponsor could take either of two routes. One is to restrict the released programmer, or the cohort access controls, so that segmented mode cannot be used in the initial cohort. The other is to provide segmented-contact output-limit verification, or a justified worst-case bridge from the ring-mode verification, before enrollment.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-c79192cbf31cda79\",\"paragraph_id\":\"p-af2d93aadc73d591\"}]}]}"
+      }
+    }
+  ]
+}

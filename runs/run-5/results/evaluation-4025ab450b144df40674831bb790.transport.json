@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796079958-wvZKzUD7pYtSblavGMfW",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2615,
+    "completion_tokens": 607,
+    "total_tokens": 3222,
+    "cost": "0.0226",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0226",
+      "upstream_inference_prompt_cost": "0.01046",
+      "upstream_inference_completions_cost": "0.01214"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-7f06e5ba10e0a87dae74\",\"disposition\":\"supported\",\"summary\":\"The sponsor's bounded conclusion is supported by the supplied records. It covers only storage and preparation that are currently allowed. For long-term storage, refrigerated real-time data in clinical container CC-A cover six months, with supportive accelerated observations. Dispensing is limited to each lot's currently supported age, and any extension depends on passing results obtained before the affected supply is dispensed. No twelve-month shelf life is claimed. For the separate post-dilution exposure, the bag study used the intended clinical dilution, bag and room-temperature condition through the full 24-hour hold permitted by the manual, with passing results. This directly addresses the handling subjects will receive now rather than relying on the ongoing program. This is consistent with stability information appropriate to the planned Phase 1 use. This assessment is limited to the bounded conclusion and does not predict an FDA decision.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-2a6246ae4a61b905\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

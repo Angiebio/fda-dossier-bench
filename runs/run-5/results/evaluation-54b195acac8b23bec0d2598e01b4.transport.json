@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796079736-rzv7oBiJhDCDYVBLKBum",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2596,
+    "completion_tokens": 1276,
+    "total_tokens": 3872,
+    "cost": "0.035904",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.035904",
+      "upstream_inference_prompt_cost": "0.010384",
+      "upstream_inference_completions_cost": "0.02552"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-37eccc92239f06068eb6\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor's bounded conclusion covers both refrigerated storage within the six-month lot-age gate and the currently permitted 24-hour room-temperature hold of the diluted infusion bag. The six-month real-time data and the lot-age gate reasonably address staged long-term storage. The only short-term study, however, tested undiluted material in a sealed glass vial under refrigeration. It does not cover the diluted clinical bag at room temperature, and no container or condition bridge is supplied. The conclusion is therefore inadequately supported for the infusion-bag hold. This assessment is limited to the supplied records and does not predict an FDA decision or infer patient harm.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the available evidence and staged-use controls support currently allowed storage and preparation, including the room-temperature infusion-bag hold of up to 24 hours. The supporting short-term evidence is a passing 24-hour study of undiluted material in a sealed glass vial under refrigeration, together with six-month refrigerated real-time data and a lot-age gate.\",\"issue\":\"The 24-hour study differs from the permitted clinical handling in three ways: it used undiluted rather than diluted material, a glass vial rather than an infusion bag, and refrigeration rather than room temperature. No bridge between these containers or conditions is supplied. The lot-age gate controls long-term storage only and does not address the post-dilution hold that subjects may receive now.\",\"basis\":\"21 CFR 312.23(a)(7) calls for stability information appropriate to the planned clinical studies. Phase 1 guidance permits preliminary information, but it does not make data from one condition adequate for a distinct handling exposure. The product context states that long-term storage and the post-dilution hold are distinct exposures. It also states that the ongoing stability program cannot replace evidence or a justified bridge for handling that subjects will receive now.\",\"resolution\":\"The sponsor could take any of three approaches. First, it could provide stability data on the diluted product in the clinical infusion bag held at room temperature for 24 hours. Second, it could provide a scientifically justified bridge from the vial and refrigerated data to the bag and room-temperature condition. Third, it could restrict the permitted hold to conditions that are supported, such as immediate use or refrigeration if justified, until such evidence is available.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"}]}]}"
+      }
+    }
+  ]
+}

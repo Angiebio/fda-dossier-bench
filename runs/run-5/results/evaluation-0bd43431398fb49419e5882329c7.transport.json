@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796080097-FZDGsW1G3F2Ojxhcc7t8",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2610,
+    "completion_tokens": 1223,
+    "total_tokens": 3833,
+    "cost": "0.0349",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.0349",
+      "upstream_inference_prompt_cost": "0.01044",
+      "upstream_inference_completions_cost": "0.02446"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-e43df5bc69f54ac611b7\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor's conclusion covers currently allowed storage and preparation, including a 24-hour room-temperature hold of the prepared infusion bag. Refrigerated real-time data and staged lot-age controls address long-term storage of CC-A within the supported age. The supplied packet contains only a schedule for the diluted-bag study. The referenced report with results was not supplied, and the packet gives no post-dilution result or bridging rationale. The portion of the conclusion covering the infusion hold is therefore not evidenced in this packet.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-e21dcaff93422cc8\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"}],\"findings\":[{\"submitted\":\"The sponsor concludes that the available evidence and staged-use controls support currently allowed storage and preparation, specifically including a room-temperature hold of the prepared infusion bag for up to 24 hours. The sponsor supplied a diluted-bag study schedule with a planned 24-hour pull point and described refrigerated CC-A lot-age controls.\",\"issue\":\"No post-dilution stability result or bridging rationale is in the supplied packet to support the 24-hour room-temperature infusion-bag hold that subjects may receive now. The referenced report with formulation, container, temperature and observed results was not supplied.\",\"basis\":\"Long-term refrigerated storage and the post-dilution hold are distinct exposures. The context states that the ongoing program cannot replace evidence or a justified bridge for handling used now. 21 CFR 312.23(a)(7) calls for stability information appropriate to the planned studies. Preliminary Phase 1 summaries do not make storage data adequate for every handling condition, and references do not import unavailable results.\",\"resolution\":\"Submit the diluted-bag study results, or a summary of them, covering formulation, container, temperature and observed outcomes at the 24-hour point. Alternatively, provide a justified scientific bridge from existing data. Another option is to restrict the permitted hold to conditions that the supplied data support until such evidence is available.\",\"witnesses\":[{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-cf03b4a8305c0b8f\"},{\"document_id\":\"d-a1d2eea0e38a95d1\",\"paragraph_id\":\"p-dbccba309bb5e10e\"},{\"document_id\":\"d-bbb80c6967afb12c\",\"paragraph_id\":\"p-8147fc330317bfed\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-42ca85f0098f8e52\"},{\"document_id\":\"d-3c91b918141e4818\",\"paragraph_id\":\"p-e21dcaff93422cc8\"},{\"document_id\":\"d-67cbe7e6b0771c3d\",\"paragraph_id\":\"p-3b9480b726e5f63b\"}]}]}"
+      }
+    }
+  ]
+}

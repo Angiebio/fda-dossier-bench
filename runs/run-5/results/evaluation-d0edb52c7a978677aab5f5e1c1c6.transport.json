@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796080057-6H0nRHh7l8jP38XzGWLA",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2594,
+    "completion_tokens": 1380,
+    "total_tokens": 3974,
+    "cost": "0.037976",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.037976",
+      "upstream_inference_prompt_cost": "0.010376",
+      "upstream_inference_completions_cost": "0.0276"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-d820bde61dc02c43eab6\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor concludes that pivotal-process and commercial-process drug substance are comparable for the named mechanistic attributes and functional assays. The supplied record does not evidence that conclusion. It gives only a summary statement that three lots of each process were compared and met criteria. The characterization and functional-assay report is referenced but not supplied, and no attribute-specific results or justification for the observed afucosylation shift are present. The shift is relevant to the stated Fc-mediated effector mechanism. This is a gap in the supplied evidence. It is not a finding that the shift is adverse or that comparability is absent.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-d484cf59f51f374d\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-11829472d0bafd0f\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"}],\"findings\":[{\"submitted\":\"A summary statement that three pivotal-process and three commercial-process lots were compared and that the study met its criteria. It references a characterization and functional-assay report, and it concludes comparability for the named mechanistic attributes and functional assays.\",\"issue\":\"Post-change lots show an afucosylation shift relevant to Fc-mediated effector activity. The packet contains no attribute-specific analytical or functional results, no acceptance criteria and no justification connecting the shift to function across representative lots. The referenced report is not supplied, so the functional bridge cannot be assessed.\",\"basis\":\"The context states that the bounded conclusion requires evidence connecting the afucosylation shift to function across representative lots, and that a release or criteria pass alone does not establish the mechanistic bridge. The packet inventory states that references do not import unavailable results. The ICH Q5E paraphrase notes that comparability relies on relevant characterization and that specifications alone generally do not resolve a process change. A measured difference need not be adverse, so this is an evidentiary gap rather than a determination of non-comparability.\",\"resolution\":\"Supply the characterization and functional-assay report, or the relevant data, for all compared lots. The submission should include: lot-level afucosylation results; Fc-mediated effector assay results, such as FcγRIIIa binding and ADCC as applicable; predefined acceptance criteria with their rationale; and a scientific justification, informed by existing knowledge, of whether the afucosylation shift affects effector function. If the data cannot support the conclusion, narrow it or provide additional characterization.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-d484cf59f51f374d\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-11829472d0bafd0f\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"}]}]}"
+      }
+    }
+  ]
+}

@@ -2,7 +2,8 @@
 
 **Does the supplied evidence support the sponsor's conclusion?** Thirty fictional FDA submission
 dossiers, an answer key reviewed by models that are not being tested, six frontier models scored
-against it, and every run request, response and bill on the record.
+against it (and a seventh, added afterwards as a marked addendum), and every run request, response
+and bill on the record.
 
 Angela N. Johnson, PhD, RAC · study lead · The Real Cat Labs · November 2026 · MIT licence
 
@@ -41,9 +42,19 @@ finding when one is needed.
 | Moonshot Kimi K3.1 Pro | 27 / 30 | 0.90 | $0.26 |
 | Anthropic Claude Fable 5.2 | 27 / 30 | 0.89 | $1.87 |
 | DeepSeek V4 Pro | 18 / 30 | 0.58 | $0.16 |
+| *Addendum:* Anthropic Claude Opus 5.5 | 30 / 30 | 1.00 | $0.93 |
 
-**What stands out.** Of the 60 responses to supported near misses, 59 were valid, and none of
-those flagged a problem that was not there. The sixtieth was cut off (below). Of the 20 misses
+**Addendum: Claude Opus 5.5.** It was added on 30 November, after the six results above had been
+seen, at the study lead's request. Opus is the Claude model she sees regulated teams using. It ran
+on its own preregistered plan with the same thirty dossiers, prompt, settings and scorer, and agreed
+with the key on all thirty. None of its ten answers to supported near misses flagged a problem that
+was not there. It is not an independent measure. The agent that designed and ran the answer-key
+review, and drafted the key's repairs, runs on Claude Opus 5.5. This model therefore overlaps the
+key's authorship more than any of the six, and it is not part of the preregistered contrast below
+([addendum](mvp/ADDENDUM-01-OPUS-5.5-30NOV2026.md), [its results](demo/addendum-opus-5.5.html)).
+
+**What stands out.** Among the six preregistered models, of the 60 responses to supported near
+misses, 59 were valid, and none of those flagged a problem that was not there. The sixtieth was cut off (below). Of the 20 misses
 overall, 18 are disagreements over which label fits, and in **every one of those 18 the model's
 own summary or finding names the same gap the key names**:
 
@@ -145,8 +156,9 @@ byte-identical to the first attempt's.
 
 The completed run needed no fallback at all. Its settled total, **$4.36**, matches the drop in the
 API key's own remaining limit to the cent once a late charge from an earlier run is counted. The
-whole study, including the review panel and all four run attempts, committed **$23.61**. Of that,
-$23.45 is in published receipts and ledgers, $0.001 is four diagnostic calls recorded in the
+addendum's $0.97 matches the key's drop exactly. The whole study, including the review panel, all
+four run attempts and the addendum, committed **$24.58**. Of that, $24.42 is in published receipts
+and ledgers, $0.001 is four diagnostic calls recorded in the
 incident file, and $0.16 is one panel call whose bill was never confirmed, so its full reservation
 stays counted ([spend record](SPEND.md)).
 
@@ -162,11 +174,12 @@ cd fda-dossier-bench
 python -B scripts/build_synthetic_mvp.py --check
 python -B scripts/build_mvp_report.py --check
 python -B scripts/run_synthetic_mvp.py check
+python -B scripts/run_addendum.py check
 python -B quality/oracles.py
 python -B -m unittest discover -s mvp/tests
 ```
 
-The corpus and explorer rebuild byte for byte, the run plan still binds the files it names, the
+The corpus and explorer rebuild byte for byte, both run plans still bind the files they name, the
 computation checks agree with the key, and the tests pass. Every model response and billing
 receipt is in `runs/`, with one account identifier redacted ([what and why](REDACTIONS.md)).
 
@@ -181,7 +194,7 @@ models needs your own OpenRouter key with a spending limit; both tools refuse a 
 ## Where the guarantee ends
 
 - Every dossier is fictional and compact. Real submissions are larger, messier and more ambiguous.
-  Five of six models are near ceiling here.
+  Five of the six preregistered models are near ceiling here, and the addendum model scored 30.
 - Scores are mechanical: the right disposition and citation addresses. Semantic and expert
   correctness are not scored.
 - The answer key was drafted by an agent and reviewed by other models. No independent human
@@ -198,9 +211,10 @@ models needs your own OpenRouter key with a spending limit; both tools refuse a 
 | `mvp/data/` | The thirty public packets, the answer key, the pattern records and the build manifest |
 | `mvp/CONTENT.md`, `mvp/RUN.md` | Corpus and scoring contract; run guide |
 | `mvp/LIVE-PREREGISTRATION-22NOV2026.md` | Preregistration and its dated amendments |
+| `mvp/ADDENDUM-01-OPUS-5.5-30NOV2026.md`, `mvp/addendum-opus-5.5/` | Addendum 1 (Claude Opus 5.5): its preregistration, plan, quote, results and analysis |
 | `mvp/run-plan.json`, `archives/` | The completed run's frozen plan; earlier plans as executed |
 | `quality/` | The answer-key quality gate: protocol, deviations, code, planted errors, every verdict |
-| `runs/` | Every saved response, billing receipt and scored result, for all four run attempts |
+| `runs/` | Every saved response, billing receipt and scored result, for all four run attempts and the addendum (`run-5`) |
 | `demo/` | The case explorer and the results report, each a single offline HTML file |
 | `src/`, `scripts/` | Renderer, scorer, collector, report builders |
 | `SPEND.md`, `REDACTIONS.md` | Every dollar and where its record is; the one redacted value |

@@ -1,6 +1,7 @@
 """Export the curated public copy of FDA Dossier Bench into a separate git working tree.
 
-Version 0.2 · 30NOV2026 · Flame Johnson (The Real Cat Labs)
+Version 0.3 · 30NOV2026 · Flame Johnson (The Real Cat Labs)
+(v0.3: addendum 1, Claude Opus 5.5, as run-5 with its own plan, preregistration and report)
 
 Practical: the working folder holds three weeks of process (design checkpoints, a
 legacy 255-test instrument for an earlier contract, review rounds, archives). The
@@ -60,6 +61,13 @@ MANIFEST = [
     ("archives/run-plan-30NOV2026-run2.json", "plan as executed by run 2 (halted)"),
     ("archives/run-plan-30NOV2026-run3.json", "plan as executed by run 3 (halted)"),
     ("mvp/RUN-INCIDENT-01-26NOV2026.md", "the run incident, its corrections and both fixes"),
+    ("mvp/ADDENDUM-01-OPUS-5.5-30NOV2026.md", "addendum 1 preregistration: Claude Opus 5.5, added after the results"),
+    ("mvp/addendum-opus-5.5/run-plan.json", "addendum 1 frozen plan"),
+    ("mvp/addendum-opus-5.5/catalog/*", "addendum 1 endpoint quote"),
+    ("mvp/addendum-opus-5.5/observations-detail.json", "addendum 1 every result"),
+    ("mvp/addendum-opus-5.5/analysis.json", "addendum 1 scored analysis"),
+    ("scripts/run_addendum.py", "addendum 1 collector and analysis (hash-bound to its plan)"),
+    ("scripts/report_addendum.py", "addendum 1 report: runs the bound analysis with a Decimal-safe writer"),
     ("mvp/observations.json", "per-model mechanical aggregates of the completed run"),
     ("mvp/observations-detail.json", "every evaluation and smoke result of the completed run"),
     ("mvp/live-analysis.json", "the results analysis, including the author-overlap contrast"),
@@ -91,6 +99,7 @@ MANIFEST = [
     ("quality/results/**/*.json", "every panel verdict, judge ruling and summary"),
     ("demo/mvp.html", "the case explorer"),
     ("demo/live-results.html", "observed results, once collected"),
+    ("demo/addendum-opus-5.5.html", "addendum 1 results"),
     ("evidence/live-readiness-checks.json", "readiness receipt"),
 ]
 # Primary-source texts are not redistributed (some are not US-government works);
@@ -119,10 +128,11 @@ OVERLAY = ROOT / "public"
 # results. Credential fingerprints, key-budget receipts and the SQLite ledger stay local;
 # the ledger is represented by its snapshot, written by the run's own `status` action.
 RUNS = {
-    "run-1": ("TV4FDABench", "halted at its first request (incident 1)"),
-    "run-2": ("FDABench-run2", "halted at its first request (incident 1, same cause)"),
-    "run-3": ("FDABench-run3", "halted after 11 evaluations (incident 1, third form)"),
-    "run-4": ("FDABench-run4", "the completed run"),
+    "run-1": ("TV4FDABench", "synthetic-development-18NOV2026", "halted at its first request (incident 1)"),
+    "run-2": ("FDABench-run2", "synthetic-development-18NOV2026", "halted at its first request (incident 1, same cause)"),
+    "run-3": ("FDABench-run3", "synthetic-development-18NOV2026", "halted after 11 evaluations (incident 1, third form)"),
+    "run-4": ("FDABench-run4", "synthetic-development-18NOV2026", "the completed run"),
+    "run-5": ("FDABench-run5", "addendum-opus-5.5-30NOV2026", "addendum 1, Claude Opus 5.5, added after the results"),
 }
 
 
@@ -130,8 +140,8 @@ def run_files():
     import os
     local = Path(os.environ.get("LOCALAPPDATA_BASE", Path.home() / "AppData" / "Local"))
     out = []
-    for name, (base, _why) in RUNS.items():
-        results = local / base / "TV4FDABench" / "synthetic-development-18NOV2026" / "results" if base != "TV4FDABench"             else local / "TV4FDABench" / "synthetic-development-18NOV2026" / "results"
+    for name, (base, sub, _why) in RUNS.items():
+        results = local / base / "TV4FDABench" / sub / "results" if base != "TV4FDABench"             else local / "TV4FDABench" / sub / "results"
         if not results.exists():
             raise SystemExit(f"EXPORT FAILURE: no results folder for {name} at {results}")
         for f in sorted(results.glob("*.json")):
@@ -148,7 +158,7 @@ WORKSPACE = re.compile(r'("workspace_id"\s*:\s*)"[0-9a-fA-F-]{36}"')
 def redact(rel: str, data: bytes) -> bytes:
     """REDACTIONS.md: the account's workspace_id becomes "[redacted]" in run records
     and the observation detail. Nothing else is altered, and nothing hash-bound."""
-    if rel.startswith("runs/") or rel == "mvp/observations-detail.json":
+    if rel.startswith("runs/") or rel in {"mvp/observations-detail.json", "mvp/addendum-opus-5.5/observations-detail.json"}:
         return WORKSPACE.sub(r'\1"[redacted]"', data.decode("utf-8")).encode("utf-8")
     return data
 
@@ -157,7 +167,7 @@ def account_ids():
     """The real workspace id, read from a private receipt, so its absence can be proven."""
     import os
     local = Path(os.environ.get("LOCALAPPDATA_BASE", Path.home() / "AppData" / "Local"))
-    for f in (local / "FDABench-run4").rglob("*.billing.json"):
+    for f in [*(local / "FDABench-run4").rglob("*.billing.json"), *(local / "FDABench-run5").rglob("*.billing.json")]:
         m = WORKSPACE.search(f.read_text(encoding="utf-8"))
         if m:
             return [m.group(0).split('"')[-2]]
@@ -176,8 +186,10 @@ def still_json(rel: str, data: bytes) -> bytes:
 
 
 def bound_files():
-    plan = json.loads((ROOT / "mvp/run-plan.json").read_text(encoding="utf-8"))
-    return set(plan["bindings"])
+    bound = set()
+    for name in ("mvp/run-plan.json", "mvp/addendum-opus-5.5/run-plan.json"):
+        bound |= set(json.loads((ROOT / name).read_text(encoding="utf-8"))["bindings"])
+    return bound
 
 
 def export(dest: Path, dry: bool):

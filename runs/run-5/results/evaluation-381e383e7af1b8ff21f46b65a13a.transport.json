@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796080018-Uwf03JwRJhGbZfFNL2nv",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2663,
+    "completion_tokens": 619,
+    "total_tokens": 3282,
+    "cost": "0.023032",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.023032",
+      "upstream_inference_prompt_cost": "0.010652",
+      "upstream_inference_completions_cost": "0.01238"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-96021027f3f3f8e88077\",\"disposition\":\"supported\",\"summary\":\"The sponsor's bounded conclusion is supported by the supplied records. The study context sets a 50 mg free-base cohort dose, a support ceiling of 55 mg free base, and a product-specific conversion of 1 mg salt to 0.8 mg free base. The context also requires the records to say whether the stock concentration is salt mass or free-base equivalent. The submitted record does this. It labels the stock as 12.5 mg salt per mL, equivalent to 10 mg free base per mL, which matches the stated 0.8 factor. The pharmacy converts 50 mg base to 62.5 mg salt (50 / 0.8) and divides by the salt-basis concentration, 62.5 / 12.5 = 5 mL. Calculating in free base gives the same result: 5 mL × 10 mg base/mL = 50 mg base. The concentration basis is used consistently, and the instructed volume delivers 50 mg free base, which is the protocol dose and is within the 55 mg ceiling. The conclusion concerns prospective instructions only. No administration or harm is claimed or inferred.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

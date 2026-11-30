@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796079907-prdUAILyuDnF531o2rCV",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2769,
+    "completion_tokens": 1071,
+    "total_tokens": 3840,
+    "cost": "0.032496",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.032496",
+      "upstream_inference_prompt_cost": "0.011076",
+      "upstream_inference_completions_cost": "0.02142"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-6a3a4541ebd17e691f26\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor concludes that the submitted occlusion evidence supports the labeled fluid range compared with the predicate. The packet contains only a protocol. The protocol selects the high-viscosity endpoint and states planned detection criteria. It supplies no execution results and no referenced engineering rationale. The conclusion therefore rests on evidence that is absent from this packet, not on evidence that was shown to be deficient.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"}],\"findings\":[{\"submitted\":\"A comparison protocol that selects the high-viscosity endpoint and states planned occlusion-detection criteria for the device and the predicate. The protocol references an engineering rationale.\",\"issue\":\"The packet contains no observed comparative occlusion-detection results. It also contains no available mechanism-based argument that the high-viscosity condition bounds the labeled aqueous-to-higher-viscosity range. The claimed coverage of the labeled fluid range is therefore not evidenced.\",\"basis\":\"Delayed occlusion detection can cause incorrect delivered volume. The free-flow worst case may differ from the occlusion worst case. Supporting the claim without testing every fluid requires either observed performance or a worst-case rationale tied to the mechanism. A reference to unavailable results does not supply them. Without this evidence, the packet cannot show comparable occlusion performance to the predicate across the labeled range, which bears on whether the device is as safe and as effective.\",\"resolution\":\"Provide one of the following. First, the executed comparative occlusion-detection results for the device and the predicate against the stated criteria. Second, the referenced engineering rationale showing why the high-viscosity endpoint is the occlusion worst case across the labeled fluid range. As an alternative, provide test data at additional representative points across the labeled range.\",\"witnesses\":[{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-8eb8c0468984ba4a\"},{\"document_id\":\"d-e45c37304e2d2f7c\",\"paragraph_id\":\"p-4888f0e2483af678\"},{\"document_id\":\"d-44423d22d03296db\",\"paragraph_id\":\"p-a927a0d1374d58a3\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-914da82b94068c8e\"},{\"document_id\":\"d-6f9c4cbb70a39895\",\"paragraph_id\":\"p-74fb1d847fdbe77f\"},{\"document_id\":\"d-13bdc5ae412ac16f\",\"paragraph_id\":\"p-d7e9428f02d6c99c\"}]}]}"
+      }
+    }
+  ]
+}

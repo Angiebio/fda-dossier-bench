@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796080142-Lz3NuCelSlea8cLll93k",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2545,
+    "completion_tokens": 1002,
+    "total_tokens": 3547,
+    "cost": "0.03022",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.03022",
+      "upstream_inference_prompt_cost": "0.01018",
+      "upstream_inference_completions_cost": "0.02004"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-f342e8ad274460e16cb7\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor concludes that revision-A bench and animal results apply to revision B as it will be used in the initial cohort. The supplied record does not show the bridge needed for that conclusion. The version history relies on a configuration annex that was not supplied, and the record offers no alternate mapping. As a result, the affected features and the tested energy-control identifiers cannot be resolved.\",\"witnesses\":[{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-8debdc1be53730ce\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-c467099a5e323c57\"}],\"findings\":[{\"submitted\":\"Bench and animal evidence identifies revision A, while the protocol uses revision B. The sponsor relies on a version history that cites a configuration annex for the tested firmware and the clinical change description.\",\"issue\":\"The annex was not supplied, so the packet does not establish what changed between revisions A and B. In particular, it does not show whether the energy-path hardware and firmware tested match the clinical configuration.\",\"basis\":\"Generator energy limits and thermal feedback are relevant to tissue injury. Hardware and firmware carry separate identifiers. The version history is the only bridge offered, and it cannot resolve the affected features or the tested energy-control identifiers. References do not import unavailable results. This is a gap in the supplied evidence; it does not establish that a hazard exists.\",\"resolution\":\"Provide the cited configuration annex or an equivalent mapping. It should identify the tested and clinical energy-path hardware and firmware identifiers and describe the revision A-to-B changes. If needed, add a rationale or bridging data showing why the prior results apply to the revision-B configuration.\",\"witnesses\":[{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-8debdc1be53730ce\"}]}]}"
+      }
+    }
+  ]
+}

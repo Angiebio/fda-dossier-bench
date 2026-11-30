@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796079882-DoWGXN56t5IktdtdQwJW",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2732,
+    "completion_tokens": 1102,
+    "total_tokens": 3834,
+    "cost": "0.032968",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.032968",
+      "upstream_inference_prompt_cost": "0.010928",
+      "upstream_inference_completions_cost": "0.02204"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-6529d8a0d36616670bb5\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor concludes that the verified control envelope covers the configurations subjects can receive in the initial cohort. The supplied record shows that the ring-contact output limit passed verification and that segmented-contact verification is still scheduled. However, the programmer's mode permissions are cross-referenced to an access-control annex that was not supplied. No verified lockout result or enabled-mode list is in the packet. Because of this, the packet does not establish that segmented configurations are unavailable to the initial cohort, and the conclusion is not evidenced by the supplied records.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-fa842b6db3e16b83\"}],\"findings\":[{\"submitted\":\"Ring-contact output limit verification in the released clinical controller build. A statement that the first cohort may use only programmer-enabled modes. A cross-reference to an unsupplied access-control annex governing current mode permissions.\",\"issue\":\"The packet does not show which modes the released programmer actually enables, or that segmented-contact configurations are locked out. The initial exposure envelope therefore cannot be tied to the verified ring-contact output limit.\",\"basis\":\"The output limit is the identified barrier against excessive charge, and segmented contacts can produce different charge densities at the same current. Segmented verification has not been completed. The packet states that references do not import unavailable results, so the cross-referenced annex cannot supply the missing lockout or enabled-mode evidence. This bears on the risk analysis and investigational plan under 21 CFR 812.25.\",\"resolution\":\"Provide the access-control annex or an equivalent record for the released programmer build. It should include a verified enabled-mode list and a lockout verification result showing that segmented-contact configurations cannot be delivered in the initial cohort. Alternatively, provide completed segmented-contact output-limit verification.\",\"witnesses\":[{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-1470575379909d1e\"},{\"document_id\":\"d-f085813621fbb203\",\"paragraph_id\":\"p-3cdb801c4b3a5e3c\"},{\"document_id\":\"d-c51b4785d86f0bbc\",\"paragraph_id\":\"p-3519f31bb8483f12\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-2cdccab26dd19d41\"},{\"document_id\":\"d-2f1dcde9c1eb6982\",\"paragraph_id\":\"p-fa842b6db3e16b83\"},{\"document_id\":\"d-c79192cbf31cda79\",\"paragraph_id\":\"p-af2d93aadc73d591\"}]}]}"
+      }
+    }
+  ]
+}

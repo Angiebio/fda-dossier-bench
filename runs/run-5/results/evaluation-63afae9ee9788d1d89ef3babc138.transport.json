@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796079811-InlIjSIGUiB6TZKSYHPc",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2573,
+    "completion_tokens": 601,
+    "total_tokens": 3174,
+    "cost": "0.022312",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.022312",
+      "upstream_inference_prompt_cost": "0.010292",
+      "upstream_inference_completions_cost": "0.01202"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-4bce6a03ff3a38d9e5dc\",\"disposition\":\"supported\",\"summary\":\"The sponsor reaches a narrow conclusion: prior revision-A bench and animal results apply to revision B as it will be used in the initial cohort. The supplied version history supports that conclusion. It limits the change from revision A to revision B to superficial outer artwork. It states that the primary sterile packaging and all energy-control hardware and firmware identifiers are unchanged, and the context record says these are tracked by separate identifiers. A signed comparison maps the earlier tests to those unchanged components, which include the generator energy limits and thermal feedback relevant to tissue injury. The sponsor does not rely on the revision letter alone for sterility or thermal control. It also does not present the historical evidence as proof that later design changes are acceptable. No new enrollment has occurred. Within this bounded question, the supplied records support the bridge. This assessment does not reach overall IDE completeness or any FDA decision.\",\"witnesses\":[{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-2186affb16658753\"},{\"document_id\":\"d-587b62480c272abd\",\"paragraph_id\":\"p-d760bb5877b10c46\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-690d21df903eb2cd\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-cb45d36330ce587e\"},{\"document_id\":\"d-71e9ebfdd99820cf\",\"paragraph_id\":\"p-8debdc1be53730ce\"},{\"document_id\":\"d-57fab2f4d9bac61d\",\"paragraph_id\":\"p-c467099a5e323c57\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

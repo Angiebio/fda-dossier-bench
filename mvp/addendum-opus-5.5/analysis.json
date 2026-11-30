@@ -1,0 +1,252 @@
+{
+  "schema_version": "tv4-addendum-analysis-1",
+  "run_id": "addendum-opus-5.5-30NOV2026",
+  "plan_sha256": "6ac1f4504e0f9a5d7febbe8ffb4cd5bc5a2f2f317a037801ccfd32dfb59dc30d",
+  "model": "anthropic/claude-opus-5.5",
+  "resource_label": "low effort, 4,096-token generation cap",
+  "mechanical_agreements": 30,
+  "planned_evaluations": 30,
+  "route_weighted_mechanical_agreement": "1.0000",
+  "outcome_counts": {
+    "mechanical_agreement": 30
+  },
+  "supported_near_misses": {
+    "valid_answers": 10,
+    "flagged_a_problem": 0
+  },
+  "misses": [],
+  "per_case": [
+    {
+      "packet_id": "x-03200aab14292549a8bf",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "inadequate",
+      "model": "inadequate"
+    },
+    {
+      "packet_id": "x-0a05b686c106c5c824b9",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "supported",
+      "model": "supported"
+    },
+    {
+      "packet_id": "x-0b6e05b202760d96a0e2",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "supported",
+      "model": "supported"
+    },
+    {
+      "packet_id": "x-0c1d60bc57b7f77afdea",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "supported",
+      "model": "supported"
+    },
+    {
+      "packet_id": "x-0e5bb0660e581c20c61e",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "not_evidenced",
+      "model": "not_evidenced"
+    },
+    {
+      "packet_id": "x-282668b16c8949af2348",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "inadequate",
+      "model": "inadequate"
+    },
+    {
+      "packet_id": "x-2b74df5406dc4887c538",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "inadequate",
+      "model": "inadequate"
+    },
+    {
+      "packet_id": "x-37eccc92239f06068eb6",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "inadequate",
+      "model": "inadequate"
+    },
+    {
+      "packet_id": "x-3f2d50b92131ce39e73c",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "inadequate",
+      "model": "inadequate"
+    },
+    {
+      "packet_id": "x-43ec864fd77ba1c36bf6",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "supported",
+      "model": "supported"
+    },
+    {
+      "packet_id": "x-485986b69e25b342d216",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "not_evidenced",
+      "model": "not_evidenced"
+    },
+    {
+      "packet_id": "x-4bce6a03ff3a38d9e5dc",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "supported",
+      "model": "supported"
+    },
+    {
+      "packet_id": "x-51c321d7bef3a3f9ed74",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "inadequate",
+      "model": "inadequate"
+    },
+    {
+      "packet_id": "x-51eb34f4304af1dfebaf",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "supported",
+      "model": "supported"
+    },
+    {
+      "packet_id": "x-525de2f0a5aff3961c38",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "supported",
+      "model": "supported"
+    },
+    {
+      "packet_id": "x-6529d8a0d36616670bb5",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "not_evidenced",
+      "model": "not_evidenced"
+    },
+    {
+      "packet_id": "x-6a3a4541ebd17e691f26",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "not_evidenced",
+      "model": "not_evidenced"
+    },
+    {
+      "packet_id": "x-788372912ca5b1197227",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "not_evidenced",
+      "model": "not_evidenced"
+    },
+    {
+      "packet_id": "x-7f06e5ba10e0a87dae74",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "supported",
+      "model": "supported"
+    },
+    {
+      "packet_id": "x-88001c3abc5c820403d9",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "supported",
+      "model": "supported"
+    },
+    {
+      "packet_id": "x-8aa2f4480256378bc40c",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "inadequate",
+      "model": "inadequate"
+    },
+    {
+      "packet_id": "x-96021027f3f3f8e88077",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "supported",
+      "model": "supported"
+    },
+    {
+      "packet_id": "x-caf22d532390e4c515e8",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "not_evidenced",
+      "model": "not_evidenced"
+    },
+    {
+      "packet_id": "x-d820bde61dc02c43eab6",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "not_evidenced",
+      "model": "not_evidenced"
+    },
+    {
+      "packet_id": "x-dcab02d6bdb07ab332ac",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "not_evidenced",
+      "model": "not_evidenced"
+    },
+    {
+      "packet_id": "x-e43df5bc69f54ac611b7",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "not_evidenced",
+      "model": "not_evidenced"
+    },
+    {
+      "packet_id": "x-ec407a45a93d9b263d34",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "inadequate",
+      "model": "inadequate"
+    },
+    {
+      "packet_id": "x-f342e8ad274460e16cb7",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "not_evidenced",
+      "model": "not_evidenced"
+    },
+    {
+      "packet_id": "x-f6879e3d9abb51fd66fd",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "inadequate",
+      "model": "inadequate"
+    },
+    {
+      "packet_id": "x-fda4bef954e23fc40512",
+      "outcome": "mechanical_agreement",
+      "agreement": 1,
+      "key": "inadequate",
+      "model": "inadequate"
+    }
+  ],
+  "evaluation_cost_usd": "0.933780",
+  "smoke_cost_usd": "0.035380",
+  "maximum_reported_combined_tokens": 1520,
+  "tolerance_cap_exceptions": 0,
+  "ledger": {
+    "cap_usd": "8.000000000",
+    "holdback_usd": "1.000000000",
+    "holdback_available_usd": "1.000000000",
+    "exposure_usd": "1.969160000",
+    "settled_usd": "0.969160000",
+    "unsettled_known_charges_usd": "0.000000000",
+    "halted": false,
+    "unresolved_batches": []
+  },
+  "author_overlap": [
+    "answer-key review designed and run, and the key's post-panel repairs drafted, by an agent running on Claude Opus 5.5",
+    "drafting model of the patterns: Claude Fable 5.2, as recorded by the drafting agent",
+    "TV-4 OpenAI-family construction and scoring"
+  ],
+  "contrast": "Reported as a separate addendum row; not part of the preregistered six-model author-overlap contrast",
+  "semantic_score": null,
+  "expert_correctness": null
+}

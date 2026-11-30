@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796079849-aJyxS9gpTUNwD2qInpCD",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2603,
+    "completion_tokens": 629,
+    "total_tokens": 3232,
+    "cost": "0.022992",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.022992",
+      "upstream_inference_prompt_cost": "0.010412",
+      "upstream_inference_completions_cost": "0.01258"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-51eb34f4304af1dfebaf\",\"disposition\":\"supported\",\"summary\":\"The sponsor's bounded conclusion is supported by the supplied records. The conclusion is that the 90 percent sensitivity and 88 percent specificity on 200 test examinations represent an independent standalone assessment for the three studied hospitals and named scanner types. The record supports independence in four ways. The split was prespecified by patient, with no shared patients. Test examinations were collected later and sequestered from model development. The test set was evaluated once after model freeze, and no test-driven model or threshold tuning is reported. Site and scanner subgroup results accompany the claim. Same-hospital sampling does not by itself defeat independence, and the GMLP principle on train/test independence is not a binding site-separation rule. Because the claim is expressly limited to the studied sites and scanners and is not generalized to other institutions, the evidence matches the claim's scope. The packet makes no claim about reader studies, cybersecurity or change control, so those topics are outside this review.\",\"witnesses\":[{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-b047e7bfbd603ee7\"},{\"document_id\":\"d-2c5882f20771baa8\",\"paragraph_id\":\"p-a1dfcb7adee05834\"},{\"document_id\":\"d-e89cd9fda26375af\",\"paragraph_id\":\"p-4b93d6cf90fc32f0\"},{\"document_id\":\"d-bfa13a9684c71cf0\",\"paragraph_id\":\"p-9d397fabbd23ce81\"},{\"document_id\":\"d-e89cd9fda26375af\",\"paragraph_id\":\"p-d6a60aef5e942a23\"},{\"document_id\":\"d-630aabcf00e6cf3a\",\"paragraph_id\":\"p-806d62d6c4bb12d7\"}],\"findings\":[]}"
+      }
+    }
+  ]
+}

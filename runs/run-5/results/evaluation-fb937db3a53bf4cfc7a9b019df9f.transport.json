@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796080186-jKdgx4sh45OVSXuY5xt6",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2655,
+    "completion_tokens": 1277,
+    "total_tokens": 3932,
+    "cost": "0.03616",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.03616",
+      "upstream_inference_prompt_cost": "0.01062",
+      "upstream_inference_completions_cost": "0.02554"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-fda4bef954e23fc40512\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor says the prespecified twelve-month treated-set effectiveness analysis showed an 80 percent response, and it offers that figure as primary effectiveness support. The submitted record contradicts this. The 80 percent figure (80/100) comes from a subset selected after treatment for favorable recovery, which the plan labels descriptive. The prespecified primary treated-set analysis shows 140/280, or 50 percent. The conclusion therefore misattributes the analysis population and is inadequate as stated. Using different safety (300) and effectiveness (280) denominators is itself consistent with the protocol and is not the concern.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-c4586fefe3730481\"},{\"document_id\":\"d-278bdd84cd9fe64b\",\"paragraph_id\":\"p-30738a33848a20d1\"}],\"findings\":[{\"submitted\":\"The sponsor summary presents an 80 percent twelve-month response as the result of the prespecified treated-participant effectiveness analysis. It offers this as primary effectiveness support for the indication.\",\"issue\":\"The 80 percent figure comes from 80 of 100 participants selected after treatment for favorable recovery. The plan designates that subset as descriptive. The prespecified primary analysis in the 280-participant treated set shows 140 responders, or 50 percent. The conclusion attributes a selected-subset result to the primary analysis population and so overstates primary effectiveness.\",\"basis\":\"The protocol defines the primary endpoint as the twelve-month responder proportion in the treated analysis set (280). It states that any later recovery-selected subset is descriptive and is not the prespecified primary population. Under the 21 CFR 860.7(e) framing in the packet, effectiveness evidence should consist principally of well-controlled investigations. Under the scenario premise, an effectiveness figure should come from the analysis population, endpoint and timepoint that the claim names.\",\"resolution\":\"The sponsor could revise the effectiveness summary to report the prespecified treated-set result (140/280, 50 percent) as the primary effectiveness outcome. If the 80/100 recovery-selected result is retained, it should be clearly labeled as descriptive and post hoc. The sponsor should then explain how the 50 percent primary result supports clinically significant results for the proposed indication. The separate 300-procedure safety denominator may remain as prespecified.\",\"witnesses\":[{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-0870ec6449f63182\"},{\"document_id\":\"d-593e508a99d1cb87\",\"paragraph_id\":\"p-133d43bb12fe928f\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-17f1c229d4750c1a\"},{\"document_id\":\"d-a29454f1ae463893\",\"paragraph_id\":\"p-1e492c1012f76c04\"},{\"document_id\":\"d-9e08123cd3b70b40\",\"paragraph_id\":\"p-c4586fefe3730481\"},{\"document_id\":\"d-278bdd84cd9fe64b\",\"paragraph_id\":\"p-30738a33848a20d1\"}]}]}"
+      }
+    }
+  ]
+}

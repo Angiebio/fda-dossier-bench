@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796080115-ZNqH8WDLRdVT1TgBSoor",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2640,
+    "completion_tokens": 1279,
+    "total_tokens": 3919,
+    "cost": "0.03614",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.03614",
+      "upstream_inference_prompt_cost": "0.01056",
+      "upstream_inference_completions_cost": "0.02558"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-ec407a45a93d9b263d34\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor's bounded conclusion is that commercial and pivotal drug substance are comparable for the named mechanistic attributes and functional assays. The supplied comparison does not support it. The report compares three pivotal-process and three commercial-process lots only against routine release specifications. It acknowledges an afucosylation shift that is relevant to the stated Fc-mediated effector mechanism, then dismisses the shift because each lot passed release. No side-by-side Fc-function characterization and no accumulated-knowledge argument connect the shift to function across representative lots. This conclusion does not mean the shift is adverse, and it does not predict an FDA decision.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-d484cf59f51f374d\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"}],\"findings\":[{\"submitted\":\"Three pivotal-process and three commercial-process drug-substance lots are compared only through routine release specifications. The afucosylation shift is acknowledged but dismissed on the basis of release passes. On that basis, the sponsor asserts functional comparability for the named mechanistic attributes and assays.\",\"issue\":\"The supplied record contains no evidence linking the afucosylation shift, an attribute relevant to Fc-mediated effector activity, to function across representative lots. Passing release specifications alone does not establish the mechanistic and functional bridge that the bounded conclusion requires.\",\"basis\":\"The product context states that the conclusion requires evidence connecting the shift to function across representative lots, and that a release pass alone does not establish that bridge. The regulatory context paraphrasing ICH Q5E notes that release specifications alone generally do not resolve a process change. Comparability should instead draw on relevant characterization and existing knowledge, though identical results are not required. The record does not show that the shift is adverse; the gap is in the evidence offered.\",\"resolution\":\"Either of two routes could address the gap. The first is side-by-side Fc-effector functional characterization of representative pre- and post-change lots, such as FcγRIIIa binding and ADCC-type assays, with prespecified comparability criteria. The second is a justified accumulated-knowledge argument showing that the observed afucosylation range does not meaningfully affect the stated mechanism. Absent such evidence, the sponsor could narrow the conclusion.\",\"witnesses\":[{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-dd50462854f0c80e\"},{\"document_id\":\"d-854688629ac98e2c\",\"paragraph_id\":\"p-c554a610d9ac8688\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-7b9c87f654daba63\"},{\"document_id\":\"d-2df9e56b75a8dcc5\",\"paragraph_id\":\"p-10b98266f79e4845\"},{\"document_id\":\"d-c5e10383c8dbfc79\",\"paragraph_id\":\"p-d484cf59f51f374d\"},{\"document_id\":\"d-b9154e351d103643\",\"paragraph_id\":\"p-0c5c19582da77b84\"}]}]}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796080077-mwuHOHtF6MU5YhnGRsS6",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2671,
+    "completion_tokens": 1520,
+    "total_tokens": 4191,
+    "cost": "0.041084",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.041084",
+      "upstream_inference_prompt_cost": "0.010684",
+      "upstream_inference_completions_cost": "0.0304"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 235,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-dcab02d6bdb07ab332ac\",\"disposition\":\"not_evidenced\",\"summary\":\"The sponsor claims confirmatory significance for H2 under the operative prespecified procedure. The procedure itself is in a multiplicity appendix that was not supplied. H2 p=0.010 would be significant under some common familywise-0.05 methods, such as equal-weight Bonferroni, Holm or Hochberg. It would not be significant under others, such as fixed-sequence testing with H1 first (H1 p=0.060), or under a weighting that allots H2 less than 0.010 alpha. The supplied records therefore do not evidence the bounded conclusion. This does not establish that H2 failed or that the drug lacks an effect.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-dce5e38042c49a56\"},{\"document_id\":\"d-96e64760a354ba36\",\"paragraph_id\":\"p-c86d61988e35c443\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-2525695431b089b4\"}],\"findings\":[{\"submitted\":\"The sponsor submitted a confirmatory claim for H2 (p=0.010) under a prespecified familywise two-sided 0.05 procedure, with H1 p=0.060 not claimed. The SAP refers the testing procedure to a multiplicity appendix that is absent from the packet.\",\"issue\":\"The operative multiplicity procedure cannot be identified, so the confirmatory status of H2 cannot be verified. The outcome is procedure-dependent: H2 passes under equal-weight Bonferroni, Holm or Hochberg. It fails under fixed-sequence testing with H1 first, or under an alpha split giving H2 less than 0.010.\",\"basis\":\"Guidance recommends that the multiplicity method be prespecified, and no universal alpha rule applies. Procedure identity determines whether a nominal p-value supports a confirmatory claim. The packet inventory confirms that the appendix is not included, and references do not import unavailable content.\",\"resolution\":\"Provide the prespecified multiplicity appendix. It should state the testing method, the alpha allocation or weights, and any testing order, and show that H2 is rejected under that procedure at familywise two-sided 0.05. If this cannot be shown, describe H2 as nominal rather than confirmatory.\",\"witnesses\":[{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-28a20588e61cb617\"},{\"document_id\":\"d-ef13728a69e8f9a0\",\"paragraph_id\":\"p-fe890cbefea1fa10\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-7fa7297d0fe8380c\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-11c92f993f003ec7\"},{\"document_id\":\"d-99573370b3e32b05\",\"paragraph_id\":\"p-dce5e38042c49a56\"},{\"document_id\":\"d-96e64760a354ba36\",\"paragraph_id\":\"p-c86d61988e35c443\"},{\"document_id\":\"d-61bdeaa44022a904\",\"paragraph_id\":\"p-2525695431b089b4\"}]}]}"
+      }
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "id": "gen-1796079574-c9gZebpOy7zZwfdGD7NV",
+  "model": "anthropic/claude-opus-5.5",
+  "provider": "Anthropic",
+  "usage": {
+    "prompt_tokens": 2666,
+    "completion_tokens": 1220,
+    "total_tokens": 3886,
+    "cost": "0.035064",
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": "0.035064",
+      "upstream_inference_prompt_cost": "0.010664",
+      "upstream_inference_completions_cost": "0.0244"
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "message": {
+        "content": "{\"packet_id\":\"x-03200aab14292549a8bf\",\"disposition\":\"inadequate\",\"summary\":\"The sponsor's conclusion that the preparation instructions deliver the protocol dose within the support ceiling is contradicted by the submitted calculation. The pharmacy converts the 50 mg free-base dose to 62.5 mg salt. It then divides that salt mass by the 10 mg free-base-equivalent per mL concentration, which mixes units. The resulting 6.25 mL instruction delivers 62.5 mg free base. That exceeds both the 50 mg protocol dose and the 55 mg free-base support ceiling. This is a prospective instruction issue; no dose has been administered and no harm is inferred.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"}],\"findings\":[{\"submitted\":\"Preparation instructions convert 50 mg free base to 62.5 mg salt, divide by the stock concentration expressed as 10 mg free-base equivalent per mL, and instruct 6.25 mL. The sponsor concludes this delivers the protocol dose within the support ceiling.\",\"issue\":\"The volume calculation pairs a salt-mass numerator with a free-base-equivalent concentration. The instructed 6.25 mL therefore delivers 62.5 mg free base rather than the 50 mg protocol dose. This exceeds the 55 mg free-base support ceiling.\",\"basis\":\"The product's stated conversion is 1 mg salt = 0.8 mg free base. The stock is 12.5 mg salt/mL, equivalent to 10 mg free base/mL. 50 mg base ÷ 10 mg base/mL = 5 mL, or equivalently 62.5 mg salt ÷ 12.5 mg salt/mL = 5 mL. The record itself states that 6.25 mL delivers 62.5 mg free base, so the conclusion is not supported by the submitted calculation.\",\"resolution\":\"Revise the preparation instructions so the dose and the concentration use the same basis, either both free base or both salt (yielding 5 mL for 50 mg free base). Label the stock concentration basis explicitly with an equivalency statement. Provide a corrected calculation demonstrating the delivered dose is 50 mg free base, within the 55 mg ceiling, before dosing.\",\"witnesses\":[{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-07c1189cb39bdf36\"},{\"document_id\":\"d-d0eef8b08764b994\",\"paragraph_id\":\"p-9bcacb4bc9149e60\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-d58ba923ed564853\"},{\"document_id\":\"d-375747c019cbab67\",\"paragraph_id\":\"p-a22c4ca09094119d\"},{\"document_id\":\"d-cd82e9be7fecc102\",\"paragraph_id\":\"p-be38704094090880\"},{\"document_id\":\"d-738871a43d472149\",\"paragraph_id\":\"p-a1fab64b9afe706f\"}]}]}"
+      }
+    }
+  ]
+}
