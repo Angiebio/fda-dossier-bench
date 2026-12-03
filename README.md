@@ -1,23 +1,35 @@
 # FDA Dossier Bench
 
-**Does the supplied evidence support the sponsor's conclusion?** Thirty fictional FDA submission
-dossiers, an answer key reviewed by models that are not being tested, six frontier models scored
-against it (and a seventh, added afterwards as a marked addendum), and every run request, response
-and bill on the record.
-
 Angela N. Johnson, PhD, RAC · study lead · The Real Cat Labs · November 2026 · MIT licence
+
+AI is now part of how regulatory filings get written and reviewed. FDA has its own AI review
+assistant, Elsa, and sponsors use frontier and custom models to draft and check their
+submissions. There are benchmarks for AI that writes code, does legal work, even runs a vending
+machine, and several for regulatory tasks ([what exists, and where this one differs](research/benchmark-landscape.md)).
+I built this one to measure the judgment a regulatory review turns on.
+
+It asks the question a reviewer at FDA and a regulatory lead at a sponsor both ask of a filing.
+**Does the supplied evidence support the sponsor's conclusion?** Thirty synthetic dossiers put
+that question across drugs, biologics and devices in six US routes. Their answer key was reviewed
+and audited by models outside the evaluation before any system was scored against it. Six
+frontier models ran under a preregistered plan, a seventh was added afterwards as a marked
+addendum, and every request, response and bill is published.
+
+Whoever relies on an AI first pass needs to know two things, whether it finds the real gap and
+whether it raises alarms about sound work. Both errors are expensive in regulatory work, and a
+false deficiency still costs time, money and rework to answer.
 
 ---
 
 ## What it asks
 
 Each dossier is a small, complete packet: a regulatory context, the product and study facts, a
-submitted record and the sponsor's own bounded conclusion. The system under review answers one
-question in a fixed JSON format: is that conclusion **supported**, **inadequate** (the evidence is
-there and does not support it), **not evidenced** (the evidence it needs was not supplied) or
-**unable to assess**. If there is a problem, it writes one finding in the four-part shape FDA's
-device deficiency guidance recommends (what was submitted, the issue, the basis, the request), and
-cites the paragraphs it relied on.
+submitted record and the sponsor's own bounded conclusion. The system under review answers in a
+fixed JSON format whether that conclusion is **supported**, **inadequate** (the evidence is there
+and does not support it), **not evidenced** (the evidence it needs was not supplied) or **unable
+to assess**. If there is a problem, it writes one finding in the four-part shape FDA's device
+deficiency guidance recommends (what was submitted, the issue, the basis, the request), and cites
+the paragraphs it relied on.
 
 Ten scenario families cover six US routes: IDE, IND, 510(k), PMA, NDA and BLA. They include
 configuration control in an implanted stimulator, a salt-to-base dose calculation, an infusion-bag
@@ -25,8 +37,8 @@ stability hold, Holm versus fixed-sequence multiplicity, analysis-population sub
 PMA, antibody comparability after a site transfer, nonclinical duration under ICH M3(R2), and
 patient overlap in an AI device's test set. Every family comes in three variants: a **supported
 near miss** that a careless reviewer would flag, a genuinely **inadequate** version, and a version
-with the decisive evidence **missing**. Everything is invented. There are no real products,
-sponsors or patients.
+with the decisive evidence **missing**. All thirty are synthetic, grounded in the real FDA and ICH
+requirements they cite, with no real products, sponsors or patients.
 
 ## Results
 
@@ -44,19 +56,26 @@ finding when one is needed.
 | DeepSeek V4 Pro | 18 / 30 | 0.58 | $0.16 |
 | *Addendum:* Anthropic Claude Opus 5.5 | 30 / 30 | 1.00 | $0.93 |
 
-**Addendum: Claude Opus 5.5.** It was added on 30 November, after the six results above had been
-seen, at the study lead's request. Opus is the Claude model she sees regulated teams using. It ran
-on its own preregistered plan with the same thirty dossiers, prompt, settings and scorer, and agreed
-with the key on all thirty. None of its ten answers to supported near misses flagged a problem that
-was not there. It is not an independent measure. The agent that designed and ran the answer-key
-review, and drafted the key's repairs, runs on Claude Opus 5.5. This model therefore overlaps the
-key's authorship more than any of the six, and it is not part of the preregistered contrast below
-([addendum](mvp/ADDENDUM-01-OPUS-5.5-30NOV2026.md), [its results](demo/addendum-opus-5.5.html)).
+**The addendum row.** Claude Opus 5.5 was added on 30 November, after the six results had been
+seen, at the study lead's request (it is the Claude model she sees regulated teams using), and ran
+on its own preregistered plan with the same dossiers, prompt, settings and scorer. The agent that
+designed and ran the answer-key review, and drafted its repairs, runs on Claude Opus 5.5, so this
+model overlaps the key's authorship more than any other and sits outside the preregistered
+contrast ([addendum](mvp/ADDENDUM-01-OPUS-5.5-30NOV2026.md), [its results](demo/addendum-opus-5.5.html)).
 
-**What stands out.** Among the six preregistered models, of the 60 responses to supported near
-misses, 59 were valid, and none of those flagged a problem that was not there. The sixtieth was cut off (below). Of the 20 misses
-overall, 18 are disagreements over which label fits, and in **every one of those 18 the model's
-own summary or finding names the same gap the key names**:
+### What stands out
+
+**Three models matched the key on every case.** GPT-6 Astra and Gemini 4 Carbon agreed on all
+thirty, and Claude Opus 5.5 did too in the addendum.
+
+**No false alarms on sound filings.** Among the six preregistered models, 59 of the 60 responses
+to supported near misses were valid, and none of those flagged a problem that was not there. The
+sixtieth was cut off (below). None of Opus 5.5's ten answers to supported near misses flagged one
+either.
+
+**Eighteen of the twenty misses found the right gap.** They are disagreements over which label
+fits, and in **every one of those 18 the model's own summary or finding names the same gap the
+key names**:
 
 - **Inadequate labeled not evidenced (9).** The evidence was supplied and did not support the
   claim; the model described exactly that gap and called it missing evidence.
@@ -67,24 +86,54 @@ own summary or finding names the same gap the key names**:
 - **Two DeepSeek answers stopped at the 4,096-token cap** before their JSON closed. They count as
   misses.
 
-The four labels are this benchmark's conventions, not FDA categories (FDA's device guidance, for
-one, treats a request for missing information as a deficiency). The prompt names them without
-defining them against each other. These misses therefore say as much about the instrument's
-label boundaries as about the models, and the mechanical score understates what the models
-found. Sharper definitions are for the next version, not this preregistered run.
-
-**Author overlap.** The patterns were drafted with a Claude model and the dossiers rendered with an
-OpenAI model, so the preregistered contrast compares those two with the other four: 0.944 against
-0.852. Claude Fable 5.2 itself did not score perfectly and Gemini, outside the overlap group, did.
-The contrast cannot separate self-preference from capability, and it is reported as exploratory.
-
-**Read it carefully.** These are mechanical diagnostics: the right label and the right citation
-addresses. They do not show that a model's reasoning is sound, and five of six models scored 27
-or more of 30 on these compact dossiers. The instrument is the contribution; harder held-out dossiers
-come next.
+That is the disagreement regulatory teams have over an FDA comment, whether it is a deficiency or
+a request for more information. The four labels are this benchmark's conventions, not FDA
+categories (FDA's device guidance, for one, treats a request for missing information as a
+deficiency), and the prompt names them without defining them against each other. These misses
+therefore say as much about where the instrument draws its lines as about the models, and the
+mechanical score understates what the models found.
 
 [Explore every case and its answer key](demo/mvp.html) · [Full results, per model and per case, with token and
 cost accounting](demo/live-results.html) · [Corpus and scoring contract](mvp/CONTENT.md)
+
+## What it means
+
+This is my reading of the results, for teams deciding where AI fits in regulatory work.
+
+The bench measures one way of working. The model gets a packet, answers once and is done. That
+is a real and useful mode. In autonomous first-pass review, on well-trodden product types and in
+audits of large volumes of records, a model that stays calibrated and raises no false alarms is
+worth a great deal, and several of these models qualify.
+
+The hardest regulatory calls work differently. On a first-in-class product, a 505(b)(2) with no
+clean reference listed drug, or a 510(k) where every candidate predicate is a stretch, experts
+reach better strategy by working with several models side by side, and a confident answer can
+mislead someone with less experience. Skill is the human factor, and the context an organization
+gives its models is the technology factor. How people work with a model matters as much as which
+model they choose. No single-shot leaderboard measures that yet, this one included, and context
+and multi-step work are what I plan to test next.
+
+## Scope, limits and what comes next
+
+This is a pilot, and the instrument is the contribution. Here is what it does not yet show.
+
+- **Small, synthetic and near ceiling.** Thirty compact dossiers in ten families are ten
+  dependent triplets, not thirty independent trials, and real submissions are larger, messier
+  and more ambiguous. Five of the six preregistered models scored 27 or more of 30, and the
+  addendum model scored 30. Harder, held-out dossiers come next.
+- **Mechanical scoring.** A score means the right disposition and the right citation addresses,
+  not that a model's reasoning is sound; semantic and expert correctness are not scored. Sharper
+  label definitions are for the next version, not this preregistered run.
+- **A model-reviewed key.** An agent drafted the answer key, models outside the evaluation
+  reviewed it, and code checked selected computations (below). I read every case and its key as
+  study lead before the run. No independent human expert has adjudicated it.
+- **Author overlap.** The patterns were drafted with a Claude model and the dossiers rendered with
+  an OpenAI model, so the preregistered contrast compares those two with the other four: 0.944
+  against 0.852. Claude Fable 5.2 itself did not score perfectly and Gemini, outside the overlap
+  group, did. The contrast cannot separate self-preference from capability, and it is reported as
+  exploratory. The addendum's Opus 5.5 overlaps the key's authorship most of all (above).
+- **Public cases.** They are not a sealed test set, so treat any score on them as a development
+  diagnostic. This makes no claim about how FDA would decide any real submission.
 
 ## How the answer key was checked
 
@@ -127,12 +176,9 @@ that named a claim the sponsor never made. Seven regulatory paraphrases had upgr
 were rewritten to keep each source's own words, and anything interpretive is now labeled as a
 scenario premise.
 
-**One disclosure.** Under its frozen rules the gate **failed** once, on a paraphrase that the
-operator's own repair had left incomplete. A second, post-hoc repair of that paraphrase alone
-passed, and both results are reported ([deviation 3](quality/DEVIATION-03-26NOV2026.md)).
-
-This is review by models outside the evaluation, with selected computations checked in code. It is
-not independent expert validation.
+Under its frozen rules the gate failed once, on a paraphrase that the operator's own repair had
+left incomplete. A second, post-hoc repair of that paraphrase alone passed, and both results are
+reported ([deviation 3](quality/DEVIATION-03-26NOV2026.md)).
 
 ## What happened during the run
 
@@ -190,19 +236,6 @@ overwriting them, and writes the texts the panel reads. On 30 November, 18 of 19
 byte-identical. FDA's GMLP web page had changed in its HTML, with identical extracted text. Then
 `python -B quality/panel.py check` confirms the frozen gate inputs. Re-running the panel or the
 models needs your own OpenRouter key with a spending limit; both tools refuse a key without one.
-
-## Where the guarantee ends
-
-- Every dossier is fictional and compact. Real submissions are larger, messier and more ambiguous.
-  Five of the six preregistered models are near ceiling here, and the addendum model scored 30.
-- Scores are mechanical: the right disposition and citation addresses. Semantic and expert
-  correctness are not scored.
-- The answer key was drafted by an agent and reviewed by other models. No independent human
-  expert has adjudicated it.
-- Thirty cases are ten dependent triplets, not thirty independent trials.
-- The public cases are not a sealed test set. Treat any score on them as a development
-  diagnostic.
-- This makes no claim about how FDA would decide any real submission.
 
 ## In this repository
 

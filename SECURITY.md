@@ -2,9 +2,9 @@
 
 ## What this repository contains
 
-A synthetic regulatory-review benchmark in standard-library Python: thirty fictional FDA
+A synthetic regulatory-review benchmark in standard-library Python: thirty synthetic FDA
 dossiers, an answer key, a collector that sent the run's requests to OpenRouter, and the
-saved responses. Every product, patient and number in the dossiers is invented. There are no
+saved responses. Every product, patient and number in the dossiers is synthetic. There are no
 credentials, tokens, personal data or patient data here. The collector reads a key only from
 a local environment file or process variable that you supply, and never writes it anywhere.
 
